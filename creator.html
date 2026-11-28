@@ -76,6 +76,15 @@
   .vs { display:grid; grid-template-columns: repeat(4, 64px); text-align:right; font-variant-numeric: tabular-nums; }
   .vs span { font-size:11px; color:var(--mute); } .vs b { display:block; color:var(--ink); font-size:15px; }
   @media (max-width: 680px) { .week { grid-template-columns: repeat(2, 1fr); } .vid { grid-template-columns: 44px 1fr; } .vs { grid-column: 1 / -1; grid-template-columns: repeat(4, 1fr); text-align:left; } }
+  .scroll { overflow-x:auto; }
+  table.grid th, table.grid td { white-space:nowrap; padding:10px 12px; }
+  table.grid th:first-child, table.grid td:first-child { text-transform:none; }
+  table.days td { text-align:center; vertical-align:top; }
+  table.days td b { display:block; font-size:15px; }
+  table.days td small { display:block; color:var(--mute); font-size:11px; margin-top:2px; }
+  table.days td.lbl { text-align:left; color:var(--mute); font-size:12px; vertical-align:middle; }
+  table.days td.tot b { color:var(--acc); }
+  .tiles + .tiles { margin-top:10px; }
   .msg { color: var(--mute); padding: 60px 0; text-align:center; }
   @media (max-width: 680px) { .tiles { grid-template-columns: repeat(2, 1fr); } .plats { grid-template-columns: 1fr; } .tops { grid-template-columns: repeat(2, 1fr); } .row { grid-template-columns: 1fr auto; } .row .chip { grid-column: 1; justify-self:start; } }
 </style>
@@ -117,6 +126,102 @@ function trialsHtml(t) {
   return h;
 }
 
+// Numbers instead of charts (Harsh, Nov 29): every view of the data below is a table or a figure, built from the same
+// video list as "Every video, week by week", so the totals always agree with it.
+const pct = (a, b) => (b ? (a / b) * 100 : null);
+const fmtPct = (v, dp = 1) => (v == null ? '–' : v.toFixed(v >= 10 ? 0 : dp) + '%');
+const median = (arr) => { const v = arr.filter((x) => x != null).sort((a, b) => a - b); if (!v.length) return null; const m = Math.floor(v.length / 2); return v.length % 2 ? v[m] : (v[m - 1] + v[m]) / 2; };
+const sumBy = (list, k) => list.reduce((t, v) => t + (v[k] || 0), 0);
+const eng = (list) => pct(sumBy(list, 'likes') + sumBy(list, 'comments') + sumBy(list, 'shares') + sumBy(list, 'saves'), sumBy(list, 'views'));
+const DOW = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const istParts = (iso) => { const d = new Date(new Date(iso).getTime() + 5.5 * 36e5); return { dow: d.getUTCDay(), hour: d.getUTCHours() }; };
+// Followers gained between two days. Follower history only goes back to when the account joined Zernio, so a period
+// that ends before the history starts is unknown (null), never zero.
+function gainedBetween(accounts, from, to, platform) {
+  let covered = false;
+  const total = (accounts || []).filter((x) => !platform || x.platform === platform).reduce((t, x) => {
+    const h = x.history || []; if (!h.length || to < h[0].date) return t;
+    covered = true;
+    const at = (day) => ([...h].reverse().find((p) => p.date <= day) || h[0]).followers;
+    const end = to >= h[h.length - 1].date ? x.followers : at(to);
+    return t + (end - at(from));
+  }, 0);
+  return covered ? total : null;
+}
+const sinceNote = (accounts, from) => { const first = (accounts || []).map((x) => (x.history || [])[0]?.date).filter(Boolean).sort()[0]; return first && first > from ? ` (since ${date(first)})` : ''; };
+function insightsHtml(d) {
+  const posts = d.recent || [];
+  if (!posts.length) return '';
+  const a = d.audience;
+  let h = '';
+  // 1. Week by week
+  const WK = ['This week', 'Last week', '2 weeks ago', '3 weeks ago', '4 weeks ago'];
+  const day = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+  const rows = WK.map((label, i) => {
+    const list = posts.filter((v) => Math.min(v.week, 4) === i);
+    const views = sumBy(list, 'views');
+    const gained = a ? gainedBetween(a.accounts, day(7 * (i + 1)), day(7 * i)) : null;
+    return `<tr><td>${label}</td><td>${list.length}</td><td>${short(views)}</td><td>${list.length ? short(Math.round(views / list.length)) : '–'}</td><td>${short(sumBy(list, 'likes'))}</td><td>${short(sumBy(list, 'comments'))}</td><td>${short(sumBy(list, 'shares'))}</td><td>${short(sumBy(list, 'saves'))}</td><td>${fmtPct(eng(list))}</td><td>${gained == null ? '–' : (gained >= 0 ? '+' : '') + num(gained)}</td></tr>`;
+  }).join('');
+  h += `<h2>Week by week <span class="note">videos posted in each week and what they did</span></h2><div class="card flush scroll"><table class="grid"><tr><th>Week</th><th>Videos</th><th>Views</th><th>Avg / video</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Saves</th><th>Engagement</th><th>Followers</th></tr>${rows}</table></div>`;
+
+  // 2. Day by day: views each day for the last 4 weeks, as numbers
+  const w = d.week;
+  if (w && w.days && w.days.length) {
+    const days = w.days, weeks = [];
+    for (let i = 0; i < days.length; i += 7) weeks.push(days.slice(i, i + 7));
+    h += `<h2>Day by day <span class="note">views on each day, with the number of videos posted that day</span></h2><div class="card flush scroll"><table class="grid days">`
+      + weeks.reverse().map((wk) => `<tr><td class="lbl">${date(wk[0].date)} – ${date(wk[wk.length - 1].date)}</td>${wk.map((x) => `<td><b>${short(x.views)}</b><small>${new Date(x.date + 'T00:00:00').toLocaleDateString('en-US', { weekday: 'short' })} ${new Date(x.date + 'T00:00:00').getDate()}${x.posts ? ` · ${x.posts} video${x.posts === 1 ? '' : 's'}` : ''}</small></td>`).join('')}<td class="tot"><b>${short(sumBy(wk, 'views'))}</b><small>week</small></td></tr>`).join('')
+      + `</table></div>`;
+  }
+
+  // 3. Platform by platform, last 4 weeks
+  const last4 = posts.filter((v) => v.week < 4);
+  const plats = [...new Set(last4.map((v) => v.platform))];
+  if (plats.length) {
+    const prow = (p) => {
+      const list = last4.filter((v) => v.platform === p), views = sumBy(list, 'views');
+      const acc = a ? a.accounts.find((x) => x.platform === p) : null;
+      const gained = a ? gainedBetween(a.accounts, day(28), day(0), p) : null;
+      return `<tr><td>${PL[p] || esc(p)}</td><td>${list.length}</td><td>${short(views)}</td><td>${list.length ? short(Math.round(views / list.length)) : '–'}</td><td>${short(median(list.map((v) => v.views)))}</td><td>${fmtPct(eng(list))}</td><td>${sumBy(list, 'saves') ? fmtPct(pct(sumBy(list, 'saves'), views), 2) : '–'}</td><td>${acc ? num(acc.followers) : '–'}</td><td>${gained == null || !acc ? '–' : (gained >= 0 ? '+' : '') + num(gained)}</td></tr>`;
+    };
+    h += `<h2>Platform by platform <span class="note">last 4 weeks</span></h2><div class="card flush scroll"><table class="grid"><tr><th>Platform</th><th>Videos</th><th>Views</th><th>Avg / video</th><th>Median</th><th>Engagement</th><th>Save rate</th><th>Followers</th><th>Gained</th></tr>${plats.sort((x, y) => sumBy(last4.filter((v) => v.platform === y), 'views') - sumBy(last4.filter((v) => v.platform === x), 'views')).map(prow).join('')}</table></div>`;
+  }
+
+  // 4. How the videos perform: benchmarks from the last 4 weeks
+  if (last4.length) {
+    const views = sumBy(last4, 'views');
+    const best = [...last4].sort((x, y) => y.views - x.views)[0];
+    const over10k = last4.filter((v) => v.views >= 10000).length;
+    const ig = last4.filter((v) => v.platform === 'instagram');
+    const watch = median(ig.map((v) => v.watchMs).filter((x) => x > 0));
+    const skip = median(ig.map((v) => v.skip));
+    const follows = last4.some((v) => v.follows != null) ? sumBy(last4, 'follows') : null;
+    // best weekday and time to post: highest median views, at least 2 videos
+    const byDow = {}, byHour = {};
+    for (const v of last4) { if (!v.at) continue; const { dow, hour } = istParts(v.at); (byDow[dow] ||= []).push(v.views); const slot = Math.floor(hour / 3) * 3; (byHour[slot] ||= []).push(v.views); }
+    const top = (m) => Object.entries(m).filter(([, l]) => l.length >= 3).map(([k, l]) => [k, median(l), l.length]).sort((x, y) => y[1] - x[1])[0];
+    const bd = top(byDow), bh = top(byHour);
+    const hr = (x) => { const v = +x % 24; return `${v % 12 || 12} ${v < 12 ? 'AM' : 'PM'}`; };
+    const fig = (label, v, s) => `<div class="tile"><span class="k">${label}</span><b>${v}</b><small>${s}</small></div>`;
+    h += `<h2>How the videos perform <span class="note">last 4 weeks, ${last4.length} videos</span></h2><div class="tiles">`
+      + fig('Median views', short(median(last4.map((v) => v.views))), `half the videos get more than this`)
+      + fig('Best video', short(best.views), esc((best.title || '').slice(0, 40)) || PL[best.platform] || '')
+      + fig('Videos over 10K', `${over10k}`, `of ${last4.length} (${fmtPct(pct(over10k, last4.length))})`)
+      + fig('Engagement', fmtPct(eng(last4)), 'likes, comments, shares and saves per view')
+      + fig('Saves per 1K views', views ? (sumBy(last4, 'saves') / views * 1000).toFixed(1) : '–', 'how often people keep a video')
+      + fig('Shares per 1K views', views ? (sumBy(last4, 'shares') / views * 1000).toFixed(1) : '–', 'how often people send it on')
+      + fig('Comments per 1K views', views ? (sumBy(last4, 'comments') / views * 1000).toFixed(1) : '–', 'mostly keyword comments for the guide')
+      + (watch ? fig('Avg watch time', (watch / 1000).toFixed(1) + 's', 'Instagram reels, median video') : '')
+      + (skip ? fig('Skip rate', fmtPct(skip), 'Instagram reels swiped away in the first seconds') : '')
+      + (follows != null ? fig('Follows from videos', num(follows), 'people who followed from a video') : '')
+      + (bd ? fig('Best day to post', DOW[bd[0]], `median ${short(bd[1])} views over ${bd[2]} videos`) : '')
+      + (bh ? fig('Best time to post', `${hr(bh[0])} – ${hr(+bh[0] + 3)}`, `India time, median ${short(bh[1])} views`) : '')
+      + `</div>`;
+  }
+  return h;
+}
+
 function render(d) {
   if (!d) return; last = d;
   document.title = `${d.creator} · Dashboard`;
@@ -147,17 +252,16 @@ function render(d) {
       return `<div><span class="k">${label}</span><div class="wk">${short(now)}</div><small class="${ch == null ? '' : ch >= 0 ? 'up' : 'down'}">${ch == null ? 'last week ' + short(prev) : (ch >= 0 ? '▲ ' : '▼ ') + Math.abs(ch) + '% · last week ' + short(prev)}</small></div>`; };
     h += `<h2>This week <span class="note">last 7 days, against the 7 days before</span></h2><div class="card week">
       ${cell('Videos posted', w.thisWeek.posts, w.lastWeek.posts)}${cell('Views', w.thisWeek.views, w.lastWeek.views)}${cell('Likes', w.thisWeek.likes, w.lastWeek.likes)}${cell('Comments', w.thisWeek.comments, w.lastWeek.comments)}${cell('Saves', w.thisWeek.saves, w.lastWeek.saves)}</div>`;
-    const max = Math.max(1, ...w.days.map((x) => x.views));
-    h += `<h2>Views per day <span class="note">last 4 weeks</span></h2><div class="card"><div class="bars days">${w.days.map((x) => `<div style="height:${(x.views / max) * 100}%"><span>${date(x.date)} · ${short(x.views)}</span></div>`).join('')}</div>
-      <div class="axis">${w.days.map((x, i) => `<span>${i % 7 ? '' : date(x.date)}</span>`).join('')}</div></div>`;
   }
+
+  h += insightsHtml(d);
 
   if (a) {
     h += `<h2>Audience</h2><div class="plats">` + a.accounts.map((x) => `<div class="card plat">
       <div class="name"><span>${PL[x.platform] || esc(x.platform)}</span><span>@${esc(x.username)}</span></div>
       <b>${num(x.followers)}</b>
       ${x.gained != null && x.since ? `<div class="${x.gained >= 0 ? 'up' : 'down'}" style="font-size:12px">${x.gained >= 0 ? '+' : ''}${num(x.gained)} since ${date(x.since)}</div>` : ''}
-      ${spark(x.history)}</div>`).join('') + `</div>`;
+      <div style="font-size:12px;color:var(--mute);margin-top:4px">${['7', '28'].map((n) => { const g = gainedBetween([x], new Date(Date.now() - n * 864e5).toISOString().slice(0, 10), new Date().toISOString().slice(0, 10)); const from = new Date(Date.now() - n * 864e5).toISOString().slice(0, 10); return g == null || sinceNote([x], from) ? '' : `${g >= 0 ? '+' : ''}${num(g)} in ${n} days`; }).filter(Boolean).join(' · ')}</div></div>`).join('') + `</div>`;
   }
 
   if (d.recent && d.recent.length) {
