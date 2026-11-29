@@ -2925,6 +2925,23 @@ test('a card back at 5 after Script Changes goes again as a revised script (Hars
   assert.deepEqual(changedSinceSent(cards, { ...vers, pending: new Set([a]) }, marks), []);
 });
 
+test('brand-notes toggles are not script: kept out of the PDF and fingerprint, old versions rebuilt by day (CapCut x Chris (3), Nov 29)', async () => {
+  const { keepNotesToggle } = await import('../lib/pdf.js');
+  const { fingerprintOpts } = await import('../lib/heartbeat.js');
+  assert.equal(keepNotesToggle('📌 Brand notes 2026-11-26'), false);
+  assert.equal(keepNotesToggle('HOOK'), true);
+  assert.equal(keepNotesToggle('📋 Brand feedback on the script 2026-11-21'), true); // handled by the brief rule
+  // rebuilding a version recorded on Nov 25: the Nov 24 toggle was on the card then, the Nov 26 one was not
+  assert.equal(keepNotesToggle('📌 Brand notes 2026-11-24', '2026-11-25'), true);
+  assert.equal(keepNotesToggle('📌 Brand notes 2026-11-26', '2026-11-25'), false);
+  const a = 'a'.repeat(32), b = 'b'.repeat(32);
+  const vers = { fpDay: new Map([[a, '2026-11-25']]) };
+  assert.deepEqual(fingerprintOpts(vers, a), { notesUpTo: '2026-11-25' });
+  assert.deepEqual(fingerprintOpts(vers, b), {});
+  const fs = await import('node:fs');
+  assert.match(fs.readFileSync(new URL('../lib/outbox.js', import.meta.url), 'utf8'), /marks\.push\(`fp2 /);
+});
+
 test('a script sent by hand after the PM email is not sent again as revised (CapCut x Chris (3), system check Nov 29)', async () => {
   const { scriptSentByHandSince } = await import('../lib/heartbeat.js');
   const a = 'a'.repeat(32);
