@@ -2,6 +2,10 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-11-29 Fotor × Chris
+Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+Marked revisions directly in the Frame.io video.
+
 ## 2026-11-24 Manyfast × Chris
 Brand: [[Manyfast]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 5.
 Show the terminal interface instead of the web/app Claude UI for the prompt being typed into Claude Code.

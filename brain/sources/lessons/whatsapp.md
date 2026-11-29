@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand ask that WhatsApp cannot deliver still reaches Harsh the same hour
+When: A brand asks for something only Harsh has and the WhatsApp chat is closed, so the reopen template (pm_needs_you) has to carry the nudge
+Do: If the nudge fails, post the same ask once to Discord #pm-alerts, keep it queued for WhatsApp, and log the failure with the exact WhatsApp Manager step
+Never: Never leave a brand ask only in a closed WhatsApp chat or only in the Agent Log, where nobody sees it
+Seen 1 time(s). Source: System check.
 ## The question that comes with video notes is the brand's real ask, in their words
 When: A brand sends change notes and also asks for something only we have (an account email, a code, a date)
 Do: Pass the notes to the editor and send Harsh the exact ask ('Dori needs Chris's MyCo account email for the UTM') so he can answer it

@@ -6,7 +6,7 @@ Mistakes the PM made once and the rule that came out of each.
 When: A card sits at 5- Script Approval and its script already went to the brand from this or another deal, with no new brand notes since
 Do: Leave it: no Script draft. If one gets drafted and the send guard says the scripts already went, retire it at once
 Never: Never draft the same script a second time, and never leave such a duplicate waiting in Approvals as Needs you
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## Another campaign's brief shared for an overview is not the brief
 When: A brand shares a brief link 'in the meantime' or 'for an overview' (often an older or current campaign's brief) and says the final brief for our deal will come later
 Do: Treat it as reference: thank them if a reply is due, keep the card at 2- Waiting For Brief with the brand's posting window as POST DATE, and wait for the final brief before the script writer starts.
@@ -41,7 +41,7 @@ Seen 2 time(s). Source: Harsh correction.
 When: A script card comes back to 5- Script Approval after the brand's script notes
 Do: Send it as the revised script only when the card's script text changed since the last Script email (its fingerprint differs); otherwise leave it with Rudraksh
 Never: Never send the same script again saying the brand's notes are worked in, never send the same revised script twice, and never send another 'revised' script when the brand has given no new notes since the last one we sent
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Notes on our script are script changes, even when the brand calls it a video draft
 When: A brand sends notes while the deal is at Script Sent (or earlier) and no cut has gone out, but the email says 'your first video draft' or 'the video'
 Do: Check what we actually sent: only a script means script_changes, the notes go to Rudraksh on the card and the revised script goes back when the card returns to 5

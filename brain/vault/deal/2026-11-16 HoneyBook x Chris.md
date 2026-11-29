@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-11-26, our last reply 2026-11-26.
+Last brand reply 2026-11-29, our last reply 2026-11-26.
 AGREED:
 Rate: per deal fields
 Deliverables: per deal fields
@@ -21,12 +21,13 @@ HISTORY:
 2026-11-26 us: sent the first cut of the video for review
 2026-11-26 brand: shared feedback on the video and requested Chris's MyCo account email for UTM
 2026-11-26 us: sent the revised cut of the video
+2026-11-29 brand: stated the revised cut was forwarded to the client, requested Chris's MyCo account email for the UTM, and asked for the earliest live date
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: to review the video.
+We owe: Chris's MyCo account email for the UTM and the earliest live date.
 
 ## Links
 - [[Chris]]

@@ -51,7 +51,7 @@ Seen 1 time(s). Source: System check.
 When: A brand questions one of our own actions ('why was a script shared before the agreement?', 'why did you post early?') or asks about the creator's intent
 Do: Answer the parts the thread already settles (e.g. noting their payment terms) only if Harsh adds the rest; put the 'why' and the creator's intent to Harsh on WhatsApp and draft from his words.
 Never: Invent a motive ('to keep the momentum going'), speak for the creator's intent, or promise to wait on a brief nobody discussed.
-Seen 5 time(s). Source: System check.
+Seen 6 time(s). Source: System check.
 ## Every new brand email with notes gets its fixed acknowledgement, every round
 When: The brand sends round 2 (or later) notes on a script or video within 3 days of the round 1 acknowledgement
 Do: Send the fixed acknowledgement again; only a copy written after this brand email counts as already answered
@@ -221,7 +221,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand asks when the approved video goes live, or chases a posting we said would happen today
 Do: Give the posting time Harsh supplied, otherwise ask Harsh on WhatsApp for it before replying
 Never: Write 'we will post it today/tomorrow/soon/now', 'Chris will post it today', 'we are going ahead and posting it now', 'we are posting it today', 'we're getting it posted right now', 'we are putting the finishing touches' or 'we're finalizing the video' without a time Harsh gave
-Seen 5 time(s). Source: System check.
+Seen 6 time(s). Source: System check.
 ## A fixed reply in Harsh's own words sends on its own, timing line included
 When: Saving a Reply Templates reply (Why has [template:...]) such as billing_on_approval
 Do: Hold a fixed reply only for a leftover placeholder or a made-up code; let it auto-send otherwise, and record the deal's ask (Billing Request Sent) only when the copy really went

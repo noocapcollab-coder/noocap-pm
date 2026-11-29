@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A test bank run that ran out of time has not checked the commit or lesson
+When: The test bank gate stops at its time budget before every case has run
+Do: Mark the run partial, run the gate again after the lesson gap, and start with the least recently run cases
+Never: Never treat a run that skipped cases as proof a new lesson or commit broke nothing
+Seen 1 time(s). Source: System check.
 ## The test bank only scores emails the heartbeat would really draft
 When: Running a Writer case in the test bank
 Do: Apply the heartbeat's own gates first: a follow-up is drafted only when the brand has been silent since our newest email, so a Follow-up case whose email is the brand's newest message counts as not drafted.

@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Our own inbox is known by its email address, never by a display name
+When: Deciding whether an email was sent by NOOCAP
+Do: Check the address in From (noocapcollab@...) only
+Never: Never treat an outside sender as us because its name holds noocapcollab (GitHub writes as noocapcollab-coder notifications@github.com)
+Seen 1 time(s). Source: System check.
 ## A store's own sale or newsletter email is never a brand lead
 When: An email with prices in it (a Black Friday sale, a subscription discount, a newsletter) reaches a creator inbox and the reader says it is not a deal
 Do: Keep it skipped unless the subject says paid collab/sponsorship or the email offers the creator a fee, rate or budget for content

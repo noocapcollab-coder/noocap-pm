@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A once-a-day reminder never repeats just because the date rolled over at midnight
+When: A daily reminder (cuts In Review, due watch) is keyed by the IST date and some items skip the morning gate because they are urgent
+Do: Before 10:00 IST, remind an urgent item only if it was not already reminded on the previous IST day; everything else waits for 10:00
+Never: Post the same reminder to #pm again an hour later at IST midnight
+Seen 1 time(s). Source: System check.
 ## Every brand approval reaches the editor's thread, even when the video already has a thread
 When: A brand approves a cut and the PM moves the EDIT TRACKER row to To Post
 Do: Send the APPROVED alert into the editor's video thread for each new approval, with the brand's note (publish date, code, version) in it

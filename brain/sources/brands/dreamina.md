@@ -16,7 +16,7 @@ Dreamina x Chris, 1 video posted on TikTok and Instagram (Unlimited Seedance cam
 Dreamina x Chris, publish pre-made videos (7-day one link for DMChat), [amount], Paid, 60-day ad code, bank transfer due Nov 22, invoiced Nov 1, paid Nov 28.
 
 HOW THEY WORK
-For Viral Vibe, drafts are reviewed via Frame.io, covers and captions are reviewed over email, UTM links are provided by the brand, hashtags are strictly required as specified, and an official invoice is required for their finance department. For Katlas Media, scripts must be submitted to Katlas for review first before creating the video and the brief link is https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8.
+For Viral Vibe, drafts are reviewed via Frame.io, covers and captions are reviewed over email, UTM links are provided by the brand, hashtags are strictly required as specified, and an official invoice is required for their finance department. For Katlas Media, scripts must be submitted to Katlas for review first before creating the video, brief link is https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8.
 
 WATCH OUT
 Do not publish without using the exact UTM link and hashtags provided by the brand. Do not forget to send scripts to Katlas Media for review before filming the Unlimited Seedance campaign.

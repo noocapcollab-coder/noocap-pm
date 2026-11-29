@@ -5,30 +5,24 @@ type: brand
 
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Fotor is an AI photo and video editing software platform (Fotor | Everimaging Co., Ltd.), featuring products like Fotor Agent. They come to us directly.
+WHO: Fotor, an AI-powered editing and video creation tool (specifically Fotor Agent). They come to us directly.
 
 CONTACTS:
-Zoey Rachel, zoey@fotor.me, brand contact for Duncan deal, signs as Zoey.
-Marina Xu, marina@fotor.me, brand contact for Chris deal, signs as Marina or Fotor | Everimaging Co., Ltd.
-noocapcollab@gmail.com, NOOCAP agency email, copied/used by us.
-collab@chriscordero.net, creator email thread CC for Chris.
+Zoey Rachel, zoey@fotor.me, brand contact for Duncan, signs/sends emails.
+Marina Xu, marina@fotor.me, brand contact for Chris, signs/sends emails.
+Thread CC: noocapcollab@gmail.com (our agency address used across threads), collab@chriscordero.net (copied on Chris's deal).
 
 DEALS:
-Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]| Submitted | Agreement signed 2026-11-22, first cut submitted 2026-11-28.
-Fotor x Chris | 1 dedicated video posted on Instagram and TikTok, with 30-day ad authorization and cross-posting usage rights | [amount]| Submitted | Agreement signed 2026-11-17, draft video submitted 2026-11-25.
+Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | Rate: [amount]| Stage: Submitted
+Fotor x Chris | 1 dedicated video posted on Instagram and TikTok with 30-day ad authorization and cross-posting usage rights | Rate: [amount]| Stage: Submitted
 
-HOW THEY WORK:
-Brand provides initial brief, creative concepts, and contract.
-We select video concepts and submit draft scripts to the brand for review and approval.
-Brand provides revised scripts and asset folders (including access links, redemption codes, logo files, and visual references).
-We produce and upload first cuts via Frame.io links for brand review.
+HOW THEY WORK: Brand provides briefs, access redemption codes, and asset libraries. Scripts are collaboratively reviewed and revised via email threads before filming. Video drafts are reviewed via Frame.io links (f.io/nXi0d3xx, f.io/K887WgR6), where feedback and revisions are marked directly in the video.
 
-WATCH OUT:
-None specified in available records.
+WATCH OUT: None stated.
 
 OPEN NOW:
-Fotor x Duncan: Waiting on the brand to review the first cut of the video (submitted via Frame.io on 2026-11-28).
-Fotor x Chris: Waiting on the brand to review the submitted video draft (submitted via Frame.io on 2026-11-25).
+Fotor x Duncan: Waiting on the brand to review the first cut of the video.
+Fotor x Chris: Our editor is making the brand's changes from the Frame.io comments and owes the revised video cut.
 
 
 ## Links
