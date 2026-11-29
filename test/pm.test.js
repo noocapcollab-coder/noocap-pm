@@ -4040,3 +4040,12 @@ test('invoice guard: short-form is not YouTube, attached billing is the brand\'s
   const bad = G.invoiceProblems({ deal, bill: { company_name: 'Made Up LLC' }, convo, amount: 3000, pct: 100 });
   assert.ok(bad.some((c) => c.k === 'billing-source' && c.block));
 });
+
+test('invoice_received_ack: fixed thank-you when the brand forwards our invoice to finance (Luma x Lindsay, Nov 30)', async () => {
+  const { BUILT_IN } = await import('../lib/replytemplates.js');
+  const t = BUILT_IN.find((x) => x.key === 'invoice_received_ack');
+  assert.ok(t);
+  assert.ok(t.stages.includes('Invoiced'));
+  assert.equal(t.days, 0);
+  assert.ok(!/\b(today|soon|shortly|within)\b/i.test(t.body));
+});
