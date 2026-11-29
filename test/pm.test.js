@@ -4024,3 +4024,19 @@ test('sentFilesAll: every Send File goes out beside the Stripe invoice PDF, none
   assert.equal(out[0].filename, 'W9.pdf');
   assert.equal(Buffer.from(out[0].data, 'base64').toString(), 'pdf');
 });
+
+test('invoice guard: short-form is not YouTube, attached billing is the brand\'s, Facebook links are real posts (CapCut x Chris, Nov 30)', async () => {
+  const G = await import('../lib/invoiceguard.js');
+  assert.deepEqual(G.platformsIn('3 short-form videos (signed contract, GrowMaxValue agency)'), []);
+  assert.deepEqual(G.platformsIn('one YouTube Shorts video'), ['YouTube']);
+  assert.deepEqual(G.platformsIn('2 Shorts'), ['YouTube']);
+  assert.equal(G.platformOf('https://www.facebook.com/share/r/1CE9oUf1NL/'), 'Facebook');
+  const convo = '📨 2026-11-25 · brand ("Mia" <mia@x.com>) · Re: CapCut\nHi, I attached our company information. Please post on Instagram.';
+  const deal = { creator: 'Chris', finalRate: 3000, deliverables: '3 short-form videos', postedLinks: 'https://www.instagram.com/reel/Df6p-3CQCF2/ https://www.facebook.com/share/r/1CE9oUf1NL/' };
+  const out = G.invoiceProblems({ deal, bill: { company_name: 'GROWMAXVALUEINC', source: 'attachment', at: '2026-11-25' }, convo, amount: 3000, pct: 100 });
+  const stops = out.filter((c) => c.block).map((c) => c.t);
+  assert.deepEqual(stops, []);
+  // typed-in names the brand never sent still stop
+  const bad = G.invoiceProblems({ deal, bill: { company_name: 'Made Up LLC' }, convo, amount: 3000, pct: 100 });
+  assert.ok(bad.some((c) => c.k === 'billing-source' && c.block));
+});
