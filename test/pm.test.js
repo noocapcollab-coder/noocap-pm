@@ -4003,3 +4003,14 @@ test('a new agreement on a finished deal still gets the contract_ack (Emergent x
   assert.equal(contractAckStage('Paid'), 'Brief Received');
   assert.equal(contractAckStage('Negotiating'), 'Negotiating');
 });
+
+// System check Nov 29 (HoneyBook x Chris): a brand ask whose WhatsApp nudge fails (pm_needs_you missing) also goes to Discord #pm-alerts once
+test('a failed WhatsApp nudge still gets the brand ask to Harsh on Discord', async () => {
+  const fs = await import('node:fs');
+  const W = await import('../lib/whatsapp.js');
+  const t = W.discordAskText('🙋 *HoneyBook × Chris* is asking for: *MyCo account email*\n\n_"send me his MyCo account email"_\n\nSwipe-reply to this message with it (text, codes, links or a file) and I\'ll draft the email to them with it. Nothing is written until then.');
+  assert.match(t, /HoneyBook × Chris/);
+  assert.doesNotMatch(t, /Swipe-reply/);
+  const src = fs.readFileSync(new URL('../lib/whatsapp.js', import.meta.url), 'utf8');
+  assert.match(src, /reportPushFailure\(person, e\)[\s\S]{0,120}if \(!postedToDiscord\) postedToDiscord = await postAskToDiscord\(text\)/);
+});
