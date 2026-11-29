@@ -4014,3 +4014,13 @@ test('a failed WhatsApp nudge still gets the brand ask to Harsh on Discord', asy
   const src = fs.readFileSync(new URL('../lib/whatsapp.js', import.meta.url), 'utf8');
   assert.match(src, /reportPushFailure\(person, e\)[\s\S]{0,120}if \(!postedToDiscord\) postedToDiscord = await postAskToDiscord\(text\)/);
 });
+
+test('sentFilesAll: every Send File goes out beside the Stripe invoice PDF, none is fine (W-9, Nov 30)', async () => {
+  const { sentFilesAll } = await import('../lib/outbox.js');
+  assert.deepEqual(await sentFilesAll({ properties: {} }), []);
+  const fake = async () => ({ ok: true, headers: { get: () => 'application/pdf' }, arrayBuffer: async () => new TextEncoder().encode('pdf').buffer });
+  const out = await sentFilesAll({ properties: { 'Send File': { files: [{ name: 'W9.pdf', file: { url: 'https://x/w9' } }] } } }, fake);
+  assert.equal(out.length, 1);
+  assert.equal(out[0].filename, 'W9.pdf');
+  assert.equal(Buffer.from(out[0].data, 'base64').toString(), 'pdf');
+});
