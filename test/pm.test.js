@@ -2925,6 +2925,19 @@ test('a card back at 5 after Script Changes goes again as a revised script (Hars
   assert.deepEqual(changedSinceSent(cards, { ...vers, pending: new Set([a]) }, marks), []);
 });
 
+test('a script sent by hand after the PM email is not sent again as revised (CapCut x Chris (3), system check Nov 29)', async () => {
+  const { scriptSentByHandSince } = await import('../lib/heartbeat.js');
+  const a = 'a'.repeat(32);
+  const card = { id: a, num: 5, title: 'CapCut × Chris (3)', scriptToBrand: '2026-11-25' };
+  const vers = { sentAt: new Map([[a, '2026-11-20T06:25:00Z']]) };
+  assert.equal(scriptSentByHandSince(card, vers, new Map()), true);
+  // the brand asked for script changes after the hand-sent version: the new version does go
+  assert.equal(scriptSentByHandSince(card, vers, new Map([[a, '2026-11-26T09:00:00Z']])), false);
+  // the PM's own email is the latest: judged by fingerprint as before
+  assert.equal(scriptSentByHandSince(card, { sentAt: new Map([[a, '2026-11-25T08:00:00Z']]) }, new Map()), false);
+  assert.equal(scriptSentByHandSince({ ...card, scriptToBrand: null }, vers, new Map()), false);
+});
+
 test('a card whose script already went from another deal of the same brand is not owed again (Runway AI x Chris, Nov 20)', async () => {
   const { cardsScriptedElsewhere } = await import('../lib/heartbeat.js');
   const nov = '41b508e99dda814dbc98cd2aa2c91bf4';
