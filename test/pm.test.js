@@ -4160,3 +4160,10 @@ test('HQ add trial reel: Drive link, CTA keyword and the posting gap (Nov 30)', 
   assert.equal(T.nextSlot(['2026-11-30T09:30:00Z'], 2, now), '2026-11-30T11:30:00.000Z');
   assert.equal(T.nextSlot(['2026-11-30T09:30:00Z', '2026-11-30T13:00:00Z'], 1, now), '2026-11-30T14:00:00.000Z');
 });
+
+test('HQ add trial reel: a Drive folder of hook versions posts each video a gap apart (Nov 30)', async () => {
+  const T = await import('../lib/trials.js');
+  assert.equal(T.driveFolderId('https://drive.google.com/drive/folders/1YZ01grTpTkUZWXN7UM8QHU5T1kOjGlKP?usp=drive_link'), '1YZ01grTpTkUZWXN7UM8QHU5T1kOjGlKP');
+  assert.deepEqual(T.slotsFor(3, null, 2, Date.parse('2026-11-30T10:00:00Z')), [null, '2026-11-30T12:00:00.000Z', '2026-11-30T14:00:00.000Z']);
+  assert.deepEqual(T.slotsFor(2, '2026-11-30T11:00:00.000Z', 1), ['2026-11-30T11:00:00.000Z', '2026-11-30T12:00:00.000Z']);
+});

@@ -1118,11 +1118,11 @@
   <div class="cfilter" id="trF" style="margin:0" role="group" aria-label="Pick a creator"></div>
   <section class="ostats" id="trStats" aria-label="Trial reel totals"><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div></section>
   <section class="tr-add" aria-label="Add a trial reel">
-    <div class="tr-add-h"><b>Add a trial reel</b><span>Paste the video's Google Drive link and it goes to Instagram as a trial reel through Zernio</span></div>
+    <div class="tr-add-h"><b>Add a trial reel</b><span>Paste the Drive link to a video, or to a folder of hook versions (trial_A, trial_B …), and each video goes to Instagram as its own trial reel through Zernio, one gap apart</span></div>
     <div class="tr-add-g">
       <label>Creator<select id="taAcc"></select></label>
       <label>Gap between trial reels<select id="taGap"><option value="1">1 hour</option><option value="2" selected>2 hours</option><option value="3">3 hours</option></select></label>
-      <label class="wide">Drive link to the video<input id="taLink" type="url" placeholder="https://drive.google.com/file/d/…/view" autocomplete="off"></label>
+      <label class="wide">Drive link (a video or a folder of videos)<input id="taLink" type="url" placeholder="https://drive.google.com/drive/folders/… or …/file/d/…/view" autocomplete="off"></label>
       <label class="wide">Caption <small>(leave empty to use the Caption on the video's board card)</small><textarea id="taCap" rows="4" placeholder="Hook line… Comment SKILL and I'll send you the guide"></textarea></label>
     </div>
     <div class="tr-add-s" id="taStatus" aria-live="polite"></div>
@@ -1579,11 +1579,11 @@
     $('taCheck').onclick = async () => {
       const j = await trialCall('check'); if (!j) return;
       if (!$('taCap').value.trim() && j.caption) $('taCap').value = j.caption;
-      $('taStatus').innerHTML = [magnetLine(j), j.caption ? `Caption ${j.captionFrom === 'typed' ? 'as typed' : 'from the ' + esc(j.captionFrom)}.` : '<span class="bad">No caption yet: type one, or put this Drive link on the video\'s board card.</span>', `It would go ${esc(whenText(j.slot))}${j.queued ? ` (${j.queued} already waiting for this account)` : ''}.`].join('<br>');
+      $('taStatus').innerHTML = [magnetLine(j), j.caption ? `Caption ${j.captionFrom === 'typed' ? 'as typed' : 'from the ' + esc(j.captionFrom)}.` : '<span class="bad">No caption yet: type one, or put this Drive link on the video\'s board card.</span>', (j.files || []).length > 1 ? `${j.files.length} videos, each its own trial reel:<br>${j.files.map((f) => `• ${esc(f.name)} → ${esc(whenText(f.at))}`).join('<br>')}` : `It would go ${esc(whenText(j.slot))}${j.queued ? ` (${j.queued} already waiting for this account)` : ''}.`].join('<br>');
     };
     $('taPost').onclick = async () => {
       const j = await trialCall('post'); if (!j) return;
-      $('taStatus').innerHTML = `<span class="ok">✓ ${j.duplicate ? 'Already queued earlier, nothing new was posted' : j.when === 'now' ? 'Posting now as a trial reel' : 'Scheduled for ' + esc(whenText(j.when))}</span><br>${magnetLine(j)}`;
+      $('taStatus').innerHTML = `<span class="ok">✓ ${j.duplicate ? 'Already queued earlier, nothing new was posted' : (j.posts || []).length > 1 ? j.posts.map((p) => `${esc(p.name)} ${p.duplicate ? 'was already queued' : p.when === 'now' ? 'is posting now' : 'goes ' + esc(whenText(p.when))}`).join('<br>✓ ') : j.when === 'now' ? 'Posting now as a trial reel' : 'Scheduled for ' + esc(whenText(j.when))}</span><br>${magnetLine(j)}`;
       $('taLink').value = ''; $('taCap').value = ''; $('taAny').checked = false;
       setTimeout(() => loadTrials(true), 4000);
     };
