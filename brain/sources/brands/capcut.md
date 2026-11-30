@@ -3,50 +3,31 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: CapCut is an AI-powered video editing and content creation app, coming to us through the GrowMaxValue agency (Sophie Wilson, Mia Brown) and GlobeInflu agency (Alisa).
+WHO: CapCut sponsored short videos for creators, handled via agencies GrowMaxValue and GlobeInflu.
 
-CONTACTS:
-Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency.
-Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency.
-Alisa, alisa@globeinflu.com, GlobeInflu agency.
-Victoria Ev, victoria@mediacube.io, Mediacube agency.
-Thread CC recipients include collab@automateaiconsulting.com, collab@chriscordero.net, collab@buildroom.ai, and alilar@mediacube.io.
-Signatures used include Lindsay's Team, Chris's Team, Brad's Team, Duncan's Team, and NoCap Media.
+CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency, signs as Lindsay's Team, copy collab@automateaiconsulting.com. Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency (BD), signs as Chris's Team, copy collab@chriscordero.net. Victoria Ev, victoria@mediacube.io, Mediacube agency, signs as Duncan's team, copy collab@buildroom.ai and alilar@mediacube.io. Alisa, alisa@globeinflu.com, GlobeInflu agency (Business Development Manager), signs as Brad's team.
 
 DEALS:
-CapCut x Lindsay | 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, [amount]| Submitted | Script approval before filming, up to 2 revisions, publish within 3 days of approval, 60-day ad code authorization per video, November 30 publication deadline for video 1.
-CapCut x Chris | 3 short-form videos, [amount]| Posted | Signed contract via GrowMaxValue agency, publication deadline for video two was November 26 (Beijing Time).
-CapCut x Duncan | 1 short-form video with 3-month ad code for CapCut (Zeely AI campaign), [amount]| Invoiced | Go-live deadline October 30, 2026.
-CapCut x Brad | 3 short-form videos (Ninja AI Tools campaign via GlobeInflu), [amount]([amount]per video) | Submitted | Publish window November 23-27.
+CapCut x Lindsay | 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, [amount]| Approved | Nov 30 deadline for video 1
+CapCut x Chris | 3 short-form videos, [amount]| Invoiced | Signed contract via GrowMaxValue
+CapCut x Duncan | 1 short-form video for CapCut with 3-month ad code, [amount]| Invoiced | Go-live deadline Oct 30, 2026
+CapCut x Brad | 3 short-form videos (Ninja AI Tools campaign), [amount]([amount]per video) | Submitted | Script submitted Nov 25, 2026
 
-HOW THEY WORK:
-Brief formats require specific elements such as designated hashtags (#CapCutDidThat, #Dreamina, #Smallbusinessmarketing, #BlackFridayMarketing), exact UTM links for Dreamina and CapCut, and specific on-screen capitalization (CapCut with both Cs capitalized).
-Scripts require prior approval before filming, with up to 2 revisions allowed.
-Draft reviews are submitted via Frame.io links.
-Posting rules require avoiding any new posts within one day after publishing a campaign video to boost performance, and placing specific promotional text or CTAs either in the caption or pinned comment as requested.
-For certain campaigns, creators must provide their CapCut UID (not CapCut ID) for account whitelisting to prevent suspension.
+HOW THEY WORK: Brief format required. Script approval needed before filming with up to 2 revisions. Send drafts via Frame.io links. Posting rules: use exclusive creator CPS affiliate link instead of OneLink, add required hashtags, place promo text in pinned comment rather than voiceover or caption if requested, include mandatory titles and thumbnails. Tool access: provide creator CapCut UID (not ID) for whitelisting. Invoices must include both parties company info and payment details in text format (no QR codes or links). Billing details given: GrowMaxValue Inc, 1360 Valley Vista Dr Ste 108 Diamond Bar CA 91765, US, tax ID 99-1417590. Mediacube Worldwide Ltd, Makariou III 134 Ground Floor 3021, Limassol, Cyprus, CY10401840A.
 
-WATCH OUT:
-Do not mix up creators and campaigns, such as sending Chris's script or video files to Brad's agency (GlobeInflu) or vice versa.
-Do not put designated promotional text or community rewards draw details inside the voiceover or video caption if the agency specifically instructs it to be used only as a pinned top comment.
+WATCH OUT: Do not mix up creators and scripts across campaigns (Chris and Brad scripts were mixed up previously). Promo text must go in pinned comments instead of captions or voiceovers if requested. Do not use old OneLinks; always use the updated CPS affiliate link. Invoices for Mediacube must have all details in plain text because QR codes and links do not work for their finance team.
 
 OPEN NOW:
-CapCut x Lindsay: Waiting on brand review of the revised cut for video 1.
-CapCut x Chris: We owe: Complete tax forms, boost engagement on the first video, edit the published video post to move promo text to a pinned comment, and send invoice with tax form. Waiting on brand: review of the third script.
-CapCut x Duncan: Awaiting [amount]final payment against Invoice INV-003 from Mediacube.
-CapCut x Brad: Waiting on brand feedback and approval on Brad's revised script.
+CapCut x Lindsay: We owe publishing video 1 and sending the live link and ad code, plus publishing video 2 and sending its live link and ad code.
+CapCut x Chris: Waiting on brand for payment of invoice INV-011 ([amount]) and feedback on the upcoming revised third video script.
+CapCut x Duncan: Awaiting the final [amount]payment against invoice INV-003, which the brand's finance team committed to process.
+CapCut x Brad: Waiting on brand for feedback and approval on Brad's revised script.
 
-## Deal with [[Lindsay]] (Submitted, opened 2026-11-11)
-Last brand reply 2026-11-27, our last reply 2026-11-28.
+## Deal with [[Lindsay]] (Approved, opened 2026-11-11)
+Last brand reply 2026-11-30, our last reply 2026-11-28.
 AGREED: [amount]for three CapCut app videos on Instagram, 30 to 60 seconds each. Script approval before filming, up to 2 revisions, publish within 3 days of approval, 60-day ad code authorization per video. Latest publication deadline extended to November 30 for video 1.
 
 HISTORY:
-2026-11-12 brand confirmed the [amount]package for three videos, shared the brief, sent the contract, and set November 27 as the deadline.
-2026-11-14 us sent the signed contract.
-2026-11-17 us clarified each script covers a different brief and confirmed the deadline can be met.
-2026-11-18 brand sent script revision feedback and updated CTA/comment instructions.
-2026-11-19 brand asked for faster script delivery; us confirmed three-video plan and outlined a staggered schedule.
-2026-11-20 us submitted the three revised scripts for final approval.
 2026-11-20 brand approved the first and second scripts, and asked to switch the third script to a new GTA 6 brief.
 2026-11-22 us agreed to explore the new GTA 6 brief for the third video and accommodate the revised timeline.
 2026-11-23 brand asked us to prioritize the third script and share first drafts of the first two videos soon.
@@ -55,13 +36,14 @@ HISTORY:
 2026-11-26 us sent the correct CapCut UID and submitted the revised cut for video 1.
 2026-11-27 brand requested two further changes to video 1, extended its deadline to November 30, and asked if video 2 is published yet.
 2026-11-28 us sent the further revised cut for video 1 for approval.
+2026-11-30 brand approved video 1, provided the updated CPS affiliate link, and requested publication before November 30 Beijing time.
 
 BILLING: not yet.
 
-OPEN NOW: Waiting on brand: review of the revised cut for vi
+OPEN NOW: We owe: publishing video 1 and sending the live link and ad code, plus publishing video 2 and sending its live link and ad code.
 
-## Deal with [[Chris]] (Posted, opened 2026-11-05)
-Last brand reply 2026-11-29, our last reply 2026-11-29.
+## Deal with [[Chris]] (Invoiced, opened 2026-11-05)
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: Rate: [amount]. Deliverables: 3 short-form videos. Usage rights: not stated. Payment terms: not stated. Agreed dates: publication deadline for video two was November 26, Beijing Time. Signed contract via GrowMaxValue agency.
 
 HISTORY:
@@ -74,11 +56,13 @@ HISTORY:
 2026-11-25 brand / Provided tax forms and company info, requested engagement boost on first video.
 2026-11-25 us / Acknowledged tax forms and engagement request.
 2026-11-26 brand / Requested edit to video post to move promo text from caption to pinned comment.
-2026-11-29 us / Replied that invoice and W-9 form will be shared shortly.
+2026-11-30 us / Sent live video links, invoice INV-010 for [amount]and signed W-9.
+2026-11-30 brand / Asked to revise invoice because third video is unfilmed, provided script revision notes for third video.
+2026-11-30 us / Acknowledged script notes and sent revised invoice INV-011 for [amount]covering two published videos.
 
-BILLING: Brand provided company info and tax forms on 2026-11-25. Invoice status: not yet.
+BILLING: Brand provided company info and tax forms on 2026-11-25. Invoice status: INV-010 for [amount]voided/replaced; extra [amount]sent via INV-011 on 2026-11-30, not yet paid.
 
-OPEN NOW: We owe: Complete tax forms, boost engagement on the first video, edit the published video post to move promo text to a pinned comment, and send invoice with tax form. Waiting on brand: Review of the third script.
+OPEN NOW: Waiting on brand: payment for INV-011 ([amount]) and feedback on the upcoming revised third video script.
 
 ## Deal with [[Duncan]] (Invoiced, opened 2026-11-01)
 Last brand reply 2026-11-09, our last reply 2026-11-09.
@@ -100,7 +84,7 @@ BILLING: Mediacube Worldwide Ltd, Makariou III 134 Ground Floor, 3021 Limassol, 
 OPEN NOW: Awaiting [amount]final payment against Invoice INV-003. Waiting on brand: process final payment within next few days per their 2026-11-09 commitment.
 
 ## Deal with [[Brad]] (Submitted, opened 2026-10-20)
-Last brand reply 2026-11-25, our last reply 2026-11-25.
+Last brand reply 2026-11-25, our last reply 2026-11-30.
 AGREED: Rate [amount]per video (total [amount]for three videos); 100% payment due within 7 days after video publication, once 7-day performance metrics and payment documentation (W-9/W-8, payment details, invoice if applicable) are provided. Deliverable: CapCut x ChatGPT workflow video. Product naming CapCut x ChatGPT confirmed. Original target video ready by 2026-11-03. Brand noted 2026-11-15 as latest publishing time for the initial campaign. Usage rights not confirmed.
 
 HISTORY:
@@ -120,7 +104,7 @@ BILLING: not yet
 OPEN NOW: Waiting on brand: Feedback and approval on Brad's revised script.
 
 ## Inbound leads
-- Deliverables: Finished video or talking-head video · Contact Name: Jingzhao · Next Step: Replied 2026-11-27, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-27 · Last Brand Email: 2026-11-27 · Thread Subject: Paid Collaboration Opportunity with CapCut · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: jingzhao@globeinflu.com
+- Deliverables: Instagram Reel, Instagram Story, Instagram Reel + Story package, 30-day paid usage / ad authorization · Contact Name: Nancyyy · Next Step: Replied 2026-11-30, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-30 · Thread Subject: CapCut Paid Collaboration Opportunity | Influencer Partnership · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: nancyyy.z@growmaxvalue.com
 - Deliverables: 1 Instagram Reel (initial) / 3-video package mentioned · Contact Name: Kassy · Next Step: Replied 2026-11-23, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-23 · Last Brand Email: 2026-11-21 · Thread Subject: lindsay.ai × Paid Collaboration Opportunity with CapCut · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: ailsa@growmaxvalue.com
 - Deliverables: 10 Instagram Reels · Next Step: No immediate next step, brand may reach out in the future with a new offer. · Platforms: Instagram · Last Our Email: 2026-11-20 · Last Brand Email: 2026-11-20 · Thread Subject: Collaboration with CapCut | 10 Instagram ReelsChris Cordero | AI Educator & Creatorthechriscordero · Status: Lost · Creator: Chris · Type: Paid offer · Brand Email: liza@net.noxinfluencer.com
 - Deliverables: 1 YouTube video (integrated, dedicated, or Short) + link placement · Contact Name: Sophie · Next Step: Reply with rate card and availability · Platforms: YouTube, YouTube Shorts · Last Our Email: 2026-11-13 · Deal: 1 linked · Last Brand Email: 2026-11-17 · Thread Subject: Paid Sponsorship Opportunity with CapCut PC 💻🚀 (YouTube) · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: shirley.w@growmaxvalue.com

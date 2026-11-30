@@ -5,21 +5,32 @@ type: brand
 
 Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Tripo 3D is a brand offering 3D AI modeling tools. They work with us through an agency named Jeevmedia (and Zeelot via Superlinear for Valeri).
+WHO: Tripo 3D, an AI 3D modeling platform. They come to us through an agency, Jeevmedia (and Superlinear for outreach).
 
 CONTACTS:
-Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia (brand contact for Lindsay), signs as Rajeshwari Sardar, copy collab@automateaiconsulting.com.
-Zeelot, Zeelot@superlinear.cc, brand contact for Valeri via Superlinear, signs as Zeelot, copy collab@valchy.ai.
+Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia.
+Zeelot, Zeelot@superlinear.cc, Superlinear.
+Thread CC: collab@valchy.ai (Valeri), collab@automateaiconsulting.com (Lindsay).
 
 DEALS:
-Valeri | 2 videos, 30-day ad authorization per video, usage rights | [amount]USD total ([amount]per video) | Price Agreed | 2026-11-11
-Lindsay | 1 IG Reel, DM automation, 90 days boosting, usage rights, re-editing/secondary creation rights | Rate not specified | Approved | Posted Nov 2026
+Tripo 3D x Valeri: 2 videos, 30-day ad authorization per video, usage rights, rate [amount]USD total ([amount]per video), stage Price Agreed.
+Tripo 3D x Lindsay: 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights, rate not specified, stage Approved, posted around November 27, 2026.
 
-HOW THEY WORK: Brief shared via Feishu wiki. Scripts and video drafts are reviewed via Frame.io links (f.io/rVVciC9y). Lindsay's Tripo account email is noocaptools@gmail.com and her invite code is 4KI9HH. Brand provides UTM links for posting. Ad codes are requested after the video goes live.
+HOW THEY WORK:
+Script approval required before drafting.
+Video drafts are reviewed via Frame.io links (e.g., https://f.io/rVVciC9y).
+Revisions take 1 to 2 working days.
+Account email for Tripo platform/credits: noocaptools@gmail.com.
+Invite code for Lindsay: 4KI9HH.
+UTM link provided by brand: https://studio.tripo3d.ai/home?invite_code=4KI9HH&utm_source=Instagram&utm_medium=kol&utm_campaign=kol_lindsay.ai.
+Include invite code at the end of the video as on-screen subtitles.
 
-WATCH OUT: Valeri's separate Tripo thread with Zeelot was mistakenly attached to Lindsay's deal by Jeevmedia and had to be separated.
+WATCH OUT:
+Valeri's separate Tripo thread was mistakenly attached to Lindsay's deal initially and must be kept separate.
 
-OPEN NOW: Across Valeri's deal, we are waiting on the brand for the contract. Across Lindsay's deal, we owe the brand the ad code.
+OPEN NOW:
+Tripo 3D x Valeri: Waiting on brand for contract updates.
+Tripo 3D x Lindsay: We owe providing the ad code to the brand.
 
 ## Decisions from Harsh
 - 2026-11-18: Brand asked: Lindsay's registered Tripo account email ID · Harsh answered: https://higgsfield-ai.notion.site/astra-6-2-x-higgsfield-game-vi ·  · Lindsay X Higgsfield

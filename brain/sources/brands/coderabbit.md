@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: CodeRabbit product, handled through the agency DevTools Academy.
+WHO: CodeRabbit, a product, represented by DevTools Academy (agency).
 
-CONTACTS: Riya T, riya@devtoolsacademy.com, Head of Growth at DevTools Academy, signs as RT. Thread CC includes ankur@devtoolsacademy.com, coderabbit@devtoolsacademy.com, and collab@chriscordero.net.
+CONTACTS: Ankur Tyagi, ankur@devtoolsacademy.com, Founder at DevTools Academy. Riya T, riya@devtoolsacademy.com, Head of Growth at DevTools Academy. Thread CC includes coderabbit@devtoolsacademy.com, collab@chriscordero.net, riya@devtoolsacademy.com.
 
-DEALS: Chris | 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code | [amount]USD | Submitted | Agreed Oct 2026.
+DEALS: Chris | 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code | [amount]USD | Approved | Nov 27, 2026 script approved, Nov 30, 2026 video approved.
 
-HOW THEY WORK: Brand provides brief and UTM link. Script is reviewed and approved by brand. First video draft is sent via Frame.io link for review.
+HOW THEY WORK: Draft script sent via email attachment for review. UTM link provided by brand upon script approval (https://coderabbit.link/thechriscordero-002). Video draft reviewed via Frame.io link (https://f.io/u0qhi5jz).
 
-WATCH OUT: None stated.
+WATCH OUT: None recorded.
 
-OPEN NOW: Waiting on brand to review the first video draft.
+OPEN NOW: Waiting on brand for billing details. We owe the live video link and invoice.
 
-## Deal with [[Chris]] (Submitted, opened 2026-11-16)
-Last brand reply 2026-11-27, our last reply 2026-11-28.
+## Deal with [[Chris]] (Approved, opened 2026-11-16)
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code.
 
 HISTORY:
@@ -27,13 +27,13 @@ HISTORY:
 2026-11-17 brand confirmed active and asked for the script.
 2026-11-19 us sent the draft script for review.
 2026-11-21 brand shared the brief link and stated the script is with their team for review.
-2026-11-24 us followed up for script feedback or approval.
-2026-11-24 brand replied that feedback will be shared today or tomorrow at the latest due to a launch.
 2026-11-27 brand approved the script and shared the UTM link.
+2026-11-28 us sent the first video draft for review.
+2026-11-30 brand approved the video draft.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: to review the first video draft.
+OPEN NOW: Waiting on brand: billing details. We owe: the live video link and invoice.
 
 ## Inbound leads
-- Deliverables: Short-form video · Contact Name: Riya · Next Step: Deal opened by system check 2026-11-16 (brief came Oct 29); reply to Riya waiting in Approvals · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-11-27 · Deal: 1 linked · Last Brand Email: 2026-11-17 · Thread Subject: Collaboration Opportunity · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: riya@devtoolsacademy.com
+- Deliverables: Short-form video · Contact Name: Ankur · Next Step: Deal opened by system check 2026-11-16 (brief came Oct 29); reply to Riya waiting in Approvals · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-11-30 · Deal: 1 linked · Last Brand Email: 2026-11-30 · Thread Subject: Collaboration Opportunity · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: ankur@devtoolsacademy.com

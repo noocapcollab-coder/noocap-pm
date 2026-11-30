@@ -2,6 +2,28 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-11-30 Manyfast × Chris
+Type: SPONSOR. Creator: [[Chris]].
+HOOK
+    Forget prompting Claude Code ten times to get one app right, because someone just dropped a tool that writes the full plan first, and Claude Code builds straight from it.
+    BODY
+    Watch this. I wanted a prompt library for my AI video work, so I answered a few questions and it came back with a full product doc and every screen drawn out before any code.
+    Then I connected Claude Code over MCP and typed “build from the spec,” and it read the whole plan and came back with a working prototype that matched those screens.
+    The part that got me is that when I added a favorites tab to the spec, Claude Code pulled the update and built it without me explaining the app again.
+    It’s called Manyfast, and it’s free to start, plus code CHRIS30 gets you 30% off Pro.
+    CTA
+    Want to try it? Comment PLAN below, and I’ll send you the link.
+    Brand notes for filming
+    - Show user flow, wireframes, and final working prototype on screen; show actual steps for Claude Code to read updated spec on favorites-tab example.
+    📋 Brand feedback on the video 2026-11-19
+    📋 Brand feedback on the video 2026-11-20
+    📋 Brand feedback on the video 2026-11-24
+    📋 Brand feedback on the video 2026-11-24
+    📋 Brand feedback on the video 2026-11-24
+    📋 Brand feedback on the video 2026-11-26
+    📋 Brand feedback on the video 2026-11-26
+    📌 Brand notes 2026-11-27
+
 ## 2026-11-18 Dreamina × Chris (Artist Team)
 Type: SPONSOR. Creator: [[Chris]].
 Hook: Someone just figured out how to make Claude run an entire Black Friday campaign by itself, and it replaces the [amount]agency you were about to hire.
@@ -38,27 +60,3 @@ HOOK
     📋 Brand feedback on the video 2026-11-18
     📋 Brand feedback on the video 2026-11-18
     📌 Brand notes 2026-11-28
-
-## 2026-11-12 TRENDING CARTOON CLAUDE
-Type: PERSONAL. Creator: [[Chris]].
-HOOKS
-    A cartoon page pulled 2.7 million views in 16 days, and no AI video model drew a single frame.
-    HOOK 
-    Animated reels like this are pulling millions of views right now, and you can build them in Claude without touching a single video model.
-    BODY
-    And I’ll show you how to make one in under sixty seconds.
-    Watch this. I type one idea. A kid finds a door in his school that wasn’t there yesterday.
-    First, it writes the series bible: the rules of the world, the cast, the mystery, and the clues it hides for later.
-    Then the episode script, ending on a cliffhanger and a vote. I approve it.
-    Then the voice, and every line gets timed to the picture. Then the characters and the world, built in code. I approve the look.
-    Then the shots, the camera moves, the music and every sound effect. All of it, generated in code.
-    Then agents check the frames against the reference look before the final render. Last approval.
-    I get a 45 to 60 second episode, a cover, the caption and the pinned vote comment.
-    It runs in Claude Code, and the animation engine underneath is free and open source.
-    Want it?
-    CTA
-    Comment SERIES below, and I’ll send you the skill.
-    SOURCES
-    - Claude Animated Shorts: https://github.com/mromidev/claude-animated-shorts
-    - What If Animation: https://github.com/kelano86/what-if-animation
-    - Claude Code: https://claude.com/product/claude-code

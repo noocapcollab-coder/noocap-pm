@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-11-11, our last reply 2026-11-27.
+Last brand reply 2026-11-11, our last reply 2026-11-30.
 AGREED: rate [amount]total ([amount]per video), deliverables: 2 videos, usage rights: 30-day ad authorization per video and distribution across all agreed platforms. Payment terms and dates: not stated.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: contract.
+OPEN NOW: Waiting on brand: contract updates.
 
 ## Links
 - [[Tripo 3D]]

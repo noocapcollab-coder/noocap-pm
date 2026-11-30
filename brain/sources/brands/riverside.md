@@ -3,20 +3,26 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Riverside is a software product, coming to us directly.
+WHO: Riverside, a software platform for recording and editing podcasts and videos. They come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, represents the brand. We use Reply All to include collab@buildroom.ai and noocapcollab@gmail.com, and we sign as Duncan's Team.
+CONTACTS:
+Jackie Cohen, jackie.cohen@riverside.fm, Brand representative, signs as Jackie, must be copied on thread.
+Thread CC: collab@buildroom.ai, noocapcollab@gmail.com.
 
-DEALS: Riverside x Duncan | Deliverables and rate per deal fields | Script Sent | Nov 16, 2026 to present.
+DEALS:
+Riverside x Duncan, Deliverables and Rate per deal fields, In Production, Brief received 2026-11-17.
 
-HOW THEY WORK: We write scripts and send them for brand review and approval. Brand may request adjustments based on reference videos.
+HOW THEY WORK:
+Send brief and contract. Script submitted for review and approval, with feedback accommodated upon request. Tool access is requested for filming (account upgraded by brand for noocaptools@gmail.com).
 
-WATCH OUT: None listed.
+WATCH OUT:
+None noted.
 
-OPEN NOW: Waiting on brand to approve the revised script.
+OPEN NOW:
+We owe: Draft video. Next move is ours (NOOCAP).
 
-## Deal with [[Duncan]] (Script Sent, opened 2026-11-16)
-Last brand reply 2026-11-23, our last reply 2026-11-24.
+## Deal with [[Duncan]] (In Production, opened 2026-11-16)
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -32,9 +38,12 @@ HISTORY:
 2026-11-23 / brand / Requested script adjustments based on a reference video.
 2026-11-23 / us / Confirmed script revision is underway.
 2026-11-24 / us / Sent revised script for review.
+2026-11-30 / brand / Sent additional feedback and notes on the script.
+2026-11-30 / us / Requested Riverside access for filming.
+2026-11-30 / brand / Confirmed account upgrade for Riverside access.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-Waiting on brand: Approve the revised script.
+We owe: Draft video.

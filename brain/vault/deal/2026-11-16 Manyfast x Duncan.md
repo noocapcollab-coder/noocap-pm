@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Paid
-Last brand reply 2026-11-27, our last reply 2026-11-28.
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: Rate: [amount]. Deliverables: 1 short-form video, cross-posted to Instagram, TikTok, and Facebook. Usage rights: Not specified. Payment terms: Paid in full upfront ([amount]). Agreed dates: Target release date is December 3, 2026.
 
 HISTORY:

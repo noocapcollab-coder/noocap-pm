@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Detail script changes and custom terms in script emails
+When: Sending a revised script email in response to brand feedback
+Do: Address specific script notes point-by-point and quote custom pricing or partnership terms supplied by Harsh when a brand asks about community posts or add-on packages.
+Never: Never send a generic script acknowledgement when the brand gave specific feedback or proposed add-ons that require tailored responses.
+Seen 1 time(s). Source: Draft edit.
 ## A script the brand already has never goes again unless it was revised
 When: A card sits at 5- Script Approval and its script already went to the brand from this or another deal, with no new brand notes since
 Do: Leave it: no Script draft. If one gets drafted and the send guard says the scripts already went, retire it at once

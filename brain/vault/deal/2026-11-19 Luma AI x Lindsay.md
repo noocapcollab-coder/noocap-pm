@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-11-28, our last reply 2026-11-28.
+Last brand reply 2026-11-28, our last reply 2026-11-30.
 AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story. Usage rights: Not stated. Payment terms: Net 30. Agreed dates: Completion and publication before December 30, 2026.
 
 HISTORY:

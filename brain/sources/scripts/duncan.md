@@ -15,6 +15,23 @@ Comment RIP and I'll send you access plus Claude Code Club.
     https://www.getripping.com/
     https://tinyurl.com/mh7wm57m
 
+## 2026-11-30 CLAUDE KILLED GOOGLE MEET
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Claude now sits in your meetings and writes the client proposal while you're still talking, which wipes out the busywork that used to start after every call.
+    Hook 2:
+laude just killed every note taker out there, because it now sits in your calls and finishes the write-up before anyone logs off.
+    Body:
+So here's the deal. It's called Claude Meetings, and it doesn't just sit there transcribing. While everyone is still talking, Claude drafts the plan you're building, sketches a quick timeline, surfaces whatever number somebody just asked about, and fires answers back into the room chat live. The moment the meeting wraps, you've already got the write-up, the task list, every owner's name against their items, and even the client proposal written and queued up to send. For now it's in beta, capped to Team and Enterprise accounts, so not everyone can touch it yet. Pretty freaking cool.
+    CTA:
+    Comment MEET and I'll send you the full guide to this.
+    LEAD MAGNET:
+https://www.youtube.com/watch?v=-mzv3q_LGss
+
+### Posted to TikTok (30 Nov 2026, 7:05 PM IST, Hook A, no cover)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7713957591595977998
+YouTube: not posted yet
+
 ## 2026-11-26 CLAUDE KILLED GOOGLE, MICROSFT AND MORE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -113,29 +130,3 @@ Someone just built a skill that turns Claude into a paid ads machine, and almost
 So here's the deal. You paste your site into Claude, type /ads, and it reads your entire industry inside the Meta ad library. You get every ad they're running against you, the copy, the creative, the hooks, the CTAs, all in one view. Then you plug in your ad account and Claude rewrites your ads off whatever is already converting, with the exact angles, the matching images, and the spots where you should shift budget. One skill drops in three tools, a library scraper, an ad writer, and an image tool for the creative. Pretty freaking cool.
     CTA:
 Comment ADS and I'll send you the skill plus access to Claude Code Club.
-
-## 2026-11-19 MCP IS DEAD
-Type: PERSONAL. Creator: [[Duncan]].
-ON SCREEN HOOK:
-MCP is officially cooked. Cloudflare just replaced it, runs on a thousand tokens instead of 1.17 million, and the whole industry is quietly adopting it.
-    Hook 1:
-MCP is officially cooked. Cloudflare just replaced it, runs on a thousand tokens instead of 1.17 million, and the whole industry is quietly adopting it.
-    Hook 2:
-Stop building AI agents on MCP. The whole industry is moving to a new standard, and here's exactly how it works.
-    Body:
-So here's the deal. With MCP, your agent fires off tool call one, pings the model, fires off tool call two, pings the model again, and just the tool manifest starts eating your context. Cloudflare hit this running 2,500 endpoints, with the old approach burning 1.17 million tokens on a single workflow. So they built CodeMode. MCP tools get exposed as a TypeScript API, the model writes one script that chains them, and the whole thing runs inside a sandbox. Same job, two tools, around a thousand tokens. Pretty freaking cool. Anthropic is already baking this into Claude under programmatic tool calling, and Block Goose is going the same way. MCP as we knew it is done.
-    CTA:
-Comment LINK and I'll send you Cloudflare's full breakdown plus access to Claude Code Club.
-
-## 2026-11-21 FASTEST GROWING CLAUDE SKILLS
-Type: PERSONAL. Creator: [[Duncan]].
-ONSCREEN HOOK:
-The 5 fastest-growing Claude skills right now
-    Hook 1:
-Five Claude skills are blowing up on GitHub this month, and the one sitting at number one came straight out of Cloudflare’s security team.
-    Hook 2:
-Here are the five Claude skills with the biggest star growth on GitHub this month, all free, and the last one is Cloudflare's own security audit for your entire codebase.
-    Body:
-So here’s the deal. These five Claude skills are growing faster than anything else on GitHub right now. Hallmark flags AI-generated patterns on your page before you ship, and Anatomy turns any concept into a diagram of how the system actually works, so you learn it way faster. Impeccable has over a hundred thousand stars and catches the tiny formatting slips most people miss, while Matt Pocock’s Engineering Skills gives you a full end-to-end setup that’s been climbing the list all year. And at number one is Cloudflare’s Security Audit, open-sourced straight from their security team, which audits your whole codebase and hands you a punch list of what to fix. Pretty freaking cool.
-    CTA:
-Comment RANK and I'll send you every install line plus access to Claude Code Club.

@@ -2,6 +2,36 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A draft held for Harsh never gets a 'going out in 30 min' notice
+When: Posting any FYI that an email will send itself after the hold
+Do: Check the draft as it was saved (after the second read and guards); only a draft that really sends itself gets the 'going in 30 min' notice
+Never: Never tell the team an email is going out on its own while the same draft waits in Approvals as Needs you
+Seen 1 time(s). Source: System check.
+## No follow-up while we owe the brand or another email to them is waiting
+When: Before drafting any deal follow-up
+Do: Send the owed email first; the follow-up clock starts from that email
+Never: Never chase a brand for an answer when the deal memory's OPEN NOW says we owe them something, or when a script, reply or cut for that deal is already waiting in Approvals
+Seen 1 time(s). Source: Harsh correction.
+## Never send emails walking back internal workflows unasked
+When: Drafting an email that retracts or fine-tunes internal steps the brand did not question
+Do: Drop any reply that walks back a previous instruction or corrects our own internal workflow when the brand didn't ask us to, and keep silent unless the brand is confused or asked for a correction.
+Never: Send 'please ignore our last notes' emails about internal workflow adjustments unless the brand asked for clarification
+Seen 1 time(s). Source: Draft rejected.
+## When the brand says when it will come back, the follow-up waits for that
+When: Deciding whether to chase a brand that told us when it would answer or asked us to wait for its go-ahead
+Do: Wait until the time the brand named has fully passed (the end of the week it named, the event it named, its own confirmation) before any follow-up.
+Never: Chase on the first day of the window the brand gave ('early next week'), chase a brief the brand said comes later, or chase a go-ahead the brand said it will give.
+Seen 1 time(s). Source: System check.
+## Do not send redundant replies to already addressed brand inquiries
+When: Drafting a response to a brand email that follows an existing confirmation or answer.
+Do: Check the thread for an existing response or confirmation before drafting any reply. If the brand's inquiry was already addressed or the information was already provided, drop the draft.
+Never: Send a reply when the thread or deal history already contains the answer to the brand's question.
+Seen 2 time(s). Source: Draft rejected.
+## A brand's closing pleasantry needs no reply
+When: The brand's whole newest message is a thank-you or 'sounds great' answering our own update, with no question or request
+Do: Write nothing; the next real step (the live link, the cut) is the reply
+Never: Never draft a reply that only echoes their pleasantry back ('Sounds great, thanks for the update!')
+Seen 1 time(s). Source: System check.
 ## A brand asking us to sign an agreement always gets the fixed contract reply, even when it mentions a countersigned copy or the deal is already finished
 When: A brand emails an agreement for us to sign
 Do: File it in CONTRACTS, send it to Harsh to sign, and send contract_ack in the thread. A new agreement on a deal past delivery is the next campaign
@@ -51,7 +81,7 @@ Seen 1 time(s). Source: System check.
 When: A brand questions one of our own actions ('why was a script shared before the agreement?', 'why did you post early?') or asks about the creator's intent
 Do: Answer the parts the thread already settles (e.g. noting their payment terms) only if Harsh adds the rest; put the 'why' and the creator's intent to Harsh on WhatsApp and draft from his words.
 Never: Invent a motive ('to keep the momentum going'), speak for the creator's intent, or promise to wait on a brief nobody discussed.
-Seen 6 time(s). Source: System check.
+Seen 7 time(s). Source: System check.
 ## Every new brand email with notes gets its fixed acknowledgement, every round
 When: The brand sends round 2 (or later) notes on a script or video within 3 days of the round 1 acknowledgement
 Do: Send the fixed acknowledgement again; only a copy written after this brand email counts as already answered
@@ -220,8 +250,8 @@ Seen 1 time(s). Source: Harsh correction.
 ## A brand chasing a promised posting gets a time from Harsh, never 'today' or 'finishing touches'
 When: A brand asks when the approved video goes live, or chases a posting we said would happen today
 Do: Give the posting time Harsh supplied, otherwise ask Harsh on WhatsApp for it before replying
-Never: Write 'we will post it today/tomorrow/soon/now', 'Chris will post it today', 'we are going ahead and posting it now', 'we are posting it today', 'we're getting it posted right now', 'we are putting the finishing touches' or 'we're finalizing the video' without a time Harsh gave
-Seen 6 time(s). Source: System check.
+Never: Write 'we will post it today/tomorrow/soon/now', 'Chris will post it today', 'we are going ahead and posting it now', 'we are posting it today', 'we're getting it posted right now', 'we are getting it posted' (with or without a time word), 'we are putting the finishing touches' or 'we're finalizing the video' without a time Harsh gave
+Seen 8 time(s). Source: System check.
 ## A fixed reply in Harsh's own words sends on its own, timing line included
 When: Saving a Reply Templates reply (Why has [template:...]) such as billing_on_approval
 Do: Hold a fixed reply only for a leftover placeholder or a made-up code; let it auto-send otherwise, and record the deal's ask (Billing Request Sent) only when the copy really went
@@ -381,4 +411,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 24 time(s). Source: Rulebook.
+Seen 25 time(s). Source: Rulebook.

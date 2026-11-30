@@ -3,21 +3,20 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Zeely AI is a brand, and they come to us through an agency named Mediacube.
+WHO: Zeely AI is a brand represented by the agency Mediacube Worldwide Ltd.
 
-CONTACTS: Victoria Ev, victoria@mediacube.io, agency at Mediacube, signs as Victoria or Duncan's Team, must copy alilar@mediacube.io and collab@buildroom.ai.
+CONTACTS: Victoria Ev (victoria@mediacube.io), representing Mediacube. Ali Lar (alilar@mediacube.io) must be copied on emails. All emails must also copy collab@buildroom.ai.
 
-DEALS: Duncan | one dedicated short-form video integration, Shorts, @duncanrogoff | rate [amount] total (split into two payments of [amount] each) | stage Invoiced | first payment invoiced Oct 22, 2026, second payment invoiced Nov 03, 2026.
-Duncan | new inquiry for Mobbin long-form video | stage Inbound | rate not known yet, deliverables not known yet.
+DEALS: Duncan: One dedicated short-form video integration for Shorts, rate [amount]total ([amount]paid, [amount]remaining), Invoiced.
 
-HOW THEY WORK: Invoices for Mediacube must show Mediacube info, Duncan's company info, and payment details as plain text because QR codes and links do not work for their finance team.
+HOW THEY WORK: Drafts are reviewed by the brand internally. Invoices must show Mediacube Worldwide Ltd company information, Duncan's company info, and payment details as plain text because the finance team cannot process QR codes or links.
 
-WATCH OUT: The transfer confirmation from Oct 23 was for the first half only. Do not assume second payment arrived without checking bank account.
+WATCH OUT: The brand finance team cannot use links or QR codes on invoices. Always provide bank details as plain text. Do not confuse transfer confirmations for different installments; verify all payments via direct account check rather than relying on brand statements.
 
-OPEN NOW: We owe: reply with our rate for the Mobbin inquiry, and follow up regarding the missing transfer confirmation for the second installment of [amount] for the Zeely AI campaign.
+OPEN NOW: We owe: Check the bank account to see if the [amount]payment sent on November 3 has arrived, confirm the receipt to Victoria, and acknowledge the brand's update that Mobbin is only considering long-form video at this time.
 
 ## Deal with [[Duncan]] (Inbound, opened 2026-11-17)
-Last brand reply none, our last reply 2026-11-24.
+Last brand reply none, our last reply 2026-11-30.
 AGREED: rate: not known yet, deliverables: not known yet, usage rights: not known yet, payment terms: not known yet, agreed dates: not known yet.
 HISTORY:
 2026-11-17 brand: New inquiry received for Zeely AI and Duncan.
@@ -25,7 +24,7 @@ BILLING: not yet
 OPEN NOW: We owe: reply with our rate.
 
 ## Deal with [[Duncan]] (Invoiced, opened 2026-09-28)
-Last brand reply 2026-11-19, our last reply 2026-11-24.
+Last brand reply 2026-11-19, our last reply 2026-11-30.
 AGREED: rate [amount]for remaining 50% of fee, deliverables one dedicated short-form video integration for Shorts at @duncanrogoff featuring Zeely AI campaign, usage rights not stated, payment terms 50% remaining balance due upon confirmation, no agreed dates confirmed.
 
 HISTORY:

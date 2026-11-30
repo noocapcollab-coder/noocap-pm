@@ -3,35 +3,34 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Gamut is an AI platform operated by Datawizz Inc. They come to us directly.
+WHO: Gamut is an AI platform that allows users to build and deploy AI employees. They engage with us directly for sponsorship opportunities.
 
-CONTACTS: Iddo Gino, iddo.gino@gamut.so, CEO of Gamut. Thread CC: collab@automateaiconsulting.com. Signed by Lindsay's team. Copy iddo.gino@gamut.so on billing/invoices.
+CONTACTS: Iddo Gino, CEO (iddo.gino@gamut.so). All emails must CC collab@automateaiconsulting.com.
 
-DEALS: Gamut x Lindsay: One dedicated long-form YouTube video (8-10 minutes) featuring Gamut as main subject, shown in use, [amount]total rate ([amount]upfront on signing, [amount]on delivery), stage Invoiced, agreed tracking link gamut.so/automateai, agreed sponsor mention the first time Gamut comes up in Part 2. Upfront wire received 17 Oct 2026. Second-payment invoice sent 18 Nov 2026.
+DEALS: Gamut x Lindsay: One dedicated long-form YouTube video (8-10 minutes), [amount]USD total rate. Stage: Invoiced. Dates: Paid 50% upfront (2026-10-13), Final invoice sent (2026-11-18).
 
-HOW THEY WORK: Process is topic/outline approval before scripting. Video drafts are reviewed via Google Drive links. Tool access is self-serve: sign up at gamut.so/automateai using noocaptools@gmail.com and apply promo code AUTOMATEAI500 in the Billing tab for credits. Billing details: Datawizz Inc. (operating Gamut), 360 Pine Street, Suite 400, San Francisco, CA 94104, USA, EIN 33-4477838, email iddo.gino@gamut.so. Invoices must be sent to iddo.gino@gamut.so.
+HOW THEY WORK: Their process requires topic and outline approval, followed by script review and then draft review. We must show the agent in use, including email/Slack integrations, approval by text features, template creation, multiplayer access, and model switching. All sponsored segments must clearly mention Gamut is the sponsor at the first mention in Part 2. Tracking link: gamut.so/automateai. They provide tool access via self-serve signup at gamut.so/automateai using the email noocaptools@gmail.com. Promo code AUTOMATEAI500 provides [amount]in credits. Billing details: Datawizz Inc., 360 Pine Street, Suite 400, San Francisco, CA 94104, USA, EIN 33-4477838.
 
-WATCH OUT: None stated.
+WATCH OUT: The brand marked the initial contract as paid upon the upfront wire, which caused the deal to be archived prematurely. Always verify internal payment status against the actual deliverable progress rather than relying solely on the archived status.
 
-OPEN NOW: Waiting on brand to process payment for final invoice INV-003 ([amount]). NOOCAP owes nothing, deal is published and live at https://www.youtube.com/watch?v=43TM-f7V3F4.
+OPEN NOW: Waiting on brand: Payment of the final invoice INV-003 ([amount]).
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-10-08)
-Last brand reply 2026-11-18, our last reply 2026-11-24.
-AGREED: [amount]rate ([amount]upfront, [amount]on delivery). Deliverables: one dedicated long-form YouTube video (8-10 minutes) featuring Gamut as main subject, shown in use. Usage rights not specified in writing. Agreed tracking link: gamut.so/automateai. Key features to showcase: agent email inbox, Slack integration, text approvals, templates, multiplayer mode, model switching. Sponsor mention: must mention video is sponsored by Gamut the first time Gamut comes up in Part 2.
+Last brand reply 2026-11-18, our last reply 2026-11-30.
+AGREED: [amount]total rate ([amount]upfront paid, [amount]on delivery). Deliverables: one dedicated long-form YouTube video (8-10 minutes) featuring Gamut as main subject, shown in use. Sponsor mention: must mention video is sponsored by Gamut at the first mention in Part 2. Agreed tracking link: gamut.so/automateai.
 
 HISTORY:
-2026-10-13 Us: video topic proposed
-2026-10-28 Brand: topic approved, specified five key features to include, set 10/30 for outline and 11/13 for video delivery
-2026-11-05 Us: script PDF delivered for approval
-2026-11-10 Brand: script approved, requested sponsor mention in Part 2
-2026-11-10 Us: requested Gamut tool access for noocaptools@gmail.com
-2026-11-11 Us: first draft video delivered to brand for review
-2026-11-12 Brand: approved first draft, no changes needed, cleared to publish
-2026-11-15 Us: replied to publish video, asked brand for billing details
-2026-11-18 Brand: provided company billing details (Datawizz Inc.) and requested live link and second-payment invoice
-2026-11-18 Us: sent second-payment invoice (INV-003) via Stripe link and email
+2026-10-28 Brand: approved topic and features, requested outline by 10/30 and video by 11/13.
+2026-11-05 Us: script PDF delivered.
+2026-11-10 Brand: approved script, requested sponsor mention update.
+2026-11-11 Us: first draft delivered.
+2026-11-12 Brand: approved draft, cleared to publish, requested link and final invoice.
+2026-11-18 Brand: provided billing details (Datawizz Inc.).
+2026-11-18 Us: sent final invoice INV-003 ([amount]).
+2026-11-24 Us: shared live video link and followed up on invoice.
+2026-11-30 Us: followed up on unpaid invoice.
 
-BILLING: Gamut billing details received (Datawizz Inc., 360 Pine Street Suite 400, San Francisco CA 94104, EIN 33-4477838, invoice email iddo.gino@gamut.so). Second payment invoice INV-003 ([amount]) sent to brand.
+BILLING: Billing details on file (Datawizz Inc., 360 Pine Street, Suite 400, San Francisco, CA 94104). Initial [amount]paid. Final invoice INV-003 ([amount]) sent but not yet paid.
 
 OPEN NOW: Waiting on brand: payment of the final invoice.
 

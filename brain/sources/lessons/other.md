@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A bare link on WhatsApp names no deal
+When: Harsh sends or forwards only a link on WhatsApp, with no words
+Do: Read the link's title, say what it is (a contract to sign, a brief, a post) and ask Harsh which deal it's for and what to do
+Never: Never draft a brand email from it by guessing the deal from the alerts above it, and never redraft a reply Harsh just rejected as not needed
+Seen 1 time(s). Source: Harsh correction.
+## An n8n edit isn't live until it is published
+When: Changing any n8n workflow through the MCP (update_workflow saves a draft)
+Do: Call publish_workflow right after update_workflow, then check the workflow's active version matches the draft
+Never: Never tell Harsh an n8n change is done while it is only saved as a draft
+Seen 1 time(s). Source: Harsh correction.
+## Tests never touch live services: the build runs them with no tokens or webhooks
+When: Any test run, above all the Vercel production build, which inherits production's env vars
+Do: Run the suite through test/run-hermetic.mjs (npm test and vercel-build both do), which drops every token, key, secret, webhook and WA/N8N/Discord/Notion variable. A test that stubs fetch must not leave fire-and-forget work running after it restores fetch.
+Never: Never let a test run see NOTION_TOKEN, DISCORD_*_WEBHOOK, WA_TOKEN or ANTHROPIC_API_KEY, and never trust an alert that fires seconds after a deploy without checking what ran.
+Seen 1 time(s). Source: System check.
 ## A test bank run that ran out of time has not checked the commit or lesson
 When: The test bank gate stops at its time budget before every case has run
 Do: Mark the run partial, run the gate again after the lesson gap, and start with the least recently run cases

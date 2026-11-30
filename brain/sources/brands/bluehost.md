@@ -3,20 +3,30 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Bluehost is a web hosting and domain services provider. They partner with creators via the agency Creator.co.
+WHO
+Bluehost and Bluehost AI products, coming through agency Creator.co.
 
-CONTACTS: Smahi Grover (smahi@creator.co) and Erick Alvergue (Creator.co). Copy collab@chriscordero.net on all correspondence.
+CONTACTS
+Smahi Grover, smahi@creator.co, Creator.co.
+Erick Alvergue, Creator.co.
+Chris Cordero, collab@chriscordero.net, creator, signs.
+Copy: collab@chriscordero.net.
 
-DEALS: Chris: 1 Instagram Reel (under 60s) featuring one Bluehost AI product, [amount]USD, stage: Price Agreed, due: Dec 31, 2026.
+DEALS
+Bluehost 2 x Chris: 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only, [amount], Price Agreed, draft within 7 days of product access, publish within 3 days of approval, live by Dec 31, 2026.
+Bluehost x Chris: 1 video on one agreed platform featuring one Bluehost AI product, [amount], Lost, draft within 7 days of product access, up to 2 revisions, publish within 3 days of approval, live by Dec 31, 2026.
 
-HOW THEY WORK: All deals are processed through the Creator.co dashboard. Creators must opt-in to the campaign via a specific invitation link provided by the agency. Once opted-in, the platform handles the offer, contract, and payment (noting a 5% processing fee deducted by the platform). Drafts are due within 7 days of product access. Bluehost allows up to 2 rounds of revisions. Final publication must occur within 3 days of approval.
+HOW THEY WORK
+Offers, contracts, and delivery go through the Creator.co platform. Creator.co deducts a 5% processing fee. Draft must be submitted within 7 days of product access, reviewed with up to 2 revisions, and published within 3 days of approval.
 
-WATCH OUT: Dashboard registration errors are common. If the standard invitation link fails due to alleged eligibility issues (follower or engagement metrics), request an alternative onboarding method from the agency immediately. Do not proceed with creative work until the platform registration is confirmed.
+WATCH OUT
+Do not let follow-ups go to stray threads without Chris on CC.
 
-OPEN NOW: Waiting on brand: Smahi to provide an update or alternative registration method for Chris to resolve the ongoing Creator.co dashboard eligibility error.
+OPEN NOW
+Waiting on brand: Smahi to provide an update on the Creator.co registration and onboarding issue for Chris.
 
 ## Deal with [[Chris]] (Price Agreed, opened 2026-10-30)
-Last brand reply 2026-10-28, our last reply 2026-11-26.
+Last brand reply 2026-10-28, our last reply 2026-11-30.
 AGREED: [amount]. 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only. Delivery via Creator.co. Payment terms and specific dates not yet confirmed.
 
 HISTORY:
@@ -29,10 +39,11 @@ HISTORY:
 2026-11-19 us followed up on registration issue
 2026-11-23 us followed up on registration issue
 2026-11-26 us followed up on registration issue
+2026-11-30 us followed up on registration issue
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: Smahi to provide an update or alternative way for Chris to complete registration.
+OPEN NOW: Waiting on brand: Smahi to provide an update on the Creator.co registration issue.
 
 ## Deal with [[Chris]] (Lost, opened 2026-10-30)
 Last brand reply 2026-10-28, our last reply none.
@@ -52,4 +63,4 @@ OPEN NOW: Chris to opt in on Creator.co so Bluehost can approve and send the [am
 - Deliverables: 1 short-form video (single-platform within [amount]–[amount]USD range) · Contact Name: Bianca · Next Step: New brand: management to reply with pricing · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-11-10 · Last Brand Email: 2026-11-13 · Thread Subject: Following Up: Bluehost AI Paid Collaboration ([amount]–[amount] USD) · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: bianca@creator.co
 - Deliverables: One original short-form video featuring one of three Bluehost AI products (Website Builder, All-Access Pack, or Agent Hosting). · Contact Name: Erick · Next Step: Review campaign details via the Creator.co link and opt in if interested, or reply with rate confirmation. · Platforms: Instagram, TikTok, YouTube · Last Our Email: 2026-11-05 · Deal: 1 linked · Last Brand Email: 2026-11-04 · Thread Subject: Invitation by Bluehost to collaborate on "Create What’s Next with Bluehost AI: Rising Creators" · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: erick@creator.co
 - Deliverables: One original video featuring Bluehost AI Website Builder, AI All-Access Pack, or AI Agent Hosting · Contact Name: Erick · Next Step: Lost: offer [amount]is under our [amount]inimum, not answered · Platforms: Instagram, TikTok, YouTube · Last Our Email: 2026-10-23 · Last Brand Email: 2026-10-25 · Thread Subject: Following Up: Bluehost AI Paid Collaboration ([amount]–[amount] USD) · Status: Lost · Creator: Chris · Type: Paid offer · Brand Email: erick@creator.co
-- Deliverables: One original short-form video (Instagram Reel), no cross-posting or performance recap required · Contact Name: Erick · Next Step: Chris to opt in through the new Creator.co link and complete profile approval · Platforms: Instagram, TikTok, YouTube · Last Our Email: 2026-11-26 · Deal: 1 linked · Last Brand Email: 2026-11-04 · Thread Subject: Bluehost AI | Paid Creator Collaboration ([amount]–[amount] USD) · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: erick@creator.co
+- Deliverables: One original short-form video (Instagram Reel), no cross-posting or performance recap required · Contact Name: Erick · Next Step: Chris to opt in through the new Creator.co link and complete profile approval · Platforms: Instagram, TikTok, YouTube · Last Our Email: 2026-11-30 · Deal: 1 linked · Last Brand Email: 2026-11-04 · Thread Subject: Bluehost AI | Paid Creator Collaboration ([amount]–[amount] USD) · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: erick@creator.co

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Brief Received
-Last brand reply 2026-11-27, our last reply 2026-11-27.
+Last brand reply 2026-11-30, our last reply 2026-11-27.
 AGREED: [amount]USD base rate (plus [amount]USD bonus if campaign video reaches 80K views within 7 days of publishing). Deliverables: 1 Instagram Reel, 1 TikTok, 1 YouTube Short, and 1 Facebook post. Usage rights: 30-day ad authorization, 7 days KOOKO UTM link in bio, unique discount code, and hashtags #KOOKOAI #KOOKOAgent. Liability is limited to proven breach, negligence, or willful misconduct, with a reasonable cap. Payment terms: initiated within 7 days after all deliverables are published. Timeline: all deliverables published within 2 weeks of lock-in.
 
 HISTORY:
@@ -12,10 +12,11 @@ HISTORY:
 2026-11-26 us sent email asking to clarify fee, ad duration, and liability.
 2026-11-27 brand confirmed all requested clarifications and again requested account registration email.
 2026-11-27 us stated we want agreed points explicitly in the contract before proceeding.
+2026-11-30 brand stated the standard template cannot be amended, email terms are binding, and requested KOOKO account registration email.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: provide an updated contract reflecting all agreed terms.
+OPEN NOW: Waiting on brand: resolve contract terms or address our requirement for written contract updates.
 
 ## Links
 - [[KooKo AI]]

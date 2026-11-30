@@ -32,6 +32,20 @@ So comment "RUNE" and I'll send you the repo plus a short prompt that gets Claud
 
     - TikTok: https://www.tiktok.com/@davidiya.co/video/7712804810071805197
 
+## 2026-11-30 APINEX: FREE API
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+You don't need to spend like hundreds of dollars on API keys anymore, because there's a site giving you around 15 top AI models with 3 million tokens to use every day.
+    Hook 2:
+Three million free tokens a day across like 15 AI models is what one site is offering right now, and you can point Claude Code at it in a couple of minutes.
+    Body:
+So you make an account and grab the key it gives you, and then you point Claude Code or Codex at it, which typically makes sense for testing agents before you put real money behind them. The list has models like DeepSeek V4 and Kimi K3 along with a bunch of others, but I think the catch is that offers like this usually change and your code is going through someone else's servers, so for now I'd keep it for side projects and leave client builds on keys you control. The site's called Apinex.
+    CTA:
+So comment "TEST" and I'll get you the link plus the setup for Claude Code.
+
+### Posted to TikTok (30 Nov 2026, 7:47 PM IST, Hook A, with cover)
+    TikTok: https://www.tiktok.com/@davidiya.co/video/7713968434861608205
+
 ## 2026-11-26 CLAUDE TRIAL REELS
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -129,14 +143,3 @@ So Everything Claude Code installs a whole setup in one line, and Ponytail keeps
     CTA:
 So comment "SKILLS" and I'll get you every link with the install commands.
     - Sub-page: [[9 Fastest Growing Claude Skills on GitHub (All Links + Install Commands)]]
-
-## 2026-11-19 HYPIT
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Somebody just dropped a repo that lets Claude Code take a video that already went viral and turn it into a template you fill with your own stuff.
-    Hook 2:
-This repo hit number one on GitHub, and it can turn Claude Code into a content machine that rebuilds videos that already went viral.
-    Body:
-So there are really two repos here, and number one is the template one, where you give Claude Code a video that's already doing well and it breaks it down into a structure you fill with your own stuff. Then the second is HyperFrames, which builds the video, so you hand it your audio, either a voice clone or your own recording, and if you've got a mascot it can use Rhubarb to sync the mouth to your words. And then you give it your brand assets and talk through how it should play out with voice-to-text, which honestly feels a lot like briefing an editor.
-    CTA:
-So comment "TEMPLATE" and I'll get you both repos and the order I'd run them in.

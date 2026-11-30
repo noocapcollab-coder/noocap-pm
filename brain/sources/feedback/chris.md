@@ -2,8 +2,12 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-11-26 HoneyBook × Chris
+Brand: [[HoneyBook]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+Please replace the old assistant image with the Myco one, since it's a bit outdated and the client is presenting it at Myco. And use Myco's logo instead of the woman's photo.
+
 ## 2026-11-29 Fotor × Chris
-Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.
 Marked revisions directly in the Frame.io video.
 
 ## 2026-11-24 Manyfast × Chris
@@ -11,10 +15,6 @@ Brand: [[Manyfast]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 5.
 Show the terminal interface instead of the web/app Claude UI for the prompt being typed into Claude Code.
 Brand thanks us for the revised cut and natural typing sequence.
 Requests one last adjustment to show the terminal interface for Claude Code instead of the web/app UI.
-
-## 2026-11-26 HoneyBook × Chris
-Brand: [[HoneyBook]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
-Please replace the old assistant image with the Myco one, since it's a bit outdated and the client is presenting it at Myco. And use Myco's logo instead of the woman's photo.
 
 ## 2026-11-14 Dreamina × Chris (Artist Team)
 Brand: [[Dreamina]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.

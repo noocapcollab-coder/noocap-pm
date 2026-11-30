@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Submitted
-Last brand reply 2026-11-27, our last reply 2026-11-28.
+Stage: Approved
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code.
 
 HISTORY:
@@ -13,13 +13,13 @@ HISTORY:
 2026-11-17 brand confirmed active and asked for the script.
 2026-11-19 us sent the draft script for review.
 2026-11-21 brand shared the brief link and stated the script is with their team for review.
-2026-11-24 us followed up for script feedback or approval.
-2026-11-24 brand replied that feedback will be shared today or tomorrow at the latest due to a launch.
 2026-11-27 brand approved the script and shared the UTM link.
+2026-11-28 us sent the first video draft for review.
+2026-11-30 brand approved the video draft.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: to review the first video draft.
+OPEN NOW: Waiting on brand: billing details. We owe: the live video link and invoice.
 
 ## Links
 - [[Chris]]

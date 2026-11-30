@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: CodeRabbit product, handled through the agency DevTools Academy.
+WHO: CodeRabbit, a product, represented by DevTools Academy (agency).
 
-CONTACTS: Riya T, riya@devtoolsacademy.com, Head of Growth at DevTools Academy, signs as RT. Thread CC includes ankur@devtoolsacademy.com, coderabbit@devtoolsacademy.com, and collab@chriscordero.net.
+CONTACTS: Ankur Tyagi, ankur@devtoolsacademy.com, Founder at DevTools Academy. Riya T, riya@devtoolsacademy.com, Head of Growth at DevTools Academy. Thread CC includes coderabbit@devtoolsacademy.com, collab@chriscordero.net, riya@devtoolsacademy.com.
 
-DEALS: Chris | 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code | [amount]USD | Submitted | Agreed Oct 2026.
+DEALS: Chris | 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code | [amount]USD | Approved | Nov 27, 2026 script approved, Nov 30, 2026 video approved.
 
-HOW THEY WORK: Brand provides brief and UTM link. Script is reviewed and approved by brand. First video draft is sent via Frame.io link for review.
+HOW THEY WORK: Draft script sent via email attachment for review. UTM link provided by brand upon script approval (https://coderabbit.link/thechriscordero-002). Video draft reviewed via Frame.io link (https://f.io/u0qhi5jz).
 
-WATCH OUT: None stated.
+WATCH OUT: None recorded.
 
-OPEN NOW: Waiting on brand to review the first video draft.
+OPEN NOW: Waiting on brand for billing details. We owe the live video link and invoice.
 
 
 ## Links

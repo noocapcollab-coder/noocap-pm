@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Approved
-Last brand reply 2026-11-27, our last reply 2026-11-28.
+Last brand reply 2026-11-30, our last reply 2026-11-28.
 AGREED: rate [amount]; deliverables 1 short-form video (IG + TikTok) for Topview's Black Friday sale; usage rights not specified; payment terms 100% payable within fourteen (14) days after execution of the production and publication of the production, with receipt of a valid invoice; agreed dates not specified.
 
 HISTORY:
@@ -20,7 +20,7 @@ HISTORY:
 BILLING: company Topview Pte. Ltd.; invoice email not yet; address 20 Collyer Quay #20-03 S(049319); invoice status not yet.
 
 OPEN NOW: Waiting on brand: review of the round 4 video revision.
-Stage: Invoiced
+Stage: Paid
 Last brand reply 2026-11-26, our last reply 2026-11-28.
 AGREED:
 Rate: 1500
@@ -36,6 +36,7 @@ HISTORY:
 2026-11-26 brand: Approved the video
 2026-11-26 brand: Provided billing details and asked about posting status
 2026-11-28 us: Sent published Instagram link and invoice for 1500
+2026-11-30 brand: Acknowledged receipt of invoice and forwarded to finance for processing
 
 BILLING:
 Company: Topview Pte. Ltd.

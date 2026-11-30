@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-11-28, our last reply 2026-11-28.
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: Rate: [amount]. Deliverables: One new video plus usage rights. Usage rights: per agreement. Payment terms: Net 15 days of receipt of invoice. Agreed dates: Go-live Nov 21, 2026.
 
 HISTORY:
@@ -15,11 +15,11 @@ HISTORY:
 2026-11-27 us clarified timeline and brand noted new go-live date will be provided.
 2026-11-28 brand proposed new go-live date of December 8, 2026 and offered to share agreement and updated brief.
 2026-11-28 us confirmed December 8 works and sent revised script for the second video.
-2026-11-28 us acknowledged receipt of the contract and stated they will review and sign it.
+2026-11-30 brand asked for an update on the signed contract.
 
 BILLING: Company: Emergent Labs Inc. Invoice email: not yet. Address: not yet. Invoice status: sent.
 
-OPEN NOW: Waiting on brand: Payment of invoice INV-008 ([amount]) and the countersigned/final contract for the December 8 campaign.
+OPEN NOW: Waiting on brand: Payment of invoice INV-008 ([amount]). We owe: signed contract for the December 8 campaign.
 
 ## Links
 - [[Chris]]

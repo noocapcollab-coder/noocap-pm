@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Script Sent
-Last brand reply 2026-11-23, our last reply 2026-11-24.
+Stage: In Production
+Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -18,12 +18,15 @@ HISTORY:
 2026-11-23 / brand / Requested script adjustments based on a reference video.
 2026-11-23 / us / Confirmed script revision is underway.
 2026-11-24 / us / Sent revised script for review.
+2026-11-30 / brand / Sent additional feedback and notes on the script.
+2026-11-30 / us / Requested Riverside access for filming.
+2026-11-30 / brand / Confirmed account upgrade for Riverside access.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-Waiting on brand: Approve the revised script.
+We owe: Draft video.
 
 ## Links
 - [[Duncan]]

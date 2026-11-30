@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An invoice the brand asked us to revise is not chased
+When: The brand says it will only pay part of the invoice (fewer videos, another amount or entity) and asks for a revised invoice
+Do: Keep 'We owe: revised invoice' open, ask Harsh for the amount, and raise the revised invoice from his answer
+Never: Never chase the old invoice, never pick the revised amount yourself, never write 'no balance due' in Deal Memory
+Seen 1 time(s). Source: System check.
+## Only the creator's side sends an invoice: a brand saying it received ours is a brand reply
+When: The brand writes that it got our invoice and forwarded it to finance or accounts for payment
+Do: File it as brand_reply; if nothing else is asked, the fixed invoice_received_ack answers it (stage Invoiced/Posted); if Stripe already shows it paid, nothing is needed
+Never: Never treat the brand's email as 'the creator sent the invoice', never draft an Invoice email waiting for an attachment from it
+Seen 1 time(s). Source: System check.
 ## No repeat billing-details requests if already provided or requested
 When: The brand has already provided billing details in the thread or a previous request for them is still outstanding
 Do: Check the deal's history, thread, and billing tracker to confirm if billing details were already provided or requested; only ask if you do not have them. Never send a duplicate request for billing details if the email thread or deal memory already contains them.

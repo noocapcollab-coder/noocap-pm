@@ -17,6 +17,8 @@ HOOK
     📌 Brand notes 2026-11-25
     📌 Brand notes 2026-11-25
     📌 Brand notes 2026-11-27
+    📌 Brand notes 2026-11-30
+    📌 Brand notes 2026-11-30
 
 ## Links
 - [[Lindsay]]
