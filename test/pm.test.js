@@ -4049,3 +4049,15 @@ test('invoice_received_ack: fixed thank-you when the brand forwards our invoice 
   assert.equal(t.days, 0);
   assert.ok(!/\b(today|soon|shortly|within)\b/i.test(t.body));
 });
+
+test('Topview AI x Lindsay, Nov 30 (system check): the brand confirming it got our invoice is not the creator sending one', async () => {
+  const { applyTextGuards } = await import('../lib/inbox.js');
+  const suWern = "Hi Lindsay’s Team,\n\nThank you for the update. I’ve received the invoice and have already forwarded it to our finance team for payment processing.\n\nBest Regards,\n\nSu Wern";
+  const x = applyTextGuards({ event: 'invoice_from_creator', from_role: 'brand' }, { text: suWern });
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(x.template, 'invoice_received_ack');
+  // The creator's own invoice is still an invoice
+  assert.equal(applyTextGuards({ event: 'invoice_from_creator', from_role: 'creator' }, { text: 'Hi, please find my invoice attached.' }).event, 'invoice_from_creator');
+  // A brand question about the invoice gets no fixed ack
+  assert.ok(!applyTextGuards({ event: 'invoice_from_creator', from_role: 'brand' }, { text: 'We received the invoice, can you add our VAT number?' }).template);
+});
