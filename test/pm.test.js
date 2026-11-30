@@ -4221,3 +4221,11 @@ test('paidHow names how a Stripe invoice was paid (Nov 30)', async () => {
   assert.equal(paidHow({ payment_intent: { latest_charge: { payment_method_details: { type: 'card' } } } }), 'card');
   assert.equal(paidHow({ paid_out_of_band: true }), 'marked paid (outside Stripe)');
 });
+
+test('EDIT TRACKER row follows a card moved forward on the board (Dec 1)', async () => {
+  const { rowStatusForCard } = await import('../lib/trackersync.js');
+  assert.equal(rowStatusForCard('10- To Post', 'In Review'), 'To Post');
+  assert.equal(rowStatusForCard('12- Posted', 'In Review'), 'Posted');
+  assert.equal(rowStatusForCard('9- Approval Brand/Creator', 'In Review'), null);
+  assert.equal(rowStatusForCard('10- To Post', 'Changes'), null);
+});
