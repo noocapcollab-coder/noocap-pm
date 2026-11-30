@@ -193,6 +193,8 @@ async function handleMessage(m) {
     else if (replyTo?.meta !== 'info-ask' && file && m.type === 'document' && await signedContract(st, file, caption)) { /* sent to the brand, or asked which brand */ }
     else if (replyTo?.meta !== 'info-ask' && !file && text && pendingContract(st) && await signedContract(st, pendingContract(st), text, true)) { /* the brand named for the waiting contract */ }
     else if (infoAskFor(st, replyTo, text) && (text || file)) await answerInfoAsk(st, infoAskFor(st, replyTo, text), text, file);
+    // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
+    else if (!file && !quoted && isBareLink(text)) await onBareLink(st, text)
     else if (text && !quoted && [...st.messages].reverse().find((x) => x.role === 'assistant')?.meta !== 'edit-ask' && await maybeNewDeal(st, text, forwarded)) { /* handled */ }
     else if (file && /^\(sent a file: /.test(text)) await say(st, `📎 Got *${file.filename}*. Tell me what to do with it, e.g. "send this to Atoms × Lindsay" and I'll put the email with this file attached in the brand's thread for you to approve.`);
     else await onText(st, text, replyTo?.content || '');
@@ -924,3 +926,30 @@ async function fileNewDeal(st, channel = 'WhatsApp') {
 
 // Posted, Invoiced, Paid or Lost: a new brief for this brand opens its own deal (rule 42, Higgsfield x Chris, Nov 16)
 export function isFinishedStage(stage) { return /^(posted|invoiced|paid|lost|closed)/i.test(String(stage || '').trim()); }
+
+
+// Only a link (or links), no words: Harsh's forwarded Acrobat contract became a Framia Pro × Duncan reply (Nov 30)
+export function isBareLink(text) {
+  const t = String(text || '').trim();
+  return /^https?:\/\/\S+(\s+https?:\/\/\S+)*$/i.test(t);
+}
+export const CONTRACT_LINK = /acrobat\.adobe\.com|docusign|pandadoc|hellosign|dropboxsign|adobesign|echosign|signnow|yousign|docsend|zoho\.\w+\/sign/i;
+export function linkTitleFrom(html = '') {
+  const og = String(html).match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i) || String(html).match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:title["']/i);
+  const tt = String(html).match(/<title[^>]*>([^<]+)<\/title>/i);
+  return String((og && og[1]) || (tt && tt[1]) || '').replace(/&amp;/g, '&').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim().slice(0, 160);
+}
+async function onBareLink(st, text) {
+  const url = String(text).trim().split(/\s+/)[0];
+  let title = '';
+  try {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 6000);
+    const r = await fetch(url, { signal: ctl.signal, headers: { 'user-agent': 'WhatsApp/2.23 (link preview)' } }); clearTimeout(tm);
+    if (r.ok) title = linkTitleFrom((await r.text()).slice(0, 200000));
+  } catch { /* no title, ask anyway */ }
+  const contract = CONTRACT_LINK.test(url) || /agreement|contract|\bsow\b|terms/i.test(title);
+  const what = title ? `*${title}*` : 'that link';
+  await say(st, contract
+    ? `📄 Got ${what}. It looks like a contract to sign. I haven't emailed anyone. Tell me what to do with it, e.g. "file this contract for Emergent × Chris" (I never sign it myself).`
+    : `🔗 Got ${what}. I haven't emailed anyone because it doesn't say which deal it's for. Tell me what to do with it, e.g. "send this to Atoms × Lindsay".`);
+}

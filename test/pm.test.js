@@ -4108,3 +4108,16 @@ test('token review: an email the AI skipped minutes ago is not read again by an 
   assert.equal(freshAiSkip([row('brand reply: CapCut × Chris', 0.014, '2026-11-29T19:29:00Z')], now), false);
   assert.equal(freshAiSkip([], now), false);
 });
+
+test('WhatsApp: a bare forwarded link drafts nothing for a deal Harsh never named (Acrobat contract → Framia Pro reply, Nov 30)', async () => {
+  const W = await import('../api/whatsapp.js');
+  assert.equal(W.isBareLink('https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:13d06fa7-1e6d-4eb7-87b7-606afc70249c'), true);
+  assert.equal(W.isBareLink('send this to Emergent https://acrobat.adobe.com/x'), false);
+  assert.ok(W.CONTRACT_LINK.test('https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:13d0'));
+  assert.equal(W.linkTitleFrom('<meta property="og:title" content="INFLUENCER ENGAGEMENT AGREEMENT - Emergent x Chriscordero _ Video Agent.pdf">'), 'INFLUENCER ENGAGEMENT AGREEMENT - Emergent x Chriscordero _ Video Agent.pdf');
+  const { namesDeal } = await import('../lib/ask.js');
+  const framia = { brand: 'Framia Pro', creator: 'Duncan' };
+  assert.equal(!!namesDeal('https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:13d06fa7\n[tapped ✖️ Reject]', framia), false);
+  assert.equal(!!namesDeal('reply to framia saying yes to the UTM link', framia), true);
+  assert.equal(!!namesDeal('tell duncan team yes', framia), true);
+});
