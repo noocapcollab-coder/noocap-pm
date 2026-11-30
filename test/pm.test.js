@@ -1587,6 +1587,18 @@ test("Brad's own inbox (ninjaaitools.com) is our side, never the brand's address
   assert.equal(oursAddr('alyssa@withwidely.com'), false);
 });
 
+test("Harsh's own Gmail is our side, never a deal's Brand Email or a draft's To (Median.co x Duncan, Nov 30)", async () => {
+  const { oursAddr } = await import('../lib/outbox.js');
+  const { ourSide } = await import('../lib/contacts.js');
+  const { isOurPerson } = await import('../lib/creatordomains.js');
+  assert.equal(oursAddr('harshkoli201@gmail.com'), true);
+  assert.equal(oursAddr('Harsh Koli <HarshKoli201@gmail.com>'), true);
+  assert.equal(ourSide('harshkoli201@gmail.com'), true);
+  assert.equal(isOurPerson('creators@median.co'), false);
+  assert.equal(oursAddr('creators@median.co'), false);
+  assert.equal(oursAddr('someone.else@gmail.com'), false);
+});
+
 test('an outside company the reader calls "noocap" is the brand side (Nicole at Quil Media, PromoCut, Nov 10)', async () => {
   const { sideOf } = await import('../lib/inbox.js');
   assert.equal(sideOf('Nicole <nicole@quilmedia.com>', 'noocap'), 'brand');
