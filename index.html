@@ -908,6 +908,11 @@
   .sk-tip .r{display:flex;justify-content:space-between;gap:14px}
   .sk-leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
   .sk-link code{font:12px 'IBM Plex Mono',monospace}
+  .tr-v{border:1px solid var(--line);border-radius:10px;background:var(--bg)}.tr-v>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 210px 110px 150px;gap:12px;align-items:center;padding:12px 14px}.tr-v>summary::-webkit-details-marker{display:none}
+  .tr-vn{display:flex;flex-direction:column;gap:2px;min-width:0}.tr-vn b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tr-cap{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tr-vs{font-size:13px;color:var(--muted)}.tr-vb{font-size:13px}.tr-soon{color:var(--warn)}.tr-v .tscroll{padding:0 14px 12px}
+  .tr-vh{display:grid;grid-template-columns:minmax(0,1fr) 210px 110px 150px;gap:12px;padding:0 15px;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  @media (max-width:760px){.tr-v>summary{grid-template-columns:1fr auto}.tr-v>summary .tr-vs,.tr-v>summary .tr-vb{display:none}.tr-vh{display:none}}
   .tr-add{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px 18px;display:flex;flex-direction:column;gap:12px}
   .tr-add-h{display:flex;flex-direction:column;gap:2px}.tr-add-h span{font-size:12px;color:var(--muted)}
   .tr-add-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tr-add-g label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);min-width:0}.tr-add-g .wide{grid-column:1/-1}
@@ -1129,7 +1134,7 @@
     <div class="tr-add-a"><label class="tr-any"><input type="checkbox" id="taAny"> Post even without a lead magnet</label><button type="button" id="taCheck" class="ghost">Check</button><button type="button" id="taPost">Post trial reel</button></div>
   </section>
   <div id="trBody"><div class="skel"></div><div class="skel"></div></div>
-  <div class="ofoot" style="font-size:12px;color:var(--muted)">Only reels Zernio posted as Instagram trial reels are counted, nothing from the creators' regular posts. Views and reach come from Instagram and refresh a few times a day, so a reel posted in the last few hours shows as just posted. Hook variants of the same video are grouped together, best variant first.</div>
+  <div class="ofoot" style="font-size:12px;color:var(--muted)">Only reels Zernio posted as Instagram trial reels are counted, nothing from the creators' regular posts. Views and reach come from Instagram and refresh a few times a day, so a reel posted in the last few hours shows as just posted. Each row is one video. Its versions (hooks) are listed inside as A, B, C, and "coming up" ones are scheduled in Zernio and not posted yet.</div>
   <div class="err" id="trErr" style="font-size:13px"></div>
 </div></section>
 
@@ -1593,37 +1598,47 @@
     if (!tr) return;
     const k = (x) => x == null ? '—' : Number(x) >= 10000 ? (Number(x) / 1000).toFixed(Number(x) >= 100000 ? 0 : 1).replace(/\.0$/, '') + 'k' : Number(x).toLocaleString('en-US');
     const day = (d) => d ? new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' }) : '';
-    const all = tr.creators.filter((c) => c.reels);
+    const all = tr.creators.filter((c) => c.reels || c.upcoming);
     if (trSel !== 'all' && !all.some((c) => c.accountId === trSel)) trSel = 'all';
     const shown = trSel === 'all' ? all : all.filter((c) => c.accountId === trSel);
     const one = trSel !== 'all' ? shown[0] : null;
-    $('trF').innerHTML = [['all', 'All creators', all.reduce((s, c) => s + c.reels, 0)], ...all.map((c) => [c.accountId, c.name, c.reels])]
+    $('trF').innerHTML = [['all', 'All creators', all.reduce((s, c) => s + c.batches, 0)], ...all.map((c) => [c.accountId, c.name, c.batches])]
       .map(([id, l, n]) => `<button type="button" class="${id === trSel ? 'on' : ''}" data-c="${esc(id)}">${esc(l)}<b>${n}</b></button>`).join('');
     $('trF').querySelectorAll('button').forEach((b) => b.onclick = () => { trSel = b.dataset.c; renderTrials(); });
     $('trWhen').textContent = `Instagram trial reels posted through Zernio · ${one ? '@' + one.username : plural(all.length, 'creator')} · updated ${since(tr.generated_at)}`;
+    const when = (d) => d ? new Date(d).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) : '';
     const tot = (f) => shown.reduce((s, c) => s + (c[f] || 0), 0);
-    const reels = tot('reels'), views = tot('views'), counted = shown.reduce((s, c) => s + c.batchList.reduce((x, b) => x + b.reels.filter((r) => !r.pending).length, 0), 0);
-    const last7 = Date.now() - 7 * 864e5, recent = shown.reduce((s, c) => s + c.batchList.reduce((x, b) => x + b.reels.filter((r) => Date.parse(r.at) >= last7).length, 0), 0);
-    const best = shown.map((c) => c.best).filter(Boolean).sort((a, z) => z.views - a.views)[0];
+    const posted = shown.flatMap((c) => c.batchList.flatMap((b) => b.reels.filter((r) => !r.upcoming)));
+    const soon = shown.flatMap((c) => c.batchList.flatMap((b) => b.reels.filter((r) => r.upcoming))).sort((a, z) => String(a.at).localeCompare(String(z.at)));
+    const best = posted.filter((r) => r.views).sort((a, z) => z.views - a.views)[0];
+    const vname = (b) => b.name || b.title;
+    const bestBatch = best ? shown.flatMap((c) => c.batchList).find((b) => b.reels.includes(best)) : null;
     const stat = (l, v, s, st = '') => `<div class="ostat"><span class="l">${l}</span><span class="v" style="${st}">${v}</span><span class="s">${s}</span></div>`;
-    $('trStats').innerHTML = stat('Trial views', k(views), `${k(tot('reach'))} non-followers reached`, 'color:var(--accent)')
-      + stat('Trial reels', reels, `${recent} in the last 7 days · ${plural(shown.reduce((s, c) => s + c.batches, 0), 'video')}`)
-      + stat('Views per trial', counted ? k(Math.round(views / counted)) : '—', 'average, not counting ones just posted')
-      + stat('Best trial', best ? k(best.views) : '—', best ? esc(best.title || captionTitle(best.caption)) : 'none yet')
-      + stat('Saves', k(tot('saves')), `${k(tot('shares'))} shares`)
-      + stat('Comments', k(tot('comments')), `${k(tot('likes'))} likes`);
+    $('trStats').innerHTML = stat('Videos tested', tot('batches'), `${plural(posted.length, 'trial reel')} posted`)
+      + stat('Coming up', soon.length, soon.length ? `next ${esc(when(soon[0].at))}` : 'nothing scheduled')
+      + stat('Trial views', k(tot('views')), `${k(tot('reach'))} non-followers reached`, 'color:var(--accent)')
+      + stat('Best trial', best ? k(best.views) : '—', best ? esc(vname(bestBatch) + (best.version ? ' · ' + best.version : '')) : 'none yet');
     const link = (r, txt) => r && r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${txt}</a>` : txt;
+    const letter = (i) => String.fromCharCode(65 + i);
     const cards = shown.map((c) => {
-      const mini = (l, v, s = '') => `<div class="tr-m"><span class="l">${l}</span><b>${v}</b>${s ? `<span class="s">${s}</span>` : ''}</div>`;
-      const batches = c.batchList.map((b, bi) => `<details class="tr-b"${one && bi === 0 ? ' open' : ''}><summary><span class="tr-t">${esc(b.title)}</span><span class="tr-d">${day(b.postedAt)} · ${plural(b.count, 'hook', 'hooks')}</span><span class="num">${k(b.views)} views</span><span class="num tr-best">${b.views ? 'best ' + link(b.best, k(b.best.views)) : '<span style="color:var(--muted)">just posted, numbers come in a few hours</span>'}</span><span class="num">${k(b.saves)} saves</span></summary>
-        <div class="tscroll"><table><tr><th>Variant</th><th>Posted</th><th class="num">Views</th><th class="num">Reach</th><th class="num">Likes</th><th class="num">Comments</th><th class="num">Shares</th><th class="num">Saves</th><th class="num">Avg watch</th><th class="num">Skip rate</th></tr>
-        ${b.reels.map((r, i) => `<tr><td class="nm">${link(r, esc(r.title || (i === 0 ? 'Best variant' : 'Variant ' + (i + 1))) + ' ↗')}${i === 0 && b.views ? ' <span class="tr-tag">best</span>' : ''}</td><td>${day(r.at)}</td>${r.pending ? '<td class="num" colspan="8" style="color:var(--muted)">just posted, numbers come in a few hours</td>' : `<td class="num">${k(r.views)}</td><td class="num">${k(r.reach)}</td><td class="num">${k(r.likes)}</td><td class="num">${k(r.comments)}</td><td class="num">${k(r.shares)}</td><td class="num">${k(r.saves)}</td><td class="num">${r.avgWatchSec == null ? '—' : r.avgWatchSec + 's' + (r.lengthSec ? ' / ' + r.lengthSec + 's' : '')}</td><td class="num">${r.skipRate == null ? '—' : r.skipRate + '%'}</td>`}</tr>`).join('')}</table></div></details>`).join('');
+      const rows = c.batchList.map((b, bi) => {
+        const done = b.reels.filter((r) => !r.upcoming), wait = b.reels.filter((r) => r.upcoming);
+        const top = done.filter((r) => r.views).sort((a, z) => z.views - a.views)[0];
+        const status = [done.length ? `${done.length} posted` : '', wait.length ? `${wait.length} coming up` : ''].filter(Boolean).join(' · ');
+        const sub = b.name && b.title && b.title.toLowerCase() !== b.name.toLowerCase() ? `<span class="tr-cap">${esc(b.title)}</span>` : '';
+        return `<details class="tr-v"${one && bi === 0 ? ' open' : ''}><summary>
+          <span class="tr-vn"><b>${esc(vname(b))}</b>${sub}</span>
+          <span class="tr-vs">${plural(b.count, 'version')} · ${status}</span>
+          <span class="num">${done.some((r) => !r.pending) ? k(b.views) + ' views' : `<span style="color:var(--muted)">${done.length ? 'just posted' : 'not posted yet'}</span>`}</span>
+          <span class="num tr-vb">${top ? 'best: ' + esc(letter(b.reels.indexOf(top))) : wait.length ? 'next ' + esc(when(b.nextAt)) : '<span style="color:var(--muted)">numbers in a few hours</span>'}</span></summary>
+          <div class="tscroll"><table><tr><th>Version</th><th>When</th><th class="num">Views</th><th class="num">Saves</th><th class="num">Watch time</th></tr>
+          ${b.reels.map((r, i) => `<tr><td class="nm">${link(r, `<b>${letter(i)}</b>${r.version ? ' · ' + esc(r.version) : ''}${r.url ? ' ↗' : ''}`)}${r === top ? ' <span class="tr-tag">best</span>' : ''}</td><td>${r.upcoming ? `<span class="tr-soon">goes ${esc(when(r.at))}</span>` : esc(day(r.at))}</td>${r.upcoming ? '<td class="num" colspan="3" style="color:var(--muted)">waiting to post</td>' : r.pending ? '<td class="num" colspan="3" style="color:var(--muted)">just posted, numbers in a few hours</td>' : `<td class="num">${k(r.views)}</td><td class="num">${k(r.saves)}</td><td class="num">${r.avgWatchSec == null ? '—' : r.avgWatchSec + 's' + (r.lengthSec ? ' of ' + r.lengthSec + 's' : '')}</td>`}</tr>`).join('')}</table></div></details>`;
+      }).join('');
       return `<section class="ocard tr-c">
-        <div class="tr-h">${c.picture ? `<img src="${esc(c.picture)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<div><h2 style="margin:0"><button type="button" class="tr-name" data-c="${esc(c.accountId)}" title="${one ? 'Show all creators' : 'Show only ' + esc(c.name)}">${esc(c.name)}</button></h2><a class="tr-u" href="https://www.instagram.com/${esc(c.username)}/" target="_blank" rel="noopener">@${esc(c.username)}</a></div>
+        <div class="tr-h">${c.picture ? `<img src="${esc(c.picture)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<div><h2 style="margin:0"><button type="button" class="tr-name" data-c="${esc(c.accountId)}" title="${one ? 'Show all creators' : 'Show only ' + esc(c.name)}">${esc(c.name)}</button></h2><a class="tr-u" href="https://www.instagram.com/${esc(c.username)}/" target="_blank" rel="noopener">@${esc(c.username)}</a> <span class="tr-u" style="margin-left:8px">${plural(c.batches, 'video')} tested · ${k(c.views)} trial views${c.upcoming ? ` · ${c.upcoming} coming up` : ''}</span></div>
           ${one ? '<button type="button" class="obtn tr-back" data-c="all">← All creators</button>' : ''}</div>
-        ${one ? '' : `<div class="tr-ms">${mini('Trial views', k(c.views), k(c.reach) + ' reached')}${mini('Trial reels', c.reels, plural(c.batches, 'video'))}${mini('Per trial', k(c.perReel), 'average views')}${mini('Best trial', c.best ? k(c.best.views) : '—', c.best ? esc(c.best.title || '') : '')}${mini('Saves', k(c.saves), k(c.shares) + ' shares')}${mini('Comments', k(c.comments), k(c.likes) + ' likes')}</div>`}
-        ${c.best && c.best.views ? `<div class="tr-top">Top trial so far: ${link(c.best, esc(c.best.title || captionTitle(c.best.caption)) + ' ↗')} · <b>${k(c.best.views)}</b> views · posted ${day(c.best.at)}</div>` : ''}
-        <div class="tr-bs">${batches}</div>
+        <div class="tr-vh"><span>Video</span><span>Versions</span><span class="num">Views</span><span class="num">Best version</span></div>
+        <div class="tr-bs">${rows}</div>
       </section>`;
     }).join('');
     const waiting = !one && (tr.waiting || []).length ? `<div class="ofoot" style="margin:0">Not connected to Zernio yet: ${tr.waiting.map(esc).join(', ')}. Their trial reels will show here once their Instagram is connected.</div>` : '';

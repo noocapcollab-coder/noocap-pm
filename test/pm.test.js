@@ -4186,3 +4186,15 @@ test('HQ add trial reel: a Drive folder of hook versions posts each video a gap 
   assert.deepEqual(T.slotsFor(3, null, 2, Date.parse('2026-11-30T10:00:00Z')), [null, '2026-11-30T12:00:00.000Z', '2026-11-30T14:00:00.000Z']);
   assert.deepEqual(T.slotsFor(2, '2026-11-30T11:00:00.000Z', 1), ['2026-11-30T11:00:00.000Z', '2026-11-30T12:00:00.000Z']);
 });
+
+test('Trial reels tab: one row per video, versions named from the titles, scheduled ones show as coming up (Nov 30)', async () => {
+  const T = await import('../lib/trials.js');
+  assert.deepEqual(T.splitNames(['Lindsay ads trial 03 contrarian', 'Lindsay ads trial 07 reveal']), { name: 'Lindsay ads trial', versions: ['03 contrarian', '07 reveal'] });
+  const acc = { _id: 'a1', username: 'lindsay.ai', platform: 'instagram', profileId: 'p1' };
+  const out = T.summarize({ posts: [], trials: [{ id: 'x1', title: 'Lindsay trial reel Claude Editor trial_A', caption: 'Hook\nComment SKILL', accountId: 'a1', at: '2026-11-30T10:00:00Z' }], accounts: [acc], profiles: [{ _id: 'p1', name: 'Lindsay' }], upcoming: [{ id: 'x2', title: 'Lindsay trial reel Claude Editor trial_B', caption: 'Hook\nComment SKILL', accountId: 'a1', at: '2026-11-30T11:28:00Z' }] });
+  const b = out.creators[0].batchList[0];
+  assert.equal(b.count, 2);
+  assert.equal(b.upcoming, 1);
+  assert.equal(b.name, 'Claude Editor');
+  assert.equal(out.creators[0].upcoming, 1);
+});
