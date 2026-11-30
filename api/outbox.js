@@ -13,7 +13,7 @@ import { hookAllowed } from '../lib/hook.js';
 
 // The PM's own hook secret (held by n8n, never the dashboard password) may do the few things Harsh asks Claude to do
 // for him: send an approved draft and raise-and-send an invoice (Harsh, Nov 28: "that's your job not mine")
-const HOOK_ACTIONS = ['send', 'invoice-raise-send', 'deal-links'];
+const HOOK_ACTIONS = ['send', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice'];
 
 export default async function handler(req, res) {
   const peek = req.method === 'POST' ? (typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body || '{}'); } catch { return {}; } })() : req.body || {}) : {};
@@ -42,7 +42,12 @@ export default async function handler(req, res) {
     }
     if (action === 'stripe-invoice') {
       const I = await import('../lib/invoicing.js');
-      return res.status(200).json(await I.raiseInvoiceNow(body.deal, body.amount));
+      return res.status(200).json(await I.raiseInvoiceNow(body.deal, body.amount, body.note ? { forWhat: String(body.note).slice(0, 300) } : undefined));
+    }
+    // A wrong invoice cancelled in the creator's Stripe so a revised one can go (Harsh asks; nothing is emailed)
+    if (action === 'invoice-void') {
+      const I = await import('../lib/invoicing.js');
+      return res.status(200).json(await I.voidDealInvoice(body.deal, body.invoice, { dry: !!body.dry }));
     }
     if (action === 'deal-links') {
       const I = await import('../lib/invoicing.js');

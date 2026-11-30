@@ -4121,3 +4121,15 @@ test('WhatsApp: a bare forwarded link drafts nothing for a deal Harsh never name
   assert.equal(!!namesDeal('reply to framia saying yes to the UTM link', framia), true);
   assert.equal(!!namesDeal('tell duncan team yes', framia), true);
 });
+
+test('invoice guard: a multi-video deal can be billed for the videos that are live (CapCut x Chris 2 of 3, Nov 30)', async () => {
+  const G = await import('../lib/invoiceguard.js');
+  assert.equal(G.videosIn('3 short-form videos (signed contract, GrowMaxValue agency)'), 3);
+  assert.equal(G.videosIn('1 Instagram reel'), 1);
+  const deal = { creator: 'Chris', finalRate: 3000, deliverables: '3 short-form videos' };
+  const ok = G.invoiceProblems({ deal, amount: 2000, pct: 100 }).find((c) => c.k === 'amount-match');
+  assert.equal(ok.ok, true);
+  assert.match(ok.t, /2 of the 3 videos/);
+  const bad = G.invoiceProblems({ deal, amount: 2500, pct: 100 }).find((c) => c.k === 'amount-match');
+  assert.equal(bad.ok, false);
+});
