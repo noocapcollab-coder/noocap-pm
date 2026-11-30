@@ -4214,3 +4214,10 @@ test('No follow-up while we owe the brand or another email to them is waiting (A
   assert.equal(otherDraftWaiting([{ properties: { Kind: { select: { name: 'Follow-up' } } } }]), false);
   assert.equal(otherDraftWaiting([]), false);
 });
+
+test('paidHow names how a Stripe invoice was paid (Nov 30)', async () => {
+  const { paidHow } = await import('../lib/invoicing.js');
+  assert.equal(paidHow({ payment_intent: { payment_method_types: ['customer_balance'] } }), 'bank transfer');
+  assert.equal(paidHow({ payment_intent: { latest_charge: { payment_method_details: { type: 'card' } } } }), 'card');
+  assert.equal(paidHow({ paid_out_of_band: true }), 'marked paid (outside Stripe)');
+});
