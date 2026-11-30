@@ -908,6 +908,14 @@
   .sk-tip .r{display:flex;justify-content:space-between;gap:14px}
   .sk-leg{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
   .sk-link code{font:12px 'IBM Plex Mono',monospace}
+  .tr-add{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+  .tr-add-h{display:flex;flex-direction:column;gap:2px}.tr-add-h span{font-size:12px;color:var(--muted)}
+  .tr-add-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tr-add-g label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);min-width:0}.tr-add-g .wide{grid-column:1/-1}
+  .tr-add-g input,.tr-add-g select,.tr-add-g textarea{font:inherit;font-size:14px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;width:100%;box-sizing:border-box}
+  .tr-add-s{font-size:13px;line-height:1.5}.tr-add-s .ok{color:var(--ok)}.tr-add-s .warn{color:var(--warn)}.tr-add-s .bad{color:var(--err)}
+  .tr-add-a{display:flex;gap:10px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.tr-any{font-size:12px;color:var(--muted);display:flex;gap:6px;align-items:center;margin-right:auto}
+  .tr-add-a button{font:inherit;font-size:14px;border-radius:8px;padding:8px 14px;cursor:pointer;border:1px solid var(--line);background:var(--text);color:var(--bg)}.tr-add-a button.ghost{background:transparent;color:var(--text)}.tr-add-a button:disabled{opacity:.5;cursor:default}
+  @media (max-width:640px){.tr-add-g{grid-template-columns:1fr}}
   .tr-ms{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.tr-m{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
   .tr-m .l{font-size:11px;color:var(--muted)}.tr-m b{font:600 20px 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}.tr-m .s{font-size:11px;color:#8a8e97;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .tr-top{font-size:13px;color:var(--soft)}.tr-top a,.tr-b a{color:var(--accent)}
@@ -1109,6 +1117,17 @@
   </div>
   <div class="cfilter" id="trF" style="margin:0" role="group" aria-label="Pick a creator"></div>
   <section class="ostats" id="trStats" aria-label="Trial reel totals"><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div></section>
+  <section class="tr-add" aria-label="Add a trial reel">
+    <div class="tr-add-h"><b>Add a trial reel</b><span>Paste the video's Google Drive link and it goes to Instagram as a trial reel through Zernio</span></div>
+    <div class="tr-add-g">
+      <label>Creator<select id="taAcc"></select></label>
+      <label>Gap between trial reels<select id="taGap"><option value="1">1 hour</option><option value="2" selected>2 hours</option><option value="3">3 hours</option></select></label>
+      <label class="wide">Drive link to the video<input id="taLink" type="url" placeholder="https://drive.google.com/file/d/…/view" autocomplete="off"></label>
+      <label class="wide">Caption <small>(leave empty to use the Caption on the video's board card)</small><textarea id="taCap" rows="4" placeholder="Hook line… Comment SKILL and I'll send you the guide"></textarea></label>
+    </div>
+    <div class="tr-add-s" id="taStatus" aria-live="polite"></div>
+    <div class="tr-add-a"><label class="tr-any"><input type="checkbox" id="taAny"> Post even without a lead magnet</label><button type="button" id="taCheck" class="ghost">Check</button><button type="button" id="taPost">Post trial reel</button></div>
+  </section>
   <div id="trBody"><div class="skel"></div><div class="skel"></div></div>
   <div class="ofoot" style="font-size:12px;color:var(--muted)">Only reels Zernio posted as Instagram trial reels are counted, nothing from the creators' regular posts. Views and reach come from Instagram and refresh a few times a day, so a reel posted in the last few hours shows as just posted. Hook variants of the same video are grouped together, best variant first.</div>
   <div class="err" id="trErr" style="font-size:13px"></div>
@@ -1522,9 +1541,52 @@
       if (r.status === 401) { trLoading = false; return needPassword(); }
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || 'Could not load trial reels');
-      tr = j; renderTrials();
+      tr = j; renderTrials(); fillTrialForm();
     } catch (e) { $('trErr').textContent = e.message; if (!tr) { $('trStats').innerHTML = ''; $('trBody').innerHTML = '<div class="empty">Trial reel numbers could not load. Hit refresh to try again.</div>'; } }
     trLoading = false;
+  }
+  // Add a trial reel from a Drive link (POST /api/trials). Check reads the caption's keyword, its lead magnet and the next slot.
+  function fillTrialForm() {
+    const sel = $('taAcc'); if (!sel || !tr) return;
+    const cur = sel.value;
+    sel.innerHTML = tr.creators.map((c) => `<option value="${esc(c.accountId)}" data-n="${esc(c.name)}">${esc(c.name)} · @${esc(c.username)}</option>`).join('');
+    if (cur && tr.creators.some((c) => c.accountId === cur)) sel.value = cur;
+  }
+  function trialArgs(action) {
+    const sel = $('taAcc'); const o = sel.options[sel.selectedIndex];
+    return { action, accountId: sel.value, creator: o ? o.dataset.n : '', link: $('taLink').value.trim(), caption: $('taCap').value, gapHours: Number($('taGap').value), allowNoMagnet: $('taAny').checked };
+  }
+  const whenText = (iso) => iso === 'now' || !iso ? 'right away' : new Date(iso).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) + ' IST';
+  async function trialCall(action) {
+    const st = $('taStatus'); const a = trialArgs(action);
+    if (!a.link) { st.innerHTML = '<span class="bad">Paste the Drive link to the video first.</span>'; return null; }
+    $('taCheck').disabled = $('taPost').disabled = true;
+    st.textContent = action === 'post' ? 'Posting…' : 'Checking…';
+    try {
+      const r = await fetch('/api/trials', { method: 'POST', headers: headers(), body: JSON.stringify(a) });
+      if (r.status === 401) return needPassword();
+      const j = await r.json();
+      if (!r.ok || j.ok === false) throw new Error(j.error || 'Something went wrong');
+      return j;
+    } catch (e) { st.innerHTML = `<span class="bad">${esc(e.message)}</span>`; return null; }
+    finally { $('taCheck').disabled = $('taPost').disabled = false; }
+  }
+  function magnetLine(j) {
+    if (!j.keyword) return '<span class="warn">No "Comment KEYWORD" in the caption, so there is no lead magnet to send.</span>';
+    return j.magnet ? `<span class="ok">✓ ${esc(j.keyword)} has its lead magnet (on “${esc(j.magnet.card)}”)</span>` : `<span class="bad">✗ ${esc(j.keyword)} has no lead magnet on the board yet, so people who comment would get nothing</span>`;
+  }
+  if ($('taCheck')) {
+    $('taCheck').onclick = async () => {
+      const j = await trialCall('check'); if (!j) return;
+      if (!$('taCap').value.trim() && j.caption) $('taCap').value = j.caption;
+      $('taStatus').innerHTML = [magnetLine(j), j.caption ? `Caption ${j.captionFrom === 'typed' ? 'as typed' : 'from the ' + esc(j.captionFrom)}.` : '<span class="bad">No caption yet: type one, or put this Drive link on the video\'s board card.</span>', `It would go ${esc(whenText(j.slot))}${j.queued ? ` (${j.queued} already waiting for this account)` : ''}.`].join('<br>');
+    };
+    $('taPost').onclick = async () => {
+      const j = await trialCall('post'); if (!j) return;
+      $('taStatus').innerHTML = `<span class="ok">✓ ${j.duplicate ? 'Already queued earlier, nothing new was posted' : j.when === 'now' ? 'Posting now as a trial reel' : 'Scheduled for ' + esc(whenText(j.when))}</span><br>${magnetLine(j)}`;
+      $('taLink').value = ''; $('taCap').value = ''; $('taAny').checked = false;
+      setTimeout(() => loadTrials(true), 4000);
+    };
   }
   let trSel = 'all';
   function renderTrials() {

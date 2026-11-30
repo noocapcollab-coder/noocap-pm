@@ -4145,3 +4145,18 @@ test('post_on_track: "still on track to go live today?" answered from the card o
   assert.equal(R.cardReadyToPost('8- Changes'), false);
   assert.equal(R.cardReadyToPost(''), false);
 });
+
+test('HQ add trial reel: Drive link, CTA keyword and the posting gap (Nov 30)', async () => {
+  const T = await import('../lib/trials.js');
+  assert.equal(T.driveFileId('https://drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz12345/view?usp=sharing'), '1AbCdEfGhIjKlMnOpQrStUvWxYz12345');
+  assert.equal(T.driveFileId('https://drive.google.com/open?id=1AbCdEfGhIjKlMnOpQrStUvWxYz12345'), '1AbCdEfGhIjKlMnOpQrStUvWxYz12345');
+  assert.equal(T.isDriveFolder('https://drive.google.com/drive/folders/1hl9rnrZOlYb3m_F0t91vZ-6N5zCbe8U1'), true);
+  assert.equal(T.ctaKeyword('Want it? Comment SKILL below and I will send it'), 'SKILL');
+  assert.equal(T.ctaKeyword('Comment “plan” 👇'), 'PLAN');
+  assert.equal(T.ctaKeyword('no call to action'), '');
+  const now = Date.parse('2026-11-30T10:00:00Z');
+  assert.equal(T.nextSlot([], 2, now), null);
+  assert.equal(T.nextSlot(['2026-11-30T07:00:00Z'], 2, now), null);
+  assert.equal(T.nextSlot(['2026-11-30T09:30:00Z'], 2, now), '2026-11-30T11:30:00.000Z');
+  assert.equal(T.nextSlot(['2026-11-30T09:30:00Z', '2026-11-30T13:00:00Z'], 1, now), '2026-11-30T14:00:00.000Z');
+});
