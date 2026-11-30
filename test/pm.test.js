@@ -4087,3 +4087,24 @@ test('CapCut x Chris, Nov 30 (system check): an invoice the brand asked us to re
   assert.equal(invoiceRevisionOwed({ memory: '2026-11-20 brand / asked to revise the invoice<br />OPEN NOW: Waiting on brand: payment.' }), false);
   assert.equal(invoiceRevisionOwed({ memory: 'OPEN NOW: Waiting on brand: Payment for invoice.' }), false);
 });
+
+// ---------- token review, Nov 30 ----------
+test('token review: Cloudflare alerts are system emails, skipped without AI (D1 limit and failed-payment mails, Nov 29)', () => {
+  assert.equal(gate({ from: 'Cloudflare <noreply@notify.cloudflare.com>', subject: '[Action required] Payment failed for Workers Paid', text: 'Your payment failed. Update your billing details.' }, []).why, 'system email');
+  assert.equal(gate({ from: 'Cloudflare <noreply@notify.cloudflare.com>', subject: '[Alert] D1 daily operation limit 93% reached', text: 'campaign budget invoice' }, []).ok, false);
+  // a brand whose domain merely contains "cloudflare" is not caught
+  assert.notEqual(gate({ from: 'jane@mycloudflaretool.com', subject: 'Sponsored video for Chris', text: 'We would love to sponsor a video. What is your rate?' }, []).why, 'system email');
+});
+
+test('token review: an email the AI skipped minutes ago is not read again by an overlapping sweep', async () => {
+  const { freshAiSkip } = await import('../lib/briefs.js');
+  const now = Date.parse('2026-11-29T19:30:00Z');
+  const row = (event, cost, at) => ({ created_time: at, properties: { Event: { type: 'title', title: [{ plain_text: event }] }, 'Cost USD': { type: 'number', number: cost } } });
+  assert.equal(freshAiSkip([row('Skipped: [Action required] Payment failed', 0.0087, '2026-11-29T19:27:00Z')], now), true);
+  // older than the window: re-runnable as before
+  assert.equal(freshAiSkip([row('Skipped: [Action required] Payment failed', 0.0087, '2026-11-29T19:00:00Z')], now), false);
+  // a free-filter skip or a real action never blocks the AI read
+  assert.equal(freshAiSkip([row('Skipped (newsletter): Welcome', null, '2026-11-29T19:29:00Z')], now), false);
+  assert.equal(freshAiSkip([row('brand reply: CapCut × Chris', 0.014, '2026-11-29T19:29:00Z')], now), false);
+  assert.equal(freshAiSkip([], now), false);
+});
