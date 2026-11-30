@@ -4133,3 +4133,15 @@ test('invoice guard: a multi-video deal can be billed for the videos that are li
   const bad = G.invoiceProblems({ deal, amount: 2500, pct: 100 }).find((c) => c.k === 'amount-match');
   assert.equal(bad.ok, false);
 });
+
+test('post_on_track: "still on track to go live today?" answered from the card only when it is approved (Manyfast x Chris, Nov 30)', async () => {
+  const R = await import('../lib/replytemplates.js');
+  const t = R.BUILT_IN.find((x) => x.key === 'post_on_track');
+  assert.ok(t && /\{post_date\}/.test(t.body));
+  assert.equal(R.cardReadyToPost('10- To Post'), true);
+  assert.equal(R.cardReadyToPost('11- Ready'), true);
+  assert.equal(R.cardReadyToPost('Scheduled'), true);
+  assert.equal(R.cardReadyToPost('7- In Edit'), false);
+  assert.equal(R.cardReadyToPost('8- Changes'), false);
+  assert.equal(R.cardReadyToPost(''), false);
+});
