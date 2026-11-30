@@ -4204,3 +4204,13 @@ test('Trial reels tab: one row per video, versions named from the titles, schedu
   assert.equal(b.name, 'Claude Editor');
   assert.equal(out.creators[0].upcoming, 1);
 });
+
+test('No follow-up while we owe the brand or another email to them is waiting (Atoms x Lindsay, Nov 30)', async () => {
+  const { memoryOwesUs, otherDraftWaiting } = await import('../lib/heartbeat.js');
+  assert.equal(memoryOwesUs('AGREED: x\n\nOPEN NOW: We owe: finalization of the script and a response regarding the Skool collaboration'), true);
+  assert.equal(memoryOwesUs('OPEN NOW: Waiting for May to approve the script'), false);
+  assert.equal(memoryOwesUs(''), false);
+  assert.equal(otherDraftWaiting([{ properties: { Kind: { select: { name: 'Script' } } } }]), true);
+  assert.equal(otherDraftWaiting([{ properties: { Kind: { select: { name: 'Follow-up' } } } }]), false);
+  assert.equal(otherDraftWaiting([]), false);
+});
