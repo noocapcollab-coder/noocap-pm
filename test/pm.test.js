@@ -1587,6 +1587,13 @@ test("Brad's own inbox (ninjaaitools.com) is our side, never the brand's address
   assert.equal(oursAddr('alyssa@withwidely.com'), false);
 });
 
+test('"checking with our team ... will get that over to you as soon as I have it" is a filler promise (Tripo 3D x Lindsay, Nov 30)', async () => {
+  const { hasUngivenFiller } = await import('../lib/outbox.js');
+  assert.equal(hasUngivenFiller('Hi Rajeshwari,\n\nThanks for following up. I am checking with our team regarding the ad code and will get that over to you as soon as I have it.\n\nBest,\nLindsay\'s Team'), true);
+  assert.equal(hasUngivenFiller('Hi Rajeshwari,\n\nHere is the ad code: ABC123.\n\nBest,\nLindsay\'s Team'), false);
+  assert.equal(hasUngivenFiller('Could you let us know once you have checked with your team?'), false);
+});
+
 test("Harsh's own Gmail is our side, never a deal's Brand Email or a draft's To (Median.co x Duncan, Nov 30)", async () => {
   const { oursAddr } = await import('../lib/outbox.js');
   const { ourSide } = await import('../lib/contacts.js');
