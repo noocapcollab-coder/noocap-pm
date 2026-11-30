@@ -4061,3 +4061,19 @@ test('Topview AI x Lindsay, Nov 30 (system check): the brand confirming it got o
   // A brand question about the invoice gets no fixed ack
   assert.ok(!applyTextGuards({ event: 'invoice_from_creator', from_role: 'brand' }, { text: 'We received the invoice, can you add our VAT number?' }).template);
 });
+
+test('Manyfast x Duncan, Nov 30 (system check): a brand closing pleasantry gets no reply back', async () => {
+  const { noReplyNeeded, hollowReply } = await import('../lib/unanswered.js');
+  assert.equal(noReplyNeeded('Sounds great, thanks for the update!\n\n2026년 11월 28일 (토) 오전 8:05, noocap collab <noocapcollab@gmail.com>님이 작성:'), true);
+  assert.equal(noReplyNeeded('Thanks! Sounds good.\n\nBest,\nSeungjoo (Konan)'), true);
+  assert.equal(hollowReply("Hi Seungjoo,<br /><br />Sounds great, thanks for the update!<br /><br />Best,<br />Duncan's Team"), true);
+  // Anything with an ask or approval still needs a reply
+  assert.equal(noReplyNeeded('Sounds great! Could you share the link once it is live?'), false);
+  assert.equal(noReplyNeeded('Thanks, the video is approved. Please go ahead and post it.'), false);
+  assert.equal(noReplyNeeded('Thanks for sharing the revised cut! The draft looks great, and we are happy to approve this version.'), false);
+});
+test('pleasantryOnly: a short verdict on our work is not a pleasantry', async () => {
+  const { pleasantryOnly } = await import('../lib/unanswered.js');
+  assert.equal(pleasantryOnly('The draft looks great.'), false);
+  assert.equal(pleasantryOnly('Sounds great, thanks for the update!\n\nBest,\nSeungjoo (Konan)'), true);
+});
