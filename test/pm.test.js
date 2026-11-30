@@ -4077,3 +4077,13 @@ test('pleasantryOnly: a short verdict on our work is not a pleasantry', async ()
   assert.equal(pleasantryOnly('The draft looks great.'), false);
   assert.equal(pleasantryOnly('Sounds great, thanks for the update!\n\nBest,\nSeungjoo (Konan)'), true);
 });
+
+test('CapCut x Chris, Nov 30 (system check): an invoice the brand asked us to revise is never chased', async () => {
+  const { invoiceRevisionOwed } = await import('../lib/heartbeat.js');
+  assert.equal(invoiceRevisionOwed({ memory: 'HISTORY:<br />...<br /><br />OPEN NOW: We owe: revise the invoice and send the revised third video script.' }), true);
+  assert.equal(invoiceRevisionOwed({ memory: 'OPEN NOW: We owe: a revised invoice for the two published videos (amount from Harsh).' }), true);
+  assert.equal(invoiceRevisionOwed({ nextAction: 'Waiting on us: Please revise the invoice, and I will start the payment process' }), true);
+  // An old revision that is done, or a plain unpaid invoice, is chased as usual
+  assert.equal(invoiceRevisionOwed({ memory: '2026-11-20 brand / asked to revise the invoice<br />OPEN NOW: Waiting on brand: payment.' }), false);
+  assert.equal(invoiceRevisionOwed({ memory: 'OPEN NOW: Waiting on brand: Payment for invoice.' }), false);
+});
