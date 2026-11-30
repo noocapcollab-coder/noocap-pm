@@ -1548,6 +1548,12 @@ test('Brand Email on cards: brand contacts only, no creator team or NOOCAP (Nov 
   assert.equal(brandContacts({}), '');
 });
 
+test('Post On on sponsor cards comes from the deal Platforms (Nov 30)', async () => {
+  const { postOn } = await import('../lib/brandemails.js');
+  assert.deepEqual(postOn({ platforms: ['Instagram', 'TikTok', 'Instagram'] }), ['Instagram', 'TikTok']);
+  assert.deepEqual(postOn({}), []);
+});
+
 test('a follow-up waits from the cut we just sent, not an older Last Our Reply (Readdy x Lindsay, Nov 9)', async () => {
   const { latestOurEmail } = await import('../lib/heartbeat.js');
   const deal = { lastOur: '2026-11-05T09:00:00.000Z', lastBrand: '2026-11-05T08:57:00.000Z' };
