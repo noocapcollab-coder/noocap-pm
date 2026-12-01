@@ -4229,3 +4229,16 @@ test('EDIT TRACKER row follows a card moved forward on the board (Dec 1)', async
   assert.equal(rowStatusForCard('9- Approval Brand/Creator', 'In Review'), null);
   assert.equal(rowStatusForCard('10- To Post', 'Changes'), null);
 });
+
+// CapCut x Chris, Nov 30: INV-011 ($2,000, first 2 of 3 videos) was raised by hand after INV-010 was voided; the heartbeat
+// must not raise or email a full-fee final for the rest
+test('a hand invoice for part of the fee stops the automatic final invoice and its email', async () => {
+  const { partlyByExtra, draftsToEmail, readInvoices } = await import('../lib/invoicing.js');
+  const list = readInvoices('extra | in_A | sent | 2000\nfinal | in_B | draft | 3000');
+  assert.equal(partlyByExtra(list, 3000), true);
+  assert.equal(partlyByExtra(readInvoices('extra | in_A | sent | 3000'), 3000), false);
+  assert.equal(partlyByExtra(readInvoices('extra | in_A | void | 2000'), 3000), false);
+  assert.equal(partlyByExtra([], 3000), false);
+  const deal = { stage: 'Posted', finalRate: 3000, paymentTerms: '', postedLinks: 'https://x' };
+  assert.deepEqual(draftsToEmail(deal, list).map((i) => i.id), []);
+});
