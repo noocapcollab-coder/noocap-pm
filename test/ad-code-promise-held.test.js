@@ -27,3 +27,13 @@ test('the live link alone and a code we were given are not promises', () => {
   const given = 'Here is the 60-day ad code: #AD7731QX';
   assert.equal(checkDraft({ body: wrap(given), creator: 'Chris', sources: given }).issues.length, 0);
 });
+
+// System check, Dec 1 afternoon: Tripo 3D x Lindsay's 06:32 UTC reply said "We're getting the ad code for you now and will
+// send it over", a progressive promise none of the branches above knew.
+test('"we\'re getting the ad code for you now" is held (Tripo 3D x Lindsay, Dec 1)', () => {
+  const body = wrap("We're getting the ad code for you now and will send it over.", 'Lindsay');
+  assert.ok(heldByGuards(body, 'Lindsay').some((i) => promise.test(i)));
+  assert.ok(checkDraft({ body: wrap('Our team is preparing the spark code for this reel.', 'Lindsay'), creator: 'Lindsay' }).issues.some((i) => promise.test(i)));
+  const given = 'We are sharing the ad code here: AD7731QX';
+  assert.ok(!checkDraft({ body: wrap(given), creator: 'Chris', sources: 'AD7731QX' }).issues.some((i) => promise.test(i)));
+});
