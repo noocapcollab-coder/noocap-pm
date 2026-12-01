@@ -4250,3 +4250,10 @@ test('a platform nudge from Faved needs no reply email', async () => {
   assert.equal(noReplyNeeded("Hi Automate AI Consulting,\n\nIssues detected:\nno live post detected by agreed go-live date for the following platforms:\n- Instagram\n\nWe didn't detect your post going live by the agreed go-live date for the remaining platforms. If you've already posted, please submit the live links on your deal page so we can update our records.\n\nThanks,\nFaved"), true);
   assert.equal(noReplyNeeded('Hi team, could you share the live link and the ad code for the reel? Thanks, Vanessa'), false);
 });
+
+// lindsay-script-428508e9, Nov 30: a script draft's Context (card links only) became the 'brand email' of a writer case
+test('a writer case is only built from a real brand message, not script card links', async () => {
+  const { brandTextForCase } = await import('../lib/testbank.js');
+  assert.equal(brandTextForCase('Script cards: https://app.notion.com/p/Atoms-Lindsay-YouTube-409508e99dda817c96e6ee96d372c1e0<br />fp2 409508e99dda817c96e6ee96d372c1e0=daf59316b10f'), '');
+  assert.ok(brandTextForCase('Hi team, please revise the invoice for the two published videos only. Thanks, Mia'));
+});
