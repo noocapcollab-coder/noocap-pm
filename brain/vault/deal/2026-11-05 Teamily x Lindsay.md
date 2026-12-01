@@ -2,8 +2,8 @@
 type: deal
 ---
 Stage: Negotiating
-Last brand reply 2026-11-30, our last reply 2026-11-23.
-AGREED: rate: [amount]; deliverables: 45 to 60 second YouTube integration; usage rights: unknown; payment terms: unknown; agreed dates: video published in the last week of December 2026. Community promotion is excluded unless an additional rate is agreed.
+Last brand reply 2026-12-01, our last reply 2026-11-30.
+AGREED: rate: [amount]; deliverables: 45 to 60 second YouTube integration; usage rights: unknown; payment terms: unknown; agreed dates: video published in the last week of December 2026. Community promotion is excluded.
 
 HISTORY:
 2026-11-10 us sent outreach proposing Teamily AI integration at [amount]for YouTube video plus community promotion.
@@ -18,10 +18,12 @@ HISTORY:
 2026-11-28 creator replied declining community promotion without extra rates, confirming they can do the integration without it, and asked the brand to send over the contract.
 2026-11-30 brand asked for the additional rate for a community post sharing the video.
 2026-11-30 creator replied quoting an extra [amount]for the community post.
+2026-12-01 brand countered with [amount]total for the integration including community sharing.
+2026-12-01 creator declined the counter, reiterating they can only move forward at the original [amount]rate for the integration alone without community promotion.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: Creator replied with the additional rate of [amount]for the community post, and is waiting on the brand to confirm if it works.
+OPEN NOW: Creator declined the [amount]counteroffer and stuck to the [amount]
 
 ## Links
 - [[Lindsay]]

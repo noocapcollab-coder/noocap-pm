@@ -3,4 +3,4 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Deliverables: Review or tutorial video (fee on publish plus affiliate commission) · Next Step: Replied 2026-11-30, waiting on the brand · Platforms: YouTube · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-30 · Thread Subject: Your First [amount] With Claude video, and SoftSync · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: admin@softsync.ai
+- Deliverables: One dedicated long-form video, One dedicated Instagram video, Skool community shoutout · Next Step: No further action needed unless Lindsay wants to join the affiliate program · Platforms: YouTube, Instagram · Last Our Email: 2026-12-01 · Last Brand Email: 2026-12-01 · Thread Subject: Your First [amount] With Claude video, and SoftSync · Status: Lost · Creator: Lindsay · Type: Affiliate · Brand Email: admin@softsync.ai

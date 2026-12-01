@@ -2,6 +2,11 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-11-30 Higgsfield × Lindsay #2
+Creator: [[Lindsay]].
+- Sub-page: [[SCRIPT ]]
+    CAPTION WRITTEN (Dec 1) using the script's "up to 75%" wording. Old hold note kept below for reference only, nothing for the daily task to do: the script's CTA says "up to seventy-five percent off a Higgsfield subscription" this Cyber Monday, but every public source I could find for Higgsfield's Black Friday / Cyber Monday 2026 sale shows up to 64–65% off (mainly on annual plans), and the brief page wouldn't load for me to check. The brief's assigned concept is also "Free Claude Ultra Plan", which the script doesn't mention. Please confirm the exact offer wording from Higgsfield (the %, "up to", annual-only or not, and the end date, since go-live was Nov 30) plus any required hashtag or @handle, then remove this line and the daily caption task will write the Caption, YT and TikTok copy.
+
 ## 2026-11-24 Higgsfield × Lindsay
 Type: SPONSOR. Creator: [[Lindsay]].
 You've got three days three days of unlimited images and videos inside Claude before it switches over to usage credits, so here are the four things I'd build before that happens.
@@ -116,36 +121,3 @@ Type: PERSONAL. Creator: [[Lindsay]].
     Three — it solved a black hole problem physicists laid out back in two thousand three, which had been sitting unfinished for twenty-three years.
     [CTA]
     Comment “PAPER” below and I’ll send you Anthropic’s full report on every test.
-
-## 2026-11-20 IMPROVE YOUR PROMPTS INSTANTLY
-Type: PERSONAL. Creator: [[Lindsay]].
-[ONSCREEN HOOK]
-You’re using Claude at 10%
-    [HOOK 1]
-Claude can now fix your prompts with one click, and you can set it up on yours in the next thirty seconds for completely free.
-    [HOOK 2]
-Forget using Claude at ten percent capacity — this free Mod rewrites every prompt you give it with one click.
-    [BODY]
-Open Claude, go to Code, start a new chat, and paste this prompt. In a few seconds it drops a Prompt Master button right into your chat. Type whatever you want, hit the button, and before Claude answers, it asks follow-ups if it needs them, rewrites your prompt in the best prompting framework, then runs it. If you're new to AI, this saves you hours inside Claude and 10x's what your AI can do. It works because Anthropic quietly rolled out a feature called Mods that lets you customize Claude end to end with one prompt.
-    [CTA]
-Comment "PROMPT" below and I'll send you the exact prompt plus the setup guide.
-
-## 2026-11-25 CapCut × Lindsay (2)
-Type: SPONSOR. Creator: [[Lindsay]].
-HOOK
-    Forget hiring a team to make your Black Friday ads, because every little change turns into days of back and forth that eats your time and your budget.
-    BODY
-    I uploaded one photo of a dog harness to Dreamina with a single prompt, and it gave me a whole batch of lifestyle shots and clips with dogs actually wearing it.
-    Then I brought everything into CapCut on desktop, typed “put forty percent off in the first second and add captions,” and EditPilot edited every clip at once.
-    When the sale dropped to twenty-five percent, I asked it to update the price, and every caption across every version changed together, so I had a fresh set of ads without redoing a single edit.
-    Here’s the thing — because it works on all your assets at the same time, you can spin up a version for each offer without starting over.
-    That creates ads like this.
-    The whole campaign cost me about as much as a coffee.
-    CTA
-    CapCut’s doing ninety percent off your first month for Black Friday if you sign up on desktop.
-    Comment PRICES below and I’ll send you the links. Make sure you’re following so you actually see my DM.
-    📌 Brand notes 2026-11-25
-    📌 Brand notes 2026-11-25
-    📌 Brand notes 2026-11-27
-    📌 Brand notes 2026-11-30
-    📌 Brand notes 2026-11-30

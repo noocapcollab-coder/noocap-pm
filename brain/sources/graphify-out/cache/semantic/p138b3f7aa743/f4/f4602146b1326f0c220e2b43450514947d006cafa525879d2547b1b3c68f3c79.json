@@ -1,0 +1,1 @@
+{"nodes": [{"id": "makera_makera", "label": "Makera", "file_type": "concept", "source_file": "brands/makera.md", "_origin": "semantic"}], "edges": [{"source": "makera_makera", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/makera.md", "_origin": "semantic"}], "hyperedges": []}

@@ -3,12 +3,12 @@ type: lead
 ---
 Deliverables: Option 2 package (previously quoted at [amount]) / possible desktop collaboration
 Contact Name: Chloe
-Next Step: New brand: management to reply with pricing
+Next Step: Replied 2026-12-01, waiting on the brand
 Platforms: Instagram, YouTube
-Last Our Email: 2026-11-30
+Last Our Email: 2026-12-01
 Last Brand Email: 2026-11-30
 Thread Subject: AI Ring x @thechriscordero - Collaboration Opportunity with Vocci
-Status: Negotiating
+Status: Waiting on brand
 Creator: Chris
 Type: Paid offer
 Brand Email: chloe@celepulse.com

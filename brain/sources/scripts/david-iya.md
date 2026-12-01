@@ -2,6 +2,38 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-01 4 FREE PLUGINS TO CUT TOKEN USUAGE
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Anthropic probably hates these four plugins, because they make Claude's [amount]plan stretch like it's the [amount]one.
+    Hook 2:
+Claude is probably spending a big chunk of your tokens reading terminal output you never even look at, and one of these four plugins cuts that by something like 90 percent.
+    Body:
+So number one is RTK, which cleans up your terminal output before Claude reads it, and going by their own numbers that saves something like 90 percent on the commands you run all day. Number two is UI UX Pro Max, which hands Claude a library of design styles so it stops burning tokens guessing at a look for every page. Then Ponytail pushes Claude toward the shortest code that still works, and Graphify maps your project as a knowledge graph so Claude can search it instead of opening every file again.
+    CTA:
+So comment "TOKENS" and I'll get you all four links so you can set them up tonight.
+    - RTK: https://github.com/rtk-ai/rtk
+    - UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+    - Ponytail: https://github.com/DietrichGebert/ponytail
+    - Graphify: https://github.com/Graphify-Labs/graphify
+
+### Posted to TikTok (1 Dec 2026, 7:07 PM IST, Hook A, cover yes)
+    https://www.tiktok.com/@davidiya.co/video/7714329200953412878
+
+## 2026-11-30 5 PLUGINS TO 10X THE CLAUDE
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+If you want to get really good at Claude Code before 2027 hits, these are the five plugins I'd set up right away.
+    Hook 2:
+Most people are probably running Claude Code with no plugins at all, and these five are what I'd set up first if I were starting over today.
+    Body:
+So number one is Last 30 Days, which checks places like Reddit and X for what people are actually saying about a topic, so I think you go a lot deeper than a Google search ever would. Number two is Claudic's Loop, where a top Claude model and a top ChatGPT model push back on each other's plan until they agree, and number three is Impeccable, which catches that generic AI look in your front end before a client ever sees it. Then Playwright from Microsoft lets Claude open its own browser and click through what it just built, and the last one is HyperFrames, which lets you make and edit videos right inside Claude Code.
+    CTA:
+So comment "TOOLKIT" and I'll get you all five links plus a note on which one to install first.
+
+### Posted to TikTok (1 Dec 2026, 1:44 AM IST, Hook 1, cover yes)
+    https://www.tiktok.com/@davidiya.co/video/7714060393953447181
+
 ## 2026-11-25 13 CLAUDE SKILLS TO START WITH
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -115,31 +147,3 @@ Forget MCP as you know it, because companies like Cloudflare and Anthropic are m
 So the problem is really two-fold, because every MCP call has to go out and return to the model before the next one starts, and once you've connected hundreds of tools the list by itself eats most of your context. Cloudflare's fix is called Code Mode, where tools get rewritten as a TypeScript API so the model can write one small script that chains the calls in a sandbox, and only the final answer comes back. It makes sense because these models have seen way more real code than tool calls. Anthropic's version is called programmatic tool calling, which is why I think the one-call-at-a-time way of using MCP is probably on its way out.
     CTA:
 So comment "CODEMODE" and I'll get you Cloudflare's write-up and how I'd think about it in Claude Code.
-
-## 2026-11-26 CLAUDE = PAID ADS MACHINE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-    Everyone is still guessing at their Meta ad copy while there’s a Claude Code skill that just copies what’s already working for your competitors.
-    Hook 2:
-    You can basically turn Claude Code into a paid ads machine with one skill.
-    Body:
-    So the setup is one skill that comes with a scraper plus a couple of tools for the copy and the images, and the skill itself is free. You connect your ad account and then type slash ads in Claude Code with your URL, and it goes into the Meta Ad Library and pulls the ads your competitors have kept running the longest, which is usually the best signal you’re going to get, because people don’t typically keep paying for an ad that isn’t converting. And then it rewrites yours around those.
-    CTA:
-    Comment “CAMPAIGN” for the skill, and we break down how we run it on client accounts inside the Claude Code Club.
-    Sources:
-    - Skill and /ads commands: github.com/AgriciDaniel/claude-ads
-    - Competitor ad data: facebook.com/ads/library
-    - Ad Library only shows performance data for EU and political ads: openskillindex.com/skills/clawdbot-skills-ad-intelligence
-    - Long-running ads as the “winning” signal: adspirer.com/skills/ad-library-deep-dive
-
-## 2026-11-20 FASTEST GROWING CLAUDE SKILLS
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-These are the nine fastest growing Claude skills on GitHub in the last 30 days, and one of them is Cloudflare’s own security audit process.
-    Hook 2:
-These are nine of the fastest growing Claude skills on GitHub right now, and most people using Claude Code haven’t installed a single one of them.
-    Body:
-So Everything Claude Code installs a whole setup in one line, and Ponytail keeps Claude coding efficiently so you’re saving tokens. Impeccable catches the spacing and alignment issues I usually end up fixing on client sites, and Hallmark flags that typical AI-generated look before your page ships. Google’s Stitch Skills let Claude turn a design into React code and back again, and Claude Trading Skills runs a daily market check and keeps a journal of your trades. Matt Pocock’s skills cover the whole engineering workflow, and Anatomy breaks any idea down part by part. But the one I’d install first is Cloudflare’s security audit, because it’s their own internal process and it goes through your codebase and tells you what to fix.
-    CTA:
-So comment "SKILLS" and I'll get you every link with the install commands.
-    - Sub-page: [[9 Fastest Growing Claude Skills on GitHub (All Links + Install Commands)]]

@@ -1,9 +1,9 @@
 ---
 type: deal
 ---
-Stage: Approved
-Last brand reply 2026-11-30, our last reply 2026-11-28.
-AGREED: [amount]for three CapCut app videos on Instagram, 30 to 60 seconds each. Script approval before filming, up to 2 revisions, publish within 3 days of approval, 60-day ad code authorization per video. Latest publication deadline extended to November 30 for video 1.
+Stage: Posted
+Last brand reply 2026-12-01, our last reply 2026-12-01.
+AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30,60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Latest publication deadline extended to November 30 for video 1.
 
 HISTORY:
 2026-11-20 brand approved the first and second scripts, and asked to switch the third script to a new GTA 6 brief.
@@ -15,10 +15,10 @@ HISTORY:
 2026-11-27 brand requested two further changes to video 1, extended its deadline to November 30, and asked if video 2 is published yet.
 2026-11-28 us sent the further revised cut for video 1 for approval.
 2026-11-30 brand approved video 1, provided the updated CPS affiliate link, and requested publication before November 30 Beijing time.
+2026-12-01 us published video 2, sent its live link and ad code, requested billing details for an invoice for the first two videos, and asked how to proceed with the third video.
+2026-12-01 brand replied regarding video 2 checks, requested the first video's ad code, advised using the signed contract for billing details and completing a W-9 form for the invoice, and noted the third video brief is still pending.
 
-BILLING: not yet.
-
-OPEN NOW: We owe: publishing video 1 and sending the live link and ad code, plus publishing video 2 and sending its live link and ad code.
+BILLING: Brand has referred to the signed cont
 
 ## Links
 - [[CapCut]]

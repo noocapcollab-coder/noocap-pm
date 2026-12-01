@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A bare 'These are approved' on a cut with the brand approves the video
+When: A brand's whole email is a greeting, 'These are approved' / 'Approved!' / 'Both are approved' and a sign-off, while a cut is with them
+Do: File it as video_feedback with the video approved (row to To Post, deal Approved); at a script stage the same words approve the script
+Never: Never file a bare approval of a sent cut as a plain brand_reply that waits for nothing
+Seen 1 time(s). Source: System check.
 ## A once-a-day reminder never repeats just because the date rolled over at midnight
 When: A daily reminder (cuts In Review, due watch) is keyed by the IST date and some items skip the morning gate because they are urgent
 Do: Before 10:00 IST, remind an urgent item only if it was not already reminded on the previous IST day; everything else waits for 10:00
@@ -55,8 +60,8 @@ Seen 1 time(s). Source: Harsh correction.
 ## A platform's 'submit it in the app' notice is not change notes
 When: Faved, creator.co or another platform emails that the draft must be submitted through their campaign page, or that a submission had no asset
 Do: Tell Harsh once to submit the cut on the platform; keep the tracker row where it is
-Never: Never put the row on Changes or ping the editor with CHANGES REQUESTED for platform instructions
-Seen 2 time(s). Source: System check.
+Never: Never put the row on Changes or ping the editor with CHANGES REQUESTED for platform instructions, and never answer a platform's automated nudge (creator score, 'help with the topic', 'no live post detected') by email or promise it will be submitted
+Seen 3 time(s). Source: System check.
 ## One Drive folders post per card
 When: The heartbeat makes Drive folders for a card at To Film
 Do: Check the live card for links before making folders and posting to Discord

@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## The test bank checks a draft with the same guards and sources production uses
+When: Scoring a writer case in the test bank (lib/testbank.js runWriter)
+Do: Run checkDraft with the same sources createDraft would give that kind (brand email + deal for a Reply, selfSendPriceSources for Script, Follow-up, Tool access, Draft video), so a draft production would hold for Harsh counts as held
+Never: Never score a draft as a repeated mistake when production's made-up price or code guard would have held it, and never report a commit that didn't touch the writer as BROKEN for it
+Seen 1 time(s). Source: System check.
 ## A bare link on WhatsApp names no deal
 When: Harsh sends or forwards only a link on WhatsApp, with no words
 Do: Read the link's title, say what it is (a contract to sign, a brief, a post) and ask Harsh which deal it's for and what to do

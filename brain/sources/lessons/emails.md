@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A fixed acknowledgement is a Reply, never a Follow-up
+When: The PM sends its own fixed wording to a brand (brief received, notes passed on, loop-in) in answer to a brand email
+Do: Draft it as Kind Reply with a [template:<key>] Why so it skips the AI second reader and leaves Follow-ups Sent alone, and write the Next Action as 'We owe: ...' when the next move is ours
+Never: Never send an acknowledgement as Kind Follow-up: sending it counts as a chase, adds 1 to Follow-ups Sent and pushes the next chase date
+Seen 1 time(s). Source: System check.
+## A price quoted on one deal never goes into another brand's email
+When: A brand asks for a price for an add-on (a community or Skool post, an extra platform, usage rights) and another deal has a similar add-on price in its thread or a waiting draft
+Do: Use only a price written in THIS deal's thread, this deal's fields or Harsh's WhatsApp answer naming this brand; if there is none, leave the price out and ask Harsh on WhatsApp once
+Never: Copy a rate from another brand's deal, thread or draft (even the same creator's same add-on), or from a draft Harsh rejected
+Seen 1 time(s). Source: System check.
 ## A draft held for Harsh never gets a 'going out in 30 min' notice
 When: Posting any FYI that an email will send itself after the hold
 Do: Check the draft as it was saved (after the second read and guards); only a draft that really sends itself gets the 'going in 30 min' notice
@@ -171,7 +181,7 @@ Seen 1 time(s). Source: Draft rejected.
 When: Drafting or sending an email reply
 Do: Check if the thread or deal already has our response or if no reply is needed before drafting; drop unnecessary replies.
 Never: Send unneeded or duplicate reply emails when the thread requires no further answer
-Seen 2 time(s). Source: Draft rejected.
+Seen 3 time(s). Source: Draft rejected.
 ## Never agree to the brand's timeframe on our own
 When: A brand asks whether the video can be made within their window (this week or next, by a deadline)
 Do: Send the timeline ask to Harsh on WhatsApp and write only from his answer
@@ -251,7 +261,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand asks when the approved video goes live, or chases a posting we said would happen today
 Do: Give the posting time Harsh supplied, otherwise ask Harsh on WhatsApp for it before replying
 Never: Write 'we will post it today/tomorrow/soon/now', 'Chris will post it today', 'we are going ahead and posting it now', 'we are posting it today', 'we're getting it posted right now', 'we are getting it posted' (with or without a time word), 'we are putting the finishing touches' or 'we're finalizing the video' without a time Harsh gave
-Seen 8 time(s). Source: System check.
+Seen 9 time(s). Source: System check.
 ## A fixed reply in Harsh's own words sends on its own, timing line included
 When: Saving a Reply Templates reply (Why has [template:...]) such as billing_on_approval
 Do: Hold a fixed reply only for a leftover placeholder or a made-up code; let it auto-send otherwise, and record the deal's ask (Billing Request Sent) only when the copy really went
@@ -411,4 +421,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 25 time(s). Source: Rulebook.
+Seen 28 time(s). Source: Rulebook.

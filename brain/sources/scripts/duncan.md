@@ -2,6 +2,22 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-11-30 PAPERCRAFT CLAUDE ANIMATION
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Someone just dropped a free Claude skill on GitHub that turns any idea into a paper pop-up animation, and you can install it in about ten seconds.
+    Hook 2:
+A new Claude skill turns one sentence into a paper pop-up animation, hinges and all.
+    Body:
+So here's the deal. You drop this new skill into Claude Code with one line from the GitHub repo, then you describe any pop-up scene you want, like a lighthouse town waking up at dawn as a vertical reel. Claude cuts the whole set out of paper, hinges the parts that need to move, drops in soft shadows and swings a tiny miniature camera through the scene. The wild part is none of this runs through an image generator. It's all code underneath, which means you can nudge a hinge or a shadow and it rebuilds the frame on the spot. Pretty freaking cool.
+    CTA:
+Comment PAPER and I'll send you the GitHub link.
+    This is most likely the repo: https://github.com/xikhar/papercraft
+
+
+### Posted to TikTok (30 Nov 2026, 11:04 PM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7714019265887636750
+
 ## 2026-11-25 CLAUDE TRIAL REELS
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -105,28 +121,16 @@ Comment FLUENCY and I'll send you the course link and access to my community.
     Sources:
     - Anthropic — AI Fluency
 
-## 2026-11-20 TIKTOK - CLAUDE KILLED SOCAIL MEDIA
+## 2026-11-30 BUILD 7 TYPES OF AGENT IN CLAUDE
 Type: PERSONAL. Creator: [[Duncan]].
-ON SCREEN HOOK:
-Claude now scrolls social media for you
-    Hook 1:
-You can now hand Claude any website and get back thousands of ready-to-pitch leads with the first message already drafted.
+Hook 1:
+Everyone keeps saying build an AI agent, but there are actually seven kinds in Claude, and the one at the end quietly runs the other six.
     Hook 2:
-Someone just dropped a Claude skill that scrolls social media for you and finds people already looking for what you sell, plus their exact objections.
+There are seven kinds of agent you can run inside Claude, and I'll walk you through every one in under 60 seconds.
     Body:
-So here's the deal. You drop your site into Claude, hit /lead-finder, and it figures out who you actually sell to. Then it reads thousands of profiles across all the major platforms and pulls each person's pain points, their goals, their doubts, all in the exact language they use online. From there it builds a profile, finds a verified email, and drafts the first message back in that same language. The scraper grabs the profiles, a builder cleans them into leads, the finder pulls their work email, and a sender ships the outreach when you give the word. Pretty freaking cool.
+So here's the deal. Picture a new client email landing in your inbox. A router agent reads it first and sends it to the right place, and a tool agent reaches through an MCP to log it in Notion. Your skills agent runs your proposal workflow while a few parallel agents dig into the client at the same time. Then a sequential chain kicks in, with one agent designing the pitch deck and handing it to another that polishes it, and a human-in-the-loop agent holds the final email until you approve it. Above all of them sits the orchestrator, handing out every one of those jobs. Pretty freaking cool. To recap, the router sorts what comes in, the tool agent runs one action, the skills agent repeats what you taught it, parallel agents work side by side, sequential agents pass work down the line, the human-in-the-loop waits for your okay, and the orchestrator runs the whole team.
     CTA:
-Comment CUSTOMER and I'll send you the skill plus access to Claude Code Club.
+Comment AGENTS and I'll drop you the full build-guide plus access to Claude Code Club.
 
-## 2026-11-19 CLAUDE = PAID ADS MACHINE
-Type: PERSONAL. Creator: [[Duncan]].
-ON SCREEN HOOK:
-Claude just became a paid ads machine
-    Hook 1:
-You can now type one slash command inside Claude and get back every live competitor ad in the Meta ad library, with every hook and creative broken down.
-    Hook 2:
-Someone just built a skill that turns Claude into a paid ads machine, and almost nobody is talking about it yet.
-    Body:
-So here's the deal. You paste your site into Claude, type /ads, and it reads your entire industry inside the Meta ad library. You get every ad they're running against you, the copy, the creative, the hooks, the CTAs, all in one view. Then you plug in your ad account and Claude rewrites your ads off whatever is already converting, with the exact angles, the matching images, and the spots where you should shift budget. One skill drops in three tools, a library scraper, an ad writer, and an image tool for the creative. Pretty freaking cool.
-    CTA:
-Comment ADS and I'll send you the skill plus access to Claude Code Club.
+### Posted to TikTok (1 Dec 2026, 12:54 AM IST, Hook B, no cover)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7714047512566369566

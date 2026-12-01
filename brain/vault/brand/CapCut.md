@@ -5,25 +5,21 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 ## Brand wiki (from every email with them)
-WHO: CapCut sponsored short videos for creators, handled via agencies GrowMaxValue and GlobeInflu.
+WHO: CapCut sponsored short videos for creators. They come to us both directly and through agencies (GrowMaxValue, GlobeInflu).
 
-CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency, signs as Lindsay's Team, copy collab@automateaiconsulting.com. Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency (BD), signs as Chris's Team, copy collab@chriscordero.net. Victoria Ev, victoria@mediacube.io, Mediacube agency, signs as Duncan's team, copy collab@buildroom.ai and alilar@mediacube.io. Alisa, alisa@globeinflu.com, GlobeInflu agency (Business Development Manager), signs as Brad's team.
+CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, agency GrowMaxValue (CapCut x Lindsay); Mia Brown, mia.brown@growmaxvalue.com, agency GrowMaxValue (CapCut x Chris); Alisa, alisa@globeinflu.com, agency GlobeInflu (CapCut x Brad); Victoria Ev, victoria@mediacube.io, agency Mediacube (CapCut x Duncan).
 
 DEALS:
-CapCut x Lindsay | 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, [amount]| Approved | Nov 30 deadline for video 1
-CapCut x Chris | 3 short-form videos, [amount]| Invoiced | Signed contract via GrowMaxValue
-CapCut x Duncan | 1 short-form video for CapCut with 3-month ad code, [amount]| Invoiced | Go-live deadline Oct 30, 2026
-CapCut x Brad | 3 short-form videos (Ninja AI Tools campaign), [amount]([amount]per video) | Submitted | Script submitted Nov 25, 2026
+CapCut x Lindsay | 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, script approval before filming, up to 2 revisions, published within 3 days of approval, 60-day ad code authorization | Posted | Rate: [amount]
+CapCut x Chris | 3 short-form videos | Invoiced | Rate: [amount]
+CapCut x Duncan | 1 short-form video with 3-month ad code for CapCut | Invoiced | Rate: [amount]
+CapCut x Brad | 3 short-form videos (CapCut x ChatGPT workflow) | Submitted | Rate: [amount]
 
-HOW THEY WORK: Brief format required. Script approval needed before filming with up to 2 revisions. Send drafts via Frame.io links. Posting rules: use exclusive creator CPS affiliate link instead of OneLink, add required hashtags, place promo text in pinned comment rather than voiceover or caption if requested, include mandatory titles and thumbnails. Tool access: provide creator CapCut UID (not ID) for whitelisting. Invoices must include both parties company info and payment details in text format (no QR codes or links). Billing details given: GrowMaxValue Inc, 1360 Valley Vista Dr Ste 108 Diamond Bar CA 91765, US, tax ID 99-1417590. Mediacube Worldwide Ltd, Makariou III 134 Ground Floor 3021, Limassol, Cyprus, CY10401840A.
+HOW THEY WORK: Script approval is required before filming. Drafts are reviewed via Frame.io or email threads. Posting rules require specific titles and thumbnails (e.g., Duncan: title must include Zeely AI review, thumbnail must include Zeely Review; Lindsay/Chris: add promo text to pinned comment instead of caption/voiceover, use updated CPS affiliate links where requested, and use official CapCut and GPT logos).
 
-WATCH OUT: Do not mix up creators and scripts across campaigns (Chris and Brad scripts were mixed up previously). Promo text must go in pinned comments instead of captions or voiceovers if requested. Do not use old OneLinks; always use the updated CPS affiliate link. Invoices for Mediacube must have all details in plain text because QR codes and links do not work for their finance team.
+WATCH OUT: Do not mix up creators and campaigns (e.g., Chris vs Brad on Ninja AI Tools). Finance teams require exact matching between contract details, invoices, and W-9 forms. Do not put promo/giveaway text in voiceovers or captions when requested to pin it in comments only.
 
-OPEN NOW:
-CapCut x Lindsay: We owe publishing video 1 and sending the live link and ad code, plus publishing video 2 and sending its live link and ad code.
-CapCut x Chris: Waiting on brand for payment of invoice INV-011 ([amount]) and feedback on the upcoming revised third video script.
-CapCut x Duncan: Awaiting the final [amount]payment against invoice INV-003, which the brand's finance team committed to process.
-CapCut x Brad: Waiting on brand for feedback and approval on Brad's revised script.
+OPEN NOW: CapCut x Lindsay: we owe the third video brief/script direction, and brand owes confirmation of the third video brief and the first video's ad code. CapCut x Chris: we owe updated invoice details matching the signed contract exactly, and brand owes payment processing once updated. CapCut x Duncan: brand owes final [amount]payment against invoice INV-003. CapCut x Brad: we owe the revised script incorporating case variety feedback and the estimated delivery date, and brand owes script approval.
 
 ## Decisions from Harsh
 - 2026-11-20: Brand asked: an answer to: Brand approved the second script. (wants third video published by 2026-11-22) · Harsh answered: Hi

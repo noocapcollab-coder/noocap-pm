@@ -1,5 +1,5 @@
 # Brad - what performs
-Content OS, videos posted since 2026-08-02: 21 posts across platforms, average 2,840 views. Creator: [[Brad]].
+Content OS, videos posted since 2026-08-03: 21 posts across platforms, average 2,844 views. Creator: [[Brad]].
 ## 2026-11-01 👇 Comment “WEBSITES” below and I'll DM you all the links!
 Instagram Short: 34,912 views, 873 likes, 743 comments, 0 shares, 0 saves.
 ## 2026-11-10 👇 Comment "WEBSITES" and I'll send the links to your DMs
@@ -21,11 +21,11 @@ Instagram Short: 1,281 views, 12 likes, 4 comments, 0 shares, 0 saves. Brand: [[
 ## 2026-11-13 👇 Check my pinned comment for the link
 Facebook Short: 1,226 views, 6 likes, 2 comments, 0 shares, 0 saves.
 ## 2026-11-29 🤯 10 CRAZY Websites You Probably Haven’t Seen Yet!
-YouTube Short: 591 views, 7 likes, 0 comments, 0 shares, 0 saves.
+YouTube Short: 672 views, 7 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Go here for all the links!
 TikTok Short: 360 views, 17 likes, 1 comments, 6 shares, 20 saves.
 ## 2026-11-13 Turn One Photo Into Multiple Video Ads 🤯
-YouTube Short: 270 views, 1 likes, 1 comments, 0 shares, 0 saves.
+YouTube Short: 271 views, 1 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-01 🤯 10 Crazy AI Websites You Never Heard Of!
 YouTube Short: 268 views, 4 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-28 🔗 Try Luma Workflows through the link in my bio!

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "avatrix_avatrix", "label": "Avatrix", "file_type": "concept", "source_file": "brands/avatrix.md"}], "edges": [{"source": "avatrix_avatrix", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/avatrix.md"}], "hyperedges": []}

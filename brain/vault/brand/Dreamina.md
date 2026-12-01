@@ -5,26 +5,20 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO
-Dreamina is an AI video generation and marketing tool. They run sponsored short video campaigns either directly or through agencies, specifically Viral Vibe and Katlas Media.
+WHO: Dreamina is an AI tool and marketing studio. They come to us both directly and through agencies, specifically Viral Vibe and Katlas Media.
 
-CONTACTS
-Jenny Guo, jenny@viralvibe.llc, BD at Viral Vibe, signs for brand, CC camila@viralvibe.llc, charlotte@viralvibe.llc, emma@viralvibe.llc, signs as Chris Cordero or Chris's Team, copy collab@chriscordero.net.
-Kepan, outreach@katlasmedia.com, Katlas Media, signs for brand, CC siyu@katlasmedia.com, silvia@katlasmedia.com, signs as Chris Cordero or Chris's Team.
+CONTACTS: Jenny Guo writes for Viral Vibe at jenny@viralvibe.llc, copied on camila@viralvibe.llc, charlotte@viralvibe.llc, emma@viralvibe.llc. Kepan writes for Katlas Media at outreach@katlasmedia.com, copied on siyu@katlasmedia.com, silvia@katlasmedia.com. We sign as Chris's team or through collab@chriscordero.net.
 
-DEALS
-Dreamina x Chris, 1 reel plus 7-day bio link plus 1-month ad code (Topic 2, Artist Team), [amount], Posted, Net 7 after delivery and publication on Instagram.
-Dreamina x Chris, 1 video posted on TikTok and Instagram (Unlimited Seedance campaign); script to Katlas for review first, [amount], Script Sent.
-Dreamina x Chris, publish pre-made videos (7-day one link for DMChat), [amount], Paid, 60-day ad code, bank transfer due Nov 22, invoiced Nov 1, paid Nov 28.
+DEALS:
+Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Posted | Nov 2026
+Dreamina x Chris | 1 video posted on TikTok and Instagram (Unlimited Seedance campaign) | [amount] | Script Sent | Nov-Dec 2026
+Dreamina x Chris | publish pre-made videos (7-day one link for DMChat, 60-day ad code) | [amount] | Paid | Oct-Nov 2026
 
-HOW THEY WORK
-For Viral Vibe, drafts are reviewed via Frame.io, covers and captions are reviewed over email, UTM links are provided by the brand, hashtags are strictly required as specified, and an official invoice is required for their finance department. For Katlas Media, scripts must be submitted to Katlas for review first before creating the video, brief link is https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8 password 023Kdreamina, and 9-digit ACH routing number 211370150 is used for bank transfers.
+HOW THEY WORK: For Viral Vibe, we send drafts via Frame.io, get cover and caption approvals, and include specific UTM links and hashtags provided by the brand (#Dreamina #MarketingStudio #HireDreamina #Seedance #DreaminaPartner). For Katlas Media, we review the brief at https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8; script review was waived by Kepan on Dec 1 for the Unlimited Seedance campaign, so we film from the brief and send the cut for review before publishing. Invoices are raised via Stripe or official invoices with company billing details, legal company name, billing address, and tax ID.
 
-WATCH OUT
-Do not publish without using the exact UTM link and hashtags provided by the brand. Do not forget to send scripts to Katlas Media for review before filming the Unlimited Seedance campaign.
+WATCH OUT: Do not miss requested hashtags or UTM links. Ensure official invoices match requested company billing details. Keep separate threads straight between Viral Vibe and Katlas Media campaigns.
 
-OPEN NOW
-For the Viral Vibe deal (Dreamina x Chris, [amount]), waiting on the brand for company billing details and response regarding the bank account. For the Katlas Media deal (Unlimited Seedance campaign, [amount]), waiting on the brand to send the contract.
+OPEN NOW: For the Viral Vibe deal (Chris reel), we are waiting on the brand for company billing details and their response regarding the bank account. For the Katlas Media deal (Unlimited Seedance campaign), we owe filming from the updated brief and sending the cut to Katlas for review.
 
 
 ## Links

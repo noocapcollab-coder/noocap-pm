@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Brief Received
+Stage: Posted
 Last brand reply none, our last reply none.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Not known yet.
 

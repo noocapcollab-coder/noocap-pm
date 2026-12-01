@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-11-25, our last reply 2026-11-26.
+Last brand reply 2026-11-25, our last reply 2026-11-30.
 AGREED: Rate not confirmed. Deliverables: 2x YouTube Shorts (syndicated to TikTok, Facebook, Instagram), 2x Instagram Stories (minimum 2 frames each). Usage rights not confirmed. Payment terms: via Upfluence Pay once all deliverables are in.
 
 HISTORY:
@@ -15,11 +15,11 @@ HISTORY:
 2026-11-20 brand provided requirements for second video.
 2026-11-24 us submitted second video script.
 2026-11-25 brand approved second video script.
-2026-11-26 us confirmed filming and upload process for second draft.
+2026-11-30 us submitted second video draft.
 
 BILLING: Upfluence Pay setup required in creator account settings; no manual invoice needed.
 
-OPEN NOW: We owe: film the second video and upload the draft.
+OPEN NOW: Waiting on brand: review the second video draft.
 
 ## Links
 - [[Duncan]]

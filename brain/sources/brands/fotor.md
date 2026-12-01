@@ -3,25 +3,30 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Fotor is a photo and video editing software suite featuring an AI tool called Fotor Agent. They come to us directly.
+WHO: Fotor, an online photo editing and design platform offering Fotor Agent for automated video creation and editing. They come to us directly.
 
-CONTACTS: Zoey Rachel (zoey@fotor.me) for Duncan deals. Marina Xu (marina@fotor.me) for Chris deals. All correspondence goes through the respective email threads.
+CONTACTS:
+Zoey Rachel, zoey@fotor.me, contact for Duncan deal, signs as Zoey
+Marina Xu, marina@fotor.me, contact for Chris deal, signs as Marina
+Chris Cordero's team, collab@chriscordero.net, copied on Chris thread
 
 DEALS:
-Fotor x Duncan | 1 dedicated video (IG Reels, TikTok, Facebook) | [amount]| Submitted | Ongoing
-Fotor x Chris | 1 dedicated video (IG, TikTok) | [amount]| Submitted | Ongoing
+Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]| Submitted | Published window: Dec 8 to 10, 2026
+Fotor x Chris | 1 dedicated video posted on Instagram and TikTok with 30-day ad authorization and cross-posting | [amount]| Submitted | No dates agreed yet
 
-HOW THEY WORK: Brand provides brief, access code, asset library, and visual references. Scripts undergo brand review. Videos are shared via Frame.io links for review. Feedback is provided directly as comments within Frame.io.
+HOW THEY WORK:
+Brand provides briefs, access links, redemption codes, and creative asset libraries. Script review and revisions happen over email. Video drafts are reviewed via Frame.io where feedback and comments are left directly on the video.
 
-WATCH OUT: None reported.
+WATCH OUT:
+None noted.
 
 OPEN NOW:
-Fotor x Duncan: Waiting on brand to review the first cut of the video (https://f.io/nXi0d3xx).
-Fotor x Chris: Waiting on brand to review the revised video cut (https://f.io/K887WgR6).
+Waiting on brand: Zoey needs to review the revised video cut for Duncan.
+Waiting on brand: Marina needs to review the revised video cut for Chris.
 
 ## Deal with [[Duncan]] (Submitted, opened 2026-11-18)
-Last brand reply 2026-11-26, our last reply 2026-11-28.
-AGREED: rate: [amount]; deliverables: 1 dedicated video published on Instagram Reels, TikTok, and Facebook; usage rights: not specified; payment terms: full [amount]on a PayPal invoice after the video goes live (to contract email with company title and video link), paid within 3 working days of the invoice; agreed dates: not specified.
+Last brand reply 2026-12-01, our last reply 2026-12-01.
+AGREED: rate: [amount]; deliverables: 1 dedicated video published on Instagram Reels, TikTok, and Facebook; usage rights: not specified; payment terms: full [amount]on a PayPal invoice after the video goes live (to contract email with company title and video link), paid within 3 working days of the invoice; agreed dates: campaign publishing window extended to December 8 to 10.
 
 HISTORY:
 2026-11-18 creator: Accepted [amount]for 1 video on IG, TikTok, and Facebook.
@@ -33,10 +38,12 @@ HISTORY:
 2026-11-26 brand: Provided final script update and authorization to begin filming.
 2026-11-26 brand: Provided access code, asset library, and visual references for production.
 2026-11-28 us: Sent the first cut of the video for brand review.
+2026-12-01 brand: Sent feedback on the first cut and requested revisions.
+2026-12-01 us: Sent the revised cut of the video incorporating brand feedback.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the first cut of the video.
+OPEN NOW: Waiting on brand: review the revised video cut.
 
 ## Deal with [[Chris]] (Submitted, opened 2026-11-13)
 Last brand reply 2026-11-30, our last reply 2026-11-30.

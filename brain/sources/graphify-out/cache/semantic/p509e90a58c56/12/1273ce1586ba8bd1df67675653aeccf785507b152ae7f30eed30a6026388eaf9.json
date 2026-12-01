@@ -1,0 +1,1 @@
+{"nodes": [{"id": "xtiles_xtiles_ai", "label": "xTiles.ai", "file_type": "concept", "source_file": "brands/xtiles.md"}], "edges": [{"source": "xtiles_xtiles_ai", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/xtiles.md"}], "hyperedges": []}

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "softsync_softsync", "label": "SoftSync", "file_type": "concept", "source_file": "brands/softsync.md", "_origin": "semantic"}], "edges": [{"source": "softsync_softsync", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/softsync.md", "_origin": "semantic"}], "hyperedges": []}

@@ -2,6 +2,26 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-11-30 CRAFT ANYTHING
+Type: PERSONAL. Creator: [[Valeri]].
+On Screen Hook:
+This open-source tool clones any app
+    Hook 1:
+Somebody open-sourced a tool that lets Claude Code rebuild any app you point it at.
+    Hook 2:
+This tool hit 43,000 GitHub stars in a month by rebuilding any app.
+    Body:
+    So basically you point Claude Code at any website or app, and it studies the original and rebuilds the whole thing in whatever stack you want.
+    The engine behind it is an open-source tool called Craft Anything, which is written in Rust and plugs into Claude Code through MCP.
+    And it actually checks its own work, so for websites it compares the new build against the original at three different screen widths and keeps refining until the two match. Boom.
+    It's open source and costs you literally zero dollars, so connect it to Claude Code and point it at whatever you want rebuilt.
+    CTA:
+DM me CRAFT and I'll ship the whole setup. Let's go.
+
+### Posted (1 Dec 2026, 1:36 AM IST, Hook B, cover yes)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7714058427906952487
+YouTube: https://www.youtube.com/watch?v=haJFqNwjY_g
+
 ## 2026-11-25 MCP IS DEAD
 Type: PERSONAL. Creator: [[Valeri]].
 Hook 1: Cloudflare just shrank 1.17 million tokens of MCP tools down to one thousand. MCP is done.
@@ -145,44 +165,3 @@ Forget stacking 30 Claude plugins. These five run everything, and it's absolutel
     But here’s the crazy part — Lemo-Opuscar teaches Claude 43 film styles, so it literally directs, draws and scores a whole short film for you. Boom.
     CTA:
     Comment STACK and I’ll DM you all five links. Let’s go.
-
-## 2026-11-17 FREE ALT FOR PAID APPS
-Type: PERSONAL. Creator: [[Valeri]].
-ONSCREEN HOOK:
-Cancel these 8 subscriptions 💸
-    Hook 1:
-Someone found GitHub repos that replace eight of your paid subscriptions for free.
-    Hook 2:
-If you still pay for Wispr Flow and Calendly, these repos replace them.
-    Hook 3:
-These GitHub repos can replace 8 of your paid subscriptions.
-    Body:
-    So basically every team keeps stacking subscriptions, and most of them already exist on GitHub for literally nothing.
-    OpenWhispr replaces Wispr Flow, and it dictates into any app completely offline.
-    Cal.diy replaces Calendly, and Chatwoot replaces Intercom with every channel in one inbox.
-    AppFlowy replaces Notion, and Cap replaces Loom.
-    OpenProject replaces Asana, and VoiceStudio clones voices right on your laptop, which it’s basically ElevenLabs running locally.
-    OpenSEO replaces Semrush, and you only pay for the data you actually use.
-    But here’s the crazy part — most of this runs on your own machine, so your monthly bill drops to almost nothing. Boom.
-    CTA:
-DM me REPO and I'll send the nine links. Let's go.
-
-## 2026-11-16 Apple Design
-Creator: [[Valeri]].
-Hook A :
-    Somebody just dropped a Claude skill that makes your websites look like they cost [amount].
-    Hook B :
-    Somebody dropped a free GitHub repo that teaches Claude to design like Apple.
-    Body:
-    So basically most AI-built sites still look the same, with purple gradients and glowing buttons everywhere.
-    Then someone went through Apple’s WWDC talks and packed 17 design principles into one skill Claude follows every time it builds UI.
-    So you get springy animations and translucent layers with real depth, which honestly feels completely different.
-    But here’s the crazy part — point it at something you already shipped, and it reviews it like an Apple designer.
-    It’s called apple-design by Emil Kowalski, completely free with over 35,000 stars. Boom.
-    CTA: 
-    Comment APPLE and I’ll send you the install. Let’s go.
-    Resource links
-    - Repo: https://github.com/emilkowalski/skills
-    - apple-design SKILL.md: https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md
-    - Install: npx skills add https://github.com/emilkowalski/skills --skill apple-design
-    - Skill breakdown (rules + use cases): https://open-design.ai/skills/apple-design/

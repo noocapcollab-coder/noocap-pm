@@ -15,11 +15,11 @@ HISTORY:
 2026-11-25 us: sent revised video draft with the terminal interface.
 2026-11-26 brand: confirmed final approval of the video.
 2026-11-27 us: confirmed the video will be published on 2026-11-30.
-2026-11-30 brand: checked in on the video going live and requested the link once live.
+2026-11-30 us: published the video, shared the link, and sent final [amount]invoice.
 
-BILLING: Billing details on file for Slate Media Co., Ltd. Upfront [amount]paid; final [amount]draft.
+BILLING: Billing details on file for Slate Media Co., Ltd. Upfront [amount]paid; final [amount]sent.
 
-OPEN NOW: We owe: publish the video today (2026-11-30), share the link with the brand, and send the final 50% invoice.
+OPEN NOW: Waiting on brand: payment of the final [amount]invoice.
 
 ## Links
 - [[Chris]]

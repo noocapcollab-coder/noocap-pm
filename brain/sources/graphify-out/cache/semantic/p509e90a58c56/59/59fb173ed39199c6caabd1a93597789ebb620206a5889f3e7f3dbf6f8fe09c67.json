@@ -1,0 +1,1 @@
+{"nodes": [{"id": "weglot_weglot", "label": "Weglot", "file_type": "concept", "source_file": "brands/weglot.md"}], "edges": [{"source": "weglot_weglot", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/weglot.md"}], "hyperedges": []}

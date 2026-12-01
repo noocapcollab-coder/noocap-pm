@@ -1,0 +1,1 @@
+{"nodes": [{"id": "daxly_daxly", "label": "Daxly", "file_type": "concept", "source_file": "brands/daxly.md", "_origin": "semantic"}], "edges": [{"source": "daxly_daxly", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/daxly.md", "_origin": "semantic"}], "hyperedges": []}
