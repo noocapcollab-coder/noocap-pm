@@ -4291,3 +4291,10 @@ test('brief update ack is a fixed reply, never counted as a follow-up', async ()
   const { FOLLOW_KINDS } = await import('../lib/followups.js');
   assert.equal(FOLLOW_KINDS[s.kind], undefined);
 });
+
+test('brief update Next Action holds follow-ups while we film', async () => {
+  const I = await import('../lib/inbox.js');
+  const H = await import('../lib/heartbeat.js');
+  assert.equal(H.saysWaitingOnUs(I.briefUpdateNextAction(true)), true);
+  assert.equal(H.saysWaitingOnUs(I.briefUpdateNextAction(false)), true);
+});
