@@ -4298,3 +4298,15 @@ test('brief update Next Action holds follow-ups while we film', async () => {
   assert.equal(H.saysWaitingOnUs(I.briefUpdateNextAction(true)), true);
   assert.equal(H.saysWaitingOnUs(I.briefUpdateNextAction(false)), true);
 });
+
+// System check, Dec 1 night: the hourly reply check drafted promise replies for asks that are Harsh's (Atoms x Lindsay's
+// demo request, CapCut x Chris's contract/invoice mismatch). Fails without the promiseOnly branches added that night.
+test('reply check: "preparing X now and will share" and "review both and send a corrected invoice" are promises (Dec 1)', async () => {
+  const { promiseOnly } = await import('../lib/unanswered.js');
+  assert.equal(promiseOnly("Hi May,\n\nThanks for approving the script. We're preparing the website demo and design mockups now and will share them with you for review before we move into filming.\n\nBest,\nLindsay's Team"), true);
+  assert.equal(promiseOnly("Hi Mia,\n\nWe understand the invoice and contract need to match exactly for your finance team. We'll review both documents and send you a corrected invoice that aligns with the contract details.\n\nBest,\nChris's Team"), true);
+  assert.equal(promiseOnly("Hi Mia,\n\nWe will send you an updated invoice.\n\nBest,\nChris's Team"), true);
+  // a plain answer with a fact in it is not a promise
+  assert.equal(promiseOnly("Hi May,\n\nThe demo site is here: https://example.com/demo\n\nBest,\nLindsay's Team"), false);
+  assert.equal(promiseOnly("Hi Mia,\n\nThe company name on the invoice is now the same as on the contract, and the corrected invoice is attached.\n\nBest,\nChris's Team"), false);
+});
