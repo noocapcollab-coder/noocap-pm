@@ -4281,3 +4281,13 @@ test('a cut email is not held for asks only the cut itself answers', async () =>
   assert.deepEqual(O.dropSingleItemFlags(flags, 'Draft video'), ['Addressed to the wrong brand']);
   assert.equal(O.dropSingleItemFlags(flags, 'Reply').length, 3);
 });
+
+// Bug hunter, Dec 1: the Dreamina x Chris brief-update ack went out as Kind "Follow-up", so sending it bumped Follow-ups Sent
+test('brief update ack is a fixed reply, never counted as a follow-up', async () => {
+  const I = await import('../lib/inbox.js');
+  const s = I.briefUpdateDraftSpec({ deal: { brand: 'Dreamina', creator: 'Chris' }, waived: true, emailAt: '2026-12-01T12:25:00.000Z' });
+  assert.equal(s.kind, 'Reply');
+  assert.match(s.why, /^Fixed reply \(sends on its own\) \[template:brief_update_ack\] \[from:2026-12-01T12:25:00.000Z\]: Dreamina × Chris/);
+  const { FOLLOW_KINDS } = await import('../lib/followups.js');
+  assert.equal(FOLLOW_KINDS[s.kind], undefined);
+});
