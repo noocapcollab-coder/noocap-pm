@@ -4260,3 +4260,16 @@ test('a writer case is only built from a real brand message, not script card lin
   assert.equal(brandTextForCase('Script cards: https://app.notion.com/p/Atoms-Lindsay-YouTube-409508e99dda817c96e6ee96d372c1e0<br />fp2 409508e99dda817c96e6ee96d372c1e0=daf59316b10f'), '');
   assert.ok(brandTextForCase('Hi team, please revise the invoice for the two published videos only. Thanks, Mia'));
 });
+
+// Dreamina x Chris, Dec 1: an updated brief that skips the script got no reply and no move
+test('brief update: script waived is spotted and the fixed reply says so', async () => {
+  const I = await import('../lib/inbox.js');
+  assert.equal(I.scriptWaived('please go straight into filming without submitting a script first'), true);
+  assert.equal(I.scriptWaived('No script needed, just film it'), true);
+  assert.equal(I.scriptWaived('Please send the script by Friday'), false);
+  const t = I.briefUpdateAckText({ name: 'Kepan', brand: 'Dreamina', creator: 'Chris', waived: true });
+  assert.match(t, /^Hi Kepan,/);
+  assert.match(t, /straight into filming/);
+  assert.match(t, /Chris's Team$/);
+  assert.doesNotMatch(I.briefUpdateAckText({ brand: 'Dreamina', creator: 'Chris' }), /filming/);
+});
