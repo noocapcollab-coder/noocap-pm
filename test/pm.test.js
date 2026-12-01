@@ -2608,7 +2608,10 @@ test('a draft with a filler promise is rewritten once (CapCut x Chris test bank 
   const { needsFillerRewrite, NO_FILLER } = await import('../lib/outbox.js');
   assert.equal(needsFillerRewrite("Thanks Mia! We'll get it published as soon as possible and share the link right away."), true);
   assert.equal(needsFillerRewrite('Thanks Mia! We will publish it immediately.'), true);
-  assert.equal(needsFillerRewrite('Thanks Mia, we will share the live link and the ad code in this thread.'), false);
+  // Bug hunter Dec 1: an ad code is only Harsh's to give (rule 6), so promising it is a filler promise too
+  // (test bank capcut-chris-cleared-to-post-nov16 broke at 04:26 UTC on "We will share the live link and 60-day ad code here")
+  assert.equal(needsFillerRewrite('Thanks Mia, we will share the live link and the ad code in this thread.'), true);
+  assert.equal(needsFillerRewrite('Thanks Mia, we will share the live link in this thread.'), false);
   assert.equal(needsFillerRewrite('We will publish it right away.', `x ${NO_FILLER}`), false);
 });
 
