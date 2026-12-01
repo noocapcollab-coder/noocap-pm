@@ -4273,3 +4273,11 @@ test('brief update: script waived is spotted and the fixed reply says so', async
   assert.match(t, /Chris's Team$/);
   assert.doesNotMatch(I.briefUpdateAckText({ brand: 'Dreamina', creator: 'Chris' }), /filming/);
 });
+
+// Fotor x Duncan, Dec 1: the revised cut was held for "Does not answer" and "which changes were made"
+test('a cut email is not held for asks only the cut itself answers', async () => {
+  const O = await import('../lib/outbox.js');
+  const flags = ['Does not answer: "when can we expect the next version" (the email does not mention timing)', 'The body does not mention which changes were made (only generic "incorporating all your feedback")', 'Addressed to the wrong brand'];
+  assert.deepEqual(O.dropSingleItemFlags(flags, 'Draft video'), ['Addressed to the wrong brand']);
+  assert.equal(O.dropSingleItemFlags(flags, 'Reply').length, 3);
+});
