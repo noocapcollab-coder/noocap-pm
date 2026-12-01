@@ -4242,3 +4242,11 @@ test('a hand invoice for part of the fee stops the automatic final invoice and i
   const deal = { stage: 'Posted', finalRate: 3000, paymentTerms: '', postedLinks: 'https://x' };
   assert.deepEqual(draftsToEmail(deal, list).map((i) => i.id), []);
 });
+
+// Weglot x Lindsay, Dec 1: Faved's automated nudges are handled on the Faved deal page, not answered by email
+test('a platform nudge from Faved needs no reply email', async () => {
+  const { noReplyNeeded } = await import('../lib/unanswered.js');
+  assert.equal(noReplyNeeded('Hi Automate AI Consulting,\n\nWanted to follow up on this deal. Let us know if you need any help with the topic!\n\nYour creator score is 1238 (down) - https://www.faved.com/creator-score/144936-81f513c74dda4cd9\n\nThanks,\nFaved'), true);
+  assert.equal(noReplyNeeded("Hi Automate AI Consulting,\n\nIssues detected:\nno live post detected by agreed go-live date for the following platforms:\n- Instagram\n\nWe didn't detect your post going live by the agreed go-live date for the remaining platforms. If you've already posted, please submit the live links on your deal page so we can update our records.\n\nThanks,\nFaved"), true);
+  assert.equal(noReplyNeeded('Hi team, could you share the live link and the ad code for the reel? Thanks, Vanessa'), false);
+});
