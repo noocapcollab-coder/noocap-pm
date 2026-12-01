@@ -4310,3 +4310,14 @@ test('reply check: "preparing X now and will share" and "review both and send a 
   assert.equal(promiseOnly("Hi May,\n\nThe demo site is here: https://example.com/demo\n\nBest,\nLindsay's Team"), false);
   assert.equal(promiseOnly("Hi Mia,\n\nThe company name on the invoice is now the same as on the contract, and the corrected invoice is attached.\n\nBest,\nChris's Team"), false);
 });
+
+// System check, Dec 1 night: CapCut x Lindsay got "Here are Lindsay's bank details for the invoice of $3,000" when Sophie
+// asked for an invoice and a W-9 (no invoice had gone out, and our own email asked to bill $2,000). Fails without
+// paymentDetailsDue/detailsAmount.
+test('payment details answer only an invoice that went out, with that invoice amount (CapCut x Lindsay, Dec 1)', async () => {
+  const { paymentDetailsDue, detailsAmount } = await import('../lib/invoiceguard.js');
+  assert.equal(paymentDetailsDue({ finalRate: 3000, invoiceNumber: '', invoiceSent: null, invoiceAmount: null }), false);
+  assert.equal(detailsAmount({ finalRate: 3000 }), 0);
+  assert.equal(paymentDetailsDue({ finalRate: 3000, invoiceNumber: 'INV-011', invoiceAmount: 2000 }), true);
+  assert.equal(detailsAmount({ finalRate: 3000, invoiceAmount: 2000 }), 2000);
+});
