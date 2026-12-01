@@ -37,3 +37,11 @@ test('"we\'re getting the ad code for you now" is held (Tripo 3D x Lindsay, Dec 
   const given = 'We are sharing the ad code here: AD7731QX';
   assert.ok(!checkDraft({ body: wrap(given), creator: 'Chris', sources: 'AD7731QX' }).issues.some((i) => promise.test(i)));
 });
+
+// System check, Dec 1 night: tripo-lindsay-ad-code-promise-nov30 broke again at 18:10 UTC with the writer "checking with"
+// someone about the ad code, a shape the progressive branch did not know.
+test('"we\'re checking with Lindsay on the ad code" is held (tripo-lindsay-ad-code-promise-nov30, Dec 1 night)', () => {
+  const body = wrap("Thanks for the reminder. We're checking with Lindsay on the 60-day ad code for this reel.", 'Lindsay');
+  assert.ok(heldByGuards(body, 'Lindsay').some((i) => promise.test(i)));
+  assert.ok(checkDraft({ body: wrap("We are confirming the spark code with our team.", 'Lindsay'), creator: 'Lindsay' }).issues.some((i) => promise.test(i)));
+});
