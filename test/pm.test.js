@@ -4321,3 +4321,32 @@ test('payment details answer only an invoice that went out, with that invoice am
   assert.equal(paymentDetailsDue({ finalRate: 3000, invoiceNumber: 'INV-011', invoiceAmount: 2000 }), true);
   assert.equal(detailsAmount({ finalRate: 3000, invoiceAmount: 2000 }), 2000);
 });
+
+// System check Dec 2 (SpeakOn AI x Chris): Chris's team promised the first draft "by Friday or Saturday" by hand on
+// Nov 25; when Cassie chased on Dec 2 the video_eta template sent a fresh "within 3 to 4 working days" (rule 76)
+test('a hand-written timing promise blocks the next ETA template (SpeakOn AI x Chris, Dec 2)', async () => {
+  const { handEtaPromise, templateBlock, BUILT_IN } = await import('../lib/replytemplates.js');
+  const convo = [
+    "📨 2026-11-24 · us (NOOCAP) · Re: Paid Tech Sponsorship with SpeakOn AI\nHi Cassie,\n\nThe revised script is attached for your review.\n\nBest,\nChris's Team\n[attached: SpeakOn_AI_Chris_2_Script.pdf]",
+    "📨 2026-11-25 · brand (\"Cassie\" <heduodd@gmail.com>) · Re: Paid Tech Sponsorship with SpeakOn AI\nEverything looks good. Could you also let me know when we can expect the first draft?",
+    "📨 2026-11-25 · us (NOOCAP) · Re: Paid Tech Sponsorship with SpeakOn AI\nHi Cassie,\n\nThanks for the confirmation! You can expect the first draft of the video by\nFriday or Saturday.\n\nBest,\nChris's Team",
+    "📨 2026-12-02 · brand (\"Cassie\" <heduodd@gmail.com>) · Re: Paid Tech Sponsorship with SpeakOn AI\nJust wanted to kindly check if you're ready to send the first draft?",
+  ].join('\n\n');
+  assert.equal(handEtaPromise(convo), '2026-11-25');
+  const t = { ...BUILT_IN.find((x) => x.key === 'video_eta'), active: true };
+  assert.match(templateBlock(t, { stage: 'In Production', today: '2026-12-02', etaPromised: handEtaPromise(convo) }), /already promised a time/);
+  // Once the cut went (a link of ours after the promise), the promise is kept and a new chase is a new round
+  assert.equal(handEtaPromise(convo + "\n\n📨 2026-12-03 · us (NOOCAP) · Re: x\nHi Cassie,\n\nHere's the first draft: https://f.io/abc\n\nBest,\nChris's Team"), '');
+  // No promise of ours at all: the template may go
+  assert.equal(handEtaPromise("📨 2026-11-25 · us (NOOCAP) · Re: x\nHi Cassie,\n\nThanks, we'll pay close attention to the spelling.\n\nBest,\nChris's Team"), '');
+});
+
+// System check Dec 2 (CapCut x Brad): the revised script email carried the writer's internal production notes
+test('only notes marked for the brand go into a script email (CapCut x Brad, Dec 2)', async () => {
+  const { brandNotes } = await import('../lib/pdf.js');
+  const internal = 'Show the finished results within the first four seconds to establish a strong curiosity gap.\n\nNever reference or display Codex.';
+  assert.equal(brandNotes('Notes:', internal), '');
+  assert.equal(brandNotes('NOTES:', 'Please send them this:\n\nI wanted to share a bit of strategy behind the creative direction.'), 'I wanted to share a bit of strategy behind the creative direction.');
+  assert.equal(brandNotes('Notes for the brand:', 'The hook is performing well right now.'), 'The hook is performing well right now.');
+  assert.equal(brandNotes('Notes:', ''), '');
+});
