@@ -2,6 +2,63 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-01 CLAUDE’S LAST 30 DAYS LAUNCHES
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Anthropic dropped 10 major updates in 30 days, and if you blinked, you missed half of them.
+    Hook 2:
+Anthropic shipped ten major updates in 30 days and still found time to go public on Nasdaq.
+    Body:
+So here's the deal. On November 9, Anthropic dropped Fable 5.2, and the next day Sheets, Whiteboards and Data went live inside Claude, with apps like Canva and Asana opening right in the chat. November 12, Claude Meetings started joining Google Meet calls to take notes, and a day later everyone on the US Duet waitlist got their invite. November 19, Anthropic listed on Nasdaq, and four days later Claude Ship launched to review and fix GitHub pull requests. A day after that, artifacts became apps you can install on Mac and Windows. All of that happened in 30 days, and honestly, the pace is only getting faster from here. Pretty freaking cool.
+    CTA:
+Comment THIRTY and I'll send you the full rundown.
+
+### Posted to TikTok (Dec 2, 2026, 12:04 AM IST, Hook B, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7714405719759539470
+
+## 2026-12-02 CLAUDE SOLVES THE HARDEST PROB OF HISTORY
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+A [amount]illion math problem that stood for 167 years just got cracked, and Claude wrote most of the proof.
+    Hook 2:
+Claude just helped prove the Riemann Hypothesis, a math problem with a million dollar bounty that nobody had solved since 1859.
+    Body:
+So here's the deal. The Riemann Hypothesis is one of the Millennium Problems, a tiny list of the hardest math questions in the world, each with a million dollar prize attached. Nobody had cracked it in 167 years. Then LeBen Alpaget, a mathematician at Anthropic, pointed Claude at it and used the model to carry the heavy lifting line by line. The proof came out to 250,000 pages, way too long for anyone to read by hand, so they had Claude rewrite the whole thing in Lean, a programming language where the computer checks every single step. That version ran to 17 million lines, and when the Lean team ran their own checks, they said they're fully confident it's correct. Pretty freaking cool.
+    CTA:
+If you want to keep up with everything Claude does next, comment CCC and I'll send you the invite to the Claude Code Club.
+    CAPTION ON HOLD (Claude, Nov 29): the script says Claude helped prove the Riemann Hypothesis with a 250,000-page proof and 17 million lines of Lean. That isn't what happened. Anthropic's research post (Aug 10, 2026) says an unreleased Claude did NOT prove the hypothesis; it raised the proven share of zeta zeros on the critical line from 41.6% to 67.2%, with a Lean formalization done with Eric Easley and review by Anthropic mathematicians Levent Alpöge and Ralph Furman (the script's "LeBen Alpaget"). The prompt came from Jarred Sumner, and it's also not a November launch. Please rewrite the hook and body around the real result (anthropic.com/research/riemann-zeta), then remove this line and the dai
+
+## 2026-12-01 FUNDING SKILLS
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+A Claude skill with 11 agents can now run the entire fundraising process for you and just hand you the investor call.
+    Hook 2:
+
+1. You never have to chase a billionaire VC for funding again, because this Claude skill with 11 agents does all the chasing for you.
+    Body:
+So here's the deal. This one Claude skill ships with 11 agents, and every one of them owns a different piece of fundraising. One tears apart your competitors and finds their weak points. Another pulls a shortlist of investors that actually match your idea. A third turns your rough idea into a full business plan and a pitch deck. And the closer is where it gets wild. That agent writes personalized outreach to every investor, runs the back and forth, chases the follow-ups, and only taps you on the shoulder when a call is on the calendar. You install it by pasting one link inside Claude Code. Pretty freaking cool.
+    CTA:
+Comment FUND and I'll send you the install link.
+
+### Posted to TikTok (2 Dec 2026, 3:04 AM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7714452078529219853
+
+## 2026-12-01 SKILL DISTILL - CLAUDE TEACHES OPEN SOURCE MODEL
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+The latest Claude skill quietly teaches your free open-source model to do Claude's exact job.
+    Hook 2:
+Claude just killed Claude, because this free repo makes Claude teach an open-source model to do its exact job.
+    Body:
+So here's the deal. All the repetitive work you've been burning Opus and Fable credits on can now run on a cheap open-source model, and Claude is the one training it. Once Claude Code finishes a job, you run the skill and point it at a model like Qwen or DeepSeek. Claude writes up what it just did as a skill and watches the open-source model try it on its own, grading every attempt against its own answer. Whenever the smaller model gets something wrong, Claude rewrites the skill and sends it back through, and it keeps looping until that model gets the job right. Pretty freaking cool.
+    CTA:
+Comment DISTILL and I'll send you the full setup guide.
+    https://github.com/sybil-solutions/skill-distill
+
+
+### Posted to TikTok (2 Dec 2026, 7:05 AM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7714514011617840398
+
 ## 2026-11-30 PAPERCRAFT CLAUDE ANIMATION
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -17,6 +74,22 @@ Comment PAPER and I'll send you the GitHub link.
 
 ### Posted to TikTok (30 Nov 2026, 11:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7714019265887636750
+
+## 2026-11-28 CLAUDE 2.0 IN 90 SEC
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Claude 2.0 just shipped with six new features in the desktop app, and the one called mods is the whole reason bad outputs stop.
+    Hook 2:
+Claude just killed the old Claude, because Claude 2.0 changes how you should be using it.
+    Body:
+So here's the deal. Anthropic rebuilt the Claude desktop app, and people are calling it Claude 2.0 because of how much it changes. Split view lets you run two Claude Code sessions side by side, and when you need a quick answer mid-task, command plus semicolon opens a side chat without touching the main job. Projects takes that further by splitting one big task into parallel threads, with one session keeping an eye on the rest. Long sessions compact on their own, and Docs, Slides, Design and Dashboards are built right into the app. But the one I'd start with is mods. A mod can rewrite your prompt before Claude ever reads it, so you can enforce your brand rules or strip out sensitive info automatically, and Claude can even write the mod for you. Pretty freaking cool.
+
+    CTA:
+Comment 2.0 and I'll send you the full walkthrough plus access to Claude Code Club.
+    Sources:
+    - Claude — Customize Claude Code with mods
+    - Claude Code docs — Mods overview
+    - joaoqueiros — Claude desktop seven updates
 
 ## 2026-11-25 CLAUDE TRIAL REELS
 Type: PERSONAL. Creator: [[Duncan]].
@@ -81,6 +154,15 @@ Claude killed MCP
     VARIATION 3 & 4 DIFFERENT VISUAL HOOK 
     VARIATION 5 IS HOOK 2
 
+## 2026-11-28 GIVE CLAUDE ITS OWN NVIDEA GPU
+Type: PERSONAL. Creator: [[Duncan]].
+Hook:
+Claude Code can now rent eight H100s on its own, and most people haven't plugged this MCP in yet.
+    Body:
+So here's the deal. One MCP hooks Claude Code into an on-demand GPU bar, and from there it can grab anything from an RTX Pro 6000 up to a B300 for around ten bucks an hour. Say you've got a Blender short with thousands of 4K frames that would keep a Mac busy for two days. Claude Code can split that render across eight rented H100s and hand you the finished film in about half an hour for a few dollars. Pretty freaking cool. The same setup can train a small chat model overnight or fine-tune a model on data you already own, all from one prompt in your terminal.
+    CTA:
+Comment RENT and I'll send you the MCP plus access to Claude Code Club.
+
 ## 2026-11-26 INSOMIA - GITHUB REPO
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -120,17 +202,3 @@ So here's the deal. Instead of handing you a pile of prompts, the whole course t
 Comment FLUENCY and I'll send you the course link and access to my community.
     Sources:
     - Anthropic — AI Fluency
-
-## 2026-11-30 BUILD 7 TYPES OF AGENT IN CLAUDE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Everyone keeps saying build an AI agent, but there are actually seven kinds in Claude, and the one at the end quietly runs the other six.
-    Hook 2:
-There are seven kinds of agent you can run inside Claude, and I'll walk you through every one in under 60 seconds.
-    Body:
-So here's the deal. Picture a new client email landing in your inbox. A router agent reads it first and sends it to the right place, and a tool agent reaches through an MCP to log it in Notion. Your skills agent runs your proposal workflow while a few parallel agents dig into the client at the same time. Then a sequential chain kicks in, with one agent designing the pitch deck and handing it to another that polishes it, and a human-in-the-loop agent holds the final email until you approve it. Above all of them sits the orchestrator, handing out every one of those jobs. Pretty freaking cool. To recap, the router sorts what comes in, the tool agent runs one action, the skills agent repeats what you taught it, parallel agents work side by side, sequential agents pass work down the line, the human-in-the-loop waits for your okay, and the orchestrator runs the whole team.
-    CTA:
-Comment AGENTS and I'll drop you the full build-guide plus access to Claude Code Club.
-
-### Posted to TikTok (1 Dec 2026, 12:54 AM IST, Hook B, no cover)
-    TikTok: https://www.tiktok.com/@duncanrogoff/video/7714047512566369566

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_graphed", "label": "Graphed", "file_type": "document", "source_file": "brands/graphed.md"}], "edges": [{"source": "brands_graphed", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/graphed.md"}], "hyperedges": []}

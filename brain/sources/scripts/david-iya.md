@@ -20,6 +20,19 @@ So comment "TOKENS" and I'll get you all four links so you can set them up tonig
 ### Posted to TikTok (1 Dec 2026, 7:07 PM IST, Hook A, cover yes)
     https://www.tiktok.com/@davidiya.co/video/7714329200953412878
 
+## 2026-12-01 STICK ANIMATION WITH CLAUDE SKILL
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Somebody just open sourced a Claude skill that turns one sentence into stick figure animations like this.
+    Hook 2:
+You don't need to pay for a video model to get animations like this, because Claude can now make stick figure animations for you from one sentence.
+    Body:
+So you grab the install command from the GitHub repo and paste it into Claude Code, and then you just describe what you want, like someone pushing a cart up a hill, and before it builds anything Claude suggests a couple of different ways to show it. Then it goes back through every frame to check nothing is overlapping or getting cut off at the edges, which is typically the part that takes the longest by hand. The skill's called Stick Scene, and it's open source under MIT from Kamran Ahmed, who also built roadmap.sh, so you can set it up in a couple of minutes.
+    CTA:
+So comment "SCENE" and I'll get you the repo and a few scene ideas to start with.
+    Repo: https://github.com/nilbuild/stick-scene 
+(install with npx skills add nilbuild/stick-scene)
+
 ## 2026-11-30 5 PLUGINS TO 10X THE CLAUDE
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -134,16 +147,3 @@ So you hand the GitHub link to Claude Code and ask it to do the install, and it 
     CTA:
 So comment "LOCAL" and I'll get you the repo along with the prompt I'd give Claude Code to install it.
     - Sub-page: [[OpenJarvis: Stanford's Local AI Assistant on Your Laptop (Repo + Claude Code Install Prompt)]]
-
-## 2026-11-19 MCP IS DEAD
-Type: PERSONAL. Creator: [[David Iya]].
-ONSCREEN HOOK:
-Cloudflare and Anthropic quietly changed how agents use MCP
-    Hook 1:
-Cloudflare basically killed the way most of us have been using MCP, because they fit 2,500 endpoints into about 1,000 tokens.
-    Hook 2:
-Forget MCP as you know it, because companies like Cloudflare and Anthropic are moving to a setup where the model writes code to call tools instead of calling them one by one.
-    Body:
-So the problem is really two-fold, because every MCP call has to go out and return to the model before the next one starts, and once you've connected hundreds of tools the list by itself eats most of your context. Cloudflare's fix is called Code Mode, where tools get rewritten as a TypeScript API so the model can write one small script that chains the calls in a sandbox, and only the final answer comes back. It makes sense because these models have seen way more real code than tool calls. Anthropic's version is called programmatic tool calling, which is why I think the one-call-at-a-time way of using MCP is probably on its way out.
-    CTA:
-So comment "CODEMODE" and I'll get you Cloudflare's write-up and how I'd think about it in Claude Code.

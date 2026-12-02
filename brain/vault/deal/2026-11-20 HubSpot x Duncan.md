@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Script Sent
-Last brand reply 2026-11-26, our last reply 2026-11-26.
+Stage: In Production
+Last brand reply 2026-12-02, our last reply 2026-12-02.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames
@@ -16,15 +16,16 @@ HISTORY:
 2026-11-23 brand: Sent draft contract with option for 2x story frames and asked about HubSpot usage
 2026-11-23 us: Proposed [amount]total ([amount]video + [amount]for two stories), asked for updated contract, reshared brief, and requested product access
 2026-11-23 brand: Confirmed story frame pricing in contract, reattached brief, and shared integration ideas
-2026-11-23 us: Acknowledged updated contract and brief, stated we will review concepts with Duncan, and will reply shortly
 2026-11-26 us: Sent the script for brand review
 2026-11-26 brand: Acknowledged script receipt and stated they will provide feedback early next week after Thanksgiving
+2026-12-02 brand: Approved the script and stated they will share gated content info on Friday
+2026-12-02 us: Acknowledged script approval and stated first draft will be ready within 3 to 4 working days
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Approve the script or provide feedback.
+Waiting on brand: Share gated content details on Friday.
 
 ## Links
 - [[Duncan]]

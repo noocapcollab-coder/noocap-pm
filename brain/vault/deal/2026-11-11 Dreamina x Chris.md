@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-11-27, our last reply 2026-11-28.
+Last brand reply 2026-12-02, our last reply 2026-12-02.
 AGREED: [amount]rate. Deliverables: 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team). Payment terms: Net 7 after delivery and publication on Instagram, influencer covers transfer/PayPal fees. Usage rights: none stated. Agreed dates: none stated.
 
 HISTORY:
@@ -16,10 +16,11 @@ HISTORY:
 2026-11-27 us provided contract details and requested brand billing details for Stripe invoice.
 2026-11-27 brand asked to confirm if bank account is a company account, and asked if we can provide an official invoice.
 2026-11-28 us confirmed we can provide an official invoice and requested brand billing details.
+2026-12-02 brand stated contracting entity is ViralVibe LLC, asked if we accept PayPal, and offered to share payment instructions.
 
-BILLING: Brand has not given billing details. Invoice status: not yet.
+BILLING: Brand has given company name (ViralVibe LLC) but not full billing details/address. Invoice status: not yet.
 
-OPEN NOW: Waiting on brand: company billing details and response regarding the bank account.
+OPEN NOW: Waiting on brand: full billing details, payment instructions, and the payment agreement to sign.
 
 ## Links
 - [[Chris]]

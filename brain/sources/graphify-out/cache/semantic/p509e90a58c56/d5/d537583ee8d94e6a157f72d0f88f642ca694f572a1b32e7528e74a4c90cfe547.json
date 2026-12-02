@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_generativetool", "label": "Generative AI Tool", "file_type": "document", "source_file": "brands/generativetool.md"}], "edges": [{"source": "brands_generativetool", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/generativetool.md"}], "hyperedges": []}

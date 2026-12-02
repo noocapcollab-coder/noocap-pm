@@ -22,6 +22,22 @@ DM me CRAFT and I'll ship the whole setup. Let's go.
     TikTok: https://www.tiktok.com/@valeridoesai/video/7714058427906952487
 YouTube: https://www.youtube.com/watch?v=haJFqNwjY_g
 
+## 2026-12-02 10K SITES WITH OPUS 5.5
+Type: PERSONAL. Creator: [[Valeri]].
+On Screen:
+Opus 5.5 killed AI SLOP?
+    Hook 1:
+We got Opus 5.5 to build sites that don't look AI, and it took four tools.
+    Hook 2:
+Stop letting Opus 5.5 spit out AI-looking sites. Four tools are all you need to fix it.
+    Body:
+    So Opus 5.5 is dangerous now, but out of the box every site it builds still looks like an AI template, so start by giving it taste and literally point it at design references you love so it learns what good actually looks like.
+    Then drop in the Emil Kowalski design skill and Impeccable, which basically fix the spacing and typography that give AI sites away.
+    After that, plug Figma in through MCP so Opus pulls your actual designs instead of guessing.
+    And the last one is Playwright, because now Opus can look at the site it just built and keep fixing whatever doesn't match your reference until it's polished. Boom.
+    CTA:
+DM me SITES and I'll ship the full stack. Let's go.
+
 ## 2026-11-25 MCP IS DEAD
 Type: PERSONAL. Creator: [[Valeri]].
 Hook 1: Cloudflare just shrank 1.17 million tokens of MCP tools down to one thousand. MCP is done.
@@ -150,18 +166,3 @@ If you still pay an SEO agency [amount] a month, this Claude prompt replaces it.
     Most businesses pay an agency for this every month, and you’re getting it for the cost of a Claude subscription.
     CTA:
 Comment CLIMB and I’ll DM you the prompt. Let’s go.
-
-## 2026-11-24 TOP 5 PLUGINS FOR CLAUDE
-Type: PERSONAL. Creator: [[Valeri]].
-Hook 1:
-Five Claude Code tools that save months of building, and nobody talks about them.
-    Hook 2:
-Forget stacking 30 Claude plugins. These five run everything, and it's absolutely insane.
-    Body:
-    So First, Ponytail makes Claude write over 50% less code, which it’s like having a lazy senior dev on your team.
-    Second, Google’s Elephant Goldfish Model plans the whole spec first, then fresh reviewer agents rip out every gap before a line gets built.
-    Third, NVIDIA’s SkillSpector scans every skill before you install it, basically an antivirus for your Claude.
-    Fourth, OpenSEO plugs keyword research and rank tracking straight into Claude, so it literally does your SEO homework.
-    But here’s the crazy part — Lemo-Opuscar teaches Claude 43 film styles, so it literally directs, draws and scores a whole short film for you. Boom.
-    CTA:
-    Comment STACK and I’ll DM you all five links. Let’s go.

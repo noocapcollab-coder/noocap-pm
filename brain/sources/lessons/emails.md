@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A reply never promises to update, correct or prepare a document or code only Harsh can give
+When: A brand asks for a corrected invoice or contract, a W-9, an ad code or a OneLink
+Do: Hold the draft and ask Harsh on WhatsApp for the document or code, then draft from his answer
+Never: Write 'we will update the contract and invoice', 'we will also send over the ad code', 'we will check the automation and send the OneLink', 'we are working on the W-9 and the invoice' or 'our team is reviewing the contract and invoice so we can update them'
+Seen 2 time(s). Source: System check.
+## A follow-up never concedes a disputed term on our behalf
+When: Chasing a brand on a deal where the brand and our side disagree about scope, rate or deliverables
+Do: Chase only the open item in plain words (feedback on the cut sent on a date) and leave the dispute to Harsh
+Never: Write 'we know the scope is still being resolved', 'once we settle the deliverable' or any line that treats our stated position as open
+Seen 1 time(s). Source: System check.
 ## A fixed acknowledgement is a Reply, never a Follow-up
 When: The PM sends its own fixed wording to a brand (brief received, notes passed on, loop-in) in answer to a brand email
 Do: Draft it as Kind Reply with a [template:<key>] Why so it skips the AI second reader and leaves Follow-ups Sent alone, and write the Next Action as 'We owe: ...' when the next move is ours
@@ -261,7 +271,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand asks when the approved video goes live, or chases a posting we said would happen today
 Do: Give the posting time Harsh supplied, otherwise ask Harsh on WhatsApp for it before replying
 Never: Write 'we will post it today/tomorrow/soon/now', 'Chris will post it today', 'we are going ahead and posting it now', 'we are posting it today', 'we're getting it posted right now', 'we are getting it posted' (with or without a time word), 'we are putting the finishing touches' or 'we're finalizing the video' without a time Harsh gave
-Seen 9 time(s). Source: System check.
+Seen 10 time(s). Source: System check.
 ## A fixed reply in Harsh's own words sends on its own, timing line included
 When: Saving a Reply Templates reply (Why has [template:...]) such as billing_on_approval
 Do: Hold a fixed reply only for a leftover placeholder or a made-up code; let it auto-send otherwise, and record the deal's ask (Billing Request Sent) only when the copy really went
@@ -421,4 +431,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 28 time(s). Source: Rulebook.
+Seen 30 time(s). Source: Rulebook.

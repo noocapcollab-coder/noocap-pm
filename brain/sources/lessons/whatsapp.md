@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A WhatsApp ask names the brand's real question in words
+When: The PM asks Harsh on WhatsApp for something only he has, or writes 'Waiting on us' into a deal's Next Action
+Do: Write what the brand asked in a few words (for example 'whether the [amount]includes 30-day ad rights, or the fee for them'); if the reader gave nothing usable, quote the brand's own question.
+Never: Send 'is asking for: true' or write 'Waiting on us: true', or any yes/no flag in place of the question.
+Seen 1 time(s). Source: System check.
 ## A brand ask that WhatsApp cannot deliver still reaches Harsh the same hour
 When: A brand asks for something only Harsh has and the WhatsApp chat is closed, so the reopen template (pm_needs_you) has to carry the nudge
 Do: If the nudge fails, post the same ask once to Discord #pm-alerts, keep it queued for WhatsApp, and log the failure with the exact WhatsApp Manager step
@@ -121,12 +126,12 @@ Seen 1 time(s). Source: Rulebook.
 When: A brand asks for ad codes, a UID, an account email, a contract, files, alone or together with a script
 Do: Ask Harsh on WhatsApp, then draft from his answer word for word.
 Never: Draft a promise email instead.
-Seen 8 time(s). Source: Rulebook.
+Seen 10 time(s). Source: Rulebook.
 ## One WhatsApp message per thing
 When: Alerting Harsh
 Do: Send each thing once. Discord pm alerts are mirrored to WhatsApp, so never send both.
 Never: Send near-duplicate messages or ask about team work (scripts, cuts, uploads).
-Seen 5 time(s). Source: Rulebook.
+Seen 6 time(s). Source: Rulebook.
 ## WhatsApp deals get WhatsApp alerts
 When: A deal came in on WhatsApp
 Do: Alert Harsh (script ready, posted).

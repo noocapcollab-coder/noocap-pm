@@ -5,27 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Atoms is a platform for building business tools and websites using AI. They come to us directly.
+WHO: Atoms, an AI-powered platform for building business tools and websites, comes to us directly.
 
-CONTACTS: May (xiaohua su), may@atoms.dev. Role: Point of contact for collaboration. Must be copied on all emails.
+CONTACTS: May (xiaohua su, may@atoms.dev) is the contact person at Atoms. We reply all on email threads, copying noocapcollab@gmail.com and collab@automateaiconsulting.com.
 
-DEALS: Atoms x Lindsay: 1 dedicated YouTube video (English) including two CTAs, [amount], Stage: Script Approved, Dates: First week of December 2026.
+DEALS: Atoms x Lindsay, 1 dedicated YouTube video (English), sponsorship slot in early December 2026, [amount]USD, stage Script Approved.
 
-HOW THEY WORK: 
-Communication: Email only. Always use Reply All to include collab@automateaiconsulting.com and noocapcollab@gmail.com.
-Process: They require the script to be fine-tuned based on their notes (no longer requiring approval after the final revision). They require a website demo or design mockups for review before filming begins.
-Requirements: Showcase Atoms build end-to-end (including dashboard and customer-facing view), show mobile versions of the build, mention workspace invitation features, and explicitly define pricing rules using data rather than AI-generated pricing.
-Contract: They use a standard legal template that specifies no payout; however, the fee is agreed upon via email thread.
+HOW THEY WORK: We coordinate via email. Script goes through reviews with May, though fine-tuned scripts do not need to go back to them once agreed. The brand requires a website demo or design mockups for review before filming begins. They also wanted mobile demonstrations of the quote page and dashboard. Skool community collaboration is tabled until after the YouTube video goes live.
 
-WATCH OUT: 
-Do not use result-first openings if they do not align with channel performance history.
-The brand requires a professional, polished aesthetic for the website demo.
-The compensation clause in their contract template is intentionally misleading; rely on the email thread for the agreed [amount] fee.
-Do not finalize the Skool collaboration yet; they want to see the performance of the YouTube video first.
+WATCH OUT: The legal contract template includes a no payout clause, but May confirmed the [amount]fee applies and should be verified before signing.
 
-OPEN NOW:
-We owe: Share the website demo or design mockups with May.
-Waiting on brand: Approval of the website demo/mockups to begin filming.
+OPEN NOW: Waiting on May (Atoms) to confirm the account upgrade and add credits for lindsay@automateaiconsulting.com so we can finalize the website demo and move to production.
 
 
 ## Links

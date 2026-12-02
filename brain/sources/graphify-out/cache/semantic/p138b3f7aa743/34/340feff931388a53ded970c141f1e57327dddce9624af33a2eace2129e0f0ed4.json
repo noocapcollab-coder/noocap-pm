@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_converge", "label": "Converge AI", "file_type": "document", "source_file": "brands/converge.md", "_origin": "semantic"}], "edges": [{"source": "brands_converge", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/converge.md", "_origin": "semantic"}], "hyperedges": []}

@@ -2,26 +2,23 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-11-28, our last reply 2026-11-30.
-AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story. Usage rights: Not stated. Payment terms: Net 30. Agreed dates: Completion and publication before December 30, 2026.
+Last brand reply 2026-12-02, our last reply 2026-12-02.
+AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story. Usage rights: 30 days of ad usage rights included. Payment terms: Net 30.
 
 HISTORY:
-2026-11-25: us - shared account email.
-2026-11-25: brand - asked if content can be published before December 30.
-2026-11-25: us - confirmed publication before December 30 and requested Luma credits.
-2026-11-26: brand - confirmed credits added and requested video production.
-2026-11-26: us - confirmed credits and shared first cut link.
-2026-11-26: brand - stated they are reviewing the video.
-2026-11-27: brand - approved video and provided tracking link and publishing instructions.
-2026-11-27: brand - followed up for live links and confirmation.
-2026-11-28: us - shared live Reel and Story links and sent invoice.
-2026-11-28: brand - confirmed receipt of invoice and payment link, forwarded to team for Net 30 payment.
+2026-11-27: brand - approved video and provided tracking link.
+2026-11-28: us - shared live content links and invoice.
+2026-11-28: brand - confirmed receipt of invoice and forwarded for payment.
+2026-11-30: us - confirmed follow-up on payment.
+2026-12-02: brand - requested ad usage rights for December campaign.
+2026-12-02: us - accepted terms for December campaign including ad usage rights for [amount]; requested payment status update.
+2026-12-02: brand - replied regarding payment processing timeline under Net 30 terms.
 
 BILLING:
-On file. Invoice status: sent final [amount]invoice, waiting for payment.
+Billing details are on file. Invoice INV-005 ([amount]) was sent; status is pending payment.
 
 OPEN NOW:
-Waiting on brand: Payment of the invoice.
+Waiting on brand: payment of INV-005 and confirmation of next steps for the December campaign.
 
 ## Links
 - [[Lindsay]]

@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Approved
+Stage: Posted
 Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code.
 

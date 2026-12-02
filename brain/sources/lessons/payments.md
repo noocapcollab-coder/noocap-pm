@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Money going to our bank account is not a request for our bank details
+When: A brand or agency says it will release, transfer or send the payment to the creator's bank account (usually explaining its payment timeline) after our invoice went out with a Stripe pay link
+Do: Read it as a payment timeline. Record the date they gave on the deal and send nothing, or at most a one-line thanks if no one on our side has answered yet. Bank or PayPal details go only when the brand asks for them or says it can't use the pay link.
+Never: Open a bank-details email with 'Of course' when nobody asked, or treat the words 'bank account' in a payout sentence as a payment-method question.
+Seen 1 time(s). Source: System check.
+## Any email that asks for billing details counts as the billing ask
+When: An email of any kind (ad code, posted links, a hand-written reply) asks the brand for its company or billing details
+Do: Stamp the deal's Billing Request Sent when it is sent, so the automatic billing_on_approval ask and reminders count from it
+Never: Never send the fixed billing ask into a thread where we asked for the same billing details minutes or days earlier
+Seen 1 time(s). Source: System check.
+## Bank or PayPal details only answer an invoice that went out, with that invoice's amount
+When: A brand email mentions a bank transfer, wire, ACH or PayPal
+Do: Check that an invoice already went out (invoice number, sent date or amount on the deal). If it did, send the verified details with that invoice's amount and number. If no invoice exists yet and the brand asks for an invoice or a tax form, the invoice and the form come first and the ask goes to Harsh.
+Never: Draft bank details when the brand asked us for an invoice or a W-9, or quote the deal's full rate when our side already agreed to bill part of it.
+Seen 1 time(s). Source: System check.
 ## An invoice the brand asked us to revise is not chased
 When: The brand says it will only pay part of the invoice (fewer videos, another amount or entity) and asks for a revised invoice
 Do: Keep 'We owe: revised invoice' open, ask Harsh for the amount, and raise the revised invoice from his answer

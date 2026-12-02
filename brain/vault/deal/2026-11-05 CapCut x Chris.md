@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-01, our last reply 2026-12-01.
+Last brand reply 2026-12-02, our last reply 2026-12-01.
 AGREED: Rate: [amount]. Deliverables: 3 short-form videos. Usage rights: not stated. Payment terms: not stated. Agreed dates: publication deadline for video two was November 26, Beijing Time. Signed contract via GrowMaxValue agency.
 
 HISTORY:
@@ -20,10 +20,11 @@ HISTORY:
 2026-12-01 brand / Requested correction due to mismatch between contract, invoice, and W-9 information.
 2026-12-01 us / Responded that contract bank details are correct and invoice uses Stripe account details.
 2026-12-01 brand / Rejoined that finance team requires exact matching information between contract and invoice.
+2026-12-02 brand / Followed up asking to revise information to be consistent for payment processing.
 
 BILLING: Brand provided company info and tax forms on 2026-11-25. Invoice status: extra [amount]sent via INV-011; final [amount]draft, not yet paid.
 
-OPEN NOW: Waiting on brand: to respond after reiterating that contract and invoice details must match exactly.
+OPEN NOW: We owe: to update the invoice and/or contract details so they match consistently as requested by the brand.
 
 ## Links
 - [[CapCut]]

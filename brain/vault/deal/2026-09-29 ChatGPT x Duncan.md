@@ -15,11 +15,11 @@ HISTORY:
 2026-11-24 us said we would share the link with Duncan for him to complete.
 2026-11-27 us informed brand that Trolley information was updated.
 2026-12-01 brand said they will look into it and get back shortly.
-2026-12-01 us thanked brand for confirming and said we will look out for payment.
+2026-12-02 us requested payment be expedited and closed within the week.
 
 BILLING: Brand has given billing details (company: Viral Nation, invoice email: dalves@viralnation.com). Invoice INV-004 for [amount]sent 2026-11-05, status pending payment via Trolley.
 
-OPEN NOW: Waiting on brand: Look into the Trolley update and confirm payment status.
+OPEN NOW: Waiting on brand: Confirm expedited payment processing for invoice INV-004.
 
 ## Links
 - [[ChatGPT]]

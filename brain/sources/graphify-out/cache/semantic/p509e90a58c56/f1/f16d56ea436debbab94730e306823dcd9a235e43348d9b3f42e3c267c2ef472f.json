@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_helihq", "label": "Heli HQ", "file_type": "document", "source_file": "brands/helihq.md"}], "edges": [{"source": "brands_helihq", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/helihq.md"}], "hyperedges": []}

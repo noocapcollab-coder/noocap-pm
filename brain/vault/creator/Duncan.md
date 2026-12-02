@@ -3,7 +3,7 @@ type: creator
 ---
 # Duncan
 
-NOOCAP creator. Brands: [[Median.co]], [[HubSpot]], [[Riverside]], [[Framia Pro]], [[Fotor]], [[Rocket.new]], [[Riverflow]], [[Sourceful]], [[Upfluence]], [[Pokee AI]], [[Fish Audio]], [[Flova AI]], [[Zeely AI]], [[AI Inspo]], [[Luma AI]], [[Manyfast]], [[CapCut]], [[ElevenLabs]], [[ChatGPT]].
+NOOCAP creator. Brands: [[Squarespace]], [[Median.co]], [[HubSpot]], [[Riverside]], [[Framia Pro]], [[Fotor]], [[Rocket.new]], [[Riverflow]], [[Sourceful]], [[Upfluence]], [[Pokee AI]], [[Fish Audio]], [[Flova AI]], [[Zeely AI]], [[AI Inspo]], [[Luma AI]], [[Manyfast]], [[CapCut]], [[ElevenLabs]], [[ChatGPT]].
 
 ## Links
 - [[AI Inspo]]
@@ -23,5 +23,6 @@ NOOCAP creator. Brands: [[Median.co]], [[HubSpot]], [[Riverside]], [[Framia Pro]
 - [[Riverside]]
 - [[Rocket.new]]
 - [[Sourceful]]
+- [[Squarespace]]
 - [[Upfluence]]
 - [[Zeely AI]]

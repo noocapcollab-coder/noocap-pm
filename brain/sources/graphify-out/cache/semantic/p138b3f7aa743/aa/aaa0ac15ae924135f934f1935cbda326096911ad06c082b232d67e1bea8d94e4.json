@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_udemy", "label": "Udemy", "file_type": "document", "source_file": "brands/udemy.md", "_origin": "semantic"}], "edges": [{"source": "brands_udemy", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/udemy.md", "_origin": "semantic"}], "hyperedges": []}

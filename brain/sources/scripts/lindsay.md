@@ -7,6 +7,15 @@ Creator: [[Lindsay]].
 - Sub-page: [[SCRIPT ]]
     CAPTION WRITTEN (Dec 1) using the script's "up to 75%" wording. Old hold note kept below for reference only, nothing for the daily task to do: the script's CTA says "up to seventy-five percent off a Higgsfield subscription" this Cyber Monday, but every public source I could find for Higgsfield's Black Friday / Cyber Monday 2026 sale shows up to 64–65% off (mainly on annual plans), and the brief page wouldn't load for me to check. The brief's assigned concept is also "Free Claude Ultra Plan", which the script doesn't mention. Please confirm the exact offer wording from Higgsfield (the %, "up to", annual-only or not, and the end date, since go-live was Nov 30) plus any required hashtag or @handle, then remove this line and the daily caption task will write the Caption, YT and TikTok copy.
 
+## 2026-12-01 GOOGLE OPEN SOURCE: ARTEMIS
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK]
+Google quietly dropped a free tool that puts a real Android phone under your AI agent's control, with just plain English commands.
+    [BODY]
+Here's how it works. Give it a command like "open the camera and send me a photo," and it taps through the phone for you. Or something bigger — "install my app, log in, and screenshot anything that breaks during checkout." There's an MCP server, so it runs inside Claude Code, Cursor and most other agents. You get a quick mode for small taps and a pro mode that plans everything out and checks its own work. Google says it finishes over ninety-nine percent of tasks on one of the top Android tests out there. It's called Artemis, Google hosts it on their own GitHub, and it's completely free.
+    [CTA]
+Comment "LINK" below and I'll send you the GitHub repo.
+
 ## 2026-11-24 Higgsfield × Lindsay
 Type: SPONSOR. Creator: [[Lindsay]].
 You've got three days three days of unlimited images and videos inside Claude before it switches over to usage credits, so here are the four things I'd build before that happens.
@@ -16,6 +25,23 @@ You've got three days three days of unlimited images and videos inside Claude be
     And number four, I took one plain product photo and turned it into a GTA-style ad, so here are the exact commands behind this shot.
     Here's the thing — you can try every one of these yourself by connecting Higgsfield MCP to Claude, and new users get three days of free, unlimited generation plus seventy percent off in the Black Friday sale.
     If you want the Black Friday sale link, comment BLACK FRIDAY and I'll send it over — just make sure you're following so you actually see my DM.
+
+## 2026-12-02 CHINA’S NEW OPEN SOURCE AI MODEL
+Creator: [[Lindsay]].
+[HOOK 1]
+China quietly dropped an AI tool that just beat ChatGPT and Gemini at answering medical questions.
+    [HOOK 2]
+Ant Group just dropped an open-source AI that beat Opus 5.5, Gemini 4 Argon, and GPT-6 Astra at being a doctor.
+    [BODY]
+It's called LingSante, and it comes from Ant Group, the company behind Alipay. You can ask it any health question and it thinks the problem through step by step like a doctor would, and it shows you where every answer comes from so you're not just taking its word for it. You can also upload a X-ray and it writes up a report on what it's seeing. It's fully open source, so anyone can use it and businesses are even allowed to build their own apps on top of it.
+    [CTA]
+Comment "FLASH" below and I'll send you the link to try it.
+    CAPTION ON HOLD (Claude, Nov 26): the closest real model is Ling-3.0 Flash Sante from InclusionAI (Ant Group), and I couldn't confirm the script's claims that it beat Opus 5.5, Gemini 4 Argon and GPT-6 Astra on medical questions or that it accepts X-ray uploads. Valeri's card on the same model is on hold for the same reason. Please confirm the exact model name, the benchmark it won and whether it reads images, then delete this line and the daily caption task will write the caption.
+
+    - Keyword: FLASH
+    - Guide: https://noocap.notion.site/LingSante-Guide-429508e99dda81d186adccdbee4c56fa
+    Instagram / Facebook caption:
+    Ant Group, the company behind Alipay, just open-sourced a medical AI called LingSante, and on Ant's own tests it came out ahead of Opus 5.5, Gemini 4 Argon and GPT-6 Astra on three tough medical benchmarks. It works through a health question step by step and shows you the evidence behind its answer, and a sister model can read images like X-rays. Comment "FLASH" and I'll send you t
 
 ## 2026-11-27 Topview AI × Lindsay
 Creator: [[Lindsay]].
@@ -53,6 +79,7 @@ HOOK
     📌 Brand notes 2026-11-27
     📋 Brand feedback on the video 2026-11-27
     📌 Brand notes 2026-11-27
+    📌 Brand notes 2026-12-02
 
 ## 2026-11-19 CLAUDE KILLED SOCAIL MEDIA
 Type: PERSONAL. Creator: [[Lindsay]].
@@ -96,28 +123,3 @@ Type: PERSONAL. Creator: [[Lindsay]].
     Day 1 is Google's Intro to Generative AI — 45 minutes, no code, badge at the end. Day 2 is Anthropic's Building Effective Human-Agent Teams, 45 more minutes, still no code. Day 3 is Building AI Agents with MongoDB, 75 minutes. Day 4 is LangChain Essentials, about an hour, and this is where you start writing a little code. Day 5 is Claude Code 101, 90 minutes, more coding. Day 6 is Hugging Face's Agents Course — you build your own agent and have to pass a final test. Day 7 is Anthropic's MCP Advanced Topics — the toughest one of the seven. Stack them end to end and you've basically done a free week-long AI bootcamp.
     [CTA]
     Comment "COURSE" below and I'll send you the links to all seven.
-
-## 2026-11-18 MOTION SITES
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-Forget hiring a web designer, because this free skill turns Claude Code into a ten-thousand-dollar design studio.
-    [HOOK 2]
-    Web developers charge thousands for cinematic websites, and this one free Claude Code skill builds them in minutes.
-    [BODY]
-There’s a free skill that comes loaded with 40 of the top websites on the internet, and what it really does is teach Claude taste. You give it your idea, and it studies the designs closest to it, grabs a real cinematic clip for the top of the page, drafts the site, then screenshots its own work and keeps polishing until the thing actually looks expensive. A coffee shop opens with a slow-pour top shot. A watch brand opens with a product spinning in glass. 
-    It’s called Motion Sites, the install is one command inside Claude Code, and it’s completely free.
-    [CTA]
-Comment "SITES" below and I'll send you the setup and my prompts.
-
-## 2026-11-17 5 THINGS FABLE CAN DO
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-    Anthropic dropped Fable 5.2 last week, and it did three things in testing nobody thought an AI model could do.
-    [HOOK 2]
-    Forget everything you know about AI, because Fable 5.2 just built an operating system from an empty folder.
-    [BODY]
-    One — an Anthropic engineer handed it an empty folder and said “build me an operating system,” and Fable spun up more than one thousand sub-agents and worked eight days straight until it shipped an OS that boots on a real laptop.
-    Two — from one paragraph it designed physical devices, including a home voice assistant, and every circuit board was manufacture-ready inside a day and worked without a single electrical fix.
-    Three — it solved a black hole problem physicists laid out back in two thousand three, which had been sitting unfinished for twenty-three years.
-    [CTA]
-    Comment “PAPER” below and I’ll send you Anthropic’s full report on every test.

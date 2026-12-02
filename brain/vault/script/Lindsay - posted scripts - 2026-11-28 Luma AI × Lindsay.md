@@ -20,6 +20,7 @@ HOOK
     📌 Brand notes 2026-11-27
     📋 Brand feedback on the video 2026-11-27
     📌 Brand notes 2026-11-27
+    📌 Brand notes 2026-12-02
 
 ## Links
 - [[Lindsay]]
