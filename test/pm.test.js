@@ -4350,3 +4350,13 @@ test('only notes marked for the brand go into a script email (CapCut x Brad, Dec
   assert.equal(brandNotes('Notes for the brand:', 'The hook is performing well right now.'), 'The hook is performing well right now.');
   assert.equal(brandNotes('Notes:', ''), '');
 });
+
+// System check Dec 2 (CapCut x Lindsay): a reply told the brand we had to get the details 'from Harsh'
+test('a brand email that names our own team as the hold-up needs Harsh (CapCut x Lindsay, Dec 2)', async () => {
+  const { checkDraft, namesInternal } = await import('../lib/outbox.js');
+  const bad = "Hi Sophie,<br /><br />For the affiliate link and DM automation, the OneLink, and the first video's Ad Code, we'll need to get those details from Harsh and send them over separately.<br /><br />Best,<br />Lindsay's Team";
+  assert.equal(namesInternal(bad), true);
+  assert.ok(checkDraft({ body: bad, creator: 'Lindsay' }).issues.some((i) => /names someone on our team/.test(i)));
+  assert.equal(namesInternal("Hi Harsh,<br /><br />Here is the invoice.<br /><br />Best,<br />Duncan's Team"), false);
+  assert.equal(namesInternal("Hi Sophie,<br /><br />Here is the ad code for the first video.<br /><br />Best,<br />Lindsay's Team"), false);
+});
