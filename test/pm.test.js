@@ -4382,3 +4382,12 @@ test('system check Dec 2: a payout "to your bank account" is not a bank-details 
   assert.ok(finishedDealInquiry({ threadId: 'luma1', text }, { event: 'brand_reply', from_role: 'brand' }, deals)?.invite);
   assert.equal(campaignInviteIn('We are interested in working with you.'), false);
 });
+
+test('system check Dec 2: a boolean info_needed never reaches Harsh as "is asking for: true" (Luma AI x Lindsay)', async () => {
+  const { askNeed } = await import('../lib/whatsapp.js');
+  const msg = 'Your proposed budget was $1200. Could you please confirm whether your previous $1200 budget already includes the 30-day ad rights, or if you charge an additional fee for them?';
+  assert.match(askNeed(true, msg), /^an answer to their question: "Could you please confirm whether/);
+  assert.match(askNeed('true', msg), /^an answer to their question/);
+  assert.equal(askNeed('Lindsay\'s ad code', msg), "Lindsay's ad code");
+  assert.equal(askNeed(null, 'Thanks.'), 'an answer to their latest email (below)');
+});
