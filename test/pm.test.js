@@ -4370,3 +4370,15 @@ test('a signature email line is never read as billing details', async () => {
   assert.equal(I.readBilling(JSON.stringify({ company_name: 'Email: jenny@viralvibe.llc', email: 'jenny@viralvibe.llc' })), null);
   assert.equal(I.readBilling(JSON.stringify({ company_name: 'Viral Vibe LLC', email: 'jenny@viralvibe.llc' })).company_name, 'Viral Vibe LLC');
 });
+
+test('system check Dec 2: a payout "to your bank account" is not a bank-details ask, and a month campaign invite opens a deal (Luma AI x Lindsay)', async () => {
+  const { asksOtherPayment } = await import('../lib/invoiceguard.js');
+  assert.equal(asksOtherPayment("Once we receive the payment from the brand, we'll immediately release your payment to your bank account."), null);
+  assert.equal(asksOtherPayment('Could you share your bank account details for the transfer?'), 'Bank transfer');
+  const { campaignInviteIn, finishedDealInquiry } = await import('../lib/inbox.js');
+  const text = 'Have a good new! Luma is interested in working with you for its December campaign with the following deliverables: 1 dedicated Instagram Reel.';
+  assert.ok(campaignInviteIn(text));
+  const deals = [{ threadId: 'luma1', brand: 'Luma AI', stage: 'Invoiced', creator: 'Lindsay' }];
+  assert.ok(finishedDealInquiry({ threadId: 'luma1', text }, { event: 'brand_reply', from_role: 'brand' }, deals)?.invite);
+  assert.equal(campaignInviteIn('We are interested in working with you.'), false);
+});
