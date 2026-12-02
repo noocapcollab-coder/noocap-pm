@@ -4360,3 +4360,13 @@ test('a brand email that names our own team as the hold-up needs Harsh (CapCut x
   assert.equal(namesInternal("Hi Harsh,<br /><br />Here is the invoice.<br /><br />Best,<br />Duncan's Team"), false);
   assert.equal(namesInternal("Hi Sophie,<br /><br />Here is the ad code for the first video.<br /><br />Best,<br />Lindsay's Team"), false);
 });
+
+// Dreamina x Chris, Nov 27: Jenny's signature "Email: jenny@viralvibe.llc" was read as the company (it ends in .llc),
+// so the deal looked billed and the billing reminders stopped
+test('a signature email line is never read as billing details', async () => {
+  const I = await import('../lib/invoicing.js');
+  const sig = 'Also, we will need an official invoice from your side.\nJenny, BD\nMobile: +86 17623670242\nEmail: jenny@viralvibe.llc';
+  assert.equal(I.billingFromText(sig, 'jenny@viralvibe.llc'), null);
+  assert.equal(I.readBilling(JSON.stringify({ company_name: 'Email: jenny@viralvibe.llc', email: 'jenny@viralvibe.llc' })), null);
+  assert.equal(I.readBilling(JSON.stringify({ company_name: 'Viral Vibe LLC', email: 'jenny@viralvibe.llc' })).company_name, 'Viral Vibe LLC');
+});
