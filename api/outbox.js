@@ -13,7 +13,7 @@ import { hookAllowed } from '../lib/hook.js';
 
 // The PM's own hook secret (held by n8n, never the dashboard password) may do the few things Harsh asks Claude to do
 // for him: send an approved draft and raise-and-send an invoice (Harsh, Nov 28: "that's your job not mine")
-const HOOK_ACTIONS = ['send', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity'];
+const HOOK_ACTIONS = ['send', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open'];
 
 export default async function handler(req, res) {
   const peek = req.method === 'POST' ? (typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body || '{}'); } catch { return {}; } })() : req.body || {}) : {};
@@ -53,6 +53,10 @@ export default async function handler(req, res) {
     if (action === 'stripe-identity') {
       const I = await import('../lib/invoicing.js');
       return res.status(200).json(await I.creatorStripeIdentity(String(body.creator || '')));
+    }
+    if (action === 'stripe-open') {
+      const I = await import('../lib/invoicing.js');
+      return res.status(200).json({ open: await I.openInvoicesReport() });
     }
     if (action === 'stripe-payments') {
       const I = await import('../lib/invoicing.js');
