@@ -26,3 +26,13 @@ test('a real approval that also mentions a later review stays script_approved', 
   const x = applyTextGuards({ from_role: 'brand', event: 'script_approved' }, { text: "The script is approved. We'll review the draft video when you send it." });
   assert.equal(x.event, 'script_approved');
 });
+
+// System check Dec 2 night: the 17:00 UTC test bank read the same email as script_changes.
+test("\"we'll review the script\" is never script changes either (fotor-will-review-script-nov20)", async () => {
+  const { asksForChanges } = await import('../lib/inbox.js');
+  const x = applyTextGuards({ from_role: 'brand', event: 'script_changes', feedback: 'review the script', needs_reply: false }, { text: fotor });
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(asksForChanges(fotor), false);
+  const y = applyTextGuards({ from_role: 'brand', event: 'script_changes' }, { text: "We'll review it again after you make a few changes: please shorten the hook." });
+  assert.equal(y.event, 'script_changes');
+});

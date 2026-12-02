@@ -390,7 +390,7 @@ async function onText(st, text, quotedText = '') {
     if (await showDrafts(st, `${t}\n${quotedText}`)) return;
     // Falling back to the draft we were just on only for a plain "show me the mail" question, never for a long
     // message that merely contains the word "email" (a forwarded brief, an instruction)
-    const askShow = t.length < 90 && /\b(show|see|what|where|which|read)\b/i.test(t) && /\b(draft(ed)?|e-?mail|mail|reply|wrote|written)\b/i.test(t);
+    const askShow = t.length < 90 && asksForOurDraft(t);
     if (focus && askShow && await showDraftById(st, focus)) return;
   }
 
@@ -477,6 +477,18 @@ export async function namesOtherBrand(text, draftId, { deals, drafts } = {}) {
   const d = drafts.find((x) => x.id === draftId);
   if (!d?.brand) return true;
   return !named.some((b) => brandKey(b) === brandKey(d.brand));
+}
+
+// "Show me the mail" / "what's the reply you drafted?" asks for OUR draft. A question that merely mentions an email
+// ("There must be a message where we share the email for them to give us access to the tool") is a question for the
+// brain: system check Dec 2 night, Pratham asked it twice at 12:46 and 12:47 UTC and got the HoneyBook draft card back
+// both times instead of an answer. Pure.
+export function asksForOurDraft(text) {
+  const t = String(text || '');
+  if (/\b(e-?mail|mail)\s+(account|address|id|login)\b/i.test(t)) return false;
+  return /\b(draft(ed)?|wrote|written)\b/i.test(t)
+    || /\b(show|see|read|open)\b[^.?!\n]{0,20}\b(e-?mail|mail|reply)\b/i.test(t)
+    || /\b(what|which|where)('?s| is| was)?\b[^.?!\n]{0,15}\b(e-?mail|mail|reply)\b[^.?!\n]{0,25}\b(you|we)\b[^.?!\n]{0,15}\b(made|sending|send|sent|wrote|drafted|prepared)\b/i.test(t);
 }
 
 async function focusDraft(st, quotedText = '') {
