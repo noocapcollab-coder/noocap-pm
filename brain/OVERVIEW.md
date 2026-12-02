@@ -1,6 +1,6 @@
-# NOOCAP second brain (built 13 Nov 2026)
+# NOOCAP second brain (rebuilt 2 Dec 2026)
 
-The agency's knowledge in one place, rebuilt every Sunday. **No money is stored in it** (amounts are replaced with [amount]); live stages, rates and payments stay in the PM's tools and the revenue dashboard.
+The agency's knowledge in one place, rebuilt every night. **No money is stored in it** (amounts are replaced with [amount]); live stages, rates and payments stay in the PM's tools and the revenue dashboard.
 
 ## Where it lives
 - Team page (search + map): https://claude.ai/artifact/LxWHkkkrQtdCYAnEJ1kHFn
@@ -8,11 +8,12 @@ The agency's knowledge in one place, rebuilt every Sunday. **No money is stored 
 - PM on WhatsApp / HQ chat: the `search_brain` tool answers "how do we…", brand history, creator styles, SOPs, rules and lessons
 
 ## What is in it
-- brands/: one page per brand (430+): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
+Size on 2 Dec 2026: 667 pages on the team page, 2,242 Obsidian notes in vault/, and a graph of 767 nodes and 841 edges in 78 communities.
+- brands/: one page per brand (595): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
 - creators/: each creator and the brands they worked with
 - editing/: house style, graphics, and Chris, Lindsay, Nicole, Valeri style files and playbooks (motion-studio)
 - rules/ and lessons/: PM memory (what Harsh and Pratham taught it) and the PM's lessons from mistakes
-- pages/: Lindsay and Valeri design files; the SOP Library joins once it is shared with the PM's Notion integration
+- pages/: the SOP Library and its 14 SOPs, plus the Lindsay and Valeri design files
 - systems/: the n8n automations
 
 ## How it is rebuilt
@@ -35,7 +36,7 @@ The agency's knowledge in one place, rebuilt every Sunday. **No money is stored 
 - **Flova Brand Variations** — brands_flova [INFERRED 0.90]
 - **Fotor Brand Variations** — brands_fotor, brands_fotoragent [INFERRED 0.90]
 
-## Communities (53 total, 43 thin omitted)
+## Communities (snapshot from 13 Nov; the 2 Dec graph has 78, see graphify-out/GRAPH_REPORT.md)
 
 ### Community 0 - "Chris brand deals"
 Cohesion: 0.01
