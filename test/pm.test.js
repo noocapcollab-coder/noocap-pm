@@ -4447,3 +4447,13 @@ test('platform deals (Faved) never get an auto invoice or billing ask (Weglot x 
   assert.ok(!collectsOnPlatform({ brandEmail: 'mia@growmaxvalue.com' }));
   assert.equal(needsBillingAsk({ stage: 'Posted', brandEmail: 'creators@faved.com', billing: '' }), false);
 });
+
+test('second reader sees the deal posted links and knows {{invoice_link}} is filled at send (Weglot x Lindsay, Dec 3)', async () => {
+  const { readerDealFacts } = await import('../lib/verify.js');
+  const f = readerDealFacts({ postedLinks: 'https://www.tiktok.com/@lindsaygonzales\\_ai/video/7713748489590623501<br />https://www.youtube.com/watch?v=\\_tbS09EctiM', invoiceAmount: 1300 });
+  assert.ok(f.includes('https://www.tiktok.com/@lindsaygonzales_ai/video/7713748489590623501'));
+  assert.ok(f.includes('https://www.youtube.com/watch?v=_tbS09EctiM'));
+  assert.ok(f.includes('$1300'));
+  assert.ok(f.includes('{{invoice_link}} is not a placeholder'));
+  assert.ok(!readerDealFacts({}).includes('Posted links'));
+});
