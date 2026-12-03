@@ -4391,3 +4391,26 @@ test('system check Dec 2: a boolean info_needed never reaches Harsh as "is askin
   assert.equal(askNeed('Lindsay\'s ad code', msg), "Lindsay's ad code");
   assert.equal(askNeed(null, 'Thanks.'), 'an answer to their latest email (below)');
 });
+
+// System check Dec 3 (Valchy AI x Valeri): "the project is paused for now ... I'll reach out as soon as I have an
+// update" sets the brand's own clock, so no chase three days later (rule 87)
+test('a paused project with "I\'ll reach out" holds the follow-up (Valchy AI x Valeri, Dec 3)', async () => {
+  const { followupWaitsForBrand } = await import('../lib/brandclock.js');
+  const transcript = `📨 2026-11-30 · us (NOOCAP) · Re: x\nHi Kico,\nJust checking in.\n\n📨 2026-11-30 · brand ("Kico He" <kico@partnerly.us>) · Re: x\nHi Valchy,\n\nSorry for the delayed reply, and thank you for following up.\n\nI'll be honest with you: the product this campaign is built around is going into a new update, so the project is paused for now. I'm not going to send the contract or the brief until things are moving again.\n\nThe $700 we locked in still stands. I'll reach out as soon as I have an update.\n\n📨 2026-11-30 · us (NOOCAP) · Re: x\nNo worries at all.`;
+  assert.ok(followupWaitsForBrand(transcript, '2026-12-03'));
+  assert.equal(followupWaitsForBrand(transcript, '2026-12-20'), null);
+  // A plain "we'd like it live next week" is still not a clock
+  assert.equal(followupWaitsForBrand('📨 2026-11-30 · brand (A <a@b.co>) · x\nWe would like to post it soon, any news?', '2026-12-03'), null);
+});
+
+// System check Dec 3 (Dreamina x Chris, CapCut x Brad): the hourly reply check must find the inbox's "already asked
+// Harsh" mark for the same brand email, whichever day (UTC or IST) it was stamped with
+test('the reply check knows the WhatsApp ask marks for a brand email (Dreamina x Chris, Dec 3)', async () => {
+  const { askMarks } = await import('../lib/unanswered.js');
+  const { owedMark } = await import('../lib/owed.js');
+  const at = Date.parse('2026-12-02T20:30:00Z'); // 02:00 IST on Dec 3
+  const marks = askMarks('deal-1', at);
+  assert.ok(marks.includes(owedMark('deal-1', '2026-12-02')));
+  assert.ok(marks.includes(owedMark('deal-1', '2026-12-03')));
+  assert.deepEqual(askMarks('', at), []);
+});
