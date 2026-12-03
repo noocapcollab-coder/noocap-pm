@@ -4439,3 +4439,11 @@ test('a done tracker row moves a card on a board outside BOARDS by its Video ID 
   } finally { globalThis.fetch = real; }
   void N;
 });
+
+test('platform deals (Faved) never get an auto invoice or billing ask (Weglot x Lindsay, Dec 3)', async () => {
+  const { collectsOnPlatform, needsBillingAsk } = await import('../lib/invoicing.js');
+  assert.ok(collectsOnPlatform({ brandEmail: 'creators@faved.com' }));
+  assert.ok(collectsOnPlatform({ brandEmail: 'x@y.com', deliverables: 'Paid sponsorship video, booked through Faved' }));
+  assert.ok(!collectsOnPlatform({ brandEmail: 'mia@growmaxvalue.com' }));
+  assert.equal(needsBillingAsk({ stage: 'Posted', brandEmail: 'creators@faved.com', billing: '' }), false);
+});
