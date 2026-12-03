@@ -13,7 +13,7 @@ import { hookAllowed } from '../lib/hook.js';
 
 // The PM's own hook secret (held by n8n, never the dashboard password) may do the few things Harsh asks Claude to do
 // for him: send an approved draft and raise-and-send an invoice (Harsh, Nov 28: "that's your job not mine")
-const HOOK_ACTIONS = ['send', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before'];
+const HOOK_ACTIONS = ['send', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf'];
 
 export default async function handler(req, res) {
   const peek = req.method === 'POST' ? (typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body || '{}'); } catch { return {}; } })() : req.body || {}) : {};
@@ -63,6 +63,16 @@ export default async function handler(req, res) {
     if (action === 'revenue-paid-before') {
       const R = await import('../lib/revenue.js');
       return res.status(200).json(await R.markPaidBefore(String(body.creator || ''), String(body.before || ''), { dry: !!body.dry }));
+    }
+    // Platform deals (Faved, creator.co) take a finalized invoice PDF uploaded on their deal page, not an email (Weglot x
+    // Lindsay via Faved, Harsh Dec 3). Raised and finalized in the creator's Stripe with their payment details on it;
+    // the PDF goes to Harsh on WhatsApp. Nothing is emailed to the brand.
+    if (action === 'invoice-platform-pdf') {
+      const I = await import('../lib/invoicing.js');
+      const r = await I.invoicePdfForPlatform(body.deal, { amountUsd: body.amount, billingText: body.bill_to });
+      let delivered = false;
+      try { const W = await import('../lib/whatsapp.js'); const s = await W.sendContract({ text: `🧾 Invoice ${r.number} for ${r.deal.brand} x ${r.deal.creator}, $${r.amount}, billed to ${r.billed_to}. Upload this PDF where the brand asked.`, files: [r.pdf], label: 'invoice' }); delivered = (s.sent || 0) + (s.queued || 0) > 0; } catch (e) { console.error('platform invoice to WhatsApp', e.message); }
+      return res.status(200).json({ ok: true, invoice: r.number, amount: r.amount, billed_to: r.billed_to, pdf_sent_on_whatsapp: delivered, pdf_b64: r.pdf?.data || null });
     }
     if (action === 'stripe-open') {
       const I = await import('../lib/invoicing.js');
