@@ -4421,3 +4421,21 @@ test('the reply check knows the WhatsApp ask marks for a brand email (Dreamina x
   assert.ok(marks.includes(owedMark('deal-1', '2026-12-03')));
   assert.deepEqual(askMarks('', at), []);
 });
+
+test('a done tracker row moves a card on a board outside BOARDS by its Video ID (VIBE CODED APPS, Harsh, Dec 3)', async () => {
+  const { moveCardById } = await import('../lib/intake.js');
+  const calls = [];
+  const N = await import('../lib/notion.js');
+  const page = { id: 'p1', parent: { data_source_id: 'ds1' }, properties: { IDEA: { type: 'title', title: [{ plain_text: 'VIBE CODED APPS' }] }, Status: { type: 'status', status: { name: '7- In Edit' } } } };
+  const schema = { properties: { Status: { status: { options: [{ name: '7- In Edit' }, { name: '10- To Post' }, { name: '12- Posted' }] } } } };
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url, o = {}) => { calls.push([o.method || 'GET', String(url)]); const body = /pages\/p1$/.test(url) && (o.method || 'GET') === 'GET' ? page : /data_sources\/ds1$/.test(url) ? schema : {}; return new Response(JSON.stringify(body), { status: 200, headers: { 'content-type': 'application/json' } }); };
+  try {
+    const line = await moveCardById('p1', 10, [7, 8, 9]);
+    assert.equal(line, 'VIBE CODED APPS: 7- In Edit → 10- To Post');
+    assert.ok(calls.some(([m, u]) => m === 'PATCH' && /pages\/p1$/.test(u)));
+    page.properties.Status.status.name = '12- Posted';
+    assert.equal(await moveCardById('p1', 10, [7, 8, 9]), null); // never backwards
+  } finally { globalThis.fetch = real; }
+  void N;
+});
