@@ -69,13 +69,14 @@ export default async function handler(req, res) {
     // the PDF goes to Harsh on WhatsApp. Nothing is emailed to the brand.
     if (action === 'invoice-platform-pdf') {
       const I = await import('../lib/invoicing.js');
-      const r = await I.invoicePdfForPlatform(body.deal, { amountUsd: body.amount, billingText: body.bill_to });
+      const r = await I.invoicePdfForPlatform(body.deal, { amountUsd: body.amount, billingText: body.bill_to, stripeBankOnly: !!body.stripe_bank_only });
       let delivered = false;
       try { const W = await import('../lib/whatsapp.js'); const s = await W.sendContract({ text: `🧾 Invoice ${r.number} for ${r.deal.brand} x ${r.deal.creator}, $${r.amount}, billed to ${r.billed_to}. Upload this PDF where the brand asked.`, files: [r.pdf], label: 'invoice' }); delivered = (s.sent || 0) + (s.queued || 0) > 0; } catch (e) { console.error('platform invoice to WhatsApp', e.message); }
       return res.status(200).json({ ok: true, invoice: r.number, amount: r.amount, billed_to: r.billed_to, pdf_sent_on_whatsapp: delivered, pdf_b64: r.pdf?.data || null });
     }
     if (action === 'invoice-drop-manual-bank') {
       const I = await import('../lib/invoicing.js');
+      // only a draft can change its footer: an open invoice is voided and raised again instead
       const r = await I.dropManualBankDetails(String(body.creator || ''), String(body.invoice || ''));
       return res.status(200).json({ ok: true, number: r.number, status: r.status, pdf_b64: r.pdf });
     }
