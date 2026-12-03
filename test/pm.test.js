@@ -3943,7 +3943,14 @@ test('posting calendar: run times, queues and who posts what (Harsh, Nov 28)', a
   assert.equal(runs.length, 3); // 6:47 PM, 9:47 PM, 5:47 AM next day
   assert.equal(A['valeri-ttyt'].plan(v.queue, runs)[1].at, runs[1]);
   // Lindsay: three slots per run, 7 PM New York then 7 PM and 10 PM IST
-  const lq = A['lindsay-ttyt'].pick([1, 2, 3, 4].map((i) => card({ t: 'v' + i, s: '10- To Post', d: '2026-11-2' + i })));
+  const lq = A['lindsay-ttyt'].pick([1, 2, 3, 4].map((i) => card({ t: 'v' + i, s: '10- To Post', d: '2026-11-2' + i, raw: { Hook: 'Hook A' } })));
+  // Dec 3: a card the editors already moved to 12- Posted (Instagram live) still goes to TikTok + YouTube; no Hook never posts
+  const lp2 = A['lindsay-ttyt'].pick([
+    card({ t: 'igdone', s: '12- Posted', d: '2026-12-02', raw: { Hook: 'Hook A' } }),
+    card({ t: 'nohook', s: '12- Posted', d: '2026-12-01', raw: {} }),
+    card({ t: 'alldone', s: '12- Posted', d: '2026-11-30', raw: { Hook: 'Hook B', 'TikTok Status': 'Posted', 'YouTube Status': 'Posted' } }),
+  ]);
+  assert.deepEqual(lp2.queue.map((c) => c.title), ['igdone']);
   const lr = A['lindsay-ttyt'].runs(Date.parse('2026-11-28T01:00:00Z'), Date.parse('2026-11-30T01:00:00Z'));
   const lp = A['lindsay-ttyt'].plan(lq.queue, lr);
   assert.equal(lp.length, 4);
