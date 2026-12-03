@@ -12,14 +12,14 @@ HISTORY:
 2026-11-24 brand accepted new timeline and added Black Friday promo context.
 2026-11-25 us sent the revised script for review.
 2026-11-27 brand provided feedback on the revised script, requested a Skool collaboration, and requested a design mockup or demo.
-2026-11-27 us confirmed receipt of notes and promised revised script.
 2026-11-30 us sent the updated script and proposed a Skool collaboration for an additional 3000.
 2026-12-01 brand approved the updated script and requested a website demo or design mockups before filming begins.
-2026-12-02 us requested additional account credits to finalize the demo.
+2026-12-02 us requested additional account credits and provided the account email lindsay@automateaiconsulting.com.
+2026-12-03 us followed up on account access and credits.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: check account upgrade and add credits for lindsay@automateaiconsulting.com.
+OPEN NOW: Waiting on brand: add credits and account access for lindsay@automateaiconsulting.com.
 
 ## Links
 - [[Atoms]]

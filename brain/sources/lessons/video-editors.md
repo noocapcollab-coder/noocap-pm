@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Auto-post routines must read a view that includes 12- Posted cards
+When: Any TikTok/YouTube auto-post that reads a creator board
+Do: Read a view with no Status filter (or one that keeps 10, 11 and 12), because editors mark a card 12- Posted once Instagram is live, before the TikTok/YouTube slot
+Never: Read a board view that hides 12- Posted cards
+Seen 1 time(s). Source: Harsh correction.
 ## A bare 'These are approved' on a cut with the brand approves the video
 When: A brand's whole email is a greeting, 'These are approved' / 'Approved!' / 'Both are approved' and a sign-off, while a cut is with them
 Do: File it as video_feedback with the video approved (row to To Post, deal Approved); at a script stage the same words approve the script
@@ -196,4 +201,4 @@ Seen 1 time(s). Source: Rulebook.
 When: A brand sends notes on a cut or a script
 Do: Put the notes on the right video row and send them to the editor (cut) or the script writer (script). Reply to the brand with the fixed acknowledgement from Reply Templates (video_changes_ack / script_changes_ack: thanks, revised cut or script in 1 to 2 working days), every round, on its own. After the editor is done, send the revised-cut email.
 Never: Write an AI reply to change notes (no promises of reshoots, new presenters or 'we'll check with our editor'). The fixed acknowledgement is NOT this: it always goes (Harsh, Nov 26).
-Seen 3 time(s). Source: Rulebook.
+Seen 4 time(s). Source: Rulebook.

@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Invoiced
+Stage: Paid
 Last brand reply 2026-11-30, our last reply 2026-11-30.
 AGREED: Rate: [amount]. Deliverables: 1 short video (Huedini campaign), crossposting to Instagram and TikTok. Usage rights: Not specified. Payment terms: Net 30. Agreed dates: None specified.
 HISTORY:

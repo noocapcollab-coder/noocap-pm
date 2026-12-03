@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand that points to the contract or a W-9 for billing has answered the billing ask
+When: The brand replies to our billing-details request by saying the details are in the signed contract or agreement, or sends a W-9 / vendor form for us to fill in
+Do: Treat the billing ask as answered and hand the invoice and the form to Harsh (rule 89)
+Never: Send another billing-details request or reminder to that brand
+Seen 1 time(s). Source: System check.
+## Platform invoices (Faved, creator.co) carry one set of bank details and never get an emailed invoice
+When: Invoicing a deal booked through Faved or creator.co
+Do: Make the platform PDF with only Stripe's bank-transfer block when the creator's Stripe has bank transfers on; Harsh uploads it
+Never: Print our Relay/bank details next to Stripe's, or auto-draft an invoice email or billing ask to the platform
+Seen 1 time(s). Source: Harsh correction.
 ## Money going to our bank account is not a request for our bank details
 When: A brand or agency says it will release, transfer or send the payment to the creator's bank account (usually explaining its payment timeline) after our invoice went out with a Stripe pay link
 Do: Read it as a payment timeline. Record the date they gave on the deal and send nothing, or at most a one-line thanks if no one on our side has answered yet. Bank or PayPal details go only when the brand asks for them or says it can't use the pay link.

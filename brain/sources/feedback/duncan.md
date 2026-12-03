@@ -5,6 +5,7 @@ What brands asked us to change after seeing a cut. Read before editing the next 
 ## 2026-12-02 Riverside × Duncan
 Brand: [[Riverside]]. Creator: [[Duncan]]. Editor: Sumith. Revisions: 1.
 Change all b-roll to be your b-roll using the platform
+Write the prompts out a bit larger on screen so they are easier to read
 
 ## 2026-12-01 STICK ANIMATION WITH CLAUDE SKILL
 Creator: [[Duncan]]. Editor: Prabal. Revisions: 0.

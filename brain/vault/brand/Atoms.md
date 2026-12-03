@@ -5,17 +5,27 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Atoms, an AI-powered platform for building business tools and websites, comes to us directly.
+WHO: Atoms, an AI tool/platform. They come to us directly.
 
-CONTACTS: May (xiaohua su, may@atoms.dev) is the contact person at Atoms. We reply all on email threads, copying noocapcollab@gmail.com and collab@automateaiconsulting.com.
+CONTACTS:
+May (xiaohua su, may@atoms.dev), brand contact.
+CC: collab@automateaiconsulting.com, noocapcollab@gmail.com.
+Always reply all.
 
-DEALS: Atoms x Lindsay, 1 dedicated YouTube video (English), sponsorship slot in early December 2026, [amount]USD, stage Script Approved.
+DEALS:
+Lindsay | 1 dedicated YouTube video (English), late November / early December 2026 slot | [amount] | Script Approved | Agreed dates: late November / early December 2026.
 
-HOW THEY WORK: We coordinate via email. Script goes through reviews with May, though fine-tuned scripts do not need to go back to them once agreed. The brand requires a website demo or design mockups for review before filming begins. They also wanted mobile demonstrations of the quote page and dashboard. Skool community collaboration is tabled until after the YouTube video goes live.
+HOW THEY WORK:
+Always reply all on the email thread and include noocapcollab@gmail.com and collab@automateaiconsulting.com.
+The script has been fine-tuned and approved by the brand; it does not need to go back to them.
+Before filming, we must share a website design mockup or demo with the brand for review (built around a window-company instant quote tool / deposit system).
+Account email for the platform upgrade/access: lindsay@automateaiconsulting.com.
 
-WATCH OUT: The legal contract template includes a no payout clause, but May confirmed the [amount]fee applies and should be verified before signing.
+WATCH OUT:
+The contract compensation clause is written as no payout only because it is their legal template, but May confirmed they won't require any payout and the [amount]fee applies. Read it carefully before signing.
 
-OPEN NOW: Waiting on May (Atoms) to confirm the account upgrade and add credits for lindsay@automateaiconsulting.com so we can finalize the website demo and move to production.
+OPEN NOW:
+Waiting on brand: add credits and grant MAX plan access for lindsay@automateaiconsulting.com. Next move is on May/Atoms.
 
 
 ## Links

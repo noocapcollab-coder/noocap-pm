@@ -1,0 +1,17 @@
+---
+type: lead
+---
+Contact Name: Heather
+Next Step: Replied 2026-12-02, waiting on the brand
+Platforms: Instagram
+Last Our Email: 2026-12-02
+Last Brand Email: 2026-12-02
+Thread Subject: One last Reel Paid Partnership before 2026 wraps?
+Status: Waiting on brand
+Creator: Chris
+Type: Unclear
+Brand Email: heather@hellocardboard.live
+
+## Links
+- [[Cardboard AI]]
+- [[Chris]]

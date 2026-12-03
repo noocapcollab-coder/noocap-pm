@@ -5,24 +5,25 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: PromoCut is an app offering video editing and translation features. They operate through an agency named Quil Media.
+WHO: PromoCut, an app providing video editing and translation features. They work through an agency named Quil Media.
 
 CONTACTS:
-Nicole Rodrigues, nicole@quilmedia.com, Quil Media agency
+Nicole Rodrigues, nicole@quilmedia.com, Quil Media agency, signs as Nicole / Nicole Rodrigues, must be copied with partnerships@ninjaaitools.com and hamza@quilmedia.com
 Hamza Tariq, hamza@quilmedia.com, Quil Media agency
-Partnerships team, partnerships@ninjaaitools.com, copied on threads
 
 DEALS:
-PromoCut x Brad: 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts, rate not confirmed, Submitted stage, draft due November 12 2026, final approval target November 13 2026, go-live date November 16 2026.
+PromoCut x Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval 2026-11-13, go-live 2026-11-16
 
 HOW THEY WORK:
-We submit scripts for brand and client approval. Video drafts are reviewed via separate links (such as Frame.io) for easier comparison when multiple versions exist. Tool access for creating product demonstrations is handled via upgrade lists or codes provided by the brand.
+Web version of PromoCut is at https://app.promocut.com/
+Pro Plan access granted to noocaptools@gmail.com
+Separate video versions must be shared on separate links for easier comparison
 
 WATCH OUT:
-Using the same review link for multiple video versions makes comparison difficult; always share separate links for different versions.
+Do not upload different video versions to the same link; always provide separate links for each version.
 
 OPEN NOW:
-PromoCut x Brad: Waiting on the brand to review the separate first and second video versions and share feedback or preferences; brand owes the next move.
+PromoCut x Brad: Waiting on the brand (Nicole / Quil Media) to review the two video versions and share feedback or client preferences.
 
 ## Decisions from Harsh
 - 2026-11-13: Brand asked: Clarify whether the redemption link works for filming the demo on noocaptools@gmail.com or if direct account access is needed; confirm receipt and status; proceed to filming if access is sufficient · Harsh answered: Brad x promo cut changes

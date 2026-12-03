@@ -2,6 +2,18 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-03 BUILD VIDEO INTO 3D NOW WITH CLAUDE
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Someone just dropped a free repo that rebuilds any flat 2D video as full 3D, running on your own laptop with no cloud at all.
+    Hook 2:
+Stop paying for 3D movie tickets. A new Claude Code plugin converts any flat video you have into full 3D right on your machine.
+    Body:
+So here's the deal. You install the plugin inside Claude Code, drop in any clip, paste one prompt, and it maps how far away everything is in every shot. Then it rebuilds the whole thing as two separate views, one for your left eye and one for your right. It also splits every element on screen into its own layer, so people in the foreground, objects in the middle, and the background all move apart like real depth. The best part is the whole thing runs on your own laptop. Mac, Windows, Linux, pick one. Nothing ever touches the cloud. Pretty freaking cool.
+    CTA:
+Comment FLAT and I'll send you the repo so you can watch your old clips in 3D.
+    CAPTION CHECK (Claude, Dec 2): make-it-3d (thesarthakkumar) is confirmed, but I softened "nothing ever touches the cloud" to "the conversion runs on your own laptop", because Claude Code itself still runs in the cloud, and I skipped the separate-layers line since the repo only documents depth-based stereo. I also added that viewers need 3D glasses, a VR headset or a 3D TV.
+
 ## 2026-12-01 CLAUDE’S LAST 30 DAYS LAUNCHES
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -27,6 +39,20 @@ So here's the deal. The Riemann Hypothesis is one of the Millennium Problems, a 
     CTA:
 If you want to keep up with everything Claude does next, comment CCC and I'll send you the invite to the Claude Code Club.
     CAPTION ON HOLD (Claude, Nov 29): the script says Claude helped prove the Riemann Hypothesis with a 250,000-page proof and 17 million lines of Lean. That isn't what happened. Anthropic's research post (Aug 10, 2026) says an unreleased Claude did NOT prove the hypothesis; it raised the proven share of zeta zeros on the critical line from 41.6% to 67.2%, with a Lean formalization done with Eric Easley and review by Anthropic mathematicians Levent Alpöge and Ralph Furman (the script's "LeBen Alpaget"). The prompt came from Jarred Sumner, and it's also not a November launch. Please rewrite the hook and body around the real result (anthropic.com/research/riemann-zeta), then remove this line and the dai
+
+## 2026-12-02 STICK ANIMATION WITH CLAUDE SKILL
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+This free Claude skill builds stick-figure animations from one line, and every frame lines up on its own.
+    Hook 2:
+Any stick-figure scene you can describe in one sentence, Claude will now animate it inside your project.
+    Body:
+So here's the deal. The skill is called Stick Scene, it's free, MIT licensed, and the whole thing is open source. You grab the npx install line from the GitHub repo, drop it into Claude Code, and it's running in seconds. From there you type slash stick dash scene and describe what you want, like a figure yanking a lever or vaulting a wall. Before Claude draws anything, it reads through your repo, hands you a couple of directions to pick from, then renders the scene one frame at a time and checks each one so nothing overlaps or runs off the screen. Pretty freaking cool.
+    CTA:
+Comment FIGURE and I'll send you the repo link.
+
+### Posted to TikTok (2 Dec 2026, 11:04 PM IST, Hook B, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7714761234666556686
 
 ## 2026-12-01 FUNDING SKILLS
 Type: PERSONAL. Creator: [[Duncan]].
@@ -174,31 +200,3 @@ So here's the deal. The moment you fold your MacBook closed, whatever agent you'
     CTA:
 Comment SLEEP and I'll send you the install guide.
     - Link: https://github.com/krishhgg/Insomnia
-
-## 2026-11-24 REANIMATE - CLAUDE SKILL
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Hand this new Claude skill any animation you've ever liked and it writes back the exact code that built it, down to the easing curves.
-    Hook 2:
-There's a Claude skill that reverse engineers motion graphics. You drop in a video and it rebuilds the whole animation in code, for free.
-    Body:
-So here's the deal. Whatever your project runs on, whether that's CSS, GSAP, Framer Motion or Three.js, this thing rebuilds the animation right inside it. You feed it a live site, a screen recording, an mp4, a gif or a Lottie file, and it breaks the reference down frame by frame: every element on screen, when it starts, how long it runs, the easing and the stagger. Then it films its own version, lines it up against the original and keeps fixing it until the timing matches. Pretty freaking cool. It's called Reanimate. It's fully open source, there are no API keys, and once it's installed you just run slash reanimate inside Claude Code.
-    CTA:
-Comment SKILL and I'll send you the repo.
-    Sources:
-    - mcp.so — reanimate
-    - GitHub — NiazMorshed2007/reanimate
-
-## 2026-11-25 AI FLUENCY - CLAUDE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-If you've never touched AI before, Anthropic quietly dropped a free course that gets you from zero to actually fluent in four hours.
-    Hook 2:
-A free Anthropic certificate is sitting at the end of a 4-hour course, and it's built for people who have never used AI.
-    Body:
-So here's the deal. Instead of handing you a pile of prompts, the whole course teaches you one mental model called the 4Ds: Delegation, Description, Discernment and Diligence. Basically, every AI task you do goes through those four checks, and it works with whatever assistant you use. There's no coding involved, it takes about three to four hours, and when you pass the final assessment you get a certificate of completion. Pretty freaking cool. It's called AI Fluency, and you can take it right now on Anthropic's site. And if you want to use Claude to actually scale your business, join Claude Code Club, my Skool community with over 11,000 members building and selling with Claude every day.
-
-    CTA:
-Comment FLUENCY and I'll send you the course link and access to my community.
-    Sources:
-    - Anthropic — AI Fluency

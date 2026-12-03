@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Submitted
-Last brand reply 2026-12-02, our last reply 2026-12-02.
+Stage: Approved
+Last brand reply 2026-12-03, our last reply 2026-12-03.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -20,13 +20,13 @@ HISTORY:
 2026-11-30 / us / Requested Riverside access for filming.
 2026-11-30 / brand / Confirmed account upgrade for Riverside access.
 2026-12-02 / us / Sent first cut video for review.
-2026-12-02 / brand / Sent feedback on the video cut regarding b-roll and prompt text size.
+2026-12-03 / us / Sent revised cut video with updated b-roll and prompt text.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Revised video with updated b-roll and larger prompt text.
+We owe: Send thumbnail and caption for review, and provide go-live date.
 
 ## Links
 - [[Duncan]]

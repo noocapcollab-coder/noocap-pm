@@ -13,6 +13,9 @@ So comment "SCENE" and I'll get you the repo and a few scene ideas to start with
     Repo: https://github.com/nilbuild/stick-scene 
 (install with npx skills add nilbuild/stick-scene)
 
+### TikTok post failed (3 Dec 2026, 3:10 PM IST, Hook B)
+    Zernio returned ACCOUNT_DISCONNECTED: David's TikTok (davidiya.co) access token is no longer valid, so nothing was posted. Reconnect the account in Zernio, then set TikTok Status back to "To post" to retry. Video (TikTok Hook 2.mp4) and COVER.jpg both validated fine.
+
 ## Links
 - [[David Iya]]
 - [[David Iya - posted scripts]]

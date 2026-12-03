@@ -3,5 +3,5 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Contact Name: Iris · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-11-30 · Thread Subject: Paid Partnerships: Checking In One More Time with Additional Collaborations · Status: New offer · Creator: Lindsay · Type: Paid offer · Brand Email: talent@ahacreator-liaison.agency
+- Contact Name: Iris · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-12-02 · Thread Subject: Paid Partnerships: Checking In One More Time with Additional Collaborations · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: talent@ahacreator-liaison.agency
 - Deliverables: YouTube dedicated or integrated video · Contact Name: Iris · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-11-19 · Thread Subject: Paid Brand Collaboration for Automate AI Consulting | AhaCreator · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: hello@ahacreators-collab.me

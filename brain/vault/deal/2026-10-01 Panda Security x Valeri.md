@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-11-12, our last reply 2026-11-30.
+Last brand reply 2026-11-12, our last reply 2026-12-03.
 AGREED: [amount]USD for one horizontal video, one vertical video, and one cover photo. No payment terms, invoice details, or delivery dates confirmed.
 
 HISTORY:
@@ -15,7 +15,6 @@ HISTORY:
 2026-11-12 brand: Francisca Vitória took over and said will provide client feedback.
 2026-11-19 us: followed up on client feedback and brief.
 2026-11-23 us: followed up on client feedback for brief.
-2026-11-26 us: followed up on client feedback for brief.
 2026-11-30 us: followed up on client feedback and creative brief.
 
 BILLING: not yet

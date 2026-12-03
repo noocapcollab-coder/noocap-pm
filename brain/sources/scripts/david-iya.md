@@ -2,6 +2,31 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-03 RUN LOCAL AI MODELS: COLIBRI
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+You don't need API credits for DeepSeek or Kimi K3 anymore, because this repo runs them on your own PC, some on like 8 gigs of RAM
+    Hook 2:
+You can now run DeepSeek, GLM, Qwen and even Kimi K3 on your own PC, and some of them only need like 8 gigs of RAM.
+    Body:
+So it really comes down to two things, and number one is that models like DeepSeek and Qwen are made up of a bunch of smaller experts, but typically only a handful of them fire for each word. And then number two is that this repo, which is called Kolibri, keeps the always-on part in your RAM and parks the rest on your SSD, so it only loads an expert when it's needed. The answers come out the same and it just gets a bit slower, which is how Qwen's coding model gets by on like 8 gigs.
+    CTA:
+So comment "LOCAL" and I'll get you the repo and a quick list of which model to try for how much memory you've got.
+
+## 2026-12-02 BUILD VIDEO INTO 3D NOW WITH CLAUDE
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+What the hell is happening? You can now turn your videos into real 3D with a Claude Code plugin
+    Hook 2:
+3D animators are sweating right now because someone just dropped a repo that turns any 2D video into 3D using Claude Code.
+    Body:
+So you add the plugin to Claude Code, hand it the clip along with one prompt, and from there it's really doing two jobs, and number one is that it estimates the depth of each frame and then renders a separate view for each eye, which is what actually gives you the 3D effect. And then number two is that it pulls the people and objects in the shot apart into their own layers, so the foreground and background typically separate the way they would in a real 3D scene. It all runs locally, so there's no cloud account involved.
+    CTA:
+So comment "2D" and I'll get you the repo plus the prompt you paste in with it.
+
+### Posted to TikTok (2 Dec 2026, 7:06 PM IST, Hook A, cover yes)
+    https://www.tiktok.com/@davidiya.co/video/7714699985756949774
+
 ## 2026-12-01 4 FREE PLUGINS TO CUT TOKEN USUAGE
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -32,6 +57,9 @@ So you grab the install command from the GitHub repo and paste it into Claude Co
 So comment "SCENE" and I'll get you the repo and a few scene ideas to start with.
     Repo: https://github.com/nilbuild/stick-scene 
 (install with npx skills add nilbuild/stick-scene)
+
+### TikTok post failed (3 Dec 2026, 3:10 PM IST, Hook B)
+    Zernio returned ACCOUNT_DISCONNECTED: David's TikTok (davidiya.co) access token is no longer valid, so nothing was posted. Reconnect the account in Zernio, then set TikTok Status back to "To post" to retry. Video (TikTok Hook 2.mp4) and COVER.jpg both validated fine.
 
 ## 2026-11-30 5 PLUGINS TO 10X THE CLAUDE
 Type: PERSONAL. Creator: [[David Iya]].
@@ -135,15 +163,3 @@ When did you last open your saved reels folder, because if it's been more than 3
 So typically when you see a reel worth keeping you hit save, and it just sits in a folder you never open again. Instead, you share it over to an app called Recall, which pulls out what's actually said in it. Then like a month later you can search for it by what the person actually explained, rather than scrolling through 200 saves trying to remember who posted it.
     CTA:
 So comment "SORT" and I'll get you the exact setup.
-
-## 2026-11-18 OPEN JARVIS - 2
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Stanford just made Siri look like a toy, because they put out an open source Jarvis that runs on your own laptop and you never pay a subscription for it.
-    Hook 2:
-Everyone’s posting Jarvis clips while Stanford quietly open sourced a version that lives on your laptop and can read your Gmail back to you out loud.
-    Body:
-So you hand the GitHub link to Claude Code and ask it to do the install, and it typically sets the whole thing up for you. And then you choose a voice so you're speaking to it out loud, and once it's hooked into your Gmail and calendar it can tell you what's on your day and which clients are still waiting on a reply. The part I like most is that it all stays on your own machine, so your inbox isn't being sent anywhere and there's no monthly bill. It's called OpenJarvis, and it's open source on GitHub.
-    CTA:
-So comment "LOCAL" and I'll get you the repo along with the prompt I'd give Claude Code to install it.
-    - Sub-page: [[OpenJarvis: Stanford's Local AI Assistant on Your Laptop (Repo + Claude Code Install Prompt)]]

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "creators_chris", "label": "Chris", "file_type": "document", "source_file": "creators/chris.md", "_origin": "semantic"}], "edges": [{"source": "creators_chris", "target": "brands_workbuddy", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "creators/chris.md", "_origin": "semantic"}], "hyperedges": []}

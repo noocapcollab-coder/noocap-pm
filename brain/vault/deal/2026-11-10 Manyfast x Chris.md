@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Invoiced
-Last brand reply 2026-11-30, our last reply 2026-11-30.
+Stage: Paid
+Last brand reply 2026-12-03, our last reply 2026-12-03.
 AGREED: Rate: [amount]. Deliverables: 1 dedicated Instagram Reel, comment-keyword DM automation, bio link live for 7 days. Usage rights: not specified. Payment terms: 50% upon script approval, 50% after publication. Agreed dates: publication scheduled for 2026-11-30.
 
 HISTORY:

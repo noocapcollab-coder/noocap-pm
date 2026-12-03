@@ -5,17 +5,22 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: Squarespace comes through Marigold Influence.
+WHO: Squarespace comes to us through their agency, Marigold Influence.
 
-CONTACTS: Gabbie Bradford, gabbie@marigoldinfluence.com, agency. Jordana, jordana@marigoldinfluence.com, agency. creators@marigoldinfluence.com, agency.
+CONTACTS:
+Gabbie Bradford, gabbie@marigoldinfluence.com, agency, signs: no, copy: yes.
+Jordana, jordana@marigoldinfluence.com, agency, role: not specified, signs: no, copy: yes.
+creators@marigoldinfluence.com, agency, role: not specified, signs: no, copy: yes.
+collab@buildroom.ai, NOOCAP, role: agency team, signs: yes, copy: no.
 
-DEALS: Duncan, 1 dedicated YouTube Short (45-60 seconds) plus cross-posting across Instagram, TikTok, and Facebook, [amount]Price Agreed, agreement to be sent tomorrow (2026-12-03). Ad usage: 6 months of paid and organic ad usage rights (paid ads on YouTube to run strictly from Squarespace's own channel, with no paid ads run directly through Duncan's channel).
+DEALS:
+Duncan | 1 dedicated YouTube Short (45-60 seconds) cross-posted to Instagram, TikTok, and Facebook, [amount]6 months of paid and organic usage rights (paid YouTube ads run from Squarespace's own channel only, not Duncan's) | Brief Received | Concepts due Thu 12/3.
 
-HOW THEY WORK: 
+HOW THEY WORK: Concepts are due Thursday 12/3. We mentioned openness to a second video at the same rates and rights. They asked for Duncan's Forma email.
 
-WATCH OUT: 
+WATCH OUT: None stated.
 
-OPEN NOW: Waiting on brand: agreement to be sent.
+OPEN NOW: Waiting on brand to send the agreement. We owe the concept/script shortly based on the brief provided.
 
 
 ## Links

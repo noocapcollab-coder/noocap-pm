@@ -5,23 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO
-HoneyBook and its new product MyCo. They come to us through an agency named Narrative Group.
+WHO: HoneyBook and their new product MyCo, handled through agency Narrative Group.
 
-CONTACTS
-Dori Zussmann, dori@narrativegroup.co, VP Client Management at Narrative Group, signs as Dori Zussmann, copy collab@chriscordero.net and noocapcollab@gmail.com.
+CONTACTS: Dori Zussmann, dori@narrativegroup.co, VP Client Management at Narrative Group. We sign as Chris's Team and copy collab@chriscordero.net.
 
-DEALS
-Chris | Deliverables and rate per deal fields | Submitted | Agreement stated live by end of November 2026.
+DEALS: Chris x HoneyBook | deliverables, rate, usage, and payment terms per deal fields | Submitted | Script sent Nov 23, revised script Nov 24, first video cut Nov 26, revised video cut Nov 26, account email provided Dec 2, live date pending link receipt.
 
-HOW THEY WORK
-Brief format provided via Google Drive. Script approval: scripts are sent as PDF attachments in the email thread; brand provides feedback either via comments in a Google Doc or directly in email. Drafts are reviewed via Frame.io links. Creator's MyCo account email is required by the brand to provide a UTM link.
+HOW THEY WORK: Brief and script reviews happen over email and Google Docs, and video drafts are shared via Frame.io links. The brand requests creator's MyCo account email to generate and provide a UTM link before the creator goes live.
 
-WATCH OUT
-Scripts must focus specifically on MyCo (HoneyBook's new product), not general HoneyBook integrations, as users do not need to be HoneyBook customers to use MyCo.
+WATCH OUT: The initial script was rejected because it focused on general HoneyBook instead of specifically on their new product MyCo. The agreement stated the creator would go live by the end of November, which slipped into December waiting on the link and UTM.
 
-OPEN NOW
-We owe the confirmed earliest live date to Dori Zussmann.
+OPEN NOW: Waiting on the brand to provide the UTM link so the creator can go live.
 
 
 ## Links

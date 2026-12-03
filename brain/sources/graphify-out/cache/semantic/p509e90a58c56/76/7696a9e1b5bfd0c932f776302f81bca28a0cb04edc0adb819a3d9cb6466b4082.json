@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_soshals", "label": "Soshals", "file_type": "document", "source_file": "brands/soshals.md"}], "edges": [{"source": "brands_soshals", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/soshals.md"}], "hyperedges": []}

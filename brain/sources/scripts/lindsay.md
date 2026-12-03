@@ -7,6 +7,30 @@ Creator: [[Lindsay]].
 - Sub-page: [[SCRIPT ]]
     CAPTION WRITTEN (Dec 1) using the script's "up to 75%" wording. Old hold note kept below for reference only, nothing for the daily task to do: the script's CTA says "up to seventy-five percent off a Higgsfield subscription" this Cyber Monday, but every public source I could find for Higgsfield's Black Friday / Cyber Monday 2026 sale shows up to 64–65% off (mainly on annual plans), and the brief page wouldn't load for me to check. The brief's assigned concept is also "Free Claude Ultra Plan", which the script doesn't mention. Please confirm the exact offer wording from Higgsfield (the %, "up to", annual-only or not, and the end date, since go-live was Nov 30) plus any required hashtag or @handle, then remove this line and the daily caption task will write the Caption, YT and TikTok copy.
 
+## 2026-12-03 COPY ANYONES EDITNG STYLE
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN HOOK]
+Steal any creator's editing style
+    [HOOK 1]
+    Someone just dropped a Claude skill that clones any creator's editing style from one link, and it's honestly scary how close it gets.
+    [HOOK 2]
+    There's a Claude skill that can look at any creator's video and rebuild their editing style from scratch, and I tested it on my favorite creator last night.
+    [BODY]
+    You find a creator whose edits you love, paste their YouTube, Reel or TikTok link into Claude Code and type slash style, then let it run overnight, and when you wake up their whole look is sitting in your folder as a preset. What it's doing while you sleep is going through the video one edit at a time every cut, every transition, every graphic mapping it all out and rebuilding each one from scratch using HyperFrames.
+    Then you drop your brand colors onto that preset, and your next ten videos already look just like that creator's edits.
+    [CTA]
+    Comment "STYLE" below and I'll send you the skill. 
+
+    - Keyword: STYLE
+    - Guide: https://noocap.notion.site/Copy-Style-Guide-427508e99dda813d9cd1e9c2b6f8dbbc
+    Instagram / Facebook caption:
+    Find a creator whose editing you love, paste their video link into Claude Code, and this free skill studies it frame by frame and then makes you a brand new example in that same style. You can ask it to swap in your own brand colors, so you end up learning how great editors build their look instead of guessing. Comment "STYLE" and I'll send you the skill.
+Follow me so the DM can reach you.
+#claudecode #videoediting #contentcreator #aitools #hyperframes
+    TikTok caption:
+    Paste a creator's video link into Claude Code and this free skill copies their editing style into a brand new example video you can put your own colors on.
+Get the fre
+
 ## 2026-12-01 GOOGLE OPEN SOURCE: ARTEMIS
 Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK]
@@ -14,7 +38,10 @@ Google quietly dropped a free tool that puts a real Android phone under your AI 
     [BODY]
 Here's how it works. Give it a command like "open the camera and send me a photo," and it taps through the phone for you. Or something bigger — "install my app, log in, and screenshot anything that breaks during checkout." There's an MCP server, so it runs inside Claude Code, Cursor and most other agents. You get a quick mode for small taps and a pro mode that plans everything out and checks its own work. Google says it finishes over ninety-nine percent of tasks on one of the top Android tests out there. It's called Artemis, Google hosts it on their own GitHub, and it's completely free.
     [CTA]
-Comment "LINK" below and I'll send you the GitHub repo.
+Comment "LINK" below and I'll send you the GitHub repo. 
+
+    - TikTok: https://www.tiktok.com/@lindsaygonzales_ai/video/7715049552654634254
+    - YouTube Shorts: https://www.youtube.com/watch?v=6oKRAwV6mpo (Zernio post 6b115cb794aa0f5dbba85f4a)
 
 ## 2026-11-24 Higgsfield × Lindsay
 Type: SPONSOR. Creator: [[Lindsay]].
@@ -42,6 +69,28 @@ Comment "FLASH" below and I'll send you the link to try it.
     - Guide: https://noocap.notion.site/LingSante-Guide-429508e99dda81d186adccdbee4c56fa
     Instagram / Facebook caption:
     Ant Group, the company behind Alipay, just open-sourced a medical AI called LingSante, and on Ant's own tests it came out ahead of Opus 5.5, Gemini 4 Argon and GPT-6 Astra on three tough medical benchmarks. It works through a health question step by step and shows you the evidence behind its answer, and a sister model can read images like X-rays. Comment "FLASH" and I'll send you t
+
+## 2026-12-02 INSOMIA - GITHUB REPO
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK 1]
+Forget keeping your MacBook lid open to run Claude agents overnight. This free repo installs in one line and keeps them going with the lid shut.
+    [HOOK 2]
+I just kept Claude Code running on a closed MacBook, and the fix is one free GitHub repo.
+    [BODY]
+You've seen the videos of people carrying their MacBooks around half-open, because the second that lid closes, the Mac powers down and so does Claude. This repo kills that in one line inside Claude Code. It's called Insomnia, it's free, and the launch post hit nearly a million views on X. You pick how long you need — days, hours, minutes — shut the lid, and every agent keeps going. What sets it apart is everything it kills at the same time: the screen, the keyboard backlight, Slack, WhatsApp, Discord, your sound. The machine runs on low power. If Wi-Fi cuts out, it hops over to your iPhone hotspot on its own.
+    [CTA]
+Comment "OVERNIGHT" below and I'll send you the install guide. Make sure you're following so you see my DM.
+
+    - Keyword: OVERNIGHT
+    - Guide: https://noocap.notion.site/Insomnia-Guide-423508e99dda8139bbcfdf8c8f1d8576
+    Instagram / Facebook caption:
+    You don't have to carry your MacBook around half open anymore just to keep Claude running. Insomnia is a free app that keeps your agents working with the lid shut, turns off the screen and pauses Slack and Discord, and even jumps to your iPhone hotspot if the Wi-Fi drops. Comment "OVERNIGHT" and I'll send you the install guide.
+Follow me so the DM can reach you.
+#claudecode #macbook #aiagents #claudeai #productivity
+    TikTok caption:
+    Close your MacBook lid and your Claude agents keep working, thanks to a free app called Insomnia.
+Get the free guide: https://noocap.notion.site/Insomnia-Guide-423508e99dda8139bbcfdf8c8f1d8576
+#claudec
 
 ## 2026-11-27 Topview AI × Lindsay
 Creator: [[Lindsay]].
@@ -91,35 +140,3 @@ Claude can now scroll social media for you and pull every customer you want, all
 Forget hiring for lead gen — there’s a Claude skill that scrolls social media for you and finds people along with the exact pain they’re complaining about
     [BODY]
     Here's how it works. Type slash lead finder in Claude, paste your website link, and it scans thousands of profiles across every social platform. You get the pain they're complaining about, the dream they're chasing, and the objection they're stuck on — in their exact words. Then it finds their email and writes outreach that sounds like you already know them. It installs as one skill, and it breaks into four: a scraper, a profile builder, an email finder and a sender. If you want the skill, Comment "CUSTOMER" below and I'll send it over.
-
-## 2026-11-23 UNSLOP
-Type: PERSONAL. Creator: [[Lindsay]].
-[ON SCREEN HOOK]
-[amount] websites now cost [amount]    [HOOK 1]
-Forget hiring a web designer — Claude Code just made ten-thousand-dollar websites cost zero with this free skill.
-    [HOOK 2]
-Someone turned a real designer into a Claude skill, and it makes any website look like it cost ten thousand dollars
-    [BODY]
-    Paste your website link into Claude Code, type slash unslop, and it scans the whole page for every AI tell, like the purple gradients and the random emojis that make a site look generated. Then it pitches you a design direction based on your actual product and reworks the spacing, the icons, the copy and the colors into one system that fits it. Here’s the thing — it works top to bottom the way a real designer does a review pass, and it works on sites you’ve already shipped, so you don’t have to start over. It’s called Unslop, and it was built by a real designer who gets paid to do this exact job by hand.
-    [CTA]
-    Comment "UNSLOP" below and I'll send it over. 
-
-    - Keyword: UNSLOP
-    - Guide: Unslop Guide
-    Instagram / Facebook caption: Unslop is a free Claude Code skill that reviews your website for every sign it was made with AI, and then it reworks the spacing, colors, icons and copy into one design that fits your product. It even works on a site you already launched, so you don't have to start from scratch. Comment "UNSLOP" and I'll send it over.
-Follow me so the DM can reach you.
-#claudecode #webdesign #aitools #claudeai #websitedesign #vibecoding
-    TikTok caption: This free Claude Code skill finds everything that makes your website look AI-made and fixes it the way a designer would. DM me "UNSLOP" and I'll send it over.
-#claudecode #webdesign #aitools #claudeai
-    YouTube Shorts title: This Free Claude Code Skill Makes Your Website Stop Looking
-
-## 2026-11-19 7 DAYS 7 AI CERTIFICATES
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-    Seven free AI certificates in seven days. You end the week with proof you can actually build with AI.
-    [HOOK 2]
-    Big consulting firms charge thousands to train their teams on AI. You can get the same seven certificates for free in a week.
-    [BODY]
-    Day 1 is Google's Intro to Generative AI — 45 minutes, no code, badge at the end. Day 2 is Anthropic's Building Effective Human-Agent Teams, 45 more minutes, still no code. Day 3 is Building AI Agents with MongoDB, 75 minutes. Day 4 is LangChain Essentials, about an hour, and this is where you start writing a little code. Day 5 is Claude Code 101, 90 minutes, more coding. Day 6 is Hugging Face's Agents Course — you build your own agent and have to pass a final test. Day 7 is Anthropic's MCP Advanced Topics — the toughest one of the seven. Stack them end to end and you've basically done a free week-long AI bootcamp.
-    [CTA]
-    Comment "COURSE" below and I'll send you the links to all seven.

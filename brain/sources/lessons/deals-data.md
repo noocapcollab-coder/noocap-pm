@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A lead with no named brand is filed under its thread subject, never '<UNKNOWN>'
+When: A brand or agency email that never names the product or company (a cold 'quick collab idea' pitch, a reply in an agency thread) is read as a lead
+Do: Leave the brand empty and file the lead under the thread subject until the email names the brand
+Never: Use '<UNKNOWN>', 'Unknown', 'N/A' or any placeholder as a lead's brand, a Brand Contacts brand or a brand name in an alert or email
+Seen 1 time(s). Source: System check.
 ## The same agency on another domain ending is the same deal party
 When: A brand-side email (often an e-sign notice like 'Please sign:' or 'Completed:') comes from the agency's other domain, e.g. agreements@houseofmarketers.legal while the deal's contact writes from houseofmarketers.co.uk
 Do: Match it to the live deal of that agency, brand and creator. A signed-agreement notice is filed on that deal.
@@ -86,7 +91,7 @@ Seen 1 time(s). Source: System check.
 When: A brand writes again only to confirm they received or can open what we sent and will come back with feedback
 Do: Record it as the brand's latest email and set the deal to waiting on the brand, with the next check-in counted from that email
 Never: Set the deal to 'Waiting on us', put it on Harsh's list or draft a reply to a plain acknowledgement
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## Only our own inboxes speak for NOOCAP
 When: Reading an email in a deal thread that is signed by someone at an outside company (an agency or the brand's team)
 Do: Treat anyone writing from a company domain that is not noocapcollab or a creator's own domain as the brand's side: record it as a brand reply, move Last Brand Reply, and let their address become the brand contact.

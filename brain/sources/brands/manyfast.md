@@ -3,25 +3,31 @@
 Brand. Works with creators: [[Duncan]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Manyfast is an AI product management platform that turns ideas into PRDs, feature specs, user flows, and wireframes, connecting with tools like Claude Code through MCP. They come to us directly. Their marketing agency is Slate Media Co., Ltd.
+WHO: Manyfast is an AI product management platform that turns ideas into PRDs, feature specs, user flows, and wireframes, and integrates with Claude Code through MCP. They come to us directly.
 
 CONTACTS:
-Seungjoo Konan, konan@manyfast.io, brand contact, signs as Seungjoo (Konan), must be copied on all threads.
-Jun, jun@manyfast.io, billing contact / Slate Media Co., Ltd., signs as Jun, must be copied on invoice and payment emails only.
+Seungjoo Konan, konan@manyfast.io, brand contact, signs as Seungjoo (Konan).
+Jun, jun@manyfast.io, finance/agency billing contact at Slate Media Co., Ltd.
+Copy collab@buildroom.ai on Duncan.
+Copy collab@chriscordero.net and jun@manyfast.io on Chris.
 
 DEALS:
-Manyfast x Duncan | 1 short-form video, cross-posted to IG, TikTok, FB | [amount]USD | Paid | Target release December 3, 2026.
-Manyfast x Chris | 1 dedicated Instagram Reel, comment-keyword DM automation, bio link live for 7 days | [amount]USD | Invoiced | Published November 30, 2026.
+Manyfast x Duncan | 1 short-form video cross-posted to IG, TikTok, FB | [amount]USD | Paid | Target release Dec 3, 2026.
+Manyfast x Chris | 1 dedicated IG Reel, comment keyword DM automation, bio link live 7 days | [amount]USD | Paid | Published Nov 30, 2026.
 
 HOW THEY WORK:
-Brief format, script approval, and draft reviews happen via email threads. Drafts are reviewed on Frame.io. Script and video revisions focus heavily on product accuracy: using genuine screen recordings from trial accounts rather than recreated graphics, maintaining the same project/app example throughout the video (e.g., dog grooming booking app), showing real tool interfaces (such as the terminal interface for Claude Code rather than standard web UI), using precise tool names and captions (e.g. Claude Code instead of cloud code), and including specific discount codes and offer graphics (e.g., DUNCAN30 or CHRIS30 for 30% off the Pro plan for 1 month). Comment-keyword DM automation is required to deliver promo codes to viewers who comment. Billing details: Invoiced to Slate Media Co., Ltd., Room 417, 4F, Seoul Startup Hub Annex, 21 Baekbeom-ro 31-gil, Mapo-gu, Seoul, Republic of Korea, Tax ID 790-86-01367. Invoices must include a Stripe or PayPal payment link sent to Jun.
+Content workflow: Send script for review, brand provides feedback or approval, send video draft link on Frame.io for review, brand requests revisions or approves, send revised cut, brand confirms final version.
+Visual and product details: Require genuine screen recordings from the trial account for AI planning, feature specs, user flows, and wireframes. Keep the project consistent throughout the video. Use the correct connector and tool names matching narration and captions (e.g., Claude Code terminal interface rather than standard web/app Claude UI, clear distinction between wireframe and finished UI).
+Promos and automation: Viewer promo code is DUNCAN30 (30 percent discount on Pro plan for 1 month) for Duncan, and CHRIS30 for Chris. Set up comment-to-DM automation so commenters receive the promo code via DM. Use Call to Action comment PLAN.
+Invoicing: Billing goes through their marketing agency, Slate Media Co., Ltd. Send Stripe or PayPal pay links for invoices. CC Jun on invoice and payment emails.
 
 WATCH OUT:
-Do not CC Jun on content, script, or revision emails; he should only be copied on emails concerning invoices or payment. Ensure all product features, tool names (Claude Code vs standard Claude), and interface types (terminal vs web UI) match Manyfast's exact technical specifications without substituting recreated graphics or wrong app flows.
+Do not CC Jun on emails concerning content or revisions; keep Jun copied only on invoices and payments.
+Ensure all tool names in narration and captions strictly match what is shown on screen (e.g., distinguishing Claude Code terminal interface from standard web/app Claude UI).
+Keep product demos consistent (use the exact same project/app throughout the video, such as the dog grooming booking app).
 
 OPEN NOW:
-Manyfast x Chris: Waiting on the brand to pay the final 50% invoice ([amount]) sent on November 30, 2026. Brand owes the next move (payment confirmation).
-Manyfast x Duncan: Nothing is pending.
+Manyfast x Chris: Waiting on the brand and their marketing agency to process the final [amount]payment for invoice INV-006. Brand contact Konan confirmed on Dec 3 that invoice details were forwarded to the agency.
 
 ## Deal with [[Duncan]] (Paid, opened 2026-11-16)
 Last brand reply 2026-11-30, our last reply 2026-11-30.
@@ -45,8 +51,8 @@ Billing details provided. Invoice status: paid in full, no balance due.
 OPEN NOW:
 Nothing is pending.
 
-## Deal with [[Chris]] (Invoiced, opened 2026-11-10)
-Last brand reply 2026-11-30, our last reply 2026-11-30.
+## Deal with [[Chris]] (Paid, opened 2026-11-10)
+Last brand reply 2026-12-03, our last reply 2026-12-03.
 AGREED: Rate: [amount]. Deliverables: 1 dedicated Instagram Reel, comment-keyword DM automation, bio link live for 7 days. Usage rights: not specified. Payment terms: 50% upon script approval, 50% after publication. Agreed dates: publication scheduled for 2026-11-30.
 
 HISTORY:
@@ -66,4 +72,4 @@ BILLING: Billing details on file for Slate Media Co., Ltd. Upfront [amount]paid;
 OPEN NOW: Waiting on brand: payment of the final [amount]invoice.
 
 ## Inbound leads
-- Deliverables: Comment-keyword DM automation setup, bio link placement, trial account exploration and content creation · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-24 · Thread Subject: Paid Reel collaboration — Manyfast × Chris · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: konan@manyfast.io
+- Deliverables: Comment-keyword DM automation setup, bio link placement, trial account exploration and content creation · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram · Last Our Email: 2026-12-03 · Last Brand Email: 2026-11-24 · Thread Subject: Paid Reel collaboration — Manyfast × Chris · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: konan@manyfast.io

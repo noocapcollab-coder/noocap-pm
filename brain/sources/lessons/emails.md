@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand saying the contract is received and the brief is coming still gets a reply
+When: The brand confirms our signed contract and says its client is still finalizing the brief
+Do: Send the fixed reply brief_pending_ack from Reply Templates (no date promised)
+Never: Leave the brand's message unanswered
+Seen 1 time(s). Source: Harsh correction.
 ## A reply never promises to update, correct or prepare a document or code only Harsh can give
 When: A brand asks for a corrected invoice or contract, a W-9, an ad code or a OneLink
 Do: Hold the draft and ask Harsh on WhatsApp for the document or code, then draft from his answer
@@ -40,8 +45,8 @@ Seen 1 time(s). Source: Draft rejected.
 ## When the brand says when it will come back, the follow-up waits for that
 When: Deciding whether to chase a brand that told us when it would answer or asked us to wait for its go-ahead
 Do: Wait until the time the brand named has fully passed (the end of the week it named, the event it named, its own confirmation) before any follow-up.
-Never: Chase on the first day of the window the brand gave ('early next week'), chase a brief the brand said comes later, or chase a go-ahead the brand said it will give.
-Seen 1 time(s). Source: System check.
+Never: Chase on the first day of the window the brand gave ('early next week'), chase a brief the brand said comes later, chase a go-ahead the brand said it will give, or chase a project the brand paused ('I'll reach out as soon as I have an update').
+Seen 2 time(s). Source: System check.
 ## Do not send redundant replies to already addressed brand inquiries
 When: Drafting a response to a brand email that follows an existing confirmation or answer.
 Do: Check the thread for an existing response or confirmation before drafting any reply. If the brand's inquiry was already addressed or the information was already provided, drop the draft.
@@ -141,7 +146,7 @@ Seen 1 time(s). Source: System check.
 When: Any reply, follow-up or draft built from a file Harsh sent, when the brand has shared a contract, agreement or brief
 Do: Leave signing to Harsh: hold the draft as Needs you and ask him on WhatsApp
 Never: Write "we're ready to sign", "we're happy to sign" or "we'll sign it" in an email that sends itself
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Keep chasing until the brand answers or pays
 When: A brand goes quiet on a follow-up, an on-hold check-in or an unpaid invoice
 Do: Keep sending on the 3 / 5 / 9 weekday gaps, then every 9 weekdays, until they answer or pay
@@ -226,7 +231,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand email asks us something, inside a brief, script approval or video feedback
 Do: Ask Harsh on WhatsApp with the brand's words and draft the email from his answer
 Never: Never write an AI reply to the question before Harsh has answered it, because those drafts were rejected almost every time and cost two AI calls each
-Seen 1 time(s). Source: Harsh correction.
+Seen 2 time(s). Source: Harsh correction.
 ## A script, invoice or file email is never held for a missing attachment
 When: The second check reads a Script, Invoice or File email before it reaches Approvals
 Do: Remember the file goes on at send time (Script PDF from the card, Invoice from Stripe, Send File); judge the email with that file attached.

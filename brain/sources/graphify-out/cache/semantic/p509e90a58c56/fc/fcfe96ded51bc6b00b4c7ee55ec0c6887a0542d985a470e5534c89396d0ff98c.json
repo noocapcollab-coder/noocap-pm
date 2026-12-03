@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_staff", "label": "Staff", "file_type": "document", "source_file": "brands/staff.md"}], "edges": [{"source": "brands_staff", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/staff.md"}], "hyperedges": []}

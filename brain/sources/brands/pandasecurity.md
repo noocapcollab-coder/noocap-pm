@@ -3,28 +3,29 @@
 Brand. Works with creators: [[Chris]], [[Valeri]].
 
 ## Brand wiki (from every email with them)
-WHO: Panda Security is a cybersecurity company. They work with us through their agency, Lua Group.
+WHO: Panda Security, a security product, comes to us through Lua Group (agency).
 
 CONTACTS:
-Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group.
-Francisca Vitória, francisca.vitoria@luagroup.com, representative at Lua Group.
-All threads should copy noocapcollab@gmail.com.
+Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group, signs as Camila
+Francisca Vitória, francisca.vitoria@luagroup.com, Lua Group
+Lucia Fernandez, lucia.fernandez@luagroup.com, Lua Group
+No-reply, no-reply@luagroup.com, Lua Group
+Business, business@luagroup.com, Lua Group
+Collab Chris, collab@chriscordero.net
+Collab Valeri, collab@valchy.ai
+Noocap Collab, noocapcollab@gmail.com, must be copied on email threads
 
 DEALS:
-Chris: 1 video, agreed rate/deliverables, Script Approved, submitted via Panda Security app.
-Valeri: 1 horizontal video, 1 vertical video, 1 cover photo, [amount]USD, Price Agreed, awaiting creative brief.
+Panda Security x Chris: deliverables not documented, rate not documented, currency not documented, stage Script Approved, dates not documented
+Panda Security x Valeri: one horizontal video, one vertical video, one cover photo, [amount]USD, stage Price Agreed, dates not documented
 
-HOW THEY WORK:
-Campaigns involve a script approval stage followed by video submission.
-For Chris, the agency uses a proprietary Panda Security app for script and video delivery.
-Communication is managed via email, though the agency also expects status updates and submission confirmation via email, not just through their app.
+HOW THEY WORK: coordinating directly through the Panda Security app for video submission and updates; Valeri's content is UGC and not posted on creator pages
 
-WATCH OUT:
-The agency may not immediately see content uploaded to their app and may send automated follow-up emails if they do not receive an update via the email thread. Always confirm submissions and status updates via email, even if performed within their app.
+WATCH OUT: do not rely solely on the Panda Security app for updates without also keeping the agency updated over email
 
 OPEN NOW:
-Chris: Waiting on brand to complete client video review.
-Valeri: Waiting on Francisca Vitória (Lua Group) to provide client feedback and the creative brief.
+Panda Security x Chris: Waiting on brand: client video review. We owe: nothing at this time.
+Panda Security x Valeri: Waiting on brand: Francisca to provide feedback from the client and the creative brief. We owe: nothing at this time.
 
 ## Deal with [[Chris]] (Script Approved, opened 2026-11-05)
 Last brand reply 2026-11-23, our last reply 2026-11-23.
@@ -42,7 +43,7 @@ BILLING: not yet
 OPEN NOW: Waiting on brand: client video review.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-01)
-Last brand reply 2026-11-12, our last reply 2026-11-30.
+Last brand reply 2026-11-12, our last reply 2026-12-03.
 AGREED: [amount]USD for one horizontal video, one vertical video, and one cover photo. No payment terms, invoice details, or delivery dates confirmed.
 
 HISTORY:
@@ -55,7 +56,6 @@ HISTORY:
 2026-11-12 brand: Francisca Vitória took over and said will provide client feedback.
 2026-11-19 us: followed up on client feedback and brief.
 2026-11-23 us: followed up on client feedback for brief.
-2026-11-26 us: followed up on client feedback for brief.
 2026-11-30 us: followed up on client feedback and creative brief.
 
 BILLING: not yet

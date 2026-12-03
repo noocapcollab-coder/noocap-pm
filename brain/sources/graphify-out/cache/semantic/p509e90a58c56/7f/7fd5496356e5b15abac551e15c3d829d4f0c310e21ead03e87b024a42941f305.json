@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_dashpad", "label": "Dashpad", "file_type": "document", "source_file": "brands/dashpad.md"}], "edges": [{"source": "brands_dashpad", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/dashpad.md"}], "hyperedges": []}

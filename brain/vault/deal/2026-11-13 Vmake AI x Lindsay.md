@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Brief Received
-Last brand reply 2026-11-26, our last reply 2026-11-26.
+Last brand reply 2026-11-26, our last reply 2026-12-03.
 AGREED: Rate: not yet specified. Deliverables: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission). Usage rights: not yet confirmed. Payment terms: 100% of the agreed Fee shall be made within Fifteen (15) business days following the publication of the Deliverable, via USD ACH transfer. Dates: content to be published by December 10 at the latest.
 
 HISTORY:

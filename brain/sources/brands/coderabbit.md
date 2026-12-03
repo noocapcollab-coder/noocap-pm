@@ -31,4 +31,5 @@ BILLING: not yet
 OPEN NOW: Waiting on brand: billing details. We owe: the live video link and invoice.
 
 ## Inbound leads
+- Contact Name: Sultan · Next Step: Replied 2026-12-02, waiting on the brand · Platforms: YouTube, YouTube Shorts · Last Our Email: 2026-12-02 · Last Brand Email: 2026-12-02 · Thread Subject: Chris x CodeRabbit · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: sultan@linkmediatalent.co
 - Deliverables: Short-form video · Contact Name: Ankur · Next Step: Deal opened by system check 2026-11-16 (brief came Oct 29); reply to Riya waiting in Approvals · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-11-30 · Deal: 1 linked · Last Brand Email: 2026-11-30 · Thread Subject: Collaboration Opportunity · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: ankur@devtoolsacademy.com
