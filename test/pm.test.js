@@ -4457,3 +4457,13 @@ test('second reader sees the deal posted links and knows {{invoice_link}} is fil
   assert.ok(f.includes('{{invoice_link}} is not a placeholder'));
   assert.ok(!readerDealFacts({}).includes('Posted links'));
 });
+
+// Polar x Valeri, Dec 3 (morning check Dec 4): Ushni asked how to send payment at 19:47 UTC and a "just following up"
+// billing reminder was drafted ten minutes later. No billing reminder while the brand's email is the newest one.
+test('Polar x Valeri, Dec 3: no billing reminder while the brand wrote last', async () => {
+  const { brandWroteLast } = await import('../lib/invoicing.js');
+  assert.equal(brandWroteLast({ lastBrand: '2026-12-04T01:17:00+05:30', lastOur: '2026-11-29T11:35:00+05:30' }), true);
+  assert.equal(brandWroteLast({ lastBrand: '2026-11-16T08:27:00+05:30', lastOur: '2026-11-29T11:35:00+05:30' }), false);
+  assert.equal(brandWroteLast({ lastBrand: '2026-12-01T10:00:00+05:30' }), true);
+  assert.equal(brandWroteLast({}), false);
+});
