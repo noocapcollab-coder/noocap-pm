@@ -4467,3 +4467,12 @@ test('Polar x Valeri, Dec 3: no billing reminder while the brand wrote last', as
   assert.equal(brandWroteLast({ lastBrand: '2026-12-01T10:00:00+05:30' }), true);
   assert.equal(brandWroteLast({}), false);
 });
+
+// POLAR - 2, Dec 3 (morning check Dec 4): the APPROVED alert carried an Approval Note of "null".
+test('POLAR - 2, Dec 3: an approval note of "null" is no note', async () => {
+  const { cleanApprovalNote } = await import('../lib/intake.js');
+  assert.equal(cleanApprovalNote('null'), '');
+  assert.equal(cleanApprovalNote(' None '), '');
+  assert.equal(cleanApprovalNote(null), '');
+  assert.equal(cleanApprovalNote('Publish Dec 8 with code DUNCAN30'), 'Publish Dec 8 with code DUNCAN30');
+});
