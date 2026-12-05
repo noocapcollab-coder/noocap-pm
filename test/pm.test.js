@@ -4552,3 +4552,11 @@ test('a payment with proof inside a brief email still reaches Harsh (CapCut x Ch
   assert.equal(I.paymentRidesAlong({ event: 'brief' }, { text, attachments: [] }, true), false);
   assert.equal(I.paymentRidesAlong({ event: 'brief' }, { text: 'Payment is scheduled for next week', attachments: [img] }, true), false);
 });
+
+test('a comma-joined References header gives only its first id as the thread (Luma AI x Lindsay, Dec 5)', async () => {
+  const { firstId } = await import('../lib/mailbox.js');
+  assert.equal(firstId('<42cc5508@email.android.com>,<1795566904@njagency.co>,<CAEs@mail.gmail.com>'), '<42cc5508@email.android.com>');
+  assert.equal(firstId(['<a@x.com>,<b@y.com>']), '<a@x.com>');
+  assert.equal(firstId('<a@x.com> <b@y.com>'), '<a@x.com>');
+  assert.equal(firstId(''), null);
+});
