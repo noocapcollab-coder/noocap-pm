@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-11-19, our last reply 2026-11-20.
+Last brand reply 2026-12-04, our last reply 2026-12-04.
 AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, usage rights not known yet, payment terms not known yet, agreed dates: deadline for contract signature and script submission was Friday 2026-11-20 at 12pm ET.
 
 HISTORY:
@@ -15,6 +15,7 @@ HISTORY:
 2026-11-18 brand: Set firm deadline of Friday 12pm ET for contract and script.
 2026-11-19 brand: Followed up requesting written concepts.
 2026-11-20 us: Submitted script for review.
+2026-12-04 brand: Reported that Wise funds for INV-001 have not yet been returned.
 
 BILLING: not yet
 

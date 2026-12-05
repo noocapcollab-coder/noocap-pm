@@ -3,19 +3,30 @@
 Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Tripo 3D, a 3D AI modeling tool. They work with us through their agency, Jeevmedia.
+WHO: Tripo 3D is a brand making AI 3D modeling software, working with creators via agencies such as Jeevmedia and Superlinear.
 
-CONTACTS: Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia. Zeelot, Zeelot@superlinear.cc, Superlinear (agency contact for Valeri's deal). Thread CC: collab@valchy.ai (for Valeri) and collab@automateaiconsulting.com (for Lindsay). Rajeshwari signs as Rajeshwari Sardar. Copy the thread CC.
+CONTACTS:
+Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia (Tripo contact for Lindsay), signs as Rajeshwari Sardar / Jeevmedia, copy collab@automateaiconsulting.com
+Zeelot, Zeelot@superlinear.cc, Superlinear (Tripo contact for Valeri), signs as Zeelot, copy collab@valchy.ai
 
 DEALS:
-Tripo 3D x Valeri | 2 videos, 30-day ad authorization per video, usage rights | Price Agreed | Rate: [amount] | Dates: 2026-10-10 to 2026-12-01 (cancelled by brand)
-Tripo 3D x Lindsay | 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights | Invoiced | Rate: [amount] | Dates: 2026-09-29 to 2026-12-02
+Tripo 3D x Valeri | 2 videos, 30-day ad authorization per video, usage rights | Price Agreed | Rate: [amount] | Dates: cancelled on 2026-12-01
+Tripo 3D x Lindsay | 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights | Invoiced | Rate: [amount] | Dates: published on or around 2026-11-27
 
-HOW THEY WORK: Brief and script reviews via Frame.io or email. Video drafts are reviewed and feedback is provided (such as adding invite codes as on-screen subtitles). Brand provides UTM links and invite codes. Ad codes must be generated and shared with the brand after posting. Billing details must be collected using Jeevmedia's custom invoice form (Google Doc) filled out and sent back in PDF format along with a Stripe invoice. Lindsay's Tripo account email is noocaptools@gmail.com.
+HOW THEY WORK:
+Briefs and reference links are provided via Feishu or email.
+Drafts are sent for review via Frame.io links (e.g., https://f.io/rVVciC9y).
+Revisions are turned around within 1 to 2 working days.
+Brand provides UTM links and invite codes (e.g., invite code 4KI9HH) to be included as on-screen subtitles.
+Ad codes are requested after the video goes live.
+Invoicing process requires filling out an agency invoice form (Google Doc link provided by brand) in PDF format, alongside sending a Stripe invoice link for payment via card or bank transfer.
+Lindsay's Tripo account email is noocaptools@gmail.com.
 
-WATCH OUT: Valeri's separate Tripo thread with Zeelot was previously attached to Lindsay's deal by mistake; keep threads and deals separate.
+WATCH OUT:
+Valeri's separate Tripo thread with Zeelot at Superlinear was previously attached by mistake to Lindsay's deal with Rajeshwari at Jeevmedia; keep them strictly separated as two distinct contacts and deals.
 
-OPEN NOW: Waiting on brand: Jeevmedia to process payment for Lindsay's deal.
+OPEN NOW:
+Tripo 3D x Lindsay: Stripe invoice INV-006 ([amount]) has been sent and the brand (Rajeshwari) confirmed on 2026-12-05 that she will inform us as soon as payment is processed; waiting on the brand to process payment.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-16)
 Last brand reply 2026-12-01, our last reply 2026-12-01.
@@ -38,12 +49,9 @@ BILLING: not yet
 OPEN NOW: Nothing is pending.
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-09-29)
-Last brand reply 2026-12-02, our last reply 2026-12-02.
-AGREED: Rate [amount]. Deliverables: 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights. Payment terms: 100% after video published, payment within 1-7 days.
+Last brand reply 2026-12-05, our last reply 2026-12-05.
+AGREED: Rate [amount]. Deliverables: 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights. Payment terms: 100% after video published, payment within 1-7 days. Dates: Video published on or around 2026-11-27.
 HISTORY:
-2026-11-20 us sent draft and Tripo account email.
-2026-11-20 brand sent feedback with invite code.
-2026-11-20 us sent revised draft.
 2026-11-26 brand approved draft and provided UTM link.
 2026-11-26 us confirmed posting date.
 2026-11-27 brand requested ad code.
@@ -52,6 +60,7 @@ HISTORY:
 2026-12-02 us sent ad code and requested billing details.
 2026-12-02 brand provided invoice form link.
 2026-12-02 us sent filled invoice form and Stripe invoice.
+2026-12-05 brand confirmed payment will be processed soon.
 BILLING: Brand has given billing details via invoice form. Stripe invoice sent, not yet paid.
 OPEN NOW: Waiting on brand: to process payment.
 

@@ -2,6 +2,17 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-04 OBSEDIAN WITH CLAUDE
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+    Everyone is still re-explaining their business to every new chatbot while Obsidian just gave Claude and ChatGPT one shared memory that you actually own.
+    Hook 2:
+You can now give Claude, ChatGPT, Gemini, DeepSeek and even Grok one shared memory, and it all sits in an Obsidian folder that you own.
+    Body:
+So you download Obsidian, which is free, and create a vault, and you typically split it into a folder for raw notes and another for the wiki the AI writes out of them. Then you ask the AI you lean on most to dump out everything it has on you and drop that into raw, so Claude Code can build a linked wiki from it with the LLM wiki prompt Andrej Karpathy shared. And then you add Obsidian's official connector inside Claude and also inside ChatGPT, so whenever you ask either one about yourself they're pulling from one set of notes, which makes sense when a new model seems to drop every few weeks.
+    CTA:
+So comment "MEMORY" and I'll get you the folder setup plus the wiki prompt.
+
 ## 2026-12-03 RUN LOCAL AI MODELS: COLIBRI
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -26,6 +37,20 @@ So comment "2D" and I'll get you the repo plus the prompt you paste in with it.
 
 ### Posted to TikTok (2 Dec 2026, 7:06 PM IST, Hook A, cover yes)
     https://www.tiktok.com/@davidiya.co/video/7714699985756949774
+
+## 2026-12-02 100 SALES AGENT WITH 1 PROMPT
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Someone just dropped a Claude skill where you type one slash command and Claude builds you like 100 agents that talk to each other and go find you customers.
+    Hook 2:
+There's a new Claude Code skill where you hand it your website and it spins up a whole team of agents that keep passing work to each other until you've got real customers to talk to.
+    Body:
+So you just give it your website and the first thing it does is work out who you should actually be selling to. Then it breaks off into these little teams, where one team goes out finding leads and hands them over to another team that tracks down their emails, and those get passed along again to agents that write the messages and send them out. The skill's called ultrasales, and the part I like most is that you get to pick how big each team is, so you could ask for something like 100 agents and it typically gets through thousands of contacts in one go, which means the only thing left on your end is replying to the people who actually write back.
+    CTA:
+So comment "PIPELINE" and I'll get you the skill plus a starter prompt for setting the team sizes.
+
+### TikTok post failed (Dec 3, 12:05 AM IST, Hook A)
+    Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid. Nothing went out. TikTok Hook 1.mp4 and COVER.jpg are ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will post it.
 
 ## 2026-12-01 4 FREE PLUGINS TO CUT TOKEN USUAGE
 Type: PERSONAL. Creator: [[David Iya]].

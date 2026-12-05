@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-10-28, our last reply 2026-12-03.
+Last brand reply 2026-12-03, our last reply 2026-12-03.
 AGREED: [amount]. 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only. Delivery via Creator.co. Payment terms and specific dates not yet confirmed.
 
 HISTORY:
@@ -15,11 +15,11 @@ HISTORY:
 2026-11-23 us followed up on registration issue
 2026-11-26 us followed up on registration issue
 2026-11-30 us followed up on registration issue
-2026-12-03 us followed up on registration issue
+2026-12-03 brand sent a new bypass link and asked us to check if Chris can opt in
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: Smahi to provide an update on the Creator.co registration issue.
+OPEN NOW: We owe: checking if Chris can opt in using the new bypass link provided by the brand.
 Stage: Lost
 Last brand reply 2026-10-28, our last reply none.
 AGREED: [amount]for one video on one platform (Reels, TikTok, Shorts, or YouTube) featuring Bluehost AI product, delivered via Creator.co. Usage rights, payment terms, and delivery date not known yet.

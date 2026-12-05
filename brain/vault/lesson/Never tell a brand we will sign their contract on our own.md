@@ -3,8 +3,8 @@ type: lesson
 ---
 When: Any reply, follow-up or draft built from a file Harsh sent, when the brand has shared a contract, agreement or brief
 Do: Leave signing to Harsh: hold the draft as Needs you and ask him on WhatsApp
-Never: Write "we're ready to sign", "we're happy to sign" or "we'll sign it" in an email that sends itself
-Seen 3 time(s). Source: System check.
+Never: Write "we're ready to sign", "we're happy to sign", "we'll sign it" or "we can review it and sign it" in an email that sends itself, and never state a payment method (PayPal yes/no, bank transfer only) nobody on our side chose
+Seen 4 time(s). Source: System check.
 
 ## Links
 - [[PM lessons  Emails]]

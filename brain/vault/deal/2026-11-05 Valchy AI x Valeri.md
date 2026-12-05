@@ -3,7 +3,7 @@ type: deal
 ---
 Stage: Price Agreed
 Last brand reply 2026-11-30, our last reply 2026-11-30.
-AGREED: rate is [amount]; deliverables, usage rights, and payment terms not yet stated; no dates specified.
+AGREED: rate [amount]; deliverables, usage rights, and payment terms not yet stated; no dates specified.
 
 HISTORY:
 2026-11-05 creator team confirmed interest and added colab email.

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-03, our last reply 2026-11-30.
+Last brand reply 2026-12-03, our last reply 2026-12-04.
 AGREED: Rate not confirmed. Deliverables: 2x YouTube Shorts (syndicated to TikTok, Facebook, Instagram), 2x Instagram Stories (minimum 2 frames each). Usage rights not confirmed. Payment terms: via Upfluence Pay once all deliverables are in.
 
 HISTORY:

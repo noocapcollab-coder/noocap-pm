@@ -2,6 +2,24 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-04 3 REPOS TO ANIMATE VIDEOS W CLAUDE
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Three free Claude repos just quietly dropped that can animate an entire video for you, and most creators have no idea they exist.
+    Hook 2:
+Stop paying a motion designer. Three new Claude repos now do the whole animation for you, start to finish.
+    Hook 3:
+Three free Claude repos just quietly dropped that can animate an entire video for you, and most creators have no idea they exist.
+    Body:
+    So here's the deal. The first one is Bang Motion, which gives your opener animated text and a moving camera so every clip feels cinematic. The second is Vox Explainer, and it turns any topic into a full Vox-style explainer with voiceover and graphics using just one API key. The third is Claude Drawing Skill, which animates everything right inside your code so you're not burning image credits, and you just install all three from GitHub.
+    And if you'd rather skip setup completely, SelfScale is a paid app where you describe your brand once and it creates and publishes the content as soon as you approve it.
+    CTA:
+Comment SCALE and I'll send you the links to all three.
+    CAPTION CHECK (Claude, Dec 2): I softened "animate an entire video for you" to "each handle a different part of animating your videos", because none of the three repos animates your own footage on its own. I also noted that vox-explainer needs a paid API key for its voice and asset steps.
+
+### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7715175181324520717
+
 ## 2026-12-03 BUILD VIDEO INTO 3D NOW WITH CLAUDE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -13,6 +31,9 @@ So here's the deal. You install the plugin inside Claude Code, drop in any clip,
     CTA:
 Comment FLAT and I'll send you the repo so you can watch your old clips in 3D.
     CAPTION CHECK (Claude, Dec 2): make-it-3d (thesarthakkumar) is confirmed, but I softened "nothing ever touches the cloud" to "the conversion runs on your own laptop", because Claude Code itself still runs in the cloud, and I skipped the separate-layers line since the repo only documents depth-based stereo. I also added that viewers need 3D glasses, a VR headset or a 3D TV.
+
+### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7715175162869484814
 
 ## 2026-12-01 CLAUDE’S LAST 30 DAYS LAUNCHES
 Type: PERSONAL. Creator: [[Duncan]].
@@ -101,6 +122,26 @@ Comment PAPER and I'll send you the GitHub link.
 ### Posted to TikTok (30 Nov 2026, 11:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7714019265887636750
 
+## 2026-12-05 MCP IS DEAD (2)
+Type: TRIALS. Creator: [[Duncan]].
+ON SCREEN HOOK:
+MCP is officially cooked. Cloudflare just replaced it, runs on a thousand tokens instead of 1.17 million, and the whole industry is quietly adopting it.
+    Hook 1:
+MCP is officially cooked. Cloudflare just replaced it, runs on a thousand tokens instead of 1.17 million, and the whole industry is quietly adopting it.
+    Hook 2:
+Stop building AI agents on MCP. The whole industry is moving to a new standard, and here's exactly how it works.
+    Body:
+So here's the deal. With MCP, your agent fires off tool call one, pings the model, fires off tool call two, pings the model again, and just the tool manifest starts eating your context. Cloudflare hit this running 2,500 endpoints, with the old approach burning 1.17 million tokens on a single workflow. So they built CodeMode. MCP tools get exposed as a TypeScript API, the model writes one script that chains them, and the whole thing runs inside a sandbox. Same job, two tools, around a thousand tokens. Pretty freaking cool. Anthropic is already baking this into Claude under programmatic tool calling, and Block Goose is going the same way. MCP as we knew it is done.
+    CTA:
+Comment LINK and I'll send you Cloudflare's full breakdown plus access to Claude Code Club.
+    NOTES: 
+    VARIATION 1 (ADD ONLY ONSCREEN)
+Cloudflare killed MCP
+    VARIATION 2 (ADD ONLY ONSCREEN)
+Claude killed MCP
+    VARIATION 3 & 4 DIFFERENT VISUAL HOOK 
+    VARIATION 5 IS HOOK 2
+
 ## 2026-11-28 CLAUDE 2.0 IN 90 SEC
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -179,24 +220,3 @@ Cloudflare killed MCP
 Claude killed MCP
     VARIATION 3 & 4 DIFFERENT VISUAL HOOK 
     VARIATION 5 IS HOOK 2
-
-## 2026-11-28 GIVE CLAUDE ITS OWN NVIDEA GPU
-Type: PERSONAL. Creator: [[Duncan]].
-Hook:
-Claude Code can now rent eight H100s on its own, and most people haven't plugged this MCP in yet.
-    Body:
-So here's the deal. One MCP hooks Claude Code into an on-demand GPU bar, and from there it can grab anything from an RTX Pro 6000 up to a B300 for around ten bucks an hour. Say you've got a Blender short with thousands of 4K frames that would keep a Mac busy for two days. Claude Code can split that render across eight rented H100s and hand you the finished film in about half an hour for a few dollars. Pretty freaking cool. The same setup can train a small chat model overnight or fine-tune a model on data you already own, all from one prompt in your terminal.
-    CTA:
-Comment RENT and I'll send you the MCP plus access to Claude Code Club.
-
-## 2026-11-26 INSOMIA - GITHUB REPO
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-An open-source repo is blowing up on X right now because it lets you close your MacBook while Claude Code keeps building in the background
-    Hook 2:
-Stop leaving your laptop lid propped open overnight. One line in Claude Code keeps your agents alive after it shuts.
-    Body:
-So here's the deal. The moment you fold your MacBook closed, whatever agent you've got running crashes with it, which is why half the people building AI online are taping their lids half-open at cafés. One line inside Claude Code kills that problem for good. The repo is called Insomnia, fully open source, and the launch tweet sits near a million views already. You set a timer in days or hours, shut the lid, your agents keep working until that clock hits zero. The clever part is what else happens while the lid is down. Keyboard backlight dies, the display goes black, Slack, WhatsApp and Discord mute, the Mac drops into low-power mode, and if the Wi-Fi quits it jumps to your iPhone hotspot on its own. Pretty freaking cool.
-    CTA:
-Comment SLEEP and I'll send you the install guide.
-    - Link: https://github.com/krishhgg/Insomnia

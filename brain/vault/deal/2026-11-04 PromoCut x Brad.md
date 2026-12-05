@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-11-30, our last reply 2026-12-03.
+Last brand reply 2026-12-03, our last reply 2026-12-03.
 AGREED: 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts. Draft video due 2026-11-12, final approval target 2026-11-13, go-live date 2026-11-16. Rate, payment terms, and usage rights not confirmed.
 
 HISTORY:

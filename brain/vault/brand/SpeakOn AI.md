@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: SpeakOn AI, an AI-powered voice agent and note-taking product, comes to us directly.
+WHO: SpeakOn AI, an AI agent product, coming directly to us.
 
-CONTACTS: Cassie writes to us from heduodd@gmail.com, representing SpeakOn AI / NOTTA. We sign as Chris's Team and copy collab@chriscordero.net.
+CONTACTS: Cassie, heduodd@gmail.com, brand contact, signs off as Cassie or Chris's Team, copy collab@chriscordero.net.
 
-DEALS: Chris | One vertical short-form video (20-30s, 9:16, 1080 x 1920) for Instagram Reels, optional TikTok and YouTube Shorts, featuring a split-screen hero shot (0-6s) and hands-on agent demonstration (7s+); [amount] per video, total 2 videos ([amount]) | In Production | First video posted and paid. Second video agreed on Nov 3, 2026, to be invoiced upon posting.
+DEALS: SpeakOn AI x Chris | One vertical short-form video (20-30s, 9:16, 1080 x 1920) for Instagram Reels, optional TikTok and YouTube Shorts, includes split-screen hero shot (0-6s) and hands-on agent demonstration (7s+) | [amount] | Submitted | First video posted and paid; second video in progress.
 
-HOW THEY WORK: Deliverables include video links, ads code, and an invoice upon posting. Script must be approved before filming; exact spelling must be "SpeakON". Script requirements include real footage of pressing SpeakON, speaking prompts, generating readable editable notes, showing actual results of voice-added details, showing Notion syncing, retrieving old onboarding research, comparing with today's note, generating tasks, confirmation steps before saving/modifying, adding a Notion save step after agent comparison, specifying appended info and comparison changes, and moving the product name introduction to the first button press.
+HOW THEY WORK: They require script approvals with specific visual details (real footage pressing SpeakOn, speaking prompt, generating readable/editable Note on phone; showing result after voice detail addition; Notion syncing, retrieving old research, comparing with today's Note, generating Tasks; confirmation step before saving/modifications; Notion save step; specific app details; product name placement moved up to first button press). Exact spelling of SpeakOn must be SpeakON. First draft shared via Frame.io link. Once video is confirmed and live, send them the links, ads code, and invoice.
 
-WATCH OUT: Do not mark invoices as paid before funds are actually received.
+WATCH OUT: Do not use their payment form; raise the invoice using their company details. Do not misspell SpeakON.
 
-OPEN NOW: We owe the first video draft for video two, promised within 3 to 4 working days on Dec 2, 2026.
+OPEN NOW: Waiting on brand to review the video draft sent on Dec 5 (Frame.io link). Brand owes the next move.
 
 ## Decisions from Harsh
 - 2026-11-16: Brand asked: Send the revised script incorporating the four visual demonstration requirements · Harsh answered: https://higgsfield-ai.notion.site/higgsfield-short-drama-greenscreen ·  · Chris x higgsfield

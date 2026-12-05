@@ -2,6 +2,33 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-05 WEBSITE EFFECTS AI WON’T ADD
+Type: PERSONAL. Creator: [[Valeri]].
+REFERENCE EDIT: https://www.instagram.com/p/DgWvb2buAua/
+TO BE EDITED LIKE THIS
+    On Screen Hook:
+Website effects that feel illegal
+    Hook 1:
+10 website effects no AI builder touches unless you ask, and they feel illegal.
+    Hook 2:
+10 out of 10 effects AI won't build until you ask, and they get crazier as you watch.
+    Body:
+    Particle Scatter is a statue of 90,000 dots your cursor passes right through.
+    Then Jelly Scroll, where every card bends like jelly when you scroll fast.
+    Blueprint Reveal goes a step further, because your cursor wipes the blueprint off and shows the finished home underneath.
+    Exploded View pulls the product apart as you scroll and snaps it back together.
+    Now it gets weirder with Flavor Spin, where one scroll spins the bottle and recolors the whole page.
+    Spiral Gallery wraps your photos into a giant spiral you can spin, and Photo Tunnel literally flies you through them at warp speed.
+    This is where it gets kind of ridiculous, because Gravity Page drops the whole page with one click so you can throw it around.
+    Page Road goes even further, where the page falls flat and you drive over it into the sunset.
+    And the craziest one is Letter Portal, where the whole site lives inside one letter you scroll right into.
+    CTA:
+So comment EFFECT and I'll DM you all the links to drop straight into Claude. Let's go.
+
+### Posted (Dec 5, 2026, 7:09 PM IST, Hook B, cover yes)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7715814095215168807
+YouTube: https://www.youtube.com/watch?v=nD1nWmOQbPA
+
 ## 2026-11-30 CRAFT ANYTHING
 Type: PERSONAL. Creator: [[Valeri]].
 On Screen Hook:
@@ -83,6 +110,22 @@ DM me TOWN and I'll send the full study. Let's go.
     - TikTok: https://www.tiktok.com/@valeridoesai/video/7713008317802630433
     - YouTube: https://www.youtube.com/shorts/ZZ_oGZZ-Hgo
 
+## 2026-12-03 CHINA’S NEW OPEN SOURCE AI MODEL
+Type: PERSONAL. Creator: [[Valeri]].
+Hook 1:
+China just dropped an open-source AI that's now number one in healthcare.
+    Hook 2:
+If you're building anything in healthcare, this free Chinese model just became your new foundation.
+    Body:
+    So basically it's called LinkSante, built by Alipay, trained to think like a doctor.
+    The main model, which it's 560 billion parameters, is completely open-source and commercially usable.
+    On HealthBench Professional it scored 65.7, ahead of GPT-6 Astra, Claude Opus 5.5, and Gemini 4.
+    There's also a sister model that reads chest X-rays like a radiologist.
+    Feed it a patient's full history and it walks you through the reasoning with the medical evidence attached.
+    Boom. Every founder in health tech should be looking at this one.
+    CTA:
+Comment FLASH and I'll DM you the link. Let's go.
+
 ## 2026-11-18 MAUSBOT
 Type: PERSONAL. Creator: [[Valeri]].
 Hook 1:
@@ -96,73 +139,3 @@ Somebody just killed Meta Muse and Grok Bot with one free repo. And it’s alrea
     Tell it to find trending AI tools every morning and it literally runs the research on a schedule. Boom.
     It’s called OpenMausBot, which it’s basically your own team of AI bots inside a chat app.
     Comment MAUS and I’ll DM you the repo. Let’s go.
-
-## 2026-11-16 Elephant goldfish model
-Type: PERSONAL. Creator: [[Valeri]].
-Hook 1:
-Google just dropped a free plugin that stops Claude Code shipping sloppy code.
-    Hook 2:
-Google open sourced the plugin thousands of its engineers use to review AI code.
-    Body:
-And it’s already at 13.4k stars on GitHub.
-    But here’s the crazy part, the agent that writes your code never gets to check it.
-    One planner agent remembers your whole project and writes the full spec first, and then reviewer agents with literally zero memory of that chat rip out every gap before a single line gets built.
-    It’s called the Elephant Goldfish Model, which it’s basically elephant remembers everything, goldfish remembers nothing, and it works right inside Claude Code and Codex.
-    CTA:
-    Comment PLAN and I’ll DM you the link. Let’s go.
-    
-
-Hook A (Founder Flex): - RUDRA
-    We just stopped Claude Code shipping sloppy code on client builds with Google’s internal plugin.
-    Hook B (Authority Just Dropped):
-    Our Claude Code kept shipping sloppy code until Google quietly dropped this free plugin
-    Body:
-    So basically the agent that writes your code is the worst one to check it.
-    And Google’s fix has a really weird name. I’ll get to that.
-    The way this works is one planner agent remembers your whole project.
-    It drafts the full spec before a single line of code.
-    Then a bunch of reviewer agents with zero memory of that chat read only the spec and your code, and rip out literally every gap and blind spot.
-    And so only once you approve does Claude Code start building. Boom.
-    And honestly, on real features that saves hours of rebuilds and wasted tokens every single week.
-    We’re running it on our voice agent builds for Pulse Fitness right now.
-    But here’s the crazy part — thousands of Googlers already ship production code with it every
-
-## 2026-11-13 Claude phone use
-Type: PERSONAL. Creator: [[Valeri]].
-Hook A
-    Forget computer use. We just got Claude tapping and texting on a real, unmodified iPhone.
-    Hook B
-    Computer use is old news. Someone just got Claude driving an actual iPhone from Linux.
-    Body:
-    So basically computer use was Claude clicking around a desktop.
-    Now someone made it drive an actual iPhone, and honestly, the setup is absolutely insane.
-    The way this works is two features every iPhone already has.
-    First, the screen mirrors over AirPlay to a Linux PC.
-    Second, the PC pretends to be a Bluetooth mouse and keyboard, so Claude taps, swipes and types like a human.
-    And so every move takes one call.
-    Claude reads the screen as text, then taps exactly where it needs. Boom.
-    But here’s the crazy part — zero jailbreak, zero apps on the phone, zero cables.
-    Just Screen Mirroring and AssistiveTouch, which it’s literally sitting in your settings already.
-    We’re testing it on our voice agent flows, because some apps simply have no API.
-    Obviously it’s an early demo, built on one iPhone setup, so expect rough edges.
-    Most teams wait for an API to exist. We just hand Claude the phone.
-    CTA: DM me PHONE and I’ll send the setup. Let’s go.
-    Sources:
-    - lxe/phoneuse
-
-## 2026-11-19 CLAUDE PROMPT FOR SEO
-Type: PERSONAL. Creator: [[Valeri]].
-On-Screen Hook for both Hook 1 and Hook 2:
-    This Claude prompt killed SEO agencies 🤯
-    Hook 1:
-    Someone just open-sourced a Claude prompt that replaces a 2,000-dollar SEO agency.
-    Hook 2:
-If you still pay an SEO agency [amount] a month, this Claude prompt replaces it.
-    Body:
-    And the post sharing it already did over 2 million views on X.
-    So basically most sites get stuck on page 2, which it’s literally where nobody clicks.
-    But here’s the crazy part, every morning this prompt has Claude audit every page and fix what’s broken.
-    Then it pulls your page-2 rankings and rewrites them to climb. Boom.
-    Most businesses pay an agency for this every month, and you’re getting it for the cost of a Claude subscription.
-    CTA:
-Comment CLIMB and I’ll DM you the prompt. Let’s go.

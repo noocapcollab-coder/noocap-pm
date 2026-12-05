@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-11-10, our last reply 2026-11-29.
+Last brand reply 2026-12-04, our last reply 2026-11-29.
 AGREED: Rate 1400. Deliverables: 2 UGC videos with whitelisting. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
 
 HISTORY:
@@ -14,10 +14,11 @@ HISTORY:
 2026-11-18 us followed up on video review and billing details.
 2026-11-23 us checked in on revised cut.
 2026-11-29 us checked in on revised cut.
+2026-12-04 brand approved the revised cut and asked how to send payment.
 
 BILLING: Not yet.
 
-OPEN NOW: Waiting on brand: approval on the revised cut.
+OPEN NOW: We owe: payment instructions and billing details / invoice.
 
 ## Links
 - [[Polar]]

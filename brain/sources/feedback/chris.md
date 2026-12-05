@@ -2,13 +2,13 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-05 Fotor × Chris
+Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.
+Please review the Google Doc for detailed feedback: https://docs.google.com/document/d/14pqc0S6_yLV43f_wRlyWjw6bwtpqK5mFd4XtTghX79M/edit?tab=t.0
+
 ## 2026-11-26 HoneyBook × Chris
 Brand: [[HoneyBook]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
 Please replace the old assistant image with the Myco one, since it's a bit outdated and the client is presenting it at Myco. And use Myco's logo instead of the woman's photo.
-
-## 2026-11-29 Fotor × Chris
-Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.
-Marked revisions directly in the Frame.io video.
 
 ## 2026-11-24 Manyfast × Chris
 Brand: [[Manyfast]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 5.

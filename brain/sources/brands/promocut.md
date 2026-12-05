@@ -3,28 +3,23 @@
 Brand. Works with creators: [[Brad]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: PromoCut, an app providing video editing and translation features. They work through an agency named Quil Media.
+WHO: PromoCut is an app offering editing and translation features. They operate through an agency named Quil Media.
 
 CONTACTS:
-Nicole Rodrigues, nicole@quilmedia.com, Quil Media agency, signs as Nicole / Nicole Rodrigues, must be copied with partnerships@ninjaaitools.com and hamza@quilmedia.com
-Hamza Tariq, hamza@quilmedia.com, Quil Media agency
+Nicole Rodrigues, nicole@quilmedia.com, Quil Media (agency), signs as Nicole / Nicole Rodrigues, no CC requirements specified.
+Hamza Tariq, hamza@quilmedia.com, Quil Media (agency), copies on partnerships@ninjaaitools.com.
 
 DEALS:
-PromoCut x Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval 2026-11-13, go-live 2026-11-16
+Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval target 2026-11-13, go-live 2026-11-16. Rate, terms, and usage rights not confirmed.
 
-HOW THEY WORK:
-Web version of PromoCut is at https://app.promocut.com/
-Pro Plan access granted to noocaptools@gmail.com
-Separate video versions must be shared on separate links for easier comparison
+HOW THEY WORK: Brief is provided by the brand. Script approval is required before production. Drafts are reviewed via separate links (e.g., Frame.io). Pro Plan access for tool usage can be requested for noocaptools@gmail.com.
 
-WATCH OUT:
-Do not upload different video versions to the same link; always provide separate links for each version.
+WATCH OUT: Do not put both video versions on the same review link; the brand asked for first and second versions to be shared separately for easier comparison.
 
-OPEN NOW:
-PromoCut x Brad: Waiting on the brand (Nicole / Quil Media) to review the two video versions and share feedback or client preferences.
+OPEN NOW: Waiting on the brand (Nicole / Quil Media) and their client to review the separate video versions and share feedback or preferences.
 
 ## Deal with [[Brad]] (Submitted, opened 2026-11-04)
-Last brand reply 2026-11-30, our last reply 2026-12-03.
+Last brand reply 2026-12-03, our last reply 2026-12-03.
 AGREED: 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts. Draft video due 2026-11-12, final approval target 2026-11-13, go-live date 2026-11-16. Rate, payment terms, and usage rights not confirmed.
 
 HISTORY:

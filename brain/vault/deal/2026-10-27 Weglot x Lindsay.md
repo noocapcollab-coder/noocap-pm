@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-03, our last reply 2026-12-03.
+Last brand reply 2026-12-04, our last reply 2026-12-03.
 AGREED: Rate: 1300. Deliverables: Paid sponsorship video for Automate AI Consulting (Lindsay), booked through Faved. Usage rights not specified. Payment terms: paid out within 30 business days. Live date: November 30, 2026.
 
 HISTORY:

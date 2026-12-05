@@ -12,6 +12,9 @@ So here's the deal. You install the plugin inside Claude Code, drop in any clip,
 Comment FLAT and I'll send you the repo so you can watch your old clips in 3D.
     CAPTION CHECK (Claude, Dec 2): make-it-3d (thesarthakkumar) is confirmed, but I softened "nothing ever touches the cloud" to "the conversion runs on your own laptop", because Claude Code itself still runs in the cloud, and I skipped the separate-layers line since the repo only documents depth-based stereo. I also added that viewers need 3D glasses, a VR headset or a 3D TV.
 
+### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7715175162869484814
+
 ## Links
 - [[Duncan]]
 - [[Duncan - posted scripts]]

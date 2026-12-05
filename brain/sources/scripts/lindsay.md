@@ -7,6 +7,31 @@ Creator: [[Lindsay]].
 - Sub-page: [[SCRIPT ]]
     CAPTION WRITTEN (Dec 1) using the script's "up to 75%" wording. Old hold note kept below for reference only, nothing for the daily task to do: the script's CTA says "up to seventy-five percent off a Higgsfield subscription" this Cyber Monday, but every public source I could find for Higgsfield's Black Friday / Cyber Monday 2026 sale shows up to 64–65% off (mainly on annual plans), and the brief page wouldn't load for me to check. The brief's assigned concept is also "Free Claude Ultra Plan", which the script doesn't mention. Please confirm the exact offer wording from Higgsfield (the %, "up to", annual-only or not, and the end date, since go-live was Nov 30) plus any required hashtag or @handle, then remove this line and the daily caption task will write the Caption, YT and TikTok copy.
 
+## 2026-12-04 10K SITES WITH OPUS 5.5
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN HOOK]
+Fable 5.2 builds [amount] websites
+    [HOOK 1]
+Forget hiring web designers, because Claude Fable 5.2 just made ten-thousand-dollar websites cost zero, and it only takes four things to set up.
+    [HOOK 2]
+Every AI website looks like the same purple template, and Claude Fable 5.2 finally fixes that once you give it these four things.
+    [BODY]
+    Here's how it works. First, give it taste. Drop in five websites you're obsessed with so Claude knows what a real one looks like, instead of defaulting to the AI version.
+    Second, install Emil Kowalski's design skill alongside Impeccable. That's how Opus learns spacing, typography, hierarchy, motion, and interaction the stuff that separates a real site from a template.
+    Third, connect Figma through MCP, so Claude pulls from your actual designs instead of guessing.
+    Fourth, give it Playwright. Now Opus can open your site in a real browser, inspect every section, fix what's broken, and keep testing until it's polished.
+    [CTA]
+    Comment "10K" below and I'll send you the full setup. 
+
+    - Keyword: 10K
+    - Guide: https://noocap.notion.site/Claude-Website-Design-Starter-Guide-426508e99dda81ed941fdbc12c2d71bb
+    Instagram / Facebook caption:
+    Every AI website ends up looking like the same purple template, and that's because Claude has never been shown what a good one looks like. Give it five sites you love, two free design skills, your Figma file and a browser it can test in, and it builds something that looks custom-made. Comment "10K" and I'll send you the full setup.
+Follow me so the DM can reach you.
+#claudecode #webdesign #claudeai #aitools #figma
+    TikTok caption:
+    Claude stops building the same purple AI website once you give it some taste, a couple of free design skills and a browser s
+
 ## 2026-12-03 COPY ANYONES EDITNG STYLE
 Type: PERSONAL. Creator: [[Lindsay]].
 [ON SCREEN HOOK]
@@ -70,6 +95,40 @@ Comment "FLASH" below and I'll send you the link to try it.
     Instagram / Facebook caption:
     Ant Group, the company behind Alipay, just open-sourced a medical AI called LingSante, and on Ant's own tests it came out ahead of Opus 5.5, Gemini 4 Argon and GPT-6 Astra on three tough medical benchmarks. It works through a health question step by step and shows you the evidence behind its answer, and a sister model can read images like X-rays. Comment "FLASH" and I'll send you t
 
+## 2026-12-04 TEXT-TO-CAD
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK 1]
+Claude just killed the need for a 3D designer, because you can now describe a part in one sentence and it designs the whole thing for your printer.
+    [HOOK 2]
+Forget learning CAD. This open-source repo lets Claude design 3D-printable parts from plain English.
+    [BODY]
+Here's how it works. You describe the part you want — say a wall mount for your router — and it models the whole thing in 3D right in your browser. Before it runs the print, it double-checks the wall thickness, the overhangs, and the right orientation for the build plate. Then it slices the file for your exact printer. If you're on a Bambu Lab, it fires off the print as soon as you say yes. It runs inside Claude Code, and it's completely free and open source. It's called text-to-CAD.
+    [CTA]
+Comment "3D PRINT" below and I'll send you my setup guide.
+    - Link: https://github.com/earthtojake/text-to-cad
+
+    - Keyword: 3D PRINT
+    - Guide: https://noocap.notion.site/Text-to-CAD-Guide-423508e99dda8109919acce403bd6441
+    Instagram / Facebook caption:
+    You can now describe a part in one sentence and Claude designs it for your 3D printer, checks the walls and overhangs, and slices it for your exact machine. It's a free open-source add-on for Claude Code called text-to-cad, and if you're on a Bambu Lab it can send the print once you say yes. Comment "3D PRINT" and I'll send you my setup guide.
+Follow me so the DM can reach you.
+#3dprinting #claudecode #claudeai #bambulab #opensource
+    TikTok caption:
+    Describe a part in plain English and Claude designs it, checks it will print and slices it for your printer, all with a free tool called text-to-cad.
+Get the free guide: https://noocap.notion.site/Text-to-CAD-Guide-423508e99dda8109919acce403bd6441
+#3dprinting #claudecode #bambulab #claudea
+
+## 2026-12-02 5 VARIATION: 7 DAYS 7 AI CERTIFICATES (1)
+Type: TRIALS. Creator: [[Lindsay]].
+[HOOK 1]
+    Seven free AI certificates in seven days. You end the week with proof you can actually build with AI.
+    [HOOK 2]
+    Big consulting firms charge thousands to train their teams on AI. You can get the same seven certificates for free in a week.
+    [BODY]
+    Day 1 is Google's Intro to Generative AI — 45 minutes, no code, badge at the end. Day 2 is Anthropic's Building Effective Human-Agent Teams, 45 more minutes, still no code. Day 3 is Building AI Agents with MongoDB, 75 minutes. Day 4 is LangChain Essentials, about an hour, and this is where you start writing a little code. Day 5 is Claude Code 101, 90 minutes, more coding. Day 6 is Hugging Face's Agents Course — you build your own agent and have to pass a final test. Day 7 is Anthropic's MCP Advanced Topics — the toughest one of the seven. Stack them end to end and you've basically done a free week-long AI bootcamp.
+    [CTA]
+    Comment "COURSE" below and I'll send you the links to all seven.
+
 ## 2026-12-02 INSOMIA - GITHUB REPO
 Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK 1]
@@ -92,6 +151,29 @@ Follow me so the DM can reach you.
 Get the free guide: https://noocap.notion.site/Insomnia-Guide-423508e99dda8139bbcfdf8c8f1d8576
 #claudec
 
+## 2026-12-03 MCP IS DEAD
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK 1]
+Cloudflare's replacement handles the same workload on roughly one thousand tokens — down from 1.17 million.
+    [HOOK 2]
+Anthropic is quietly replacing MCP inside Claude, and the new version uses less than a thousandth of the tokens.
+    [BODY]
+Here's the problem. With MCP, every tool call pings the model, waits, pings again, and the tool manifest keeps piling onto your context window. Cloudflare slammed into this at 2,500 endpoints — a single workflow was burning through 1.17 million tokens. Enter CodeMode. Your tools become a TypeScript library, Claude writes a single script that strings them together, and it all executes inside a sandbox. Same job, two calls, about a thousand tokens. Anthropic already shipped this inside Claude as programmatic tool calling. Block Goose is heading the same way. 
+    [CTA]
+Comment "LINK" below and I'll DM you the full Cloudflare write-up.
+
+    - Keyword: LINK
+    - Guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
+    Instagram / Facebook caption:
+    MCP keeps piling every tool onto Claude's context, and Cloudflare hit a wall at 2,500 endpoints where one workflow burned through 1.17 million tokens. Code Mode lets Claude write one small script that runs in a sandbox instead, so the same job takes about a thousand tokens. Comment "LINK" and I'll send you the full Cloudflare write-up.
+Follow me so the DM can reach you.
+#claudeai #mcp #cloudflare #aiagents #claudecode
+    TikTok caption:
+    Cloudflare found a way for Claude to work with 2,500 tools on about a thousand tokens instead of 1.17 million, and it's called Code Mode.
+Get the free guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
+#claudeai #mcp #aiagents #cloudflare
+    YouTube Shorts
+
 ## 2026-11-27 Topview AI × Lindsay
 Creator: [[Lindsay]].
 [HOOK]
@@ -107,36 +189,3 @@ Creator: [[Lindsay]].
     📋 Brand feedback on the video 2026-11-26
     📋 Brand feedback on the video 2026-11-26
     📌 Brand notes 2026-11-27
-
-## 2026-11-28 Luma AI × Lindsay
-Creator: [[Lindsay]].
-HOOK
-    Every time I asked AI to change one tiny thing in a photo, it went and changed everything else along with it.
-    BODY
-    So last week I took one product photo and tried to build a whole campaign out of it without breaking anything.
-    One — I dragged a virtual light around the image and relit the entire shot to golden hour, and the product didn't change at all.
-    Two — I asked for new camera angles from that same image, so now I've got a close-up and a side view where the product actually looks like the same product.
-    Three — I dropped the product onto a marble kitchen counter and then onto a beach, and I never had to rebuild the shot from scratch.
-    Four — I took the final approved ad and turned it into every aspect ratio I needed, plus a Spanish version, all in one go.
-    Here's the thing most AI image tools treat every edit like a fresh start, which is why your product keeps quietly morphing between shots. These are new focused workflows inside Luma, and each one changes only the thing you ask for while the rest of your image stays locked in place.
-    That creates a full set of campaign shots like this, all from one photo.
-    CTA
-    Comment "Luma" and I'll share the link so you can try it yourself! Make sure you're following so you actually see my DM.
-    📋 Brand feedback on the video 2026-11-27
-    📌 Brand notes 2026-11-27
-    📌 Brand notes 2026-11-27
-    📌 Brand notes 2026-11-27
-    📋 Brand feedback on the video 2026-11-27
-    📌 Brand notes 2026-11-27
-    📌 Brand notes 2026-12-02
-
-## 2026-11-19 CLAUDE KILLED SOCAIL MEDIA
-Type: PERSONAL. Creator: [[Lindsay]].
-[ONSCREEN HOOK]
-Claude finds your Clients now
-    [HOOK 1]
-Claude can now scroll social media for you and pull every customer you want, all from one skill.
-    [HOOK 2]
-Forget hiring for lead gen — there’s a Claude skill that scrolls social media for you and finds people along with the exact pain they’re complaining about
-    [BODY]
-    Here's how it works. Type slash lead finder in Claude, paste your website link, and it scans thousands of profiles across every social platform. You get the pain they're complaining about, the dream they're chasing, and the objection they're stuck on — in their exact words. Then it finds their email and writes outreach that sounds like you already know them. It installs as one skill, and it breaks into four: a scraper, a profile builder, an email finder and a sender. If you want the skill, Comment "CUSTOMER" below and I'll send it over.

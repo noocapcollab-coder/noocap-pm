@@ -2,6 +2,26 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## On an agency thread shared by two creators, the greeting picks the deal
+When: One agency contact runs the same brand for two creators on one Gmail thread (NJ Agency: Luma AI for Chris and for Lindsay)
+Do: File the email on the deal of the creator its greeting names ('Hey Team Lindsay' = Luma AI x Lindsay), and leave the other creator's deal untouched
+Never: File an email on a deal just because the deal sits on that thread when the email greets another creator, or rewrite that deal's Last Brand Reply and Next Action from it
+Seen 1 time(s). Source: System check.
+## "Send it for review before publishing" is the review step, not a posting hold
+When: A brand chases the draft or reminds us they review the cut before it goes live
+Do: Treat it as a normal brand reply: the ask goes to Harsh once, the deal keeps moving, the card is posted after the brand approves the cut as usual.
+Never: Set a Posting Hold, post a 📅 'posting waits for the brand' FYI next to the ask, or write a 'Don't post yet' note on the card for the normal review step.
+Seen 1 time(s). Source: System check.
+## A paid deal stays Paid when the live links go out
+When: Live links are sent or the video goes live on a deal whose invoice is already paid (paid upfront)
+Do: Keep the deal at Paid with its Paid Date; the Next Action says it is paid and nothing is left to invoice.
+Never: Move a Paid deal back to Posted or set its Next Action to "Send the invoice" for money already received.
+Seen 1 time(s). Source: System check.
+## A platform's "invoice received, paid out within N days" notice means we wait on them
+When: A sponsorship platform (Faved, creator.co) emails that the creator's invoice was received and will be paid within its own timeline
+Do: Record it as a brand update: Next Action says we are waiting on the platform's payout, with their own timeline word for word. Draft nothing and ask Harsh nothing.
+Never: Never set Next Action to "Waiting on us" from this notice, never answer it, and never chase before the platform's own payout window has run out.
+Seen 2 time(s). Source: System check.
 ## A lead with no named brand is filed under its thread subject, never '<UNKNOWN>'
 When: A brand or agency email that never names the product or company (a cold 'quick collab idea' pitch, a reply in an agency thread) is read as a lead
 Do: Leave the brand empty and file the lead under the thread subject until the email names the brand

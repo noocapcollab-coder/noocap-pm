@@ -3,15 +3,20 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Weglot, website translation solution, booked through agency Faved.
-CONTACTS: Vanessa D'Souza, Lead Brand Partnerships Manager at Faved, creators@faved.com. Thread CC: collab@automateaiconsulting.com. Signed by Lindsay's Team.
-DEALS: Lindsay x Weglot, paid sponsorship video for Automate AI Consulting, [amount], stage Posted, live date November 30, 2026.
-HOW THEY WORK: All submissions, drafts, and live links must be uploaded directly on the Faved campaign deal link. Feedback and approvals are tracked on Faved. Invoices must be uploaded on the Faved deal link.
-WATCH OUT: Do not email video files or links directly for review or submission without using the Faved campaign deal link, as the brand requires all submissions and tracking to go through their platform.
-OPEN NOW: The brand confirmed receipt of the invoice and stated it will be paid within 30 business days. Waiting on brand: payment.
+WHO: Weglot, translation plugin for websites, booked through Faved.
+
+CONTACTS: Vanessa D'Souza, Lead Brand Partnerships Manager at Faved, creators@faved.com. Thread CC: collab@automateaiconsulting.com. Signed as Lindsay's Team.
+
+DEALS: Weglot x Lindsay | Paid sponsorship video for Automate AI Consulting (Lindsay), [amount], stage Posted, live date November 30, 2026.
+
+HOW THEY WORK: All submissions, including topics, drafts, and live links, must be made directly on the Faved campaign link. Drafts are reviewed via the Faved app. Billing details for invoicing: Faved Ltd, Office 142, Spaces The Foundry, 77 Fulham Palace Rd, London W6 8AF, GB. Invoices must be uploaded on the deal link.
+
+WATCH OUT: Do not send drafts or links via email; all submissions must go through the Faved campaign link.
+
+OPEN NOW: The invoice has been submitted and confirmed received by the brand, with payment pending within 30 business days. Waiting on brand: payment.
 
 ## Deal with [[Lindsay]] (Posted, opened 2026-10-27)
-Last brand reply 2026-12-03, our last reply 2026-12-03.
+Last brand reply 2026-12-04, our last reply 2026-12-03.
 AGREED: Rate: 1300. Deliverables: Paid sponsorship video for Automate AI Consulting (Lindsay), booked through Faved. Usage rights not specified. Payment terms: paid out within 30 business days. Live date: November 30, 2026.
 
 HISTORY:

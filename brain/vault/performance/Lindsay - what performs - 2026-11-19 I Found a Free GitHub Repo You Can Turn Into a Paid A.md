@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-YouTube Long: 11,979 views, 220 likes, 17 comments, 0 shares, 0 saves.
+YouTube Long: 12,085 views, 221 likes, 18 comments, 0 shares, 0 saves.
 
 ## Links
 - [[Lindsay - what performs]]

@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A promise of feedback is not feedback
+When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible') with no notes or link in the email
+Do: Treat it as a brand reply that needs no answer; wait for the real notes, then put the row on Changes and send the fixed changes ack once
+Never: Send 'we've passed your notes to our editor' or put a row on Changes before the notes themselves arrive, and never send that ack a second time the same day
+Seen 1 time(s). Source: System check.
+## An approval with no extra note leaves the Approval Note empty, never "null"
+When: A brand approves a cut and says nothing else (no date, code or version)
+Do: Leave the Approval Note empty, or write what the brand actually said ("approved as is").
+Never: Write the word null, none or n/a into the Approval Note: it rides in the editor's APPROVED alert.
+Seen 1 time(s). Source: System check.
 ## Auto-post routines must read a view that includes 12- Posted cards
 When: Any TikTok/YouTube auto-post that reads a creator board
 Do: Read a view with no Status filter (or one that keeps 10, 11 and 12), because editors mark a card 12- Posted once Instagram is live, before the TikTok/YouTube slot

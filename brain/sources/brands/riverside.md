@@ -3,26 +3,26 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Riverside is a tool/product. They come to us directly.
+WHO: Riverside is a software platform for recording and editing podcasts and videos, and they come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, Brand contact. Thread CC: collab@buildroom.ai. We sign as Duncan's Team, and our email is noocapcollab@gmail.com.
+CONTACTS: Jackie Cohen writes to us from jackie.cohen@riverside.fm, representing Riverside. We sign on behalf of the creator and copy collab@buildroom.ai on the thread.
 
-DEALS: Riverside x Duncan, agreed terms/contract and script approval done, stage Approved, channel Email.
+DEALS: Riverside x Duncan, agreed deliverables and rate per deal fields, stage Approved, go-live date set for 2026-12-08.
 
-HOW THEY WORK: We communicate via email thread. Scripts are sent for review and approval as attachments, and revisions are made based on brand feedback. For filming demos, we request Riverside tool access for noocaptools@gmail.com, which the brand upgrades/grants. Drafts are sent as Frame.io links (e.g. https://f.io/v5m3om8Z) for review, and feedback is handled via email. Thumbnails and captions are sent for review before going live.
+HOW THEY WORK: We receive the brief, sign the contract, and send the script for review. They request adjustments based on reference videos, we send revisions, and we request account access for filming (they upgraded noocaptools@gmail.com for Riverside access). We send the first cut and revised cuts via Frame.io links (https://f.io/v5m3om8Z), and they review edits, b-roll, prompt text size, captions, thumbnails, and go-live dates. The promo code is DUNCAN and the checkout link is creators.riverside.com/duncanrogoff.
 
-WATCH OUT: None stated in the records.
+WATCH OUT: None listed.
 
-OPEN NOW: We owe sending the thumbnail and caption for review, and providing the go-live date to Riverside (Jackie Cohen).
+OPEN NOW: Waiting on the brand to review the caption, confirm the go-live date, and provide thumbnail feedback or approve the thumbnail.
 
 ## Deal with [[Duncan]] (Approved, opened 2026-11-16)
-Last brand reply 2026-12-03, our last reply 2026-12-03.
+Last brand reply 2026-12-03, our last reply 2026-12-04.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
 Usage rights: Not yet.
 Payment terms: Not yet.
-Agreed dates: Not yet.
+Agreed dates: Go-live date set for 2026-12-08.
 
 HISTORY:
 2026-11-16 / brand / Agreed to terms and added us to thread.
@@ -35,9 +35,10 @@ HISTORY:
 2026-11-30 / brand / Confirmed account upgrade for Riverside access.
 2026-12-02 / us / Sent first cut video for review.
 2026-12-03 / us / Sent revised cut video with updated b-roll and prompt text.
+2026-12-04 / us / Sent caption and confirmed go-live date as December 8, 2026.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Send thumbnail and caption for review, and provide go-live date.
+Waiting on brand: Review caption and go-live date, and provide thumbnail feedback (or approve thumbnail).

@@ -5,18 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Framia Pro, coming through the agency Luminary SM.
+WHO: Framia Pro is a software or digital product brand. They are represented by the agency Luminary SM.
 
-CONTACTS: Vera, vera@luminarysm.com, Luminary SM. Signed as Duncan's Team. Copy noocapcollab@gmail.com.
+CONTACTS: Vera (vera@luminarysm.com), Luminary SM, primary contact, CC noocapcollab@gmail.com on all correspondence.
 
-DEALS:
-Framia Pro x Duncan: 1 video, no bio link placement (using DM automation with UTM tracking link instead), YouTube reposting on brand official channel, 3-month paid advertising and official reposting on brand channels, derivative edits permitted with creator final approval on all edits before going live, 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook. Rate: not specified. Stage: Price Agreed.
+DEALS: Duncan, 1 video, [amount]USD, stage: Price Agreed, pending brief and contract.
 
-HOW THEY WORK: DM automation uses a UTM tracking link provided by the brand instead of a bio link. Derivative edits are permitted with creator final approval on all edits before going live, with a 3 to 4 day turnaround window for feedback and approvals.
+HOW THEY WORK: Deliverables include one video with no bio link placement. Traffic is tracked via UTM links in DM automation. The brand has 3-month usage rights for paid advertising and official reposting on brand channels. Derivative edits are permitted, provided the creator has final approval on all edits. Native content boosting is limited to 30 days, with the creator providing 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook. The creator provides feedback and final approval on derivative edits within a 3 to 4 day turnaround window.
 
-WATCH OUT: No specific rules noted yet.
+WATCH OUT: The creator does not permit external links in the bio due to existing community commitments.
 
-OPEN NOW: Waiting on brand: official brand brief and contract.
+OPEN NOW: Waiting on brand: Vera must provide the official brand brief and the contract following their internal team review.
 
 
 ## Links

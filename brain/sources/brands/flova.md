@@ -1,6 +1,6 @@
 # Flova AI
 
-Brand. Works with creators: [[Duncan]], [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
 WHO: Flova AI is an AI video generation platform. They come to us directly.
@@ -36,6 +36,7 @@ BILLING: not yet
 OPEN NOW: Waiting on brand: response regarding the deliverable dispute and feedback or approval on the short-form video submitted on November 2.
 
 ## Inbound leads
+- Deliverables: 10 Reels for [amount]([amount]/Reel) plus view bonuses · Contact Name: Mike · Next Step: Wait for brand or reply with counter-offer if desired · Platforms: Instagram · Last Brand Email: 2026-12-04 · Thread Subject: Paid Instagram Reels collaboration with Flova.ai · Status: Lost · Creator: Chris · Type: Paid offer · Brand Email: mike@optimax-ai.com
 - Deliverables: Dedicated YouTube long-form video · Contact Name: Iris · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-11-25 · Last Brand Email: 2026-12-01 · Thread Subject: Follow Up on Paid Collaboration with Flova · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: creators@ahacreatorlab.me
 - Deliverables: Reposting 3 pre-made videos on TikTok per week for [amount]per 3 posts, plus performance bonuses. · Next Step: New brand: management to reply with pricing · Platforms: TikTok · Last Brand Email: 2026-11-21 · Thread Subject: Paid TikTok Collaboration Opportunity with Flova.ai · Status: Negotiating · Creator: Chris · Type: Paid offer · Brand Email: Eu_user@flova.ai
 - Deliverables: YouTube Dedicated Video, YouTube Integration, or YouTube Shorts · Contact Name: Iris · Next Step: New brand: management to reply with pricing · Platforms: YouTube, YouTube Shorts · Last Our Email: 2026-11-17 · Last Brand Email: 2026-11-20 · Thread Subject: Paid Brand Partnership for Automate AI Consulting | AhaCreator · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: hello@aha-creatorcontact.work

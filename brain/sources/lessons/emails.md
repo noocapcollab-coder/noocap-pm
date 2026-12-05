@@ -15,8 +15,8 @@ Seen 2 time(s). Source: System check.
 ## A follow-up never concedes a disputed term on our behalf
 When: Chasing a brand on a deal where the brand and our side disagree about scope, rate or deliverables
 Do: Chase only the open item in plain words (feedback on the cut sent on a date) and leave the dispute to Harsh
-Never: Write 'we know the scope is still being resolved', 'once we settle the deliverable' or any line that treats our stated position as open
-Seen 1 time(s). Source: System check.
+Never: Write 'we know the scope is still being resolved', 'the scope is still in dispute', 'there's a pending question about the deliverable scope', 'once we settle the deliverable' or any line that treats our stated position as open
+Seen 3 time(s). Source: System check.
 ## A fixed acknowledgement is a Reply, never a Follow-up
 When: The PM sends its own fixed wording to a brand (brief received, notes passed on, loop-in) in answer to a brand email
 Do: Draft it as Kind Reply with a [template:<key>] Why so it skips the AI second reader and leaves Follow-ups Sent alone, and write the Next Action as 'We owe: ...' when the next move is ours
@@ -145,8 +145,8 @@ Seen 1 time(s). Source: System check.
 ## Never tell a brand we will sign their contract on our own
 When: Any reply, follow-up or draft built from a file Harsh sent, when the brand has shared a contract, agreement or brief
 Do: Leave signing to Harsh: hold the draft as Needs you and ask him on WhatsApp
-Never: Write "we're ready to sign", "we're happy to sign" or "we'll sign it" in an email that sends itself
-Seen 3 time(s). Source: System check.
+Never: Write "we're ready to sign", "we're happy to sign", "we'll sign it" or "we can review it and sign it" in an email that sends itself, and never state a payment method (PayPal yes/no, bank transfer only) nobody on our side chose
+Seen 4 time(s). Source: System check.
 ## Keep chasing until the brand answers or pays
 When: A brand goes quiet on a follow-up, an on-hold check-in or an unpaid invoice
 Do: Keep sending on the 3 / 5 / 9 weekday gaps, then every 9 weekdays, until they answer or pay
@@ -361,7 +361,7 @@ Seen 1 time(s). Source: System check.
 When: The PM sends an automatic email (tool access, follow-up, script) in a thread where another draft is waiting with a brand question for Harsh
 Do: Keep the waiting question alive: the auto email only closes drafts of its own kind, and a brand question about a date, money or files still goes to Harsh on WhatsApp.
 Never: Let an automatic email silently reject a 'Needs you' reply that carried the brand's question.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A follow-up waits from our newest email, even one sent minutes ago
 When: Deciding whether a brand has gone quiet long enough for a follow-up, especially in the same run that just sent a cut or script
 Do: Count the wait from the latest email we sent in the thread (the cut or script just sent included) and only chase 3 days after it

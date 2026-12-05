@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-YouTube Long: 4,864 views, 80 likes, 4 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
+YouTube Long: 4,867 views, 80 likes, 6 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
 
 ## Links
 - [[AI tool (agents workflow platform)]]

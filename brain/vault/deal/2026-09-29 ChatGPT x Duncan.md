@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-01, our last reply 2026-12-01.
+Last brand reply 2026-12-04, our last reply 2026-12-04.
 AGREED: rate [amount]deliverables not specified, usage rights not specified, payment terms net upon invoice submission, no agreed dates.
 
 HISTORY:
@@ -12,14 +12,14 @@ HISTORY:
 2026-11-21 brand asked us to check for Trolley emails for banking setup.
 2026-11-22 us asked brand to send Trolley setup to noocapcollabs email.
 2026-11-24 brand provided Vendor Form link to update Trolley information and email.
-2026-11-24 us said we would share the link with Duncan for him to complete.
 2026-11-27 us informed brand that Trolley information was updated.
 2026-12-01 brand said they will look into it and get back shortly.
 2026-12-02 us requested payment be expedited and closed within the week.
+2026-12-04 us followed up on invoice INV-004 payment status, and brand followed up with AP team.
 
-BILLING: Brand has given billing details (company: Viral Nation, invoice email: dalves@viralnation.com). Invoice INV-004 for [amount]sent 2026-11-05, status pending payment via Trolley.
+BILLING: on file. Invoice status: pending payment via Trolley.
 
-OPEN NOW: Waiting on brand: Confirm expedited payment processing for invoice INV-004.
+OPEN NOW: Waiting on brand: Confirm payment processing for invoice INV-004.
 
 ## Links
 - [[ChatGPT]]

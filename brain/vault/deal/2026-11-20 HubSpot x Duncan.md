@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: In Production
-Last brand reply 2026-12-02, our last reply 2026-12-02.
+Stage: Submitted
+Last brand reply 2026-12-04, our last reply 2026-12-04.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames
@@ -20,12 +20,14 @@ HISTORY:
 2026-11-26 brand: Acknowledged script receipt and stated they will provide feedback early next week after Thanksgiving
 2026-12-02 brand: Approved the script and stated they will share gated content info on Friday
 2026-12-02 us: Acknowledged script approval and stated first draft will be ready within 3 to 4 working days
+2026-12-04 brand: Requested to use the upcoming webinar link as the CTA
+2026-12-04 us: Sent the first draft video for brand review
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Share gated content details on Friday.
+Waiting on brand: Review the first draft video.
 
 ## Links
 - [[Duncan]]

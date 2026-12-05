@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Posted
-Last brand reply 2026-12-03, our last reply 2026-12-02.
+Stage: Invoiced
+Last brand reply 2026-12-03, our last reply 2026-12-04.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Latest publication deadline extended to November 30 for video 1.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: Brand stated billing details are in the signed contract and attached a W-9 form to be completed for the invoice; invoice status is not yet.
 
-OPEN NOW: We owe: script for the third video, ad code for the first video, video 2 comment update, and video 2 OneLink.
+OPEN NOW: We owe: script for the third video, video 2 comment update, and video 2 OneLink. Waiting on brand: billing details clarification.
 
 ## Links
 - [[CapCut]]

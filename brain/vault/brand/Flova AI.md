@@ -3,7 +3,7 @@ type: brand
 ---
 # Flova AI
 
-Brand. Works with creators: [[Duncan]], [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
 WHO: Flova AI is an AI video generation platform. They come to us directly.
 
