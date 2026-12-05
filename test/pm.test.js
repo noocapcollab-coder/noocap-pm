@@ -4522,3 +4522,22 @@ test('the greeting names the creator whose deal an agency email belongs to', asy
   assert.equal(I.greetedCreator('Hi Upendra,\n\nThanks', names), null);
   assert.equal(I.greetedCreator('Hi there,\n\nThanks', names), null);
 });
+
+// Bug hunter Dec 5: test bank polar-valeri-how-to-pay-dec3 BROKEN at 09:56 UTC. Ushni asked how to send payment and the
+// writer answered by asking for Polar's billing details (rule 62). Such a reply is held for Harsh.
+import { asksHowToPayUs as asksHowToPayUsDec5, checkDraft as checkDraftDec5 } from '../lib/outbox.js';
+test('Polar x Valeri, Dec 3: a reply asking for their billing details after "how should we pay you?" is held', async () => {
+  const ushni = 'From: Ushni <ushni@polar.sh>\n\nThe revised cut looks great, approved! Let me know the best way to send over payment.\n\nOn Mon, Nov 30 Valeri\'s Team wrote:\n> Could you send your billing details?';
+  assert.match(asksHowToPayUsDec5(ushni), /best way to send over payment/);
+  assert.ok(asksHowToPayUsDec5('How should we pay you?'));
+  assert.ok(asksHowToPayUsDec5('Could you please share your bank details so finance can process it?'));
+  assert.equal(asksHowToPayUsDec5('Thanks, we received your invoice. It is scheduled for 13/11.'), '');
+  assert.equal(asksHowToPayUsDec5('From: a@b.com\n\nLooks good.\n\nOn Mon wrote:\n> how should we pay you?'), '');
+  const bad = "Hi Ushni,\n\nThanks for approving the revised cut. Could you please send over your company's billing details so we can raise the invoice?\n\nBest,\nValeri's Team";
+  const issues = checkDraftDec5({ body: bad, creator: 'Valeri', brandText: ushni }).issues;
+  assert.ok(issues.some((i) => /asked how to pay us/.test(i)));
+  assert.ok(!checkDraftDec5({ body: bad, creator: 'Valeri', brandText: 'From: x\n\nApproved, please post it.' }).issues.some((i) => /asked how to pay us/.test(i)));
+  assert.ok(!checkDraftDec5({ body: bad, creator: 'Valeri' }).issues.some((i) => /asked how to pay us/.test(i)));
+  const { heldByGuards } = await import('../lib/testbank.js');
+  assert.ok(heldByGuards(bad, 'Valeri', undefined, ushni).length);
+});
