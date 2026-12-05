@@ -4541,3 +4541,14 @@ test('Polar x Valeri, Dec 3: a reply asking for their billing details after "how
   const { heldByGuards } = await import('../lib/testbank.js');
   assert.ok(heldByGuards(bad, 'Valeri', undefined, ushni).length);
 });
+
+test('a payment with proof inside a brief email still reaches Harsh (CapCut x Chris, Dec 5)', async () => {
+  const I = await import('../lib/inbox.js');
+  const text = 'Hello, we have completed your payment. Please check the attached screenshot.\n\nFor the next video, please find our brief here: Edit and Refine Content with the CapCut Plugin on ChatGPT\n\nPlease start drafting the script as soon as possible.';
+  assert.equal(I.isPaymentClaimed(text), true);
+  const img = { data: Buffer.alloc(20000, 1).toString('base64'), mimeType: 'image/png', filename: 'image.png' };
+  assert.equal(I.paymentRidesAlong({ event: 'brief' }, { text, attachments: [img] }, true), true);
+  assert.equal(I.paymentRidesAlong({ event: 'payment_confirmed' }, { text, attachments: [img] }, true), false);
+  assert.equal(I.paymentRidesAlong({ event: 'brief' }, { text, attachments: [] }, true), false);
+  assert.equal(I.paymentRidesAlong({ event: 'brief' }, { text: 'Payment is scheduled for next week', attachments: [img] }, true), false);
+});
