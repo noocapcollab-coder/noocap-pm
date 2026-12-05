@@ -4476,3 +4476,49 @@ test('POLAR - 2, Dec 3: an approval note of "null" is no note', async () => {
   assert.equal(cleanApprovalNote(null), '');
   assert.equal(cleanApprovalNote('Publish Dec 8 with code DUNCAN30'), 'Publish Dec 8 with code DUNCAN30');
 });
+
+// System check Dec 5: Flova AI x Duncan follow-up 8 conceded the deliverable dispute for the third time (rule 91)
+import { concedesDispute as concedesDisputeDec5, dropConcessions as dropConcessionsDec5 } from '../lib/outbox.js';
+test('Flova Dec 4/5 concessions are caught and dropped from the chase, keeping the ask', () => {
+  const dec4 = "Hi Niko,\n\nWe know the deliverable scope is still in dispute, but we'd like to move forward on resolving your feedback on the short-form video itself. The Frame.io link we shared on November 2 is still open.\n\nCould you let us know what changes you'd like to see, if any?\n\nBest,\nDuncan's Team";
+  const dec5 = "Hi Niko,\n\nWe understand there's a pending question about the deliverable scope, and we want to resolve it so we can move forward together. The short-form video is ready for your review on Frame.io, and we're waiting on your feedback so we can finalize this collaboration.\n\nCould you let us know your thoughts on the video and what you'd like to do next?\n\nBest,\nDuncan's Team";
+  assert.ok(concedesDisputeDec5(dec4));
+  assert.ok(concedesDisputeDec5(dec5));
+  const d5 = dropConcessionsDec5(dec5);
+  assert.equal(concedesDisputeDec5(d5), false);
+  assert.match(d5, /Could you let us know your thoughts on the video/);
+  assert.match(d5, /^Hi Niko,/);
+  assert.match(d5, /Duncan's Team$/);
+  const d4 = dropConcessionsDec5(dec4);
+  assert.equal(concedesDisputeDec5(d4), false);
+  assert.match(d4, /Frame\.io link we shared on November 2/);
+  // nothing left to ask: unchanged, so the hold still catches it
+  const noAsk = "Hi Niko,\n\nWe know the scope is still in dispute.\n\nBest,\nDuncan's Team";
+  assert.equal(dropConcessionsDec5(noAsk), noAsk);
+  const plain = "Hi Niko,\n\nCould you share feedback on the cut we sent on November 2?\n\nBest,\nDuncan's Team";
+  assert.equal(dropConcessionsDec5(plain), plain);
+  assert.equal(concedesDisputeDec5('The invoice for the agreed rate is attached.'), false);
+});
+
+// System check Dec 5: Fotor x Chris got "we've passed your notes to our editor" for "I'll send you our feedback later today"
+import { feedbackComingLater as feedbackComingLaterDec5, noReplyNeeded as noReplyNeededDec5 } from '../lib/unanswered.js';
+test('a promise of feedback later is no notes and gets no changes ack', () => {
+  assert.ok(feedbackComingLaterDec5("Hi! I'll send you our feedback later today. Thanks for following up!"));
+  assert.ok(noReplyNeededDec5("Hi! I'll send you our feedback later today. Thanks for following up!"));
+  assert.ok(feedbackComingLaterDec5('Thanks for the draft and we will give you feedback as soon as possible!'));
+  // real notes stay notes
+  assert.equal(feedbackComingLaterDec5('Hi,Sorry for the late reply. Here is the feedback from our video review.\n\nhttps://docs.google.com/document/d/14pqc0S6/edit'), false);
+  assert.equal(feedbackComingLaterDec5('Feedback: please fix the logo at 0:12 and make the subtitles bigger.'), false);
+  assert.equal(noReplyNeededDec5('Could you change the hook? Here are our notes: shorter intro, logo earlier.'), false);
+});
+
+// System check Dec 5: NJ Agency's "Hey Team Lindsay" Luma brief on the shared thread landed on Luma AI x Chris
+test('the greeting names the creator whose deal an agency email belongs to', async () => {
+  const I = await import('../lib/inbox.js');
+  const names = ['Chris', 'Lindsay', 'Duncan', 'Valeri'];
+  assert.equal(I.greetedCreator('Hey Team Lindsay,\n\nJust sharing the December Luma campaign brief', names), 'Lindsay');
+  assert.equal(I.greetedCreator("Hi Chris's Team,\n\nThanks", names), 'Chris');
+  assert.equal(I.greetedCreator('Hi Lindsay and team, I have activated Atoms', names), 'Lindsay');
+  assert.equal(I.greetedCreator('Hi Upendra,\n\nThanks', names), null);
+  assert.equal(I.greetedCreator('Hi there,\n\nThanks', names), null);
+});
