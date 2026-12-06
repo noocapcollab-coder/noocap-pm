@@ -4560,3 +4560,10 @@ test('a comma-joined References header gives only its first id as the thread (Lu
   assert.equal(firstId('<a@x.com> <b@y.com>'), '<a@x.com>');
   assert.equal(firstId(''), null);
 });
+
+// System check Dec 6: Teamily AI x Brad got "checking in on the video draft we shared" while the cut was still In Review
+import { cutAwaitsBrand as cutAwaitsBrandDec6 } from '../lib/heartbeat.js';
+test('a cut promised "once submitted" is not a cut with the brand (Teamily AI x Brad, Dec 6)', () => {
+  assert.equal(cutAwaitsBrandDec6('HISTORY:\n...\n\nOPEN NOW: Waiting on brand: review the first draft of the video once submitted.'), false);
+  assert.equal(cutAwaitsBrandDec6('OPEN NOW:\nWaiting on brand: feedback on the revised cut we sent Dec 3.'), true);
+});
