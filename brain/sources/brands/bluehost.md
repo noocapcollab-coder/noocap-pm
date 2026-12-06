@@ -3,22 +3,29 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Bluehost makes web hosting and AI web building products. They come to us through an agency called Creator.co.
+WHO
+Bluehost and Bluehost AI products, managed through the agency Creator.co.
 
-CONTACTS: Smahi Grover, smahi@creator.co, Campaign Specialist at Creator.co; Erick Alvergue, Creator.co. We sign off as Chris's Team or noocapcollab@gmail.com.
+CONTACTS
+Smahi Grover, smahi@creator.co, Campaign Specialist at Creator.co
+Erick Alvergue, Creator.co
+Chris Cordero, collab@chriscordero.net
 
-DEALS:
-Bluehost x Chris, [amount]USD, 1 video on one agreed platform (Reels, TikTok, Shorts, or YouTube) featuring one Bluehost AI product, stage Lost, delivered via Creator.co.
-Bluehost 2 x Chris, [amount]USD, 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only, stage Price Agreed, delivered via Creator.co.
+DEALS
+Chris | 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only | [amount] | Price Agreed | Delivery via Creator.co. Draft within 7 days of product access, publish within 3 days of approval, live by Dec 31, 2026.
+Chris | 1 video on one agreed platform (Reels, TikTok, Shorts or YouTube) featuring one Bluehost AI product | [amount] | Lost | Delivery via Creator.co. Draft within 7 days of product access, Bluehost review with up to 2 revisions, publish within 3 days of approval, live by Dec 31, 2026.
 
-HOW THEY WORK: Draft within 7 days of product access, Bluehost review with up to 2 revisions, publish within 3 days of approval, live by Dec 31, 2026. Opt-in and offers go through the Creator.co dashboard, and Creator.co deducts a 5 percent processing fee. Writer brief PDF is on the video card.
+HOW THEY WORK
+Creator.co platform dashboard is used for onboarding and campaign opt-in. The offer and contract come through the Creator.co platform. Creator.co deducts a 5% processing fee. Drafts must be submitted within 7 days of product access, and published within 3 days of approval.
 
-WATCH OUT: Do not let follow-ups go to stray threads without Chris's inbox on CC. Ensure emails link to the correct Creator.co thread in noocapcollab.
+WATCH OUT
+Stray threads without Chris on CC can cause follow-ups to get lost or split into new threads. Creator.co dashboard registration can fail due to follower or engagement minimums, requiring a special bypass link from the brand. Emails can land in junk folders if not monitored closely.
 
-OPEN NOW: We owe checking if Chris can opt in using the new bypass link provided by the brand.
+OPEN NOW
+We owe: checking if Chris can opt in using the new bypass link provided by Smahi on December 3, 2026.
 
 ## Deal with [[Chris]] (Price Agreed, opened 2026-10-30)
-Last brand reply 2026-12-03, our last reply 2026-12-03.
+Last brand reply 2026-12-03, our last reply 2026-12-06.
 AGREED: [amount]. 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only. Delivery via Creator.co. Payment terms and specific dates not yet confirmed.
 
 HISTORY:

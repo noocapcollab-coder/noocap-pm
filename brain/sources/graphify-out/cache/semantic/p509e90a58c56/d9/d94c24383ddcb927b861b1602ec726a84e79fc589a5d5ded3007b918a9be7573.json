@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_fintechbrand_fintech", "label": "Fintech Brand", "file_type": "concept", "source_file": "brands/fintechbrand.md"}], "edges": [{"source": "brands_fintechbrand_fintech", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/fintechbrand.md"}], "hyperedges": []}

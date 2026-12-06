@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Contact Name: Abdullah · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-12-02 · Thread Text: From: Abdullah Zahid <abdullahzahidbiz@gmail.com>
-Date: 2026-12-02
+Date: 2026-12-02T18:55:16.000Z
 
 Hi Automate AI Consulting team,
 

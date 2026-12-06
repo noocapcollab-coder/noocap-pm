@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand walking away changes the deal at once, however short its email
+When: A brand writes that it won't move forward, cancels or ends the partnership, even in one or two lines
+Do: Record it in Deal Memory history and OPEN NOW, set Next Action to a Needs-you for Harsh (win it back or close), and hold any close-out reply for him
+Never: Treat a short decline as a trivial thank-you and leave 'Waiting on brand' in the record, or close the deal or answer the brand without Harsh
+Seen 1 time(s). Source: System check.
+## A Thread ID is one id, never a list
+When: A deal or draft is made from an email whose References header comes as one comma-joined string
+Do: Take only the first message id from References as the thread, and check a Thread ID has no commas before saving it.
+Never: Never save the whole References list as a deal's Thread ID or a draft's Gmail Thread ID: the reply would leave the brand's thread or fail.
+Seen 1 time(s). Source: System check.
 ## On an agency thread shared by two creators, the greeting picks the deal
 When: One agency contact runs the same brand for two creators on one Gmail thread (NJ Agency: Luma AI for Chris and for Lindsay)
 Do: File the email on the deal of the creator its greeting names ('Hey Team Lindsay' = Luma AI x Lindsay), and leave the other creator's deal untouched
@@ -131,7 +141,7 @@ Seen 2 time(s). Source: System check.
 When: A brand whose deal is posted, invoiced or paid invites the creator to a new campaign in the same thread, even inside an email about payment and without asking for a rate
 Do: Open a deal of its own at Inbound (same thread, Needs Check), ask Harsh on WhatsApp whether the creator joins, and keep the payment news on the old deal
 Never: Fold the invite into the finished deal's memory or Next Action, or treat it as a brief on the old deal
-Seen 5 time(s). Source: System check.
+Seen 6 time(s). Source: System check.
 ## A rate ask on a finished deal is a new inquiry
 When: A brand whose deal is already Posted, Invoiced or Paid writes in the same thread asking for our rate for something new (another video, an event, a session).
 Do: Open a separate deal at Inbound for the new ask with the thread's IDs, and put the rate question to Harsh. Leave the finished deal's memory and stage as they were.

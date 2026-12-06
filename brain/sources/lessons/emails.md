@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand email never leaves with an empty subject
+When: Any email sent from PM OUTBOX, including a reply written by hand straight into the table with no Deal linked
+Do: Give every reply the brand thread's subject ("Re: <their subject>"). Link a hand-written draft to its deal so the subject, CC and thread are filled from it.
+Never: Never send a draft whose Subject is empty; it lands outside the brand's thread in their inbox.
+Seen 1 time(s). Source: System check.
+## Never chase a cut the brand hasn't received
+When: Writing a follow-up on a deal where we promised the brand a first or revised cut, but its EDIT TRACKER row is still In Review, Changes or editing on our side
+Do: Check that a Draft video email (or a cut link in the thread) actually went to the brand before asking for feedback on it. Until then the next move is ours: no follow-up, the cut itself is the next email.
+Never: Write "checking in on the video draft we shared" when no cut was sent, or read "review the first draft once submitted" as a cut that is waiting with the brand
+Seen 1 time(s). Source: System check.
 ## A brand saying the contract is received and the brief is coming still gets a reply
 When: The brand confirms our signed contract and says its client is still finalizing the brief
 Do: Send the fixed reply brief_pending_ack from Reply Templates (no date promised)
@@ -146,7 +156,7 @@ Seen 1 time(s). Source: System check.
 When: Any reply, follow-up or draft built from a file Harsh sent, when the brand has shared a contract, agreement or brief
 Do: Leave signing to Harsh: hold the draft as Needs you and ask him on WhatsApp
 Never: Write "we're ready to sign", "we're happy to sign", "we'll sign it" or "we can review it and sign it" in an email that sends itself, and never state a payment method (PayPal yes/no, bank transfer only) nobody on our side chose
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## Keep chasing until the brand answers or pays
 When: A brand goes quiet on a follow-up, an on-hold check-in or an unpaid invoice
 Do: Keep sending on the 3 / 5 / 9 weekday gaps, then every 9 weekdays, until they answer or pay
@@ -436,4 +446,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 30 time(s). Source: Rulebook.
+Seen 31 time(s). Source: Rulebook.

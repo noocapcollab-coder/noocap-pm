@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Median.co, comes to us directly.
+WHO: Median.co, a brand that comes to us directly.
 
-CONTACTS: Hamad, creators@median.co, Median.co Creator Program, signed as Hamad, thread copied on harshkoli201@gmail.com.
+CONTACTS: Hamads email is creators@median.co, he represents Median.co Creator Program and signs as Hamad. Thread CC includes harshkoli201@gmail.com.
 
-DEALS: Duncan, deliverables not known yet, rate not known yet, stage Script Sent, campaign to go live on December 15, contract must be signed first before script review.
+DEALS: Duncan, deliverables not known yet, rate not known yet, stage Script Sent, dates include outline due December 7, unlisted draft due December 9, publishing due date December 10.
 
-HOW THEY WORK: Contract requires legal name, channel name and URL for all channels where the video will live, full mailing address (creator residence or office address), email, confirmed outline due date, confirmed unlisted draft due date, and confirmed publishing due date. Script PDF submitted for review before filming.
+HOW THEY WORK: Contract requires legal name, channel name and URLs, full mailing address, email, outline due date, unlisted draft due date, and publishing due date. Contract email is collab@buildroom.ai.
 
-WATCH OUT: Brand requires contract signed before reviewing the script or proceeding with the partnership.
+WATCH OUT: Brand previously decided not to move forward due to a missing mailing address; the rule is to provide the full mailing address (6132 Bridgewood Dr, Santa Rosa, CA 94509, USA) immediately when requested for contracts.
 
-OPEN NOW: Waiting on brand to send the contract or clarify next steps after receiving the requested creator details.
+OPEN NOW: Waiting on Hamad to respond to the provided mailing address and contract details to resume the partnership.
 
 
 ## Links

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-04, our last reply 2026-12-04.
+Last brand reply 2026-12-04, our last reply 2026-12-06.
 AGREED: rate [amount]deliverables not specified, usage rights not specified, payment terms net upon invoice submission, no agreed dates.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: on file. Invoice status: pending payment via Trolley.
 
-OPEN NOW: Waiting on brand: Confirm payment processing for invoice INV-004.
+OPEN NOW: Waiting on brand: Confirm payment processing and share a confirmed timeline for invoice INV-004.
 
 ## Links
 - [[ChatGPT]]

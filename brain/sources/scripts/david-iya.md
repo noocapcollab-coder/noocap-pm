@@ -13,6 +13,20 @@ So you download Obsidian, which is free, and create a vault, and you typically s
     CTA:
 So comment "MEMORY" and I'll get you the folder setup plus the wiki prompt.
 
+## 2026-12-05 SELLBIRD - REPO
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Someone built a cloud code agent whose entire job is finding your next customer.
+    Hook 2:
+There's a repo with like 7,000 stars that goes out and finds businesses who probably need you right now, and it drafts the email but waits for you to approve it.
+    Body:
+So you point it at your website and tell it the kinds of businesses and places you want, and it figures out your ideal customer before scoring prospects and it looks for reasons to reach out, like a business that's hiring or running ads. Then it tracks down the owner and drafts a short personal note from your inbox, which only goes out once you've signed off on it. Follow-ups typically run every 15 minutes while your computer's on, and I think the nice part is there's no extra model bill. It's called Sellbird, and it has like 7,000 stars.
+    CTA:
+So comment "CLIENTS" and I'll get you that repo along with the prompt that sets it up.
+
+### TikTok post failed (Dec 6, 2026, 3:07 PM IST, Hook B)
+    Zernio refused the post because David's TikTok account (@davidiya.co) is disconnected and its access token is no longer valid (ACCOUNT_DISCONNECTED). Video (Hook B/TikTok H2.mp4), COVER.jpg and caption were all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will send it.
+
 ## 2026-12-03 RUN LOCAL AI MODELS: COLIBRI
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -177,14 +191,3 @@ Anthropic just dropped Claude 2.0, and here are the four major changes they made
 So number one is split view, which puts two sessions side by side so you're not flipping between windows. Number two is mods, small pieces of code that sit in front of Claude, so you could set one up with your brand rules and every prompt runs through it first. Then the session panel shows what each session is doing and how much context you've used, so you see the limit coming. Next is projects, still in beta for some accounts, where you talk to one Claude session and it hands the work out to its own agents and pulls back what they send.
     CTA:
 So comment "DESKTOP" and I'll get you a quick rundown of all six features.
-
-## 2026-11-25 SAVED REELS
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-If you've got like 200 saved reels you're probably never going to open again, Claude can sort through the whole pile for you with one prompt.
-    Hook 2:
-When did you last open your saved reels folder, because if it's been more than 30 days, there's a much better place for those reels to go.
-    Body:
-So typically when you see a reel worth keeping you hit save, and it just sits in a folder you never open again. Instead, you share it over to an app called Recall, which pulls out what's actually said in it. Then like a month later you can search for it by what the person actually explained, rather than scrolling through 200 saves trying to remember who posted it.
-    CTA:
-So comment "SORT" and I'll get you the exact setup.

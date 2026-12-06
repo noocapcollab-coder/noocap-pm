@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_nebula_nebula", "label": "Nebula", "file_type": "concept", "source_file": "brands/nebula.md"}], "edges": [{"source": "brands_nebula_nebula", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/nebula.md"}], "hyperedges": []}

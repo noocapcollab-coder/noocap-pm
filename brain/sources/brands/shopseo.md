@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-11-27 · Thread Text: From: Partnerships <partnerships@shopseo.com>
-Date: 2026-11-27
+Date: 2026-11-27T04:09:04.000Z
 
 Hi Automate AI Consulting,
 

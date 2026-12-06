@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Posted
-Last brand reply 2026-12-05, our last reply 2026-11-30.
+Stage: Invoiced
+Last brand reply 2026-12-05, our last reply 2026-12-06.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code.
 
 HISTORY:
@@ -15,11 +15,12 @@ HISTORY:
 2026-11-27 brand approved the script and shared the UTM link.
 2026-11-28 us sent the first video draft for review.
 2026-11-30 brand approved the video draft.
-2026-12-05 brand provided billing details and asked for the live link and ad code.
+2026-12-05 brand provided billing details.
+2026-12-06 us shared live link, invoice, and sent ad code.
 
-BILLING: Brand provided billing details (DevTools Global LLC, invoice@devtoolsacademy.com, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States). Invoice status: not yet invoiced.
+BILLING: Brand provided billing details (DevTools Global LLC, invoice@devtoolsacademy.com, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States). Invoice status: invoiced ([amount]sent via Stripe), awaiting payment.
 
-OPEN NOW: We owe: the live video link, ad code, and invoice.
+OPEN NOW: Waiting on brand: payment of the invoice.
 
 ## Links
 - [[Chris]]

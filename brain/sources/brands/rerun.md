@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Next Step: New brand: management to reply with pricing · Platforms: YouTube Shorts · Last Brand Email: 2026-12-04 · Thread Text: From: Théo Louro <help@rerun.build>
-Date: 2026-12-04
+Date: 2026-12-04T12:48:04.000Z
 
 hey lindsay,
 

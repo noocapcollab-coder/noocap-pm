@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A step the heartbeat skipped is a skip, never a draft
+When: Writing the heartbeat report that becomes the PM RUNS row
+Do: Put 'not sent' and 'no email' notes in report.skipped
+Never: Never push a note about something NOT sent into report.drafts, because the Runs page shows it as 'Drafted N'
+Seen 1 time(s). Source: System check.
 ## The test bank checks a draft with the same guards and sources production uses
 When: Scoring a writer case in the test bank (lib/testbank.js runWriter)
 Do: Run checkDraft with the same sources createDraft would give that kind (brand email + deal for a Reply, selfSendPriceSources for Script, Follow-up, Tool access, Draft video), so a draft production would hold for Harsh counts as held

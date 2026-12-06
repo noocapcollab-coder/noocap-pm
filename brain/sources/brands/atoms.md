@@ -36,7 +36,7 @@ OPEN NOW: Waiting on brand: review of the demo website to approve moving forward
 ## Inbound leads
 - Deliverables: dedicated YouTube video · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-11-23 · Thread Subject: Paid AI collaboration with Atoms · Status: New offer · Creator: Lindsay · Type: Paid offer · Brand Email: wujiajin@metagptx.com
 - Deliverables: revised contract · Contact Name: Ataur · Next Step: Send the revised contract to May at Atoms. · Platforms: TikTok · Last Our Email: 2026-12-03 · Deal: 1 linked · Last Brand Email: 2026-11-27 · Thread Text: From: xiaohua su <may@atoms.dev>
-Date: 2026-12-04
+Date: 2026-12-04T15:13:37.000Z
 
 Hi Lindsay and team,
 

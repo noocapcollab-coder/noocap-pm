@@ -3,7 +3,7 @@ type: creator
 ---
 # Valeri
 
-NOOCAP creator. Brands: [[KooKo AI]], [[Holo AI]], [[Lovart]], [[Buzzy AI]], [[Valchy AI]], [[Polar]], [[Tripo 3D]], [[ElevenLabs]], [[Panda Security]].
+NOOCAP creator. Brands: [[Tripo]], [[KooKo AI]], [[Holo AI]], [[Lovart]], [[Buzzy AI]], [[Valchy AI]], [[Polar]], [[Tripo 3D]], [[ElevenLabs]], [[Panda Security]].
 
 ## Links
 - [[Buzzy AI]]
@@ -13,5 +13,6 @@ NOOCAP creator. Brands: [[KooKo AI]], [[Holo AI]], [[Lovart]], [[Buzzy AI]], [[V
 - [[Lovart]]
 - [[Panda Security]]
 - [[Polar]]
+- [[Tripo]]
 - [[Tripo 3D]]
 - [[Valchy AI]]

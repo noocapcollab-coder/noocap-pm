@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Framia Pro is a software or digital product brand. They are represented by the agency Luminary SM.
+WHO: Framia Pro, coming through Luminary SM.
 
-CONTACTS: Vera (vera@luminarysm.com), Luminary SM, primary contact, CC noocapcollab@gmail.com on all correspondence.
+CONTACTS: Vera, vera@luminarysm.com, Luminary SM, signed as Vera. CC: vera@luminarysm.com.
 
-DEALS: Duncan, 1 video, [amount]USD, stage: Price Agreed, pending brief and contract.
+DEALS: Duncan | 1 video, no bio link placement (using DM automation with UTM tracking link instead), YouTube reposting on brand official channel, 3-month paid advertising and official reposting on brand channels, derivative edits permitted with creator final approval on all edits before going live, 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook | [amount] | Price Agreed | Dates: none agreed yet.
 
-HOW THEY WORK: Deliverables include one video with no bio link placement. Traffic is tracked via UTM links in DM automation. The brand has 3-month usage rights for paid advertising and official reposting on brand channels. Derivative edits are permitted, provided the creator has final approval on all edits. Native content boosting is limited to 30 days, with the creator providing 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook. The creator provides feedback and final approval on derivative edits within a 3 to 4 day turnaround window.
+HOW THEY WORK: UTM tracking link used in DM automation instead of bio link. Derivative edit feedback and approvals take approximately 3 to 4 days.
 
-WATCH OUT: The creator does not permit external links in the bio due to existing community commitments.
+WATCH OUT: None.
 
-OPEN NOW: Waiting on brand: Vera must provide the official brand brief and the contract following their internal team review.
+OPEN NOW: Waiting on brand: official brand brief and contract after internal brand review.
 
 ## Deal with [[Duncan]] (Price Agreed, opened 2026-11-16)
-Last brand reply 2026-12-04, our last reply 2026-11-30.
+Last brand reply 2026-12-04, our last reply 2026-12-06.
 AGREED: Rate: [amount]. Deliverables: 1 video, no bio link placement (using DM automation with UTM tracking link instead), YouTube reposting on brand official channel. Usage rights: 3-month paid advertising and official reposting on brand channels; derivative edits permitted with creator final approval on all edits before going live; 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook. Payment terms and dates: none agreed yet.
 
 HISTORY:

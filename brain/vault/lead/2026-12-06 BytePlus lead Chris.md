@@ -1,0 +1,17 @@
+---
+type: lead
+---
+Deliverables: 1 x 10-minute hands-on video demonstrating a practical AI application, AI agent, automated workflow, or business use case using BytePlus; official links and CTA placement required
+Contact Name: Eric
+Next Step: New brand: management to reply with pricing
+Platforms: YouTube
+Last Brand Email: 2026-12-06
+Thread Subject: Paid Collaboration Opportunity | BytePlus AI Models
+Status: New offer
+Creator: Chris
+Type: Paid offer
+Brand Email: eric@mcn.noxinfluencer.com
+
+## Links
+- [[BytePlus]]
+- [[Chris]]

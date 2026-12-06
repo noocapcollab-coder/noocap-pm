@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: CodeRabbit is an AI code review tool, coming to us through DevTools Academy / DevTools Global LLC.
+WHO: CodeRabbit, a product promoted through campaigns managed directly by the brand team at DevTools Academy.
 
-CONTACTS: Riya T, riya@devtoolsacademy.com, Head of Growth at DevTools Academy; Ankur Tyagi, ankur@devtoolsacademy.com, Founder; coderabbit@devtoolsacademy.com (CC); collab@chriscordero.net (CC).
+CONTACTS: Riya T (riya@devtoolsacademy.com), Head of Growth at DevTools Academy; Ankur Tyagi (ankur@devtoolsacademy.com), Founder at DevTools Academy; coderabbit@devtoolsacademy.com; collab@chriscordero.net. Reply all on all emails.
 
-DEALS: CodeRabbit x Chris: 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code, [amount]USD, stage Posted, dates: agreed Oct-Nov 2026, posted Dec 2026.
+DEALS: CodeRabbit x Chris | 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code | [amount]USD | Invoiced | Agreed Oct 2026, Invoiced Dec 6, 2026.
 
-HOW THEY WORK: Brand sends brief. We send script for review via email thread. Brand approves script and provides a UTM link. We send the first video draft via a Frame.io link (https://f.io/u0qhi5jz). Brand approves video draft. We post the video, share the live link and partnership ad code, and send the invoice. Billing details: DevTools Global LLC, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States, invoice email is invoice@devtoolsacademy.com.
+HOW THEY WORK: Brand sends brief; we send draft script via email attachment for review; brand shares UTM link upon script approval; we send first video draft via Frame.io link (f.io/u0qhi5jz) for review; brand approves via email; we post the video, share the live link, send the ad code, and issue the invoice via Stripe. UTM link provided: https://coderabbit.link/thechriscordero-002. Billing details for invoices: DevTools Global LLC, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States, sent to invoice@devtoolsacademy.com with Riya and Ankur CC'd.
 
-WATCH OUT: None.
+WATCH OUT: Always use Reply All to include all contacts on the thread.
 
-OPEN NOW: We owe the live video link, ad code, and invoice to Riya and Ankur.
+OPEN NOW: Waiting on brand for payment of the invoice sent on Dec 6, 2026.
 
 
 ## Links

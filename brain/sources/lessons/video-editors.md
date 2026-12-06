@@ -31,7 +31,7 @@ Seen 1 time(s). Source: System check.
 When: A brand approves a cut and the PM moves the EDIT TRACKER row to To Post
 Do: Send the APPROVED alert into the editor's video thread for each new approval, with the brand's note (publish date, code, version) in it
 Never: Treat the approval time itself as proof the editor was already told
-Seen 1 time(s). Source: Harsh correction.
+Seen 2 time(s). Source: Harsh correction.
 ## No payment or contract line ever goes into a video card's Brand Notes, however it is phrased
 When: Saving what a brand said onto the deal's video cards (Brand Notes field and the dated note inside the card)
 Do: Keep only notes about the video itself (hashtags, ad code, posting window, creative asks). Payment timing, invoices, bank details and contract terms stay on the deal and go to Harsh.

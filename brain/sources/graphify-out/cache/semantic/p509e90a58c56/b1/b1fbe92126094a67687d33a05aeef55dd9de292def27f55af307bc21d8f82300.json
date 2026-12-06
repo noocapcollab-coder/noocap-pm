@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_liberohelena_libero", "label": "Libero / Helena", "file_type": "concept", "source_file": "brands/liberohelena.md"}], "edges": [{"source": "brands_liberohelena_libero", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/liberohelena.md"}], "hyperedges": []}

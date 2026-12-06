@@ -11,7 +11,7 @@ Brand: [[CapCut]]. Creator: [[Lindsay]]. Editor: Prabal. Revisions: 2.
 At 00:06: Adjust the Dreamina interface footage to show clicking and opening Marketing Studio directly, rather than scrolling through the page. At 00:41–00:49: There are two CTAs repeated in this section. Please keep just one CTA: “Comment COFFEE and I’ll DM you the link.”
 
 ## 2026-11-20 TRIPO 3D
-Brand: [[Tripo 3D]]. Creator: [[Lindsay]]. Editor: Sumith. Revisions: 1.
+Brand: [[Tripo]]. Creator: [[Lindsay]]. Editor: Sumith. Revisions: 1.
 Kindly ask Lindsay to add her invite code at the end as on-screen subtitles. Invite code- 4KI9HH
 Brand sent feedback on the video draft
 Requested adding invite code 4KI9HH as on-screen subtitles at the end

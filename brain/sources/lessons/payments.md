@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Our own quote is not an agreed fee, and an add-on rate is never the deal's fee
+When: Filling a missing Final Rate from the deal's memory, or asking a brand for billing details
+Do: Take a fee only from a signed contract, the brand's own words or an amount the brand accepted. A price we quoted waits on the brand (rule 82).
+Never: Never set Final Rate from a rate for whitelisting, usage rights, boosting or ad codes, or from an amount only our side has named, and never ask for billing details on it.
+Seen 1 time(s). Source: System check.
+## A payment with proof inside an email about something else is still a payment
+When: A brand email carries two things at once, such as a payment screenshot and the next brief, or a receipt and script notes
+Do: Handle the main ask as usual and also tell Harsh the money is in, with the proof attached, so he can check it landed and close the invoice. Keep the deal open while any deliverable is still owed.
+Never: Never let the second half of the email drop because the first half picked the event, and never chase an invoice the brand has shown proof for.
+Seen 1 time(s). Source: System check.
 ## No billing-details reminder while the brand's newest email is unanswered
 When: A billing reminder is due on a deal and the brand wrote after our last email (an approval, a question, "how should we pay you?")
 Do: Answer the brand's email first. A brand asking how to pay us is Harsh's question (invoice, Stripe link, platform), so it goes to him; the reminder cadence resumes after our reply.

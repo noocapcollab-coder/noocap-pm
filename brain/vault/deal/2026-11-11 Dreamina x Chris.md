@@ -1,25 +1,25 @@
 ---
 type: deal
 ---
-Stage: Posted
-Last brand reply 2026-12-03, our last reply 2026-12-03.
-AGREED: [amount]rate. Deliverables: 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team). Payment terms: Net 7 after delivery and publication on Instagram. Usage rights: none stated. Agreed dates: none stated.
+Stage: Invoiced
+Last brand reply 2026-12-06, our last reply 2026-12-06.
+AGREED: Rate: [amount]. Deliverables: 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team). Usage rights: None stated. Payment terms: Net 7 after delivery and publication on Instagram. Agreed dates: None stated.
 
 HISTORY:
-2026-11-14 brand requested edits, cover, and caption.
 2026-11-16 us sent revised video; brand approved video.
 2026-11-17 us sent updated cover; brand approved and provided UTM link.
 2026-11-18 brand requested hashtag changes and urged publication.
 2026-11-24 brand requested contract and payment information form.
 2026-11-27 us provided contract details and requested brand billing details for Stripe invoice.
-2026-11-28 us confirmed we can provide an official invoice and requested brand billing details.
 2026-12-02 brand stated contracting entity is ViralVibe LLC, asked if we accept PayPal, and offered to share payment instructions.
 2026-12-03 us asked if Stripe or direct bank transfer can be accommodated instead of PayPal.
 2026-12-03 brand replied that they can pay via Wise or direct bank transfer, and asked whether payment will be received through a company or individual account.
+2026-12-06 us confirmed payment goes to a company account, provided the published video link, and sent the [amount]invoice billed to ViralVibe LLC.
+2026-12-06 brand stated their US entity does not process bank transfers, preferring PayPal or an alternative billing entity.
 
-BILLING: Brand has given company name (ViralVibe LLC) but not full billing details/address. Invoice status: not yet.
+BILLING: Brand has given company name (ViralVibe LLC). Invoice status: extra [amount]sent, waiting for payment.
 
-OPEN NOW: Waiting on brand: full billing details, payment instructions, payment agreement to sign, and confirmation on whether company or individual account is used.
+OPEN NOW: Brand asked whether to use PayPal or switch to an alternative billing entity for bank transfer. Waiting on brand: confirmation of payment method or alternative entity details.
 
 ## Links
 - [[Chris]]

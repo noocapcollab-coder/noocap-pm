@@ -1,6 +1,30 @@
 # Tripo
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
+
+## Brand wiki (from every email with them)
+WHO: Tripo is a global AI 3D modeling platform. They come to us through an agency named Tec-Do.
+
+CONTACTS: Nina writes to us from collab@creativault.vip representing Tec-Do for Tripo, who must be copied on emails is collab@valchy.ai, and we sign as Valeri's Team.
+
+DEALS: Tripo x Valeri, 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code, [amount], Price Agreed, no dates agreed yet.
+
+HOW THEY WORK: Agentic Canvas direction link is https://biu6ihvvco.feishu.cn/docx/FrlnduiiaogXJbxX5hoclEGqnlb.
+
+WATCH OUT: On Dec 6, the PM filed this email on the Partnerly deal named Valchy AI by mistake.
+
+OPEN NOW: Waiting on brand: for the contract and brief.
+
+## Deal with [[Valeri]] (Price Agreed, opened 2026-12-06)
+Last brand reply none, our last reply 2026-12-06.
+AGREED: rate: [amount]; deliverables: 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code; usage rights: not specified in deal fields; payment terms: not specified in deal fields; dates: none agreed yet.
+
+HISTORY:
+2026-12-06 us: Asked Nina to share the brief and contract in the thread.
+
+BILLING: billing details: not yet; invoice status: not yet.
+
+OPEN NOW: Waiting on brand: for the contract and brief.
 
 ## Inbound leads
 - Deliverables: One YouTube Short with 180 days paid advertising usage rights · Contact Name: Leah · Next Step: Replied 2026-11-09, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-09 · Last Brand Email: 2026-11-09 · Thread Subject: Paid Tripo CLI collaboration | Automate AI Consulting · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: leah@influenx.studio
@@ -8,7 +32,7 @@ Brand. Works with creators: [[Lindsay]], [[Chris]].
 - Deliverables: One short-form video with social media ad authorization, secondary editing/re-cutting rights, and YouTube in-stream ad rights (180 days); link in bio for 15-30 days · Next Step: Replied 2026-11-02, waiting on the brand · Platforms: YouTube Shorts, Instagram, TikTok · Last Our Email: 2026-11-02 · Last Brand Email: 2026-11-02 · Thread Subject: Paid Collaboration Opportunity｜Tripo Studio‑AI‑Powered 3D Creation Tool · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: ShobbyWang@superlinear.cc
 - Deliverables: 1 Instagram Reel featuring Tripo AI · Next Step: Lost: offer [amount]is under our [amount]inimum, not answered · Platforms: Instagram · Last Our Email: 2026-10-20 · Follow-ups: 1 · Last Brand Email: 2026-10-20 · Thread Subject: Paid Collaboration Opportunity with Tripo AI ✨ · Status: Lost · Our Counters: 0 · Creator: Chris · Type: Paid offer · Brand Email: sunsunsun@mcn.noxinfluencer.com
 - Deliverables: Script for sponsored video · Next Step: Wait for brand feedback on script · Platforms: YouTube, YouTube Shorts · Last Our Email: 2026-10-14 · Last Brand Email: 2026-10-12 · Thread Text: From: noocap collab <noocapcollab@gmail.com>
-Date: 2026-10-14
+Date: 2026-10-14T19:01:28.000Z
 
 Hi there,
 

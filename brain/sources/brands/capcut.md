@@ -3,21 +3,21 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: CapCut app and plugin campaigns, working both directly and through agencies GrowMaxValue (Sophie Wilson, Mia Brown) and GlobeInflu (Alisa).
+WHO: CapCut tool and app campaigns run with creators, coming through agencies GrowMaxValue and GlobeInflu.
 
-CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency; Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency, signs as GrowMaxValue BD; Alisa, alisa@globeinflu.com, GlobeInflu agency, Business Development Manager; Victoria Ev, victoria@mediacube.io, Mediacube agency; copy collab@automateaiconsulting.com, collab@chriscordero.net, collab@buildroom.ai, alilar@mediacube.io.
+CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, agency GrowMaxValue, signs as Sophie, CC collab@automateaiconsulting.com. Mia Brown, mia.brown@growmaxvalue.com, agency GrowMaxValue, signs as Mia Brown | BD GrowMaxValue Agency. Victoria Ev, victoria@mediacube.io, agency Mediacube, signs as Victoria, CC collab@buildroom.ai and alilar@mediacube.io. Alisa, alisa@globeinflu.com, agency GlobeInflu, signs as Alisa / Business Development Manager.
 
 DEALS:
-CapCut x Lindsay: 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, [amount] total, Invoiced, published by Nov 30 2026.
-CapCut x Chris: 3 short-form videos, [amount] total, Invoiced, signed contract via GrowMaxValue.
-CapCut x Duncan: 1 short-form video for Zeely AI with 3-month ad code, [amount] total, Invoiced, go-live deadline Oct 30 2026.
-CapCut x Brad: 3 short-form videos for Ninja AI Tools / CapCut ChatGPT workflow, [amount] total ([amount] per video), Submitted, agency GlobeInflu.
+CapCut x Lindsay | 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, [amount]total | Invoiced | Published by Nov 30, 2026.
+CapCut x Chris | 3 short-form videos | Invoiced | Contract signed.
+CapCut x Duncan | 1 short-form video for Zeely AI, [amount]| Invoiced | Go-live deadline Oct 30, 2026.
+CapCut x Brad | 3 short-form videos for Ninja AI Tools, [amount]total | Submitted | Ongoing.
 
-HOW THEY WORK: Scripts or video drafts require approval before filming or publishing; revisions allowed; publication deadlines and tracking or ad codes must be provided promptly; use official current logos and avoid outdated assets like the old green GPT logo; ensure titles and thumbnails match exact brand wording requirements when specified (such as Zeely AI review).
+HOW THEY WORK: Brief format provided via Feishu wikis. Script approval required before filming. Drafts reviewed via links or platform threads. Posting rules require specific titles, thumbnails, bio links, hashtags, affiliate CPS links, or comment section giveaway info. Ad codes and metrics must be provided. Billing details must match the signed contract exactly, and W-9 or W-8BEN forms are required. Invoices must include both parties company info and payment details in text format.
 
-WATCH OUT: High CPM or weak video performance may affect future collaboration opportunities; do not mix up creator campaigns across agencies (such as Chris versus Brad); ensure all company names and bank details on invoices match signed contracts exactly; do not use the GTA 6 concept for Lindsay's third video.
+WATCH OUT: Company information on invoices, contracts, and tax forms must match exactly or finance teams will reject them. Do not use outdated logos like the old green GPT logo or the GTA 6 concept. High CPM may affect future collaborations.
 
-OPEN NOW: For Lindsay, we owe the script for the third video, video 2 comment update, and video 2 OneLink, while waiting on brand billing details clarification. For Brad, we owe a draft date or video draft to Alisa following her request to skip the revised script and see the video draft this week.
+OPEN NOW: For Lindsay, we owe the script for the third video, video 2 comment update, and video 2 OneLink; waiting on brand for billing details clarification. For Chris, we owe work from the updated brief. For Duncan, waiting on brand for payment confirmation or transfer receipt of the final [amount]. For Brad, waiting on brand for review of the video draft once shared.
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-11-11)
 Last brand reply 2026-12-03, our last reply 2026-12-04.
@@ -60,26 +60,27 @@ BILLING: Brand has given company info and tax forms. Invoice status: extra [amou
 OPEN NOW: We owe: work from the updated brief
 
 ## Deal with [[Duncan]] (Invoiced, opened 2026-11-01)
-Last brand reply 2026-11-09, our last reply 2026-11-09.
+Last brand reply 2026-11-09, our last reply 2026-12-06.
 AGREED: Rate [amount]for 1 short-form video with 3-month ad code for CapCut. Payment terms: 50% ([amount]) upon script approval, 50% ([amount]) upon video publication. Invoice must include both parties' company info and payment details in text format. Video title must include "Zeely AI review", thumbnail must include "Zeely Review". Go-live deadline 2026-10-30. Usage rights not confirmed.
 
 HISTORY:
 2026-10-19 brand offered CapCut collaboration; Duncan's team accepted [amount]rate same day.
+2026-10-23 brand transferred first [amount]payment via bank transfer.
 2026-10-27 us sent draft video via Frame.io for approval.
 2026-10-29 brand approved draft and requested go-live by 2026-10-30.
 2026-10-30 us posted live YouTube Short at https://youtube.com/shorts/tfHUz5z52eo with approved title.
 2026-10-30 brand confirmed title "I Tested Zeely AI: Ads, AI Avatars, and Campaigns" approved.
-2026-10-23 brand transferred first [amount]payment via bank transfer.
 2026-11-03 us issued Invoice INV-003.pdf for remaining [amount]with full billing details.
 2026-11-07 us followed up on final payment.
 2026-11-09 brand confirmed finance team will process within next few days.
+2026-12-06 us followed up requesting proof of payment for the second [amount].
 
 BILLING: Mediacube Worldwide Ltd, Makariou III 134 Ground Floor, 3021 Limassol, Cyprus, CY10401840A. First payment [amount]received 2026-10-23. Invoice INV-003.pdf for [amount]issued 2026-11-03. Status: pending payment, brand finance team processing.
 
-OPEN NOW: Awaiting [amount]final payment against Invoice INV-003. Waiting on brand: process final payment within next few days per their 2026-11-09 commitment.
+OPEN NOW: Awaiting [amount]final payment or proof of payment for Invoice INV-003. Waiting on brand: provide payment confirmation or transfer receipt.
 
 ## Deal with [[Brad]] (Submitted, opened 2026-10-20)
-Last brand reply 2026-12-04, our last reply 2026-12-01.
+Last brand reply 2026-12-04, our last reply 2026-12-06.
 AGREED: [amount]per video (total [amount]for three videos); 100% payment due within 7 days after video publication, upon receipt of 7-day performance metrics and payment documentation (W-9/W-8, payment details, invoice). Deliverable: CapCut x ChatGPT workflow video.
 
 HISTORY:
@@ -90,13 +91,13 @@ HISTORY:
 2026-11-20 us: Agreed to continue with original brief/script.
 2026-11-25 us: Submitted Brad's revised script for approval.
 2026-12-01 brand: Provided feedback on script, approved to proceed to production, requested delivery timeline.
-2026-12-01 us: Acknowledged feedback and committed to providing revised script within 2-3 working days.
 2026-12-02 brand: Asked if we can skip revised script and move directly to video production this week.
 2026-12-04 brand: Followed up for an update on the video draft for review.
+2026-12-06 us: Informed brand that video is in progress and draft is expected to be shared tomorrow for review.
 
-BILLING: Not yet.
+BILLING: not yet
 
-OPEN NOW: We owe: A draft date or video draft to Alisa following her request to skip the revised script and see the video draft this week.
+OPEN NOW: Waiting on brand: Review of the video draft once shared by us.
 
 ## Inbound leads
 - Deliverables: 1 IG Reel · Contact Name: Jeny · Next Step: Replied 2026-12-02, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-02 · Last Brand Email: 2026-12-02 · Thread Subject: Paid Collaboration Opportunity with CapCut · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: jingzhao@globeinflu.com

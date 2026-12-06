@@ -5,20 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Dreamina is an AI video generation tool (CapCut/ByteDance ecosystem). They reach out to us through agencies such as ViralVibe LLC and Katlas Media.
+WHO: Dreamina is an AI video generation platform and marketing studio. They come to us directly and also through agencies such as ViralVibe LLC and Katlas Media.
 
-CONTACTS: Jenny Guo (jenny@viralvibe.llc), BD at ViralVibe LLC. Copied on ViralVibe threads: collab@chriscordero.net, camila@viralvibe.llc, charlotte@viralvibe.llc, emma@viralvibe.llc. Kepan (outreach@katlasmedia.com), Katlas Media. Copied on Katlas Media threads: siyu@katlasmedia.com, silvia@katlasmedia.com.
+CONTACTS: Jenny Guo writes from jenny@viralvibe.llc as a Business Developer for ViralVibe, signs as Jenny, and copies camila@viralvibe.llc, charlotte@viralvibe.llc, and emma@viralvibe.llc, while collab@chriscordero.net must also be copied. Kepan writes from outreach@katlasmedia.com for Katlas Media, and siyu@katlasmedia.com and silvia@katlasmedia.com must be copied.
 
-DEALS:
-Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Stage: Posted | Dates: none stated
-Dreamina x Chris | 1 video posted on TikTok and Instagram (Unlimited Seedance campaign) | [amount] | Stage: Script Sent | Dates: none stated
-Dreamina x Chris | publish pre-made videos (7-day one link for DMChat, 60-day ad code) | [amount] | Stage: Paid | Invoiced: 2026-11-01, Paid: 2026-11-28
+DEALS: Dreamina x Chris, 1 reel plus 7-day bio link plus 1-month ad code (Topic 2, Artist Team), [amount], Invoiced, published Nov 18 2026. Dreamina x Chris, 1 video posted on TikTok and Instagram (Unlimited Seedance campaign), [amount], Script Sent, brief link https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8 (password 023Kdreamina). Dreamina x Chris, publish pre-made videos with 7-day one link for DMChat and 60-day ad code, [amount], Paid, invoiced Nov 1 2026 and paid Nov 28 2026.
 
-HOW THEY WORK: For ViralVibe, we provide contract info, video edits, covers, captions, and hashtags as requested, then publish on Instagram using a provided UTM link. For Katlas Media (Unlimited Seedance campaign), we received a brief (https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8) where script review was waived by Kepan on Dec 1, and we film directly from the brief to send the cut for review before publishing. ViralVibe requires an official invoice and their payment agreement signed first, and requests details like creator handle, published video link, and publication date on the invoice.
+HOW THEY WORK: For ViralVibe, the process involves publishing the reel on Instagram, providing the published link and publication date, and issuing an invoice. For Katlas Media, the process involves reviewing the creative brief, filming, sending the video draft for review before publishing, and posting on TikTok and Instagram. Katlas Media previously required a script review, but the script requirement was waived by Kepan for the Unlimited Seedance campaign so we go straight to filming from the brief.
 
-WATCH OUT: ViralVibe warned that if a video is not published by the agreed deadline, they will cancel the collaboration. ViralVibe requires their own payment agreement to be signed before processing payment, and their invoice must include the creator account/handle, published video link, and publication date.
+WATCH OUT: Do not assume ViralVibe can process direct bank transfers from their US entity as they require PayPal or an alternative billing entity. Always ensure the invoice for ViralVibe includes the creator account handle, published video link, and publication date.
 
-OPEN NOW: For the ViralVibe deal, we are waiting on the brand for full billing details, payment instructions, the payment agreement to sign, and confirmation on whether a company or individual account is used. For the Katlas Media Unlimited Seedance deal, we owe filming from the updated brief and sending the cut to Katlas for review.
+OPEN NOW: For the ViralVibe deal, waiting on Jenny Guo to confirm whether to use PayPal or switch to an alternative billing entity for bank transfer. For the Unlimited Seedance campaign with Katlas Media, we owe sending the video draft for review by next Tuesday.
 
 
 ## Links

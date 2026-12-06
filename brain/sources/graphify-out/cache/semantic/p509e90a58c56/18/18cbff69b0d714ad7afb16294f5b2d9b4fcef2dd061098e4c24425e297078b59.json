@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_minimaxagent_minimax", "label": "MiniMax Agent", "file_type": "concept", "source_file": "brands/minimaxagent.md"}], "edges": [{"source": "brands_minimaxagent_minimax", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/minimaxagent.md"}], "hyperedges": []}

@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Deliverables: 1 dedicated YouTube video · Contact Name: Fabio · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-11-30 · Last Brand Email: 2026-12-03 · Thread Text: From: Fabio Soprano <fabio.s@keepenclaverse.com>
-Date: 2026-12-03
+Date: 2026-12-03T15:30:26.000Z
 
 Hey Lindsay,
 

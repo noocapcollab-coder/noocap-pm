@@ -1,0 +1,17 @@
+---
+type: deal
+---
+Stage: Price Agreed
+Last brand reply none, our last reply 2026-12-06.
+AGREED: rate: [amount]; deliverables: 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code; usage rights: not specified in deal fields; payment terms: not specified in deal fields; dates: none agreed yet.
+
+HISTORY:
+2026-12-06 us: Asked Nina to share the brief and contract in the thread.
+
+BILLING: billing details: not yet; invoice status: not yet.
+
+OPEN NOW: Waiting on brand: for the contract and brief.
+
+## Links
+- [[Tripo]]
+- [[Valeri]]

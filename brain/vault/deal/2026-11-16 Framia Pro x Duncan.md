@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-12-04, our last reply 2026-11-30.
+Last brand reply 2026-12-04, our last reply 2026-12-06.
 AGREED: Rate: [amount]. Deliverables: 1 video, no bio link placement (using DM automation with UTM tracking link instead), YouTube reposting on brand official channel. Usage rights: 3-month paid advertising and official reposting on brand channels; derivative edits permitted with creator final approval on all edits before going live; 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook. Payment terms and dates: none agreed yet.
 
 HISTORY:
