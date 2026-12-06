@@ -770,7 +770,7 @@ test('an agency thread with two brands: the email lands on the deal of the brand
 test('a brand saying it paid without any proof is not marked paid; the PM asks for the confirmation', async () => {
   const fs = await import('node:fs');
   const ib = fs.readFileSync(new URL('../lib/inbox.js', import.meta.url), 'utf8');
-  const c = ib.slice(ib.indexOf("case 'payment_confirmed'"), ib.indexOf("case 'payment_confirmed'") + 5200);
+  const c = ib.slice(ib.indexOf("case 'payment_confirmed'"), ib.indexOf("case 'payment_confirmed'") + 6800); // widened Dec 6: the no-invoice guard sits before it
   assert.match(c, /if \(fromBrand && !hasProof\)/);
   assert.match(c, /ask them to share the payment confirmation/);
 });
