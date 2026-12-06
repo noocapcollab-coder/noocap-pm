@@ -97,3 +97,11 @@ test('one Revenue row per video adds up to the deal fee (Runway x Chris, Nov 23)
   const q = invoiceProblems({ deal: { brand: 'Runway AI', creator: 'Chris', finalRate: 3600 }, bill: { company_name: 'INRO GROUP LIMITED', by: 'Harsh' }, amount: 3600, pct: 100, convo: [], revenue: [1800], otherDealLinks: new Set() });
   assert.equal(q.find((x) => x.k === 'amount-revenue')?.ok, false);
 });
+
+test('a Revenue row for another deal with the same brand warns but does not stop (Dreamina x Chris, Dec 6)', () => {
+  const base = { deal: { brand: 'Dreamina', creator: 'Chris', finalRate: 1200 }, bill: { company_name: 'ViralVibe LLC', by: 'Harsh' }, amount: 1200, pct: 100, convo: [], revenue: [3000], otherDealLinks: new Set() };
+  const loose = invoiceProblems({ ...base, revenueLoose: true }).find((x) => x.k === 'amount-revenue');
+  assert.equal(loose.ok, false); assert.equal(loose.block, false);
+  const exact = invoiceProblems({ ...base, revenueLoose: false }).find((x) => x.k === 'amount-revenue');
+  assert.equal(exact.block, true);
+});
