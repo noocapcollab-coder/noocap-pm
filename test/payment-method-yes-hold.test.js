@@ -15,6 +15,7 @@ test('saying yes to a payment method the brand asked about is held for Harsh', (
     'A wire transfer works for us.',
     "PayPal is fine on our side.",
     "We're happy to be paid through Wise.",
+    'We can review the agreement, and we use direct bank transfer rather than PayPal.',
   ]) {
     assert.ok(checkDraft({ body: wrap(line) }).issues.some((i) => /payment method/.test(i)), line);
     assert.ok(autoHoldReason({ body: wrap(line), why: 'Reply', creator: 'Chris' }), line);
