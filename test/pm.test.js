@@ -4567,3 +4567,12 @@ test('a cut promised "once submitted" is not a cut with the brand (Teamily AI x 
   assert.equal(cutAwaitsBrandDec6('HISTORY:\n...\n\nOPEN NOW: Waiting on brand: review the first draft of the video once submitted.'), false);
   assert.equal(cutAwaitsBrandDec6('OPEN NOW:\nWaiting on brand: feedback on the revised cut we sent Dec 3.'), true);
 });
+
+// System check Dec 6: HoneyBook x Chris, Dori's UTM + "send us the link once you're live" left the row With Brand
+import { goAheadMovesRow as goAheadMovesRowDec6, sendsTrackingLink as sendsTrackingLinkDec6 } from '../lib/inbox.js';
+test('a tracking link with "send the link once live" moves a With Brand cut to To Post (HoneyBook x Chris, Dec 6)', () => {
+  assert.equal(sendsTrackingLinkDec6("Hi Chris,\nSorry for the delay with this, here is your UTM - https://myco.com/myco-invites?utm_source=myco&utm_medium=referral&utm_campaign=chris\nPlease send us the link once your live.\nAs a reminder, please send a collab request to MyCo (not Honeybook's IG)."), true);
+  assert.equal(goAheadMovesRowDec6('With Brand'), true);
+  assert.equal(goAheadMovesRowDec6('Changes'), false);
+  assert.equal(goAheadMovesRowDec6('In Review'), false);
+});
