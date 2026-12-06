@@ -7,5 +7,5 @@ import { TEMPLATE_KEYS } from '../lib/replytemplates.js';
 test('video_approved_ack exists and is sent on a video approval', () => {
   assert.ok(TEMPLATE_KEYS.includes('video_approved_ack'));
   const src = readFileSync(new URL('../lib/inbox.js', import.meta.url), 'utf8');
-  assert.match(src, /x\.video_approved && fromBrand && !x\.needs_our_info\) \{\s*\n\s*try \{ did \+= ` · \$\{await templateReply\(email, deal, \{ \.\.\.x, template: 'video_approved_ack' \}\)\}`/);
+  assert.match(src, /x\.video_approved && fromBrand && !x\.needs_our_info\) \{\s*\n\s*try \{ did \+= ` · \$\{await templateReply\(email, deal, \{ \.\.\.x, template: \(await billingKnownOrAsked\(deal\)\) \? 'video_approved_ack' : 'billing_on_approval' \}\)\}`/);
 });
