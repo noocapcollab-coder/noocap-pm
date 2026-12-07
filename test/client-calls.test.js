@@ -23,3 +23,9 @@ test('messages group by owner and the pre-call lists results', () => {
   assert.match(message('precall', m, todos), /2 posted, 40k views/);
   assert.equal(message('midpoint', m, [todos[0]]), null);
 });
+
+test('a UTC call time counts on its Mumbai day', async () => {
+  const { dayOf } = await import('../lib/clientcalls.js');
+  assert.equal(dayOf('2026-12-04T18:59:00.000Z'), '2026-12-05');
+  assert.equal(dayOf('2026-12-22'), '2026-12-22');
+});
