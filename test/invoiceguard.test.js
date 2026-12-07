@@ -105,3 +105,11 @@ test('a Revenue row for another deal with the same brand warns but does not stop
   const exact = invoiceProblems({ ...base, revenueLoose: false }).find((x) => x.k === 'amount-revenue');
   assert.equal(exact.block, true);
 });
+
+// Harsh, Dec 7: HoneyBook x Chris billed to "Narrative Group LLC" (signed contract); Dori signs as "Narrative Group"
+test('a company named in the emails without its legal suffix is not invented', () => {
+  const c = '📨 2026-12-06 · brand (Dori Zussmann <dori@narrativegroup.co>) · Re: x\nHi,\n\nDori Zussmann\nVP Client Management, Narrative Group';
+  const d = { id: 'd2', brand: 'HoneyBook', creator: 'Chris', finalRate: 2000, deliverables: 'Instagram reel', postedLinks: 'https://www.instagram.com/reel/DgpRUNboFqW/', created: '2026-11-16T00:00:00Z' };
+  const p = invoiceProblems({ deal: d, bill: { company_name: 'Narrative Group LLC' }, amount: 2000, pct: 100, convo: c, otherDealLinks: new Set() });
+  assert.ok(p.find((x) => x.k === 'billing-source')?.ok);
+});
