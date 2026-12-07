@@ -1,16 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { taskText, reminderText } from '../lib/foundertodos.js';
+import { checklistText, NUMS } from '../lib/foundertodos.js';
 
-test('a founder task post tags the owner and asks for the tick', () => {
-  const t = taskText({ task: 'Send the HubSpot contract to Duncan', client: 'Duncan', due: '2026-12-19', area: 'Backend' }, '<@1>');
-  assert.match(t, /^📌 <@1>, you need to get this done:\n\*\*Send the HubSpot contract to Duncan\*\*/);
-  assert.match(t, /due 19 Dec/);
-  assert.match(t, /Click ✅/);
-});
-
-test('the reminder lists open tasks with links and flags overdue ones', () => {
-  const r = reminderText('<@1>', [{ task: 'A', msg: '9', due: '2026-12-01', overdue: true }, { task: 'B', msg: '8' }], (t) => `https://d/${t.msg}`);
-  assert.match(r, /2 tasks still open/);
-  assert.match(r, /`1` \[A\]\(https:\/\/d\/9\) · due 1 Dec ⚠️ overdue/);
+test('one checklist per founder: numbered open tasks, done ones struck through', () => {
+  const t = checklistText('<@1>', [
+    { task: 'Send the HubSpot contract to Duncan', client: 'Duncan', due: '2026-12-19', status: 'Open' },
+    { task: 'Close the Coco deal', client: 'Valeri', due: '2026-12-01', status: 'Open' },
+    { task: 'Share the raw footage folder', client: 'Duncan', status: 'Done' },
+  ], { today: '2026-12-08' });
+  assert.match(t, /^📋 <@1> · \*\*2 open\*\*/);
+  assert.match(t, new RegExp(`${NUMS[0]} Send the HubSpot contract to Duncan\\n-# Duncan · due 19 Dec`));
+  assert.match(t, /Close the Coco deal\n-# Valeri · due 1 Dec ⚠️/);
+  assert.match(t, /✅ ~~Share the raw footage folder~~/);
+  assert.match(t, /Tap a number below/);
 });
