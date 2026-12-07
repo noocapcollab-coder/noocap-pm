@@ -1016,6 +1016,21 @@ test('two deals on one thread: money goes to the invoiced one, a new brief to th
   assert.equal(threadDeal([deals[0]], { threadId: 't1', text: 'script approved' }).id, 'oct');
 });
 
+test('one agency thread, two creators: the greeted creator owns the email, not the newest deal (Luma AI, Dec 7)', async () => {
+  const { threadDeal, matchDealIndex } = await import('../lib/inbox.js');
+  const deals = [
+    { id: 'bd106', brand: 'Luma AI', creator: 'Lindsay', stage: 'Brief Received', threadId: '1a1ab9ee4ec39f95', created: '2026-12-04T00:00:00Z' },
+    { id: 'bd107', brand: 'Luma AI', creator: 'Chris', stage: 'Brief Received', threadId: '1a1ab9ee4ec39f95', created: '2026-12-05T00:00:00Z' },
+  ];
+  const lindsay = { threadId: '1a1ab9ee4ec39f95', text: "Hey Team Lindsay,\n\nWe're waiting to receive the signed contract from Lindsay so we can officially lock in the campaign.\n\nWe're also waiting for the script from your side." };
+  const chris = { threadId: '1a1ab9ee4ec39f95', text: "Hey Team Chris,\n\nHope you've had a chance to review the campaign brief. We're now waiting for your script." };
+  assert.equal(threadDeal(deals, lindsay).id, 'bd106');
+  assert.equal(threadDeal(deals, chris).id, 'bd107');
+  assert.equal(matchDealIndex(deals, lindsay, { brand: 'Luma AI' }), 0);
+  // no greeting: unchanged, the newest working deal
+  assert.equal(threadDeal(deals, { threadId: '1a1ab9ee4ec39f95', text: 'Hi Upendra,\n\nThanks' }).id, 'bd107');
+});
+
 test('a deal already asked on WhatsApp in the last day is not asked again', async () => {
   const src = (await import('node:fs')).readFileSync(new URL('../lib/whatsapp.js', import.meta.url), 'utf8');
   assert.match(src, /m\.infoAsk\?\.dealId === ask\.dealId && !m\.resolved/);
