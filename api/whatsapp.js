@@ -192,6 +192,14 @@ async function handleMessage(m) {
     // (Nov 21), so the contract never went out
     else if (replyTo?.meta !== 'info-ask' && file && m.type === 'document' && await signedContract(st, file, caption)) { /* sent to the brand, or asked which brand */ }
     else if (replyTo?.meta !== 'info-ask' && !file && text && pendingContract(st) && await signedContract(st, pendingContract(st), text, true)) { /* the brand named for the waiting contract */ }
+    // The contract question was the last thing asked and the answer still names no single deal: ask again here. The chat
+    // brain answered instead on Dec 7 ("drafted and waiting in Approvals") and no draft existed
+    else if (!file && text && !quoted && replyTo?.meta !== 'info-ask' && pendingContract(st) && [...st.messages].reverse().find((x) => x.role === 'assistant')?.meta === 'contract-ask') {
+      const f = pendingContract(st);
+      const ask = `📎 I still can't tell which deal *${f.filename}* is for, so nothing has been sent. Reply with the brand and the creator (e.g. "Luma AI Lindsay"), or swipe-reply to this with the brand.`;
+      const sentAsk = await sendText(st.person.number, ask);
+      st.messages.push({ role: 'assistant', content: ask, meta: 'contract-ask', file: f, creator: contractAskCreator(st, f), wid: sentId(sentAsk), at: new Date().toISOString() });
+    }
     else if (infoAskFor(st, replyTo, text) && (text || file)) await answerInfoAsk(st, infoAskFor(st, replyTo, text), text, file);
     // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
     else if (!file && !quoted && isBareLink(text)) await onBareLink(st, text)
@@ -525,6 +533,15 @@ function pendingContract(st) {
   }
   return null;
 }
+// The creator the latest "which deal?" ask for this file was scoped to, or ''
+function contractAskCreator(st, file) {
+  for (let i = st.messages.length - 1; i >= 0; i--) {
+    const x = st.messages[i];
+    if (x.meta === 'contract-done') return '';
+    if (x.meta === 'contract-ask' && (!file || !x.file || x.file.mediaId === file.mediaId)) return x.creator || '';
+  }
+  return '';
+}
 // A signed contract dropped into the chat goes to the brand by itself (lib/contracts.js). Returns true when handled.
 async function signedContract(st, file, hint = '', answering = false) {
   const C = await import('../lib/contracts.js');
@@ -537,7 +554,11 @@ async function signedContract(st, file, hint = '', answering = false) {
   const { openDeals } = await import('../lib/briefs.js');
   const deals = await openDeals({ withClosed: true }).catch(() => []);
   // Which deal: on an answer, only Harsh's words pick it; otherwise caption, file name and contract text
-  let deal = C.matchDeal({ caption: hint, filename: answering ? '' : file.filename, text: answering ? '' : text }, deals);
+  // After "Which of Lindsay's deals is it for?", the brand answer only picks among Lindsay's deals (Harsh, Dec 7: "Luma AI"
+  // also matched Chris's Luma AI deals, nothing was picked and the chat brain claimed a draft that never existed)
+  const scope = answering ? contractAskCreator(st, file) : '';
+  const pool = scope ? deals.filter((d) => String(d.creator || '').toLowerCase().split(/\s+/)[0] === scope.toLowerCase().split(/\s+/)[0]) : deals;
+  let deal = C.matchDeal({ caption: hint, filename: answering ? '' : file.filename, text: answering ? '' : text }, pool);
   // "it's duncan": only the creator named. The contract text picks which of that creator's deals; if it can't, ask
   // again with that creator's deals, and never let the answer fall through to a drafted reply (Nov 22: "it's duncan"
   // became a Luma AI × Duncan email with the Fotor contract attached)
@@ -548,7 +569,7 @@ async function signedContract(st, file, hint = '', answering = false) {
       const list = pick.options.map((d) => d.brand).filter(Boolean).slice(0, 8);
       const ask = `📎 Which of ${pick.creator}'s deals is *${file.filename}* for?${list.length ? ` Open ones: ${list.join(', ')}.` : ''} Reply with the brand name (e.g. "${list[0] || 'Atoms'}").`;
       const sentAsk = await sendText(st.person.number, ask);
-      st.messages.push({ role: 'assistant', content: ask, meta: 'contract-ask', file, wid: sentId(sentAsk), at: new Date().toISOString() });
+      st.messages.push({ role: 'assistant', content: ask, meta: 'contract-ask', file, creator: pick.creator, wid: sentId(sentAsk), at: new Date().toISOString() });
       return true;
     }
   }
