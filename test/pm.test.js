@@ -4648,3 +4648,8 @@ test('a longer "we will review it and get back with feedback" email gets no chan
   assert.ok(notes.length > 400);
   assert.equal(feedbackComingLater(notes), false);
 });
+
+test('the test bank using up the Gemini quota sends no "brand emails are waiting" alarm (Dec 7)', async () => {
+  const src = (await import('node:fs')).readFileSync(new URL('../lib/gemini.js', import.meta.url), 'utf8');
+  assert.match(src, /if \(\/ 429 \/\.test\(last\) && !lite && !freeOnly\.getStore\(\)\) quotaAlert\(last\);/);
+});
