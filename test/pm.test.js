@@ -4576,3 +4576,12 @@ test('a tracking link with "send the link once live" moves a With Brand cut to T
   assert.equal(goAheadMovesRowDec6('Changes'), false);
   assert.equal(goAheadMovesRowDec6('In Review'), false);
 });
+
+// ---------- Renoise x Chris, Dec 7: a card sent back to Waiting For Brief is not swept to Script Draft again ----------
+test('brief sweep: a card the writer was already pinged for stays at 2- Waiting For Brief', async () => {
+  const { shouldSweepBrief } = await import('../lib/briefs.js');
+  const link = 'https://field-warbler-6c0.notion.site/renoise-app-creators-campaign-brief-en';
+  assert.equal(shouldSweepBrief({ brief: link, priorPings: 0 }), true);
+  assert.equal(shouldSweepBrief({ brief: link, priorPings: 1 }), false);
+  assert.equal(shouldSweepBrief({ brief: 'see the email', priorPings: 0 }), false);
+});
