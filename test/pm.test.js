@@ -4585,3 +4585,17 @@ test('brief sweep: a card the writer was already pinged for stays at 2- Waiting 
   assert.equal(shouldSweepBrief({ brief: link, priorPings: 1 }), false);
   assert.equal(shouldSweepBrief({ brief: 'see the email', priorPings: 0 }), false);
 });
+
+// Token review Dec 7: a cold sender's next bump in a thread the AI already filed as outreach or spam skips the AI,
+// unless the new message talks about a sponsorship, a rate or a fee
+import { repeatColdThread as repeatColdThreadDec7 } from '../lib/leads.js';
+test('repeat cold thread: a bump in an outreach thread is skipped without AI, a real offer is still read', () => {
+  const bump = { subject: 'RE: News on your audience, Chris', text: 'Hi Chris, just bumping this. Happy to share the breakdown of what your audience would buy.\n\nOn Mon, Dec 1, 2026 at 10:00 Sam wrote:\n> We could sponsor nothing' };
+  assert.equal(repeatColdThreadDec7(bump, 'outreach'), true);
+  assert.equal(repeatColdThreadDec7(bump, 'spam'), true);
+  assert.equal(repeatColdThreadDec7(bump, null), false, 'a thread the AI never filed as outreach is read');
+  assert.equal(repeatColdThreadDec7(bump, 'not a brand deal'), false);
+  assert.equal(repeatColdThreadDec7({ subject: 'RE: quick idea', text: 'Actually we would like to sponsor a reel, what is your rate?' }, 'outreach'), false);
+  assert.equal(repeatColdThreadDec7({ subject: 'RE: quick idea', text: 'We can pay $500 for one video.' }, 'outreach'), false);
+  assert.equal(repeatColdThreadDec7({ subject: 'Re: Paid collab', text: 'Following up.' }, 'outreach'), false, 'collab in the subject is read');
+});
