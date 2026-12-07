@@ -14,3 +14,10 @@ test('one checklist per founder: numbered open tasks, done ones struck through',
   assert.match(t, /✅ ~~Share the raw footage folder~~/);
   assert.match(t, /Tap a number below/);
 });
+
+test('a tap counts when someone besides the bot reacted, with or without U+FE0F', async () => {
+  const { humanTapped } = await import('../lib/foundertodos.js');
+  assert.equal(humanTapped([{ emoji: { name: '6⃣' }, count: 2, me: true }], '6️⃣'), true);
+  assert.equal(humanTapped([{ emoji: { name: '6️⃣' }, count: 1, me: true }], '6️⃣'), false);
+  assert.equal(humanTapped([], '6️⃣'), false);
+});
