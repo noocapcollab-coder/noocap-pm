@@ -3,17 +3,20 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Dreamina is an AI video generation platform and marketing studio. They come to us directly and also through agencies such as ViralVibe LLC and Katlas Media.
+WHO: Dreamina, an AI video and creative tool, working through agencies such as ViralVibe LLC and Katlas Media for creator sponsorships.
 
-CONTACTS: Jenny Guo writes from jenny@viralvibe.llc as a Business Developer for ViralVibe, signs as Jenny, and copies camila@viralvibe.llc, charlotte@viralvibe.llc, and emma@viralvibe.llc, while collab@chriscordero.net must also be copied. Kepan writes from outreach@katlasmedia.com for Katlas Media, and siyu@katlasmedia.com and silvia@katlasmedia.com must be copied.
+CONTACTS: Jenny Guo, jenny@viralvibe.llc, BD at ViralVibe LLC, signs for ViralVibe, copy Camila and Charlotte and Emma; Kepan, outreach@katlasmedia.com, representing Katlas Media, copy Siyu and Silvia.
 
-DEALS: Dreamina x Chris, 1 reel plus 7-day bio link plus 1-month ad code (Topic 2, Artist Team), [amount], Invoiced, published Nov 18 2026. Dreamina x Chris, 1 video posted on TikTok and Instagram (Unlimited Seedance campaign), [amount], Script Sent, brief link https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8 (password 023Kdreamina). Dreamina x Chris, publish pre-made videos with 7-day one link for DMChat and 60-day ad code, [amount], Paid, invoiced Nov 1 2026 and paid Nov 28 2026.
+DEALS: 
+Dreamina x Chris, 1 reel plus 7-day bio link plus 1-month ad code (Topic 2, Artist Team), [amount], Invoiced, published Nov 18 2026.
+Dreamina x Chris, 1 video posted on TikTok and Instagram (Unlimited Seedance campaign), [amount], Submitted.
+Dreamina x Chris, publish pre-made videos with 7-day one link for DMChat, 60-day ad code, [amount], Paid on Nov 28 2026.
 
-HOW THEY WORK: For ViralVibe, the process involves publishing the reel on Instagram, providing the published link and publication date, and issuing an invoice. For Katlas Media, the process involves reviewing the creative brief, filming, sending the video draft for review before publishing, and posting on TikTok and Instagram. Katlas Media previously required a script review, but the script requirement was waived by Kepan for the Unlimited Seedance campaign so we go straight to filming from the brief.
+HOW THEY WORK: Videos are created from briefs or pre-made assets, sometimes requiring a script review or direct filming depending on the campaign tier. Edits are reviewed via Frame.io links or email threads, with final versions incorporating specific tracking links, logos without white borders, required hashtags, and voiceover or subtitle additions. Invoices are submitted with creator handles, published video links, and publication dates.
 
-WATCH OUT: Do not assume ViralVibe can process direct bank transfers from their US entity as they require PayPal or an alternative billing entity. Always ensure the invoice for ViralVibe includes the creator account handle, published video link, and publication date.
+WATCH OUT: Do not assume US entities process direct bank transfers without confirming alternative billing or PayPal options. Ensure all requested logos have their white borders removed and accurate tracking links and hashtags are included before publication.
 
-OPEN NOW: For the ViralVibe deal, waiting on Jenny Guo to confirm whether to use PayPal or switch to an alternative billing entity for bank transfer. For the Unlimited Seedance campaign with Katlas Media, we owe sending the video draft for review by next Tuesday.
+OPEN NOW: For the ViralVibe deal, we are waiting on Jenny to confirm whether to use PayPal or switch to an alternative billing entity for bank transfer. For the Katlas Media Unlimited Seedance campaign, our editor is applying the final video adjustments and we owe the brand the live post link.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-11)
 Last brand reply 2026-12-06, our last reply 2026-12-06.
@@ -35,8 +38,8 @@ BILLING: Brand has given company name (ViralVibe LLC). Invoice status: extra [am
 
 OPEN NOW: Brand asked whether to use PayPal or switch to an alternative billing entity for bank transfer. Waiting on brand: confirmation of payment method or alternative entity details.
 
-## Deal with [[Chris]] (Script Sent, opened 2026-11-08)
-Last brand reply 2026-12-04, our last reply 2026-12-06.
+## Deal with [[Chris]] (Submitted, opened 2026-11-08)
+Last brand reply 2026-12-04, our last reply 2026-12-07.
 AGREED: Rate [amount]. Deliverables: 1 video posted on TikTok and Instagram (Unlimited Seedance campaign); script review requirement waived by Kepan on Dec 1. Usage rights, payment terms, and dates: not specified.
 
 HISTORY:
@@ -44,13 +47,14 @@ HISTORY:
 2026-12-01 us: acknowledged updated brief and noted script is waived, proceeding to film and send cut for review.
 2026-12-04 brand: checked in on video progress and requested draft as soon as possible.
 2026-12-06 us: replied that they are working on the video and expect to send the draft by next Tuesday for review.
+2026-12-07 us: sent the video draft for brand review, then acknowledged brand feedback and stated the revised cut will be sent within 1 to 2 working days.
 
 BILLING: Not yet.
 
-OPEN NOW: Waiting on brand: review the draft video when delivered.
+OPEN NOW: Waiting on brand: receive the revised video cut.
 
 ## Deal with [[Chris]] (Paid, opened 2026-09-28)
-Last brand reply 2026-11-28, our last reply 2026-11-28.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED: rate: [amount]. deliverables: publish pre-made videos (7-day one link for DMChat). usage rights: 60-day ad code. payment terms: bank transfer, due Nov 22.
 
 HISTORY:
@@ -63,14 +67,14 @@ HISTORY:
 2026-11-25 us: Followed up on unpaid invoice
 2026-11-25 brand: Confirmed payment for [amount]sent
 2026-11-26 us: Requested bank transfer receipt or transaction reference
-2026-11-28 brand: Sent the payment receipt
-2026-11-28 us: Thanked them for the payment
+2026-12-07 brand: Requested final video adjustments and publishing with tracking link
 
 BILLING:
-Company: Katlas Media (outreach@katlasmedia.com). Invoice INV-003 sent 2026-11-01 for [amount]. Paid: receipt received 2026-11-28 (Harsh to confirm it landed).
+Company: Katlas Media (outreach@katlasmedia.com). Invoice INV-003 sent for [amount]. Status: paid in full, no balance is due.
 
 OPEN NOW:
-Nothing on this deal. The Unlimited Seedance campaign (script emails of Nov 20, 27) belongs to BD-70.
+Editor making the brand's changes and publishing the video to share the live post link.
+We owe:
 
 ## Inbound leads
 - Deliverables: 1 Instagram Reel · Contact Name: Xponential · Next Step: Replied 2026-12-04, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-04 · Last Brand Email: 2026-12-03 · Thread Subject: Paid Collaboration with ByteDance · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: creator@xponential-lab.com

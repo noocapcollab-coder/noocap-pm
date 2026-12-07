@@ -3,4 +3,4 @@
 Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
-- Next Step: Wait for Alisa to reply with details on paid collaboration opportunities. · Last Our Email: 2026-11-27 · Thread Subject: Early access to SkyFable, plus free credits to make AI videos · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: alisa.qian@skyfable.ai
+- Contact Name: Rae · Next Step: Replied 2026-12-07, waiting on the brand · Platforms: Instagram, TikTok, YouTube, YouTube Shorts, X · Last Our Email: 2026-12-07 · Last Brand Email: 2026-12-07 · Thread Subject: Potential Paid Collaboration with thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: rae.huang@skyfable.ai

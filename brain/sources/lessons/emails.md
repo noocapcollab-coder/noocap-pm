@@ -2,6 +2,26 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Every path that records an email in the deal history files our creator's own mail as the creator's team, never the brand
+When: An email from a creator domain (collab@chriscordero.net) or our inbox goes through any reader path, including the brief update
+Do: Use memoryWho for the transcript label, so the hourly reply check never treats our own email as the brand's
+Never: Label a creator's or NOOCAP's email 'brand (...)', or greet our own creator in a fixed reply to the brand
+Seen 1 time(s). Source: System check.
+## A status update that also answers a contract point goes to Harsh, not the fixed 'we'll wait' reply
+When: The brand says the script or concept is still with their client and in the same email answers exclusivity, usage or payment terms
+Do: Send no fixed reply; tell Harsh what they answered so he can reply or sign
+Never: Send script_review_ack or draft_review_ack that skips the brand's answer
+Seen 1 time(s). Source: Harsh correction.
+## Never reply under a bounce notice's subject
+When: A bounce notice lands in a deal's Gmail thread and the PM writes the next reply
+Do: Reply under the brand's own subject from the thread, and keep the bounce subject only if the brand already replies under it
+Never: Store 'Delivery Status Notification (Failure)' or any bounce subject as the deal's Thread Subject
+Seen 1 time(s). Source: Harsh correction.
+## One acknowledgement per round of cut changes, then the revised cut
+When: A brand adds another change note to a cut after we already sent the fixed video_changes_ack for that round
+Do: Put the new note on the editor's row with the earlier ones and let the revised cut answer the brand
+Never: Never draft a second acknowledgement promising the revised cut "for final review before the go-live date" or any other timing
+Seen 1 time(s). Source: System check.
 ## A brand email never leaves with an empty subject
 When: Any email sent from PM OUTBOX, including a reply written by hand straight into the table with no Deal linked
 Do: Give every reply the brand thread's subject ("Re: <their subject>"). Link a hand-written draft to its deal so the subject, CC and thread are filled from it.
@@ -21,7 +41,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand asks for a corrected invoice or contract, a W-9, an ad code or a OneLink
 Do: Hold the draft and ask Harsh on WhatsApp for the document or code, then draft from his answer
 Never: Write 'we will update the contract and invoice', 'we will also send over the ad code', 'we will check the automation and send the OneLink', 'we are working on the W-9 and the invoice' or 'our team is reviewing the contract and invoice so we can update them'
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## A follow-up never concedes a disputed term on our behalf
 When: Chasing a brand on a deal where the brand and our side disagree about scope, rate or deliverables
 Do: Chase only the open item in plain words (feedback on the cut sent on a date) and leave the dispute to Harsh
@@ -321,7 +341,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand approves the script (or reminds us it approved it) and asks something else: when the video draft or content comes, a date, a file
 Do: Hold the tool-access email and send the brand's question to Harsh first; when his answer comes, put the access ask in the same reply.
 Never: Draft or send 'thanks for approving, please give access on noocaptools@gmail.com' as the only reply to an email that asked us a question.
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Sign as the creator the brand is now working with
 When: A deal's video moved to another creator (a mix-up, a swap) and the PM writes to the brand
 Do: Sign and refer to the one creator the brand was last told about ("Brad's Team" once we told them Brad shoots it), and flag the deal so its Creator field can be corrected.
@@ -401,7 +421,7 @@ Seen 1 time(s). Source: System check.
 When: Replying in a thread where the brand's latest email changes the subject (hands payment to a colleague, pitches a new brand, asks a rate)
 Do: Read the newest message first. Greet and address whoever wrote it, answer exactly what it asks, and send a rate or new-brand question to Harsh (it opens its own Inbound deal).
 Never: Answer an older question nobody asked again, greet someone who did not write, or skip the question the brand actually asked.
-Seen 8 time(s). Source: System check.
+Seen 9 time(s). Source: System check.
 ## Copy the deal's full Thread CC on every draft
 When: Writing any email to a brand, including a resend from a creator's inbox
 Do: Put every address in the deal's Thread CC into Cc, plus noocapcollab when the brand was asked to reply all.

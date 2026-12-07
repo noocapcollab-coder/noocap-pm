@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Our email counts as an invoice sent only when it hands one over (an invoice PDF, or 'please find the invoice attached')
+When: Deciding whether one of our emails sent an invoice, or writing a payment chase
+Do: Count an invoice as sent only when our email attaches an invoice file or says it hands one over, and the deal has an Invoice Sent Date from that email. A chase names the invoice's real amount and date.
+Never: Treat 'share your billing details so we can raise the invoice' (or any attachment on it) as an invoice sent, or chase a brand for an invoice that never went out.
+Seen 1 time(s). Source: Harsh correction.
+## Pay the way the brand said it can pay
+When: A brand says which payment method it can or cannot use ("our US entity does not process bank transfers, a PayPal link would be preferable")
+Do: Send the method they asked for when we have it on file (a PayPal or Stripe pay link), otherwise ask Harsh once for that link or for his choice of their other billing entity
+Never: Never answer a "we can't pay by bank transfer" email with bank details
+Seen 1 time(s). Source: System check.
+## "We already paid" about money we never invoiced goes to Harsh, never a receipt request
+When: A brand says a collaboration was already paid (or asks which payment we mean) and the deal has no invoice of ours: no Invoice Sent Date, Invoice Number, Invoice Amount or Stripe invoice
+Do: Leave the deal unpaid, ask Harsh on WhatsApp whether the creator got the money and what to answer, and stop billing reminders on that deal until he decides
+Never: Never send a payment_proof_ask or any "please share the bank receipt" email for a payment we never asked for, and never keep the billing-details cadence running after the brand says it already paid
+Seen 2 time(s). Source: System check.
 ## Our own quote is not an agreed fee, and an add-on rate is never the deal's fee
 When: Filling a missing Final Rate from the deal's memory, or asking a brand for billing details
 Do: Take a fee only from a signed contract, the brand's own words or an amount the brand accepted. A price we quoted waits on the brand (rule 82).

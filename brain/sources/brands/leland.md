@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Contact Name: Christian · Next Step: Archive or note for future reference in case budget opens up. · Platforms: Instagram · Last Our Email: 2026-11-20 · Last Brand Email: 2026-11-23 · Thread Text: From: Christian Hales <christian@joinleland.com>
-Date: 2026-11-23T23:04:32.000Z
+Date: 2026-11-23
 
 Hey there,
 

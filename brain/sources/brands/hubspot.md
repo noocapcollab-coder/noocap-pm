@@ -3,31 +3,30 @@
 Brand. Works with creators: [[Duncan]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: HubSpot is a CRM and marketing platform. They come to us through an agency named Red Thread.
+WHO
+HubSpot makes CRM and inbound marketing software, coming to us through agency Redthread.
 
-CONTACTS:
-Joe Stratton, joe@redthread.co, agency (Red Thread), signs as Joe
-Piers Moore, piers@redthread.co, agency (Red Thread), signs as Piers
-Copy collab@buildroom.ai on emails
+CONTACTS
+Piers Moore, piers@redthread.co, Redthread
+Joe Stratton, joe@redthread.co, Redthread
+Copy: collab@buildroom.ai
 
-DEALS:
-HubSpot x Duncan | one dedicated sponsored video plus two Instagram Story frames | [amount]USD ([amount]dedicated video + [amount]for two Instagram Story frames) | Submitted | Dates not known yet
+DEALS
+HubSpot x Duncan | one dedicated sponsored video plus two Instagram Story frames | [amount]USD ([amount]dedicated video + [amount]for two Story frames) | Submitted | Dates not known yet
 
-HOW THEY WORK:
-Draft contract sent via Google Docs, we track comments or list them in email
-Script sent for brand review via email thread (PDF)
-Drafts reviewed via Frame.io link (https://f.io/Ggo1nUg6)
-CTA uses a specific link provided by the brand (e.g., https://offers.hubspot.com/startups/chatgpt-pipeline)
-Product access for the creator provided via noocaptools@gmail.com
+HOW THEY WORK
+Draft review: via Frame.io link.
+Product access: provided to noocaptools@gmail.com.
+CTA: upcoming webinar link (https://offers.hubspot.com/startups/chatgpt-pipeline).
 
-WATCH OUT:
-Nothing logged yet
+WATCH OUT
+None listed.
 
-OPEN NOW:
-Waiting on brand (Joe Stratton / Piers Moore): Review the first draft video.
+OPEN NOW
+Waiting on brand to review the first draft video.
 
 ## Deal with [[Duncan]] (Submitted, opened 2026-11-20)
-Last brand reply 2026-12-04, our last reply 2026-12-04.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames

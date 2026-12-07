@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-12-04, our last reply 2026-12-04.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, usage rights not known yet, payment terms not known yet, agreed dates: deadline for contract signature and script submission was Friday 2026-11-20 at 12pm ET.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: Script approval.
+OPEN NOW: Waiting on brand: Script review and feedback.
 
 ## Links
 - [[Chris]]

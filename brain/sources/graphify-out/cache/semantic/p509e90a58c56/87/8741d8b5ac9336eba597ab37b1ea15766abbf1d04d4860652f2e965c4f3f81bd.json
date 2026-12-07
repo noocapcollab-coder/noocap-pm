@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_macaron_macaron_ai", "label": "Macaron AI", "file_type": "concept", "source_file": "brands/macaron.md"}], "edges": [{"source": "brands_macaron_macaron_ai", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/macaron.md"}], "hyperedges": []}

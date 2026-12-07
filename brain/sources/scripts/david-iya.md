@@ -13,6 +13,34 @@ So you download Obsidian, which is free, and create a vault, and you typically s
     CTA:
 So comment "MEMORY" and I'll get you the folder setup plus the wiki prompt.
 
+## 2026-12-07 CLAUDE’S PHONE NUMBER
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Claude just killed the whole Jarvis dashboard trend, because now it can get its own phone number and call you when it needs something.
+    Hook 2:
+    Everyone is building fancy Jarvis dashboards while you can just give Claude its own phone number, and it'll ring you when a task gets stuck.
+    Body:
+So you sign up for a free tool that handles the calling and paste one install line in Claude Code, and within a few seconds you can have Claude phone you and say hello. It'll also make calls for you, like holding for your internet provider or booking a table for tonight, and it can ring you whenever a long task stalls so it checks with you rather than making something up. And if you ask Claude to connect SelfScale, it finds ideas already taking off in your niche and writes scripts in your voice, so most of your content planning happens just by talking to Claude, which I think is pretty cool.
+    CTA:
+So comment "RING" and I'll get you the install line plus the prompts I'd start with.
+
+### TikTok post failed (7 Dec 2026, 17:10 IST, Hook A)
+    Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid (ACCOUNT_DISCONNECTED). Nothing went out. The video (Hook A/Tiktok.mp4), COVER.jpg and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will publish it.
+
+## 2026-12-07 CLAUDE X GEMINI
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Claude still can't create images or watch a video by itself, but you can hook it up to Gemini so it hands both of those jobs off.
+    Hook 2:
+Forget paying for Higgsfield, because if you connect Claude to Gemini it can make your images and your voiceovers for you.
+    Body:
+So you connect Claude Code to Gemini through its API, and it fills two gaps for you. Number one is images, where Claude passes your idea to Nano Banana and you get a few versions back in whatever style you describe. And then number two is audio, because Gemini can turn your script into a voiceover file, so Claude stays the main brain. And then the bonus is connecting SelfScale too, because it finds ideas that are already taking off in your niche and writes the scripts in your voice, which is probably the easiest way to turn your content into clients.
+    CTA:
+So comment "GEMINI" and I'll get you the prompts plus the setup.
+
+### TikTok post failed (Dec 7, 2026, 7:10 PM IST, Hook B)
+    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected and its access token is no longer valid. Reconnect the account in Zernio, then set TikTok Status back to "To post". The Hook B TikTok file, COVER.jpg and the updated caption are all ready.
+
 ## 2026-12-05 SELLBIRD - REPO
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -169,25 +197,3 @@ So it really comes down to two things, and number one is volume, because after y
     CTA:
 Comment "TRIAL" and I'll send you the set up.
     https://www.getripping.com/
-
-## 2026-11-23 REANIMATE - CLAUDE SKILL
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-There's a free Claude Code skill that takes any animation you've seen and works out how it was built, and then it rebuilds it in your own code.
-    Hook 2:
-Someone just dropped a Claude Code skill that lets you reverse engineer pretty much any animation and rebuild it in your own code.
-    Body:
-So you point it at a live site or a screen recording, and it goes through the animation frame by frame and writes down every element on screen, including when it starts and how it eases. Then it rebuilds it in whatever your project already uses, like CSS or GSAP, and records its own version next to the original so it can check the timing actually matches. It's open source with no API keys, and it's called Reanimate, so you just give Claude Code the GitHub link and type slash reanimate.
-    CTA:
-So comment "REBUILD" and I'll get you the GitHub link plus a couple of animations worth testing it on.
-
-## 2026-11-24 CLAUDE 2.0 IN 90 SEC
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Claude 2.0 just came out, and here are the four major changes Anthropic made in under a minute.
-    Hook 2:
-Anthropic just dropped Claude 2.0, and here are the four major changes they made in under a minute.
-    Body:
-So number one is split view, which puts two sessions side by side so you're not flipping between windows. Number two is mods, small pieces of code that sit in front of Claude, so you could set one up with your brand rules and every prompt runs through it first. Then the session panel shows what each session is doing and how much context you've used, so you see the limit coming. Next is projects, still in beta for some accounts, where you talk to one Claude session and it hands the work out to its own agents and pulls back what they send.
-    CTA:
-So comment "DESKTOP" and I'll get you a quick rundown of all six features.

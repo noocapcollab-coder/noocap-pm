@@ -2,12 +2,12 @@
 type: lead
 ---
 Deliverables: 2 or 3 Instagram Reels with full commercial usage rights
-Next Step: New brand: management to reply with pricing
+Next Step: Replied 2026-12-07, waiting on the brand
 Platforms: Instagram
-Last Our Email: 2026-12-04
+Last Our Email: 2026-12-07
 Last Brand Email: 2026-12-06
 Thread Subject: Gifted Collaboration | Try AIKONIC AI NOT
-Status: Negotiating
+Status: Waiting on brand
 Creator: Chris
 Type: Paid offer
 Brand Email: jessica.chen@aikonic.me

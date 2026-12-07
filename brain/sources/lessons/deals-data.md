@@ -14,9 +14,9 @@ Never: Never save the whole References list as a deal's Thread ID or a draft's G
 Seen 1 time(s). Source: System check.
 ## On an agency thread shared by two creators, the greeting picks the deal
 When: One agency contact runs the same brand for two creators on one Gmail thread (NJ Agency: Luma AI for Chris and for Lindsay)
-Do: File the email on the deal of the creator its greeting names ('Hey Team Lindsay' = Luma AI x Lindsay), and leave the other creator's deal untouched
+Do: File the email on the deal of the creator its greeting names ('Hey Team Lindsay' = Luma AI x Lindsay), and leave the other creator's deal untouched. Any reply to it is signed by that creator's team and answers what that email asked (Lindsay's: the signed agreement and the script date, both Harsh's).
 Never: File an email on a deal just because the deal sits on that thread when the email greets another creator, or rewrite that deal's Last Brand Reply and Next Action from it
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## "Send it for review before publishing" is the review step, not a posting hold
 When: A brand chases the draft or reminds us they review the cut before it goes live
 Do: Treat it as a normal brand reply: the ask goes to Harsh once, the deal keeps moving, the card is posted after the brand approves the cut as usual.

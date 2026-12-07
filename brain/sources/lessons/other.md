@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A decision to leave an email for Harsh is logged as info, never as a runtime error
+When: Code deliberately skips drafting (Harsh already asked on WhatsApp, a why-question, a promise-only or hollow draft)
+Do: Throw a HeldForHarsh (or log with console.log) so Vercel's runtime-error list only shows real failures
+Never: Use console.error for an intended hand-off, which buries real errors in the monitoring
+Seen 1 time(s). Source: System check.
 ## A step the heartbeat skipped is a skip, never a draft
 When: Writing the heartbeat report that becomes the PM RUNS row
 Do: Put 'not sent' and 'no email' notes in report.skipped
@@ -34,9 +39,9 @@ Never: Never treat a run that skipped cases as proof a new lesson or commit brok
 Seen 1 time(s). Source: System check.
 ## The test bank only scores emails the heartbeat would really draft
 When: Running a Writer case in the test bank
-Do: Apply the heartbeat's own gates first: a follow-up is drafted only when the brand has been silent since our newest email, so a Follow-up case whose email is the brand's newest message counts as not drafted.
+Do: Apply the heartbeat's own gates first: a follow-up is drafted only when the brand has been silent since our newest email, so a Follow-up case whose email is the brand's newest message counts as not drafted. A Tool access email is never AI-written: score the fixed template, and skip the case when the brand shared an account or our earlier email in the thread already asked for access on noocaptools.
 Never: Score a follow-up written over the brand's own unanswered email as a regression, or mark a commit for undoing because of it.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## An AI outage (Claude or Gemini busy, out of quota, hanging) never counts as a failed try on an email
 When: An Inbox or Leads email fails because the AI model is unavailable, including Gemini standing in for Claude (503 high demand, 429 quota, timeout)
 Do: Leave the email unread and retry it on the next sweep; only errors about the email itself count towards giving up after 3 tries

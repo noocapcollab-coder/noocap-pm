@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Deliverables: PixVerse V7 YouTube video (walkthrough of making the piece, playing the finished piece, promo link and code) · Contact Name: Mi · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-12-04 · Last Brand Email: 2026-12-06 · Thread Text: From: Mi Xu <mi@allyreel.com>
-Date: 2026-12-06T08:45:42.000Z
+Date: 2026-12-06
 
 Hi,
 

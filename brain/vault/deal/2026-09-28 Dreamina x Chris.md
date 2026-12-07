@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Paid
-Last brand reply 2026-11-28, our last reply 2026-11-28.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED: rate: [amount]. deliverables: publish pre-made videos (7-day one link for DMChat). usage rights: 60-day ad code. payment terms: bank transfer, due Nov 22.
 
 HISTORY:
@@ -15,14 +15,14 @@ HISTORY:
 2026-11-25 us: Followed up on unpaid invoice
 2026-11-25 brand: Confirmed payment for [amount]sent
 2026-11-26 us: Requested bank transfer receipt or transaction reference
-2026-11-28 brand: Sent the payment receipt
-2026-11-28 us: Thanked them for the payment
+2026-12-07 brand: Requested final video adjustments and publishing with tracking link
 
 BILLING:
-Company: Katlas Media (outreach@katlasmedia.com). Invoice INV-003 sent 2026-11-01 for [amount]. Paid: receipt received 2026-11-28 (Harsh to confirm it landed).
+Company: Katlas Media (outreach@katlasmedia.com). Invoice INV-003 sent for [amount]. Status: paid in full, no balance is due.
 
 OPEN NOW:
-Nothing on this deal. The Unlimited Seedance campaign (script emails of Nov 20, 27) belongs to BD-70.
+Editor making the brand's changes and publishing the video to share the live post link.
+We owe:
 
 ## Links
 - [[Chris]]

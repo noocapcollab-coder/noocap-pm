@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Deliverables: 1 sponsored build video featuring Ready integration · Contact Name: Anton · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-11-24 · Thread Text: From: Anton K <anton@tryready.com>
-Date: 2026-11-24T03:39:08.000Z
+Date: 2026-11-24
 
 Hi there,
 

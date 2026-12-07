@@ -2,8 +2,8 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-04, our last reply 2026-12-06.
-AGREED: Rate 2000 total for both videos (Harsh confirmed Dec 6). Deliverables: 2 UGC videos with whitelisting. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
+Last brand reply 2026-12-04, our last reply 2026-12-07.
+AGREED: Rate 2000 total for both videos. Deliverables: 2 UGC videos with whitelisting. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
 
 HISTORY:
 2026-11-03 us checked in on second video.

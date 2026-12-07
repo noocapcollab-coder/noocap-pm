@@ -2,11 +2,10 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-11-12, our last reply 2026-12-03.
+Last brand reply 2026-11-12, our last reply 2026-12-07.
 AGREED: [amount]USD for one horizontal video, one vertical video, and one cover photo. No payment terms, invoice details, or delivery dates confirmed.
 
 HISTORY:
-2026-10-06 brand: said will present profile to client and provide feedback.
 2026-10-19 us: asked if brief was ready.
 2026-10-26 us: followed up on brief.
 2026-11-04 us: asked for brief.
@@ -16,6 +15,7 @@ HISTORY:
 2026-11-19 us: followed up on client feedback and brief.
 2026-11-23 us: followed up on client feedback for brief.
 2026-11-30 us: followed up on client feedback and creative brief.
+2026-12-07 us: followed up on creative brief and client feedback.
 
 BILLING: not yet
 

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Approved
-Last brand reply 2026-12-06, our last reply 2026-12-06.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -20,13 +20,13 @@ HISTORY:
 2026-12-02 / us / Sent first cut video for review.
 2026-12-03 / us / Sent revised cut video with updated b-roll and prompt text.
 2026-12-04 / us / Sent caption and confirmed go-live date as December 8, 2026.
-2026-12-06 / brand / Requested thumbnail text update and b-roll change at 00:29.
+2026-12-07 / us / Sent updated cut with revised thumbnail text and platform b-roll at 00:29, and asked for billing details.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Updated thumbnail and b-roll adjustment at 00:29.
+Waiting on brand: Billing details and go-ahead for the December 8 live date.
 
 ## Links
 - [[Duncan]]

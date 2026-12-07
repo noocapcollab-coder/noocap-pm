@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-11-11, our last reply 2026-12-06.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED: the original Instagram Reel collaboration (fee not stated in emails). OPEN QUOTE, not agreed: on 2026-12-06 we quoted [amount]USD for 30 days of whitelisting and the brand has not accepted it.
 
 HISTORY:
@@ -12,7 +12,9 @@ HISTORY:
 2026-11-11 brand escalated; original Reel inaccessible
 2026-11-11 us republished on Facebook and new Instagram Reel
 2026-11-11 brand approved republished content and one-week analytics timeline
-2026-12-06 us quoted [amount]USD for 30 days of whitelisting and requested billing details and bank transfer receipt for the previous collaboration
+2026-12-06 us quoted [amount]USD for whitelisting, requested billing details and bank transfer receipt
+2026-12-07 us confirmed receipt of payment for the October reel
+2026-12-07 brand reacted with fire emoji to payment receipt confirmation
 
 BILLING: not yet. Kudos Narratives has not given billing details.
 

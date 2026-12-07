@@ -2,6 +2,10 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-07 Dreamina × Chris
+Brand: [[Dreamina]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.
+1. Campaign logo: Display the "Dreamina AI / ∞ CREDITS UNLIMITED" logo in the top-right corner for around 5 seconds at both the beginning and the end of the video. Keep its original aspect ratio without stretching or distorting it. 2. At 24–29 seconds, during the product asset showcase, add "All these assets cost 0 credits." to both the voiceover and subtitles. Use updated tracking link: https://dreamina.capcut.com/ai-tool/canvas-home/?ug_camp=cobrand_reward&id=7682235814264311041&utm_medi
+
 ## 2026-11-26 HoneyBook × Chris
 Brand: [[HoneyBook]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
 Please replace the old assistant image with the Myco one, since it's a bit outdated and the client is presenting it at Myco. And use Myco's logo instead of the woman's photo.

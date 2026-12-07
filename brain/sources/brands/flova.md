@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Flova AI is an AI video generation platform. They come to us directly.
+WHO: Flova AI is an AI video generation product and agency. They come to us directly.
 
-CONTACTS: Niko (xieyuchen@flova.ai) is the primary contact at Flova AI. CC noocapcollab@gmail.com and collab@buildroom.ai on all correspondence.
+CONTACTS: Xieyuchen (Niko) writes to us from xieyuchen@flova.ai, role/agency is Flova.ai, signs as Niko, copy collab@buildroom.ai.
 
-DEALS: Duncan: 1 short-form video, deliverable and terms currently in dispute, stage Submitted, November 2026.
+DEALS: Duncan x Flova AI, agreed deliverables/rate/terms under dispute (brand claims 8-15 minute long-form YouTube video, creator maintains short-form video was confirmed), stage Submitted, key date November 2 2026 (short-form video delivered via Frame.io).
 
-HOW THEY WORK: Drafts are reviewed via Frame.io. Niko prefers to be included in all email communication via Reply All. 
+HOW THEY WORK: Drafts are reviewed via Frame.io links.
 
-WATCH OUT: There is a significant conflict regarding the core deliverable. The brand claims the agreement was for an 8 to 15 minute long-form YouTube video, while the creator maintains that short-form content was the agreed scope. Do not concede on the deliverable type; refer to previous email correspondence and shared documentation.
+WATCH OUT: Misunderstanding/dispute regarding whether the deliverable is a long-form YouTube video (8 to 15 minutes, claimed by brand) or a short-form video (confirmed by creator and supported by screenshots).
 
-OPEN NOW: Waiting on brand: Niko to resolve the dispute regarding the deliverable scope and to provide feedback or approval on the short-form video draft submitted via Frame.io on November 2, 2026.
+OPEN NOW: Waiting on brand response regarding the deliverable dispute and feedback or approval on the short-form video submitted on November 2.
 
 ## Deal with [[Duncan]] (Submitted, opened 2026-11-02)
-Last brand reply 2026-11-02, our last reply 2026-11-28.
+Last brand reply 2026-11-02, our last reply 2026-12-07.
 AGREED: Rate, deliverables, usage rights, payment terms, and dates are currently under dispute. Brand claims long-form video, while creator maintains short-form video was confirmed in previous correspondence.
 
 HISTORY:
@@ -29,7 +29,7 @@ HISTORY:
 2026-11-10 us: Sent follow-up regarding pending review.
 2026-11-14 us: Sent follow-up regarding pending review.
 2026-11-17 us: Sent follow-up regarding pending review.
-2026-11-20 us: Sent follow-up regarding pending review.
+2026-12-07 us: Sent follow-up regarding video approval or notes.
 
 BILLING: not yet
 

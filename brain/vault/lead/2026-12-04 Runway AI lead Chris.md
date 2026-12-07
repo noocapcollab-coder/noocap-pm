@@ -5,7 +5,7 @@ Deliverables: 2 short-form videos across Instagram, TikTok, YouTube Shorts, Face
 Contact Name: Payments
 Next Step: No action needed. Payment is confirmed in queue for 13/11/26
 Platforms: Instagram, TikTok, YouTube Shorts, Facebook
-Last Our Email: 2026-12-04
+Last Our Email: 2026-12-07
 Follow-ups: 0
 Deal: 1 linked
 Last Brand Email: 2026-12-04

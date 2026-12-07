@@ -38,7 +38,17 @@ BILLING: not yet
 OPEN NOW: Waiting on brand: OiiOii's approval, then Vera sends the contract and brief. 3 follow-ups sent, over to Harsh.
 
 ## Inbound leads
-- Deliverables: 1 dedicated YouTube video with 30-day paid ad usage · Next Step: Replied 2026-12-04, waiting on the brand · Platforms: YouTube · Last Our Email: 2026-12-04 · Last Brand Email: 2026-12-04 · Thread Subject: Exploring an AI animation collaboration · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: winnie@connect.hicreator.ai
+- Deliverables: 1 dedicated YouTube video with 30-day paid ad usage · Next Step: No further action needed; deal declined by brand. · Platforms: YouTube · Last Our Email: 2026-12-04 · Last Brand Email: 2026-12-07 · Thread Text: From: winnie <winnie@connect.hicreator.ai>
+Date: 2026-12-07
+
+Hello,
+
+Thank you for taking the time and for your interest in working with us. After careful consideration, we have decided not to move forward with a collaboration at this time.
+
+Thank you for speaking with us about this opportunity. We appreciate your understanding. We wish you the best of luck in all your future endeavors.
+
+Thank you,
+winnie · Thread Subject: Exploring an AI animation collaboration · Status: Lost · Creator: Lindsay · Type: Unclear · Brand Email: winnie@connect.hicreator.ai
 - Deliverables: 1 Instagram reel · Contact Name: Demi · Next Step: Replied 2026-11-18, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-18 · Last Brand Email: 2026-11-18 · Thread Subject: 💰Paid Collab invite: OiiOii AI × Chris Cordero | AI Educator & Creator · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: demi.oiioii@mcn.noxinfluencer.com
 - Deliverables: 1 Instagram Reel, 30-day Meta Ads whitelisting, UTM tracking link in bio for 7 days · Contact Name: Samantha · Next Step: Replied 2026-11-09, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-09 · Last Brand Email: 2026-11-06 · Thread Subject: Let's Explore a Paid Partnership – Oiioii & PixVerse · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: keirei@luminarysm.com
 - Deliverables: YouTube video (3–5 minutes); short-form content for Instagram/X; usage rights to be discussed · Contact Name: nanci · Next Step: Replied 2026-11-02, waiting on the brand · Platforms: TikTok, Instagram, YouTube · Last Our Email: 2026-11-02 · Last Brand Email: 2026-11-02 · Thread Subject: Paid Collaboration | OiiOii.AI x Chris Cordero | AI Educator & Creator · Status: Waiting on brand · Creator: Chris · Type: Unclear · Brand Email: kanawinfluence@mcn.noxinfluencer.com

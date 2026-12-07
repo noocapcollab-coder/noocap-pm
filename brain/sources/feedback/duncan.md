@@ -4,7 +4,8 @@ What brands asked us to change after seeing a cut. Read before editing the next 
 
 ## 2026-12-06 Riverside × Duncan
 Brand: [[Riverside]]. Creator: [[Duncan]]. Editor: Sumith. Revisions: 3.
-Please make sure to update the b-roll at 00:29 before we go live (remove non-Duncan b-roll).
+1. Change the thumbnail text to "Claude edited this whole video for me?" (Jackie, Dec 6)
+2. Please make sure to update the b-roll at 00:29 before we go live (remove non-Duncan b-roll). (Jackie, Dec 6)
 
 ## 2026-12-01 STICK ANIMATION WITH CLAUDE SKILL
 Creator: [[Duncan]]. Editor: Prabal. Revisions: 0.

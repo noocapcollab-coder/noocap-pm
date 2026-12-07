@@ -2,6 +2,29 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-07 GOOGLE BEATS CLAUDE
+Type: PERSONAL. Creator: [[Valeri]].
+On Screen Hook:
+Google just beat Claude 👀
+    Hook 1:
+Google just overtook Claude, and most people are about to make an expensive mistake.
+    Hook 2:
+Google just took the crown from Claude for the first time this year.
+    Body:
+So Google just dropped Neon, and for every dollar going into either Google or Claude, 51% now goes to Google.
+    One month ago it was 20.
+    Neon scores higher than Opus 5.5 on intelligence, and it's faster.
+    Obviously most people are going to rip out Claude and plug in Gemini. 
+    But you build a second brain that sits outside the model. You own the context. You route the thinking to whichever model is winning that week.
+    Boom. A new release never means starting over.
+    CTA:
+DM me BRAIN and I'll send the setup. Let's go.
+    FOR LEAD MAGNET USE OBSIDIEN HOOK
+
+### Posted (Dec 7, 2026, 5:09 PM IST, Hook B, cover yes)
+    https://www.tiktok.com/@valeridoesai/video/7716525357104500007
+https://www.youtube.com/watch?v=xXpnuDnvV30
+
 ## 2026-12-05 WEBSITE EFFECTS AI WON’T ADD
 Type: PERSONAL. Creator: [[Valeri]].
 REFERENCE EDIT: https://www.instagram.com/p/DgWvb2buAua/
@@ -28,6 +51,31 @@ So comment EFFECT and I'll DM you all the links to drop straight into Claude. Le
 ### Posted (Dec 5, 2026, 7:09 PM IST, Hook B, cover yes)
     TikTok: https://www.tiktok.com/@valeridoesai/video/7715814095215168807
 YouTube: https://www.youtube.com/watch?v=nD1nWmOQbPA
+
+## 2026-12-04 10/10 CLAUDE SKILL
+Type: PERSONAL. Creator: [[Valeri]].
+Hook 1:
+These are the 25 Claude skills that feel borderline illegal to know.
+    Hook 2:
+25 Claude skills that feel illegal, and nobody on your team is using them.
+    Body:
+    If you sell anything, start with this first row, because it finds buyers before your competitors do: Reddit Buyer Hunter, Trigger Hunting, Review Recon, Competitor Profiling and Cold Email.
+    If you run ads, there's Ad Spy, Ad Creative, Marketing Psychology, Competitor Alternatives and AI SEO, which gets ChatGPT to recommend your brand.
+    If you make content, there's Humanizer, Watermark Remover, Watch, Content Repurposer and Kinetic Multicam.
+    If you're on YouTube, there's YouTube SEO, Holy Trifecta, YouTube Strategy, Niche Validator and Launch Optimization.
+    And if you build, there's Replica, Frontend Design, Skill Creator, Deep Research and Brand Email Collector, which digs every brand deal out of your inbox. Boom.
+    CTA:
+    Comment SKILLS and I'll send you all 25 links. Let's go.
+    Selling
+    - Reddit Buyer Hunter: https://github.com/gooseworks-ai/goose-skills (the skill is called community-signals)
+    - Competitor Profiling: https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling
+    - Cold Email: https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email
+    Ads
+    - Ad Spy: https://github.com/agricidaniel/claude-ads/tree/main/skills/ads-competitor
+    - Ad Creative: https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative
+    - Marketing Psychology: https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology
+    - Competitor Alternatives: https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-alternatives
+    - AI SEO: https://github.com/coreyhaines31/ma
 
 ## 2026-11-30 CRAFT ANYTHING
 Type: PERSONAL. Creator: [[Valeri]].
@@ -109,22 +157,6 @@ DM me TOWN and I'll send the full study. Let's go.
 ### Posted to TikTok + YouTube (Nov 28, 5:41 AM IST, Hook A, with cover)
     - TikTok: https://www.tiktok.com/@valeridoesai/video/7713008317802630433
     - YouTube: https://www.youtube.com/shorts/ZZ_oGZZ-Hgo
-
-## 2026-12-03 CHINA’S NEW OPEN SOURCE AI MODEL
-Type: PERSONAL. Creator: [[Valeri]].
-Hook 1:
-China just dropped an open-source AI that's now number one in healthcare.
-    Hook 2:
-If you're building anything in healthcare, this free Chinese model just became your new foundation.
-    Body:
-    So basically it's called LinkSante, built by Alipay, trained to think like a doctor.
-    The main model, which it's 560 billion parameters, is completely open-source and commercially usable.
-    On HealthBench Professional it scored 65.7, ahead of GPT-6 Astra, Claude Opus 5.5, and Gemini 4.
-    There's also a sister model that reads chest X-rays like a radiologist.
-    Feed it a patient's full history and it walks you through the reasoning with the medical evidence attached.
-    Boom. Every founder in health tech should be looking at this one.
-    CTA:
-Comment FLASH and I'll DM you the link. Let's go.
 
 ## 2026-11-18 MAUSBOT
 Type: PERSONAL. Creator: [[Valeri]].

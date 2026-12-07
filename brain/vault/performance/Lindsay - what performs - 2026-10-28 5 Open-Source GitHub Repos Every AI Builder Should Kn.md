@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-YouTube Short: 5,658 views, 185 likes, 3 comments, 0 shares, 0 saves.
+YouTube Short: 5,669 views, 185 likes, 3 comments, 0 shares, 0 saves.
 
 ## Links
 - [[Lindsay - what performs]]

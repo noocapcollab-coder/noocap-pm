@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Contact Name: Connor · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-11-19 · Thread Text: From: Connor O'Brien <connor@getcolby.com>
-Date: 2026-11-19T16:34:40.000Z
+Date: 2026-11-19
 
 Hi Lindsay,
 

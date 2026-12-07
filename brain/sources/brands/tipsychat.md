@@ -4,7 +4,7 @@ Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
 - Contact Name: Amy · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-12-03 · Thread Text: From: "Amy" <amytipsychat@kol.tipsy.chat>
-Date: 2026-12-03T23:00:27.000Z
+Date: 2026-12-03
 
 Hey Chris Cordero | AI Educator & Creator 🌸
 

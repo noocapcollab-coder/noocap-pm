@@ -24,9 +24,9 @@ Never: Never draft the same script a second time, and never leave such a duplica
 Seen 2 time(s). Source: System check.
 ## Another campaign's brief shared for an overview is not the brief
 When: A brand shares a brief link 'in the meantime' or 'for an overview' (often an older or current campaign's brief) and says the final brief for our deal will come later
-Do: Treat it as reference: thank them if a reply is due, keep the card at 2- Waiting For Brief with the brand's posting window as POST DATE, and wait for the final brief before the script writer starts.
+Do: Treat it as reference: thank them if a reply is due, keep the card at 2- Waiting For Brief with the brand's posting window as POST DATE, keep the overview link OUT of the card's Brief field (put it in the page body as reference), and wait for the final brief before the script writer starts.
 Never: File it as the deal's brief, move the card to Script Draft, ask Rudraksh for a script or send a script written from it.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A new script at 5 goes to the brand whatever the deal stage says
 When: A video card is back at 5- Script Approval with a script the brand hasn't had, while the deal stage still shows a later step (Submitted, Approved) from an earlier round
 Do: Send the card's newest script (the part under UPDATED / REVISED SCRIPT) as the PDF, and put the team's NOTES from the card into the email word for word. Only the newest version goes in the PDF.

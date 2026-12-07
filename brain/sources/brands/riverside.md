@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Riverside is a video recording and editing platform. They come to us directly.
+WHO: Riverside, a platform for recording and creating podcasts and videos. They come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, contact at Riverside. We sign as Duncan's Team. Thread CC: collab@buildroom.ai and noocapcollab@gmail.com.
+CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, Riverside brand representative. Sign as Duncan's Team. CC collab@buildroom.ai on threads.
 
-DEALS: Duncan | Go live on 2026-12-08 | Approved stage
+DEALS: Riverside x Duncan, deliverables and rate per deal fields, stage Approved, go-live date set for 2026-12-08.
 
-HOW THEY WORK: We send scripts and video cuts via email thread for review. Drafts are reviewed via Frame.io links. Tool access is provided by the brand on noocaptools@gmail.com. Promo details: code DUNCAN at checkout for a month of Riverside Pro or Growth at creators.riverside.com/duncanrogoff.
+HOW THEY WORK: We receive the brief and contract by email, send back the signed contract, and submit the script for review. Script notes may include reference videos and specific workflow steps or prompts to show on screen. We request account access for recording via noocaptools@gmail.com. We send drafts via Frame.io links (f.io/v5m3om8Z) for review. They review video cuts, b-roll footage, prompt text size, thumbnail text, and captions.
 
 WATCH OUT: None stated.
 
-OPEN NOW: We owe an updated thumbnail text ("Claude edited this whole video for me?") and a b-roll change at 00:29. Brand owes review of these final updates before the 2026-12-08 go-live date.
+OPEN NOW: Waiting on brand for company billing details (registered company name, billing email, full address, and VAT or tax ID) and final go-ahead for the December 8 live date. We owe posting the video and sharing the live link.
 
 ## Deal with [[Duncan]] (Approved, opened 2026-11-16)
-Last brand reply 2026-12-06, our last reply 2026-12-06.
+Last brand reply 2026-12-07, our last reply 2026-12-07.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -34,10 +34,10 @@ HISTORY:
 2026-12-02 / us / Sent first cut video for review.
 2026-12-03 / us / Sent revised cut video with updated b-roll and prompt text.
 2026-12-04 / us / Sent caption and confirmed go-live date as December 8, 2026.
-2026-12-06 / brand / Requested thumbnail text update and b-roll change at 00:29.
+2026-12-07 / us / Sent updated cut with revised thumbnail text and platform b-roll at 00:29, and asked for billing details.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Updated thumbnail and b-roll adjustment at 00:29.
+Waiting on brand: Billing details and go-ahead for the December 8 live date.

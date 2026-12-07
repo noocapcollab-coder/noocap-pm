@@ -2,6 +2,53 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-07 CLAUDE X GEMINI
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN HOOK] - use this for both the hooks
+Connect Claude to Gemini. Thank me later
+    [HOOK 1]
+I just made Claude create images, watch YouTube videos, and record voiceovers — and the trick is one connector to Gemini.
+    [HOOK 2]
+Claude plus Gemini is the most underrated combo in AI right now, because once you connect them, Claude can make images and even watch YouTube videos for you.
+    [BODY]
+    Here’s how it works. You tell Claude what you want, and it passes your idea over to Gemini's Nano Banana. Four images come back in your style, ready to pick from. Need a voiceover for that reel? Gemini reads Claude's script out loud and drops the audio file right back into your project. Need to know why a reel went viral? Gemini watches the YouTube link and hands Claude a breakdown of the hook, pacing, and payoff. 
+    It's one setup two models stacked and Claude goes from text-only to a full creative pipeline.
+    [CTA]
+Comment "DUO" below and I'll send you the prompts. 
+
+    - Keyword: DUO
+    - Guide: https://noocap.notion.site/Claude-Gemini-Starter-Guide-42b508e99dda810f850aff87bab91e0e
+    Instagram / Facebook caption:
+    Claude can't make images or watch videos on its own, but once you connect it to Gemini it hands those jobs over and uses whatever comes back. Nano Banana makes the images and Gemini turns your script into a voiceover, and it can even watch a YouTube video and tell Claude why it went viral. Comment "DUO" and I'll send you the prompts.
+Follow me so the DM can reach you.
+#claudeai #gemini #nanobanana #aitools #contentcreation
+    TikTok caption:
+    Once Claude is connected to Gemini it can make images with Nano Banana and even watch a YouTube video to tell you why it went viral.
+Get the free guide: https://noocap.notion.site/Claude-Gemini-Starter-
+
+## 2026-12-07 SELLBIRD - REPO
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN] - USE THIS FOR BOTH THE HOOKS
+This agent finds your clients
+    [HOOK 1]
+Forget paying for lead lists, because there's an open-source Claude Code agent with almost seven thousand GitHub stars that finds your customers for you.
+    [HOOK 2]
+Someone open-sourced a Claude Code agent that finds your next customers and writes the emails for you.
+    [BODY]
+Here's how it works. You point it at your website and tell it who you sell to, and it hunts down prospects with a clear reason to buy, like a missing booking page or a company that's hiring. It finds the owner, verifies their email and writes them a short personal message that waits in your outbox for approval. Flip autopilot on and it handles follow-ups and replies every fifteen minutes. Here's the thing — it runs on the Claude or ChatGPT plan you already pay for, so there's no API bill. It's called Sellbird, and setup is one sentence inside Claude Code.
+    [CTA]
+Comment "LEADS" below and I'll send you the repo. 
+    - Link: https://github.com/ethanplusai/sellbird
+
+    - Keyword: LEADS
+    - Guide: https://noocap.notion.site/Sellbird-Guide-42b508e99dda8121bf69fea26f33c0da
+    Instagram / Facebook caption:
+    There's a free open-source agent called Sellbird that runs inside Claude Code and finds businesses with a real reason to buy from you, like a missing booking page or a job they're hiring for. It tracks down the owner, checks their email and writes them a short personal message that waits in your outbox until you approve it, all on the Claude plan you already pay for. Comment "LEADS" and I'll send you the repo.
+Follow me so the DM can reach you.
+#claudecode #leadgeneration #coldemail #opensource #aiagents
+    TikTok caption:
+    Sellbird is a free open-source agent for Claude Code that finds customers who
+
 ## 2026-11-30 Higgsfield × Lindsay #2
 Creator: [[Lindsay]].
 - Sub-page: [[SCRIPT ]]
@@ -128,48 +175,3 @@ Type: TRIALS. Creator: [[Lindsay]].
     Day 1 is Google's Intro to Generative AI — 45 minutes, no code, badge at the end. Day 2 is Anthropic's Building Effective Human-Agent Teams, 45 more minutes, still no code. Day 3 is Building AI Agents with MongoDB, 75 minutes. Day 4 is LangChain Essentials, about an hour, and this is where you start writing a little code. Day 5 is Claude Code 101, 90 minutes, more coding. Day 6 is Hugging Face's Agents Course — you build your own agent and have to pass a final test. Day 7 is Anthropic's MCP Advanced Topics — the toughest one of the seven. Stack them end to end and you've basically done a free week-long AI bootcamp.
     [CTA]
     Comment "COURSE" below and I'll send you the links to all seven.
-
-## 2026-12-02 INSOMIA - GITHUB REPO
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-Forget keeping your MacBook lid open to run Claude agents overnight. This free repo installs in one line and keeps them going with the lid shut.
-    [HOOK 2]
-I just kept Claude Code running on a closed MacBook, and the fix is one free GitHub repo.
-    [BODY]
-You've seen the videos of people carrying their MacBooks around half-open, because the second that lid closes, the Mac powers down and so does Claude. This repo kills that in one line inside Claude Code. It's called Insomnia, it's free, and the launch post hit nearly a million views on X. You pick how long you need — days, hours, minutes — shut the lid, and every agent keeps going. What sets it apart is everything it kills at the same time: the screen, the keyboard backlight, Slack, WhatsApp, Discord, your sound. The machine runs on low power. If Wi-Fi cuts out, it hops over to your iPhone hotspot on its own.
-    [CTA]
-Comment "OVERNIGHT" below and I'll send you the install guide. Make sure you're following so you see my DM.
-
-    - Keyword: OVERNIGHT
-    - Guide: https://noocap.notion.site/Insomnia-Guide-423508e99dda8139bbcfdf8c8f1d8576
-    Instagram / Facebook caption:
-    You don't have to carry your MacBook around half open anymore just to keep Claude running. Insomnia is a free app that keeps your agents working with the lid shut, turns off the screen and pauses Slack and Discord, and even jumps to your iPhone hotspot if the Wi-Fi drops. Comment "OVERNIGHT" and I'll send you the install guide.
-Follow me so the DM can reach you.
-#claudecode #macbook #aiagents #claudeai #productivity
-    TikTok caption:
-    Close your MacBook lid and your Claude agents keep working, thanks to a free app called Insomnia.
-Get the free guide: https://noocap.notion.site/Insomnia-Guide-423508e99dda8139bbcfdf8c8f1d8576
-#claudec
-
-## 2026-12-03 MCP IS DEAD
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-Cloudflare's replacement handles the same workload on roughly one thousand tokens — down from 1.17 million.
-    [HOOK 2]
-Anthropic is quietly replacing MCP inside Claude, and the new version uses less than a thousandth of the tokens.
-    [BODY]
-Here's the problem. With MCP, every tool call pings the model, waits, pings again, and the tool manifest keeps piling onto your context window. Cloudflare slammed into this at 2,500 endpoints — a single workflow was burning through 1.17 million tokens. Enter CodeMode. Your tools become a TypeScript library, Claude writes a single script that strings them together, and it all executes inside a sandbox. Same job, two calls, about a thousand tokens. Anthropic already shipped this inside Claude as programmatic tool calling. Block Goose is heading the same way. 
-    [CTA]
-Comment "LINK" below and I'll DM you the full Cloudflare write-up.
-
-    - Keyword: LINK
-    - Guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
-    Instagram / Facebook caption:
-    MCP keeps piling every tool onto Claude's context, and Cloudflare hit a wall at 2,500 endpoints where one workflow burned through 1.17 million tokens. Code Mode lets Claude write one small script that runs in a sandbox instead, so the same job takes about a thousand tokens. Comment "LINK" and I'll send you the full Cloudflare write-up.
-Follow me so the DM can reach you.
-#claudeai #mcp #cloudflare #aiagents #claudecode
-    TikTok caption:
-    Cloudflare found a way for Claude to work with 2,500 tools on about a thousand tokens instead of 1.17 million, and it's called Code Mode.
-Get the free guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
-#claudeai #mcp #aiagents #cloudflare
-    YouTube Shorts

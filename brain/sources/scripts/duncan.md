@@ -2,6 +2,22 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Claude can now study your reels, study your competitors, and queue up new ones in your voice without you lifting a finger.
+    Hook 2:
+There's a custom Claude connector that forces Instagram to actually show your reels to the right people, who would buy from you.
+    Body:
+So here's the deal. Head into Claude, Connectors, Custom Connector, and paste in the install link. Hook up your Instagram, TikTok, and YouTube, then ask Claude to find the viral ideas in your niche. From there Claude pulls your analytics side by side with your competitors, figures out what your actual audience wants to see, and turns that into a content calendar. Then tell it to write new reels that actually sound like you, and it drafts the whole batch and ships them straight to Instagram. Pretty freaking cool.
+    CTA:
+Comment AUTO and I'll send you the setup.
+    https://selfscale.app/
+    CAPTION CHECK (Claude, Dec 4): I softened the script's claim that this "forces Instagram to show your reels to the right people" because it can't be verified, and dropped "without you lifting a finger" since every post needs approval. The MCP connector sits on SelfScale's paid plan. If Duncan owns or has a stake in SelfScale, add a disclosure line to the caption before posting.
+
+### Posted to TikTok (Dec 5 2026, 7:04 PM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7715812476293565710
+
 ## 2026-12-04 OBSEDIAN WITH CLAUDE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -12,6 +28,20 @@ You should not be starting over every time a new AI model drops. This free Obsid
 So all you need is Obsidian, which is totally free, and a vault, which is basically just a folder on your computer split into raw, wiki and output. Have the AI you use most dump everything it knows about you into raw, then let Claude Code turn that into a linked wiki with Karpathy's LLM wiki prompt. Install the official Obsidian connector on Claude and ChatGPT and both of them pull from the same notes.
     CTA:
 Comment VAULT and I'll send you the full setup.
+
+## 2026-12-07 SELLBIRD - REPO
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Someone just open sourced a Claude Code agent that finds your next customer for you, and it already has 7,000 stars on GitHub.
+    Hook 2:
+This free Claude Code repo hands you prospects that are actively giving off buying signals, and all it runs on is the subscription you already pay for.
+    Body:
+So here's the deal. You hand it your website and the kind of clients you want, and it builds out your perfect-fit buyer and scores every lead it finds. Say you build websites, then something like a booking gap or a fresh hiring post gets flagged as a reason to reach out, with the angle already written for you. It pulls the owner's verified email, writes a note under 75 words and only sends it from your inbox once you approve it, then handles the replies and follow-ups in the background. The repo is called Sellbird, and it runs on the Claude Code plan you already pay for, which is pretty freaking cool.
+    CTA:
+Comment BIRD and I'll send you the repo link.
+
+### Posted to TikTok (07 Dec 2026, 8:04 PM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7716570220885773581
 
 ## 2026-12-04 3 REPOS TO ANIMATE VIDEOS W CLAUDE
 Type: PERSONAL. Creator: [[Duncan]].
@@ -45,6 +75,26 @@ Comment FLAT and I'll send you the repo so you can watch your old clips in 3D.
 
 ### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7715175162869484814
+
+## 2026-12-07 10/10 CLAUDE SKILL
+Type: PERSONAL. Creator: [[Duncan]].
+On Screen Hook:
+10/10 Claude skills but each one gets more illegal
+    Hook 1:
+Six Claude skills that each get a little more illegal than the last.
+    Hook 2:
+I tested six Claude skills so underground your work laptop would probably flag them. Here's every one.
+    Body:
+So here's the deal. Every one of these skills is free and open source. The first is a contract reader that flags the clauses that would screw you over, and the second is a Reddit buyer hunter that finds threads of people asking for exactly what you sell. Third is a competitor ad spy that breaks down the pattern behind their best ads, and fourth is a footprint eraser that finds your address on data broker sites and files the removal requests for you. Fifth scrubs the hidden characters that give away ChatGPT text, and the sixth is the replica skill, where you hand Claude any app's website and it rebuilds the whole design from scratch so you can make your own version, which is pretty freaking cool.
+    CTA:
+Comment ILLEGAL and I'll send all six over.
+    - Reddit buyer hunter: https://github.com/gooseworks-ai/goose-skills
+    - ChatGPT scrubber: https://github.com/guillaumemeyer/watermarks-remover
+    - Contract reader: https://github.com/anthropics/knowledge-work-plugins
+    - Footprint eraser: https://github.com/NousResearch/hermes-agent
+    - Competitor ad spy: https://github.com/ComposioHQ/awesome-claude-skills
+    - Replica skill: https://github.com/JCodesMore/ai-website-cloner-template
+    CAPTION CHECK (Claude, Dec 4): I kept the ILLEGAL keyword but made the copy say clearly that all six skills are legal tools. I added that the contract reviewer isn't legal advice and that the site cloner is for learning or building your own version. The footprint eraser (Unbroker) runs in Hermes Agent rather than 
 
 ## 2026-12-01 CLAUDE’S LAST 30 DAYS LAUNCHES
 Type: PERSONAL. Creator: [[Duncan]].
@@ -168,46 +218,3 @@ Comment 2.0 and I'll send you the full walkthrough plus access to Claude Code Cl
     - Claude — Customize Claude Code with mods
     - Claude Code docs — Mods overview
     - joaoqueiros — Claude desktop seven updates
-
-## 2026-11-25 CLAUDE TRIAL REELS
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Claude can now ship 10 trial reels a day straight to your account, so your agent figures out what people actually watch before you waste a month filming the wrong thing.
-    Hook 2:
-The easiest way to find a viral reel this week is to let Claude post 10 of them for you and watch the data come back the next morning.
-    Body:
-So here's the deal. You plug in your Instagram and Claude starts researching ideas, building the reels, and shipping them for you. It watches each one, sees exactly where people skip, and uses that data to sharpen the next batch. Instead of guessing which hooks land, your account is testing 10 at once and learning on its own. If you want a following around what you sell in 2027, this is probably the fastest way in. Pretty freaking cool.
-    CTA:
-Comment RIP and I'll send you access plus Claude Code Club.
-    https://www.getripping.com/
-    https://tinyurl.com/mh7wm57m
-
-## 2026-11-30 CLAUDE KILLED GOOGLE MEET
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Claude now sits in your meetings and writes the client proposal while you're still talking, which wipes out the busywork that used to start after every call.
-    Hook 2:
-laude just killed every note taker out there, because it now sits in your calls and finishes the write-up before anyone logs off.
-    Body:
-So here's the deal. It's called Claude Meetings, and it doesn't just sit there transcribing. While everyone is still talking, Claude drafts the plan you're building, sketches a quick timeline, surfaces whatever number somebody just asked about, and fires answers back into the room chat live. The moment the meeting wraps, you've already got the write-up, the task list, every owner's name against their items, and even the client proposal written and queued up to send. For now it's in beta, capped to Team and Enterprise accounts, so not everyone can touch it yet. Pretty freaking cool.
-    CTA:
-    Comment MEET and I'll send you the full guide to this.
-    LEAD MAGNET:
-https://www.youtube.com/watch?v=-mzv3q_LGss
-
-### Posted to TikTok (30 Nov 2026, 7:05 PM IST, Hook A, no cover)
-    TikTok: https://www.tiktok.com/@duncanrogoff/video/7713957591595977998
-YouTube: not posted yet
-
-## 2026-11-26 CLAUDE KILLED GOOGLE, MICROSFT AND MORE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Anthropic quietly shipped a whiteboard, a spreadsheet and a data tool inside Claude in one update, and Figma, Microsoft and Google are watching their moats disappear.
-    Hook 2:
-Claude just came for Google, Figma and Microsoft because the last update put a whiteboard and a working spreadsheet right inside the chat.
-    Body:
-So here's the deal. Until now, when you asked Claude to map out a project, you got a block of chat text that you still had to drag into Miro or Figma before it was any use. Now Claude Whiteboard now draws your plans for you, so you talk a project through out loud and get back a full timeline with every owner and due date filled in. Claude Sheets takes a line like "give me an ad spend tracker by platform" and hands you a working sheet with the formulas already set up. And Claude Data plugs into your CRM, so you ask a question in plain English and a live dashboard shows up. Pretty freaking cool.
-    CTA:
-Comment STACK and I'll send you the full guide to this.
-    lead magnet
-https://www.youtube.com/watch?v=Of9ylhwSkJE

@@ -5,7 +5,7 @@ Brand. Works with creators: [[Lindsay]], [[Chris]].
 ## Inbound leads
 - Deliverables: One short-form video · Next Step: New brand: management to reply with pricing · Platforms: YouTube Shorts, Instagram, TikTok · Last Brand Email: 2026-12-03 · Thread Subject: Collab? · Status: Negotiating · Creator: Lindsay · Type: Unclear · Brand Email: hello@send.wannable.ai
 - Deliverables: 1 short-form video cross-posted to YouTube Shorts, Instagram and TikTok · Next Step: New brand: management to reply with pricing · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-11-25 · Last Brand Email: 2026-11-26 · Thread Text: From: Wanna AI <hello@send.wannable.ai>
-Date: 2026-11-26T14:21:03.000Z
+Date: 2026-11-26
 
 Hi Lindsay,
 
@@ -22,7 +22,7 @@ Phone: +1 332 241 1675
 Wanna AI
 Wanna · wannable.ai · Thread Subject: Collab? · Status: Waiting on brand · Creator: Lindsay · Type: Unclear · Brand Email: hello@send.wannable.ai
 - Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-11-20 · Thread Text: From: "Wanna AI" <hello@send.wannable.ai>
-Date: 2026-11-20T11:39:02.000Z
+Date: 2026-11-20
 
 Hi Chris,
 

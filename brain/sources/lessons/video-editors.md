@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An EDIT TRACKER row takes its brand contacts from its own video card's deal
+When: A creator has more than one deal with the same brand (different agencies or campaigns)
+Do: Match the row to the deal whose Linked Video is the row's video card, then prefer open deals over finished ones
+Never: Pick the newest deal by brand name alone, which can show or send to another campaign's agency
+Seen 1 time(s). Source: Harsh correction.
 ## A promise of feedback is not feedback
 When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible') with no notes or link in the email
 Do: Treat it as a brand reply that needs no answer; wait for the real notes, then put the row on Changes and send the fixed changes ack once
