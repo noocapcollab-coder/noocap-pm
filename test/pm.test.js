@@ -4614,3 +4614,37 @@ test('repeat cold thread: a bump in an outreach thread is skipped without AI, a 
   assert.equal(repeatColdThreadDec7({ subject: 'RE: quick idea', text: 'We can pay $500 for one video.' }, 'outreach'), false);
   assert.equal(repeatColdThreadDec7({ subject: 'Re: Paid collab', text: 'Following up.' }, 'outreach'), false, 'collab in the subject is read');
 });
+
+test('same-brand deals on one thread: the brand match does not pick the first one (Dreamina, ElevenLabs, Dec 7)', async () => {
+  const { matchDealIndex } = await import('../lib/inbox.js');
+  const dreamina = [
+    { id: 'bd5', brand: 'Dreamina', creator: 'Chris', stage: 'Paid', threadId: '1a17737d54699502', created: '2026-09-29T00:00:00Z' },
+    { id: 'bd70', brand: 'Dreamina', creator: 'Chris', stage: 'Submitted', threadId: '1a17737d54699502', created: '2026-11-20T00:00:00Z' },
+  ];
+  const notes = { threadId: '1a17737d54699502', text: "Hi Chris's,\n\nThe video looks great! Just two final adjustments before publishing:\n\n1. Campaign logo top-right.\n2. Add the line at 24-29s.\n\nWe'll submit the payment request immediately once it's live." };
+  assert.equal(dreamina[matchDealIndex(dreamina, notes, { brand: 'Dreamina' })].id, 'bd70');
+  const eleven = [
+    { id: 'bd105', brand: 'ElevenLabs', creator: 'Valeri', stage: 'Inbound', threadId: '1a1ca6bd9bcd27ad', created: '2026-12-04T00:00:00Z' },
+    { id: 'bd74', brand: 'ElevenLabs', creator: 'Valeri', stage: 'Posted', threadId: '1a1ca6bd9bcd27ad', created: '2026-10-20T00:00:00Z' },
+  ];
+  const proof = { threadId: '1a1ca6bd9bcd27ad', text: "Hi team!\n\nPlease find attached the payment confirmation for Valeri's collaboration with ElevenLabs." };
+  assert.equal(eleven[matchDealIndex(eleven, proof, { brand: 'ElevenLabs' })].id, 'bd74');
+  // different brands on one agency thread: the brand still decides
+  const agency = [
+    { id: 'zeely', brand: 'Zeely', creator: 'Duncan', stage: 'Invoiced', threadId: 't9' },
+    { id: 'capcut', brand: 'CapCut', creator: 'Duncan', stage: 'Brief Received', threadId: 't9' },
+  ];
+  assert.equal(agency[matchDealIndex(agency, { threadId: 't9', text: 'CapCut brief attached' }, { brand: 'CapCut' })].id, 'capcut');
+});
+
+test('a longer "we will review it and get back with feedback" email gets no changes ack (Fotor x Duncan, Dec 7)', async () => {
+  const { noReplyNeeded, feedbackComingLater } = await import('../lib/unanswered.js');
+  const zoey = "Hi Duncan's Team,\n\nThanks for following up, and sorry for the delay!\n\nWe've received the revised cut and will review it with our boss. We'll get back to you with our feedback as soon as possible.\n\nAlso, no worries about the timeline! We've extended the campaign deadline, so publishing anytime before December 15th will be absolutely fine.\n\nThanks again for your patience and understanding!\n\nBest,\nZoey";
+  assert.ok(zoey.length > 400);
+  assert.equal(feedbackComingLater(zoey), true);
+  assert.equal(noReplyNeeded(zoey), true);
+  // real notes in a long email still count as notes
+  const notes = "Hi team,\n\nThanks for the revised cut. We'll get back to you with more feedback from our boss later, but for now:\n\n1. Please replace the music in the first 5 seconds with something calmer.\n2. Please add the Fotor Agent logo at 33-36s.\n\nAlso no worries on the timeline, publishing before December 15th is fine and we really appreciate the work on this one. The team liked the opening a lot and the pacing in the middle section feels much better than the first cut did.\n\nBest,\nZoey";
+  assert.ok(notes.length > 400);
+  assert.equal(feedbackComingLater(notes), false);
+});
