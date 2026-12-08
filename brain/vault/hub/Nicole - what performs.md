@@ -2,7 +2,7 @@
 type: hub
 ---
 # Nicole - what performs
-Content OS, videos posted since 2026-08-09: 39 posts across platforms, average 519 views. Creator: [[Nicole]].
+Content OS, videos posted since 2026-08-10: 39 posts across platforms, average 519 views. Creator: [[Nicole]].
 
 ## Links
 - [[Nicole]]

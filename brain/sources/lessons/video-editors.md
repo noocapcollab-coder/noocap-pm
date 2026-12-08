@@ -11,7 +11,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible') with no notes or link in the email
 Do: Treat it as a brand reply that needs no answer; wait for the real notes, then put the row on Changes and send the fixed changes ack once
 Never: Send 'we've passed your notes to our editor' or put a row on Changes before the notes themselves arrive, and never send that ack a second time the same day
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## An approval with no extra note leaves the Approval Note empty, never "null"
 When: A brand approves a cut and says nothing else (no date, code or version)
 Do: Leave the Approval Note empty, or write what the brand actually said ("approved as is").
@@ -136,7 +136,7 @@ Seen 1 time(s). Source: System check.
 When: A brand writes that the draft or cut is approved ("looks great, approved!", "go ahead and publish"), even while asking for the remaining assets or a final check
 Do: Read it as video_feedback with video_approved: move the EDIT TRACKER row to To Post with Approved At, and stop chasing the brand for feedback on that cut
 Never: Never hold a video approval just because the second reader calls it a plain brand_reply, and never leave the row on With Brand after the brand approved it
-Seen 3 time(s). Source: Harsh correction.
+Seen 4 time(s). Source: Harsh correction.
 ## Notes on an edited cut go to the editor, never the script writer
 When: Harsh forwards or types fixes with timestamps, shots, avatar, music or captions, often with a second line naming the deal ("Brad x promo cut changes")
 Do: Read messages sent together as one; send cut notes to the named deal's EDIT TRACKER row as Changes so the editor is pinged
@@ -216,4 +216,4 @@ Seen 1 time(s). Source: Rulebook.
 When: A brand sends notes on a cut or a script
 Do: Put the notes on the right video row and send them to the editor (cut) or the script writer (script). Reply to the brand with the fixed acknowledgement from Reply Templates (video_changes_ack / script_changes_ack: thanks, revised cut or script in 1 to 2 working days), every round, on its own. After the editor is done, send the revised-cut email.
 Never: Write an AI reply to change notes (no promises of reshoots, new presenters or 'we'll check with our editor'). The fixed acknowledgement is NOT this: it always goes (Harsh, Nov 26).
-Seen 4 time(s). Source: Rulebook.
+Seen 5 time(s). Source: Rulebook.

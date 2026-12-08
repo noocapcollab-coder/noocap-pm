@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: SpeakOn AI, an AI agent product, coming directly to us.
+WHO: SpeakOn AI is an AI-powered voice agent and note-taking application product. They come to us directly.
 
-CONTACTS: Cassie, heduodd@gmail.com, brand contact, signs off as Cassie or Chris's Team, copy collab@chriscordero.net.
+CONTACTS: Cassie, heduodd@gmail.com, brand representative, signs as Cassie or Team/Chris's Team, thread CC includes collab@chriscordero.net.
 
-DEALS: SpeakOn AI x Chris | One vertical short-form video (20-30s, 9:16, 1080 x 1920) for Instagram Reels, optional TikTok and YouTube Shorts, includes split-screen hero shot (0-6s) and hands-on agent demonstration (7s+) | [amount] | Submitted | First video posted and paid; second video in progress.
+DEALS: SpeakOn AI x Chris, one vertical short-form video (20-30s, 9:16, 1080 by 1920) for Instagram Reels with optional TikTok and YouTube Shorts, including split-screen hero shot and hands-on agent demonstration, agreed rate [amount]USD per video for a total of two videos ([amount]), stage Submitted.
 
-HOW THEY WORK: They require script approvals with specific visual details (real footage pressing SpeakOn, speaking prompt, generating readable/editable Note on phone; showing result after voice detail addition; Notion syncing, retrieving old research, comparing with today's Note, generating Tasks; confirmation step before saving/modifications; Notion save step; specific app details; product name placement moved up to first button press). Exact spelling of SpeakOn must be SpeakON. First draft shared via Frame.io link. Once video is confirmed and live, send them the links, ads code, and invoice.
+HOW THEY WORK: Drafts are shared via Frame.io links in the email thread. Script approval is required prior to filming, with specific requirements for visual demonstrations, product name placement, and spelling of SpeakON. Once the video is posted, the brand requires the links, ads code, and an invoice. Invoices are raised directly to their company instead of using their payment form, using the billing details provided by Cassie.
 
-WATCH OUT: Do not use their payment form; raise the invoice using their company details. Do not misspell SpeakON.
+WATCH OUT: The first video's invoice was wrongly marked paid on 22 October before anything had been received. Ensure the brand name is strictly spelled as SpeakON.
 
-OPEN NOW: Waiting on brand to review the video draft sent on Dec 5 (Frame.io link). Brand owes the next move.
+OPEN NOW: We owe the revised cut of the second video and the cover title for review, based on Cassie's feedback to remove the verbal ad disclosure and provide the second draft and cover title.
 
 ## Decisions from Harsh
 - 2026-11-16: Brand asked: Send the revised script incorporating the four visual demonstration requirements · Harsh answered: https://higgsfield-ai.notion.site/higgsfield-short-drama-greenscreen ·  · Chris x higgsfield

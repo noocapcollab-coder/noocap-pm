@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Approved
-Last brand reply 2026-11-23, our last reply 2026-11-23.
+Last brand reply 2026-11-23, our last reply 2026-12-08.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates are not yet documented in the email chain.
 
 HISTORY:
@@ -11,10 +11,11 @@ HISTORY:
 2026-11-21: us stated the script is approved and video has been submitted via the Panda Security app.
 2026-11-23: brand confirmed everything is good and the client is reviewing the content.
 2026-11-23: us apologized for miscommunication and confirmed video submission updates.
+2026-12-08: us followed up on the video submission for client review and feedback.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: client video review.
+OPEN NOW: Waiting on brand: client video review and feedback.
 
 ## Links
 - [[Chris]]

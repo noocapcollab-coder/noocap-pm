@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Renoise AI app and desktop video-editing workflows, coming to us through NoxInfluencer agency.
+WHO: Renoise is an AI app and desktop video editing workflow provider. They reach out directly or through their agency, Noxinfluencer.
 
-CONTACTS: Helen, renoise@net.noxinfluencer.com, NoxInfluencer agency, we sign as Chris's Team, thread must CC renoise@net.noxinfluencer.com.
+CONTACTS: Helen, renoise@net.noxinfluencer.com, represents the Renoise AI Team. We sign as Chris's Team and must copy noocapcollab@gmail.com on all emails.
 
-DEALS: Chris | one initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows | [amount]| Brief Received | scheduled for December 28 to 31, 2026.
+DEALS: Chris | One initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows | [amount]| Script Sent | Scheduled for Dec 28-31, 2026.
 
-HOW THEY WORK: Script drafted based on their Notion campaign brief, sent in thread for review; signing contract via email; account credits provided upon sending our account email address to them.
+HOW THEY WORK: They share campaign briefs via Notion links. We send script drafts for their review via email. Post date must fall within their specified window.
 
-WATCH OUT: Mixing up separate campaign briefs, as they may update them between initial drafts and production.
+WATCH OUT: Ensure reply all is used so noocapcollab@gmail.com is always included.
 
-OPEN NOW: We owe script draft based on the shared brief.
+OPEN NOW: Waiting on brand for script approval or feedback.
 
 
 ## Links

@@ -5,29 +5,27 @@ type: brand
 
 Brand. Works with creators: [[Valeri]], [[Duncan]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: ElevenLabs is an AI audio research and deployment company. They come to us through their agency, Kudos Narratives.
+WHO: ElevenLabs is an AI audio research and deployment company that creates realistic voice AI software. They work with us through their agency, Kudos Narratives.
 
-CONTACTS: Yulia Sheremeteva writes to us from yulia@kudosnarratives.com, representing Kudos Narratives. Other contacts at the agency include Harsh, Lazarenkova Margarita, and the email invoices@kudosnarratives.com and hey@kudosnarratives.com. We copy our creator and agency emails as per thread cc lines.
+CONTACTS: Yulia Sheremeteva writes to us from yulia@kudosnarratives.com as a representative and project manager for Kudos Narratives representing ElevenLabs. Invoices are handled by invoices@kudosnarratives.com and hey@kudosnarratives.com. CC addresses across various threads include contact@valchy.ai, valeri@valchy.ai, collab@valchy.ai, and collab@buildroom.ai.
 
 DEALS:
-ElevenLabs x Valeri | rate: not known yet | deliverables: not known yet | stage: Paid | dates: paid 2026-12-07
-ElevenLabs x Duncan | rate: not known yet | deliverables: not known yet | stage: Negotiating | dates: none specified
-ElevenLabs x Valeri | rate: open quote [amount]USD for whitelisting | deliverables: original Instagram Reel | stage: Posted | dates: published 2026-10-31, republished 2026-11-11
-ElevenLabs x Chris | rate: not known yet | deliverables: short video | stage: Brief Received | dates: brief received 2026-11-09
-ElevenLabs x Duncan | rate: [amount]USD | deliverables: 1 short video (Huedini campaign), crossposting to Instagram and TikTok | stage: Paid | dates: paid 2026-12-03, invoice sent 2026-11-25
-ElevenLabs x Duncan | rate: [amount]USD | deliverables: 1 short video, crossposting to Instagram and TikTok, one revision round, results report 7 days after go-live | stage: Paid | dates: paid 2026-11-19, invoice sent 2026-10-30
-ElevenLabs x Valeri | rate: [amount]USD | deliverables: short video | stage: Paid | dates: paid 2026-11-07, invoice sent 2026-10-31
+ElevenLabs x Valeri | Rate: [amount] | Deliverables: not specified | Stage: Paid | Dates: published 2026-10-31, paid 2026-11-07.
+ElevenLabs x Duncan | Rate: [amount] | Deliverables: 1 short video, crossposting to Instagram and TikTok, one revision round, results report 7 days after go-live | Stage: Paid | Dates: paid 2026-11-19.
+ElevenLabs x Duncan | Rate: [amount] | Deliverables: 1 short video (Huedini campaign), crossposting to Instagram and TikTok | Stage: Paid | Dates: invoice sent 2026-11-25, paid 2026-12-03.
+ElevenLabs x Chris | Rate: not known yet | Deliverables: not known yet | Stage: Brief Received | Dates: brief received 2026-11-09.
+ElevenLabs x Valeri | Rate: not agreed yet (quoted [amount] for 30 days of whitelisting) | Deliverables: 30 days of whitelisting | Stage: Negotiating | Dates: quoted 2026-12-06.
+ElevenLabs x Duncan | Rate: not agreed yet (quoted [amount] for 30 days of whitelisting) | Deliverables: 30 days of whitelisting | Stage: Negotiating | Dates: quoted 2026-12-06.
 
-HOW THEY WORK: Briefs are received via email or WhatsApp. Scripts and cuts go through review rounds. Videos require crossposting where specified (Instagram and TikTok). Approved captions and Paid Partnership tags must be used. Go-live dates are tied to product launches (such as Huedini). Performance analytics and insights are shared one week after go-live. Billing details must be raised to Kudos Narratives Ltd. Invoices can be paid via bank transfer using provided bank details or via Stripe payment links.
+HOW THEY WORK: Briefs are received via email or WhatsApp and video cards are created. Scripts go through review. Videos require crossposting to Instagram and TikTok where specified. Creators must enable the Paid Partnership tag when publishing and use the post caption approved by ElevenLabs. Performance analytics and insights are shared one week after go-live. Invoices must be sent to their billing email and include bank transfer details or a Stripe payment link.
 
-WATCH OUT: Ensure creator names match the specific rate inquiries (e.g., separating Valeri's whitelisting rate from Duncan's whitelisting rate to avoid confusion). Do not publish videos on hold until official product launches go live.
+WATCH OUT: Do not confuse payments across different campaigns or mix up creator names when quoting rates for whitelisting. Ensure that live links and performance metrics are provided exactly one week after publication. Do not publish content early if a product feature launch (such as Huedini) is pending an official go-live date and time.
 
 OPEN NOW:
-ElevenLabs x Valeri (Whitelisting inquiry): Waiting on brand for further details or confirmation.
-ElevenLabs x Duncan (Whitelisting inquiry): We owe clarification on Duncan's whitelisting rate.
-ElevenLabs x Valeri (Posted): Waiting on brand regarding the whitelisting quote response, billing details, and bank transfer receipt; we owe analytics and insights after one week.
-ElevenLabs x Chris: Rudraksh is writing the script; we owe the complete script draft.
-ElevenLabs x Duncan (Huedini campaign): Waiting for payment, due 2026-12-25 under Net 30 terms.
+ElevenLabs x Valeri (Whitelisting): Waiting on brand to answer the [amount] whitelisting quote and provide billing details and bank transfer receipt.
+ElevenLabs x Duncan (Whitelisting): Waiting on brand to respond to our confirmation of Duncan's whitelisting rate of [amount].
+ElevenLabs x Chris: Rudraksh is writing the script. We owe the complete script draft.
+ElevenLabs x Duncan (Huedini campaign): Waiting for payment, due 2026-12-25 under Net 30 terms. No reminder needed before then.
 
 
 ## Links

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_atoms", "label": "Atoms", "file_type": "document", "source_file": "brands/atoms.md", "rationale": "AI-powered building platform working with Lindsay."}], "edges": [{"source": "creators_lindsay", "target": "brands_atoms", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/atoms.md"}], "hyperedges": []}

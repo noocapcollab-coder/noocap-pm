@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_v2fun", "label": "V2Fun", "file_type": "document", "source_file": "brands/v2fun.md", "_origin": "semantic"}], "edges": [{"source": "creators_chris", "target": "brands_v2fun", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/v2fun.md", "_origin": "semantic"}], "hyperedges": []}

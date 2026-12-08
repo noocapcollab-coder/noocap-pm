@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Riverside, a platform for recording and creating podcasts and videos. They come to us directly.
+WHO: Riverside, a platform for recording and editing video and audio. They come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, Riverside brand representative. Sign as Duncan's Team. CC collab@buildroom.ai on threads.
+CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, contact at Riverside. We sign off as Duncan's Team. Copy collab@buildroom.ai.
 
-DEALS: Riverside x Duncan, deliverables and rate per deal fields, stage Approved, go-live date set for 2026-12-08.
+DEALS: Riverside x Duncan | [amount] | Posted | Go-live date: 2026-12-08.
 
-HOW THEY WORK: We receive the brief and contract by email, send back the signed contract, and submit the script for review. Script notes may include reference videos and specific workflow steps or prompts to show on screen. We request account access for recording via noocaptools@gmail.com. We send drafts via Frame.io links (f.io/v5m3om8Z) for review. They review video cuts, b-roll footage, prompt text size, thumbnail text, and captions.
+HOW THEY WORK: Scripts are reviewed and approved via email thread. First cut and revised cuts are reviewed via Frame.io (https://f.io/v5m3om8Z). Captions, cover pages, and thumbnails are sent for review in the email thread. Tool access is provided by the brand (account upgrade on noocaptools@gmail.com). Billing details provided: RiversideFM, Inc., invoice email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904.
 
-WATCH OUT: None stated.
+WATCH OUT: None.
 
-OPEN NOW: Waiting on brand for company billing details (registered company name, billing email, full address, and VAT or tax ID) and final go-ahead for the December 8 live date. We owe posting the video and sharing the live link.
+OPEN NOW: Waiting on brand: Live YouTube link on the card. Next move: We need to send the invoice with the billing details provided and share the live YouTube link once posted.
 
-## Deal with [[Duncan]] (Approved, opened 2026-11-16)
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+## Deal with [[Duncan]] (Posted, opened 2026-11-16)
+Last brand reply 2026-12-08, our last reply 2026-12-07.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -37,7 +37,7 @@ HISTORY:
 2026-12-07 / us / Sent updated cut with revised thumbnail text and platform b-roll at 00:29, and asked for billing details.
 
 BILLING:
-Not yet.
+Brand has provided billing details (RiversideFM, Inc., invoice email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904). Invoice status: not yet.
 
 OPEN NOW:
-Waiting on brand: Billing details and go-ahead for the December 8 live date.
+Waiting on brand: Live YouTube link on the card.

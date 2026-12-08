@@ -2,6 +2,30 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-08 3 PLUGINS FOR CLAUDE
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK] - ALREADY PROVEN REFERENCE: https://www.instagram.com/reel/De-ARXfko-g/
+    Web developers charge thousands for animated sites, but these three libraries do it for free.
+    [HOOK]
+    Agencies charge ten thousand dollars for animated websites, but three libraries inside Claude Code build the same thing for free.
+    [BODY]
+    First is GSAP, the animation engine top design studios use, and it gives your site smooth cinematic motion as you move down the page.
+    Second is Lenis, which makes the page glide when you scroll instead of jerking, and that one change is what makes a site feel expensive.
+    Third is ReactBits, a library of ready-made animated components like moving text and glass buttons that you copy straight into your project.
+    And if you want to go one step further, connect twenty-first dot dev too, so Claude pulls fresh design references every time it builds.
+    Just plug all of these into Claude Code before it builds anything, and every site it makes will look like a designer touched it.
+    [CTA]
+    Comment "MOTION" below and I'll send you all the links and the setup. Make sure you're following so you actually see my DM.
+
+    - Keyword: MOTION
+    - Guide: https://noocap.notion.site/Claude-Animated-Website-Starter-Guide-42f508e99dda816ea44eddb841de0dbd
+    Instagram / Facebook caption:
+    Agencies charge thousands for animated websites, but a few free libraries inside Claude Code give you the same smooth motion. GSAP handles the movement as you scroll while Lenis makes the page glide, and ReactBits hands you ready-made animated pieces to drop in. Comment "MOTION" and I'll send you all the links and the setup.
+Follow me so the DM can reach you.
+#claudecode #webdesign #gsap #animation #aitools
+    TikTok caption:
+    A few free libraries plug
+
 ## 2026-12-07 CLAUDE X GEMINI
 Type: PERSONAL. Creator: [[Lindsay]].
 [ON SCREEN HOOK] - use this for both the hooks
@@ -141,37 +165,3 @@ Comment "FLASH" below and I'll send you the link to try it.
     - Guide: https://noocap.notion.site/LingSante-Guide-429508e99dda81d186adccdbee4c56fa
     Instagram / Facebook caption:
     Ant Group, the company behind Alipay, just open-sourced a medical AI called LingSante, and on Ant's own tests it came out ahead of Opus 5.5, Gemini 4 Argon and GPT-6 Astra on three tough medical benchmarks. It works through a health question step by step and shows you the evidence behind its answer, and a sister model can read images like X-rays. Comment "FLASH" and I'll send you t
-
-## 2026-12-04 TEXT-TO-CAD
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-Claude just killed the need for a 3D designer, because you can now describe a part in one sentence and it designs the whole thing for your printer.
-    [HOOK 2]
-Forget learning CAD. This open-source repo lets Claude design 3D-printable parts from plain English.
-    [BODY]
-Here's how it works. You describe the part you want — say a wall mount for your router — and it models the whole thing in 3D right in your browser. Before it runs the print, it double-checks the wall thickness, the overhangs, and the right orientation for the build plate. Then it slices the file for your exact printer. If you're on a Bambu Lab, it fires off the print as soon as you say yes. It runs inside Claude Code, and it's completely free and open source. It's called text-to-CAD.
-    [CTA]
-Comment "3D PRINT" below and I'll send you my setup guide.
-    - Link: https://github.com/earthtojake/text-to-cad
-
-    - Keyword: 3D PRINT
-    - Guide: https://noocap.notion.site/Text-to-CAD-Guide-423508e99dda8109919acce403bd6441
-    Instagram / Facebook caption:
-    You can now describe a part in one sentence and Claude designs it for your 3D printer, checks the walls and overhangs, and slices it for your exact machine. It's a free open-source add-on for Claude Code called text-to-cad, and if you're on a Bambu Lab it can send the print once you say yes. Comment "3D PRINT" and I'll send you my setup guide.
-Follow me so the DM can reach you.
-#3dprinting #claudecode #claudeai #bambulab #opensource
-    TikTok caption:
-    Describe a part in plain English and Claude designs it, checks it will print and slices it for your printer, all with a free tool called text-to-cad.
-Get the free guide: https://noocap.notion.site/Text-to-CAD-Guide-423508e99dda8109919acce403bd6441
-#3dprinting #claudecode #bambulab #claudea
-
-## 2026-12-02 5 VARIATION: 7 DAYS 7 AI CERTIFICATES (1)
-Type: TRIALS. Creator: [[Lindsay]].
-[HOOK 1]
-    Seven free AI certificates in seven days. You end the week with proof you can actually build with AI.
-    [HOOK 2]
-    Big consulting firms charge thousands to train their teams on AI. You can get the same seven certificates for free in a week.
-    [BODY]
-    Day 1 is Google's Intro to Generative AI — 45 minutes, no code, badge at the end. Day 2 is Anthropic's Building Effective Human-Agent Teams, 45 more minutes, still no code. Day 3 is Building AI Agents with MongoDB, 75 minutes. Day 4 is LangChain Essentials, about an hour, and this is where you start writing a little code. Day 5 is Claude Code 101, 90 minutes, more coding. Day 6 is Hugging Face's Agents Course — you build your own agent and have to pass a final test. Day 7 is Anthropic's MCP Advanced Topics — the toughest one of the seven. Stack them end to end and you've basically done a free week-long AI bootcamp.
-    [CTA]
-    Comment "COURSE" below and I'll send you the links to all seven.

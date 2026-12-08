@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_vizard", "label": "Vizard", "file_type": "document", "source_file": "brands/vizard.md"}], "edges": [{"source": "creators_chris", "target": "brands_vizard", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/vizard.md"}], "hyperedges": []}

@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A "wrote in the creator's inbox" note stops counting once we've answered that email
+When: A brand email also lands in the creator's own inbox, so the deal's Next Action becomes "Waiting on us: <brand> wrote in <creator>'s inbox on "
+Do: As soon as our side replies after that email, put the deal back to waiting on the brand and keep the normal chase going (every 3 days while a script or cut waits for approval)
+Never: Never let that stale note keep a deal out of follow-ups, and never leave a script waiting on a brand for more than 3 days without a check-in
+Seen 1 time(s). Source: Harsh correction.
+## A follow-up asks only for what the brand still owes
+When: Writing a follow-up while waiting on the brand
+Do: Check the deal history: name only what is still outstanding (the brief, feedback on a cut sent on a date), and drop anything the brand already sent or confirmed
+Never: Never ask again for a document the thread shows was already exchanged, like a contract both sides signed
+Seen 1 time(s). Source: System check.
 ## Every path that records an email in the deal history files our creator's own mail as the creator's team, never the brand
 When: An email from a creator domain (collab@chriscordero.net) or our inbox goes through any reader path, including the brief update
 Do: Use memoryWho for the transcript label, so the hourly reply check never treats our own email as the brand's
@@ -306,7 +316,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand asks when the approved video goes live, or chases a posting we said would happen today
 Do: Give the posting time Harsh supplied, otherwise ask Harsh on WhatsApp for it before replying
 Never: Write 'we will post it today/tomorrow/soon/now', 'Chris will post it today', 'we are going ahead and posting it now', 'we are posting it today', 'we're getting it posted right now', 'we are getting it posted' (with or without a time word), 'we are putting the finishing touches' or 'we're finalizing the video' without a time Harsh gave
-Seen 10 time(s). Source: System check.
+Seen 11 time(s). Source: System check.
 ## A fixed reply in Harsh's own words sends on its own, timing line included
 When: Saving a Reply Templates reply (Why has [template:...]) such as billing_on_approval
 Do: Hold a fixed reply only for a leftover placeholder or a made-up code; let it auto-send otherwise, and record the deal's ask (Billing Request Sent) only when the copy really went
@@ -466,4 +476,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 31 time(s). Source: Rulebook.
+Seen 32 time(s). Source: Rulebook.

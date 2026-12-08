@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Vmake AI is an AI video editor and tool brand. They come to us through an agency named SSG (SSGMC).
+WHO: Vmake AI is a platform offering AI video creation tools. They operate through their agency, SSG (SSG Marketing).
 
-CONTACTS: Ana Lin, ana@ssgmcn.com, from agency SSG, signs for brand, copy collab@automateaiconsulting.com and bruce@ssg.work. Bruce, role/agency at SSG, handles briefs and content details.
+CONTACTS: Ana (ana@ssgmcn.com) handled initial contract negotiations. Bruce (bruce@ssg.work) is the point of contact for the campaign brief and content execution. Always CC collab@automateaiconsulting.com and bruce@ssg.work on all communications.
 
-DEALS: Vmake AI x Lindsay, 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code with 10% affiliate commission, rate not yet specified, stage Brief Received, content to be published by December 10 at the latest.
+DEALS: Lindsay: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission). Stage: Brief Received. Dates: Publish by December 10, 2026.
 
-HOW THEY WORK: Content must be published by December 10 at the latest for a Christmas campaign. Payment details can be settled via USD ACH transfer.
+HOW THEY WORK: We are responsible for script creation based on the provided campaign brief. All communications and deliverables are managed via email. They require a co-authored (co-posted) Instagram Reel.
 
-WATCH OUT: None stated.
+WATCH OUT: The brand is under a strict deadline for the Christmas campaign. Communications regarding contract finalization and brief delivery have experienced delays; ensure all project timelines are closely monitored.
 
-OPEN NOW: Waiting on brand: Bruce to share the campaign brief and the updated contract copy.
+OPEN NOW: Waiting on NOOCAP: Lindsay's team to draft and submit the script to Bruce for approval.
 
 ## Decisions from Harsh
 - 2026-11-19: Brand asked: Review, sign and return the contract · Harsh answered: Okay

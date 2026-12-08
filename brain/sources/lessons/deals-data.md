@@ -2,11 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Several deals of the same brand on one thread: work goes to the newest working deal, money to the deal that is owed
+When: One Gmail thread carries a finished or paid deal and a newer deal of the same brand (a repeat campaign, a whitelisting inquiry)
+Do: Put change notes, cuts, briefs and questions on the newest deal still in the work; put payment proof and payment talk on the deal that is Posted or Invoiced; never let the brand name alone pick whichever deal comes first
+Never: Never file a new campaign's notes on last month's paid deal, and never mark an inquiry Paid from the old campaign's payment proof
+Seen 1 time(s). Source: System check.
 ## A brand walking away changes the deal at once, however short its email
 When: A brand writes that it won't move forward, cancels or ends the partnership, even in one or two lines
 Do: Record it in Deal Memory history and OPEN NOW, set Next Action to a Needs-you for Harsh (win it back or close), and hold any close-out reply for him
 Never: Treat a short decline as a trivial thank-you and leave 'Waiting on brand' in the record, or close the deal or answer the brand without Harsh
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A Thread ID is one id, never a list
 When: A deal or draft is made from an email whose References header comes as one comma-joined string
 Do: Take only the first message id from References as the thread, and check a Thread ID has no commas before saving it.

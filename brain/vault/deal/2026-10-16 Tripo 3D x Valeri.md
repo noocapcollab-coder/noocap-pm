@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-12-01, our last reply 2026-12-01.
+Last brand reply 2026-12-01, our last reply 2026-12-08.
 AGREED: rate [amount]total ([amount]per video), deliverables: 2 videos, usage rights: 30-day ad authorization per video and distribution across all agreed platforms. Payment terms and dates: not stated.
 
 HISTORY:

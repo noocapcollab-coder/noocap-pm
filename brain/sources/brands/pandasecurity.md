@@ -3,27 +3,30 @@
 Brand. Works with creators: [[Chris]], [[Valeri]].
 
 ## Brand wiki (from every email with them)
-WHO: Panda Security, an antivirus and cybersecurity software brand, coming to us through Lua Group (agency).
+WHO: Panda Security, a cybersecurity and software product, handled through the agency Lua Group (also referred to as Numucorp Spain S.L.).
 
 CONTACTS:
-Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group, signs as Camila or Camila Molares, copy no-reply@luagroup.com, business@luagroup.com, collab@chriscordero.net, noocapcollab@gmail.com, collab@valchy.ai, francisca.vitoria@luagroup.com
-Francisca Vitória, francisca.vitoria@luagroup.com, Lua Group (colleague of Camila), signs as Francisca or Hi
-Lucia Fernández, lucia.fernandez@luagroup.com, Lua Group (colleague of Camila, mentioned in OOO)
+Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group, signs as Camila.
+Francisca Vitoria, francisca.vitoria@luagroup.com, Lua Group.
+Lucia Fernandez, lucia.fernandez@luagroup.com, Lua Group.
+No-reply, no-reply@luagroup.com, Lua Group.
+Business team, business@luagroup.com, Lua Group.
+Our collab email, noocapcollab@gmail.com, must be included on email threads.
+Chris Cordero, collab@chriscordero.net.
+Valeri, collab@valchy.ai.
 
 DEALS:
-Panda Security x Chris | Script approved | Deliverables, rate, currency, usage rights, and dates not yet documented in email chain | Active
-Panda Security x Valeri | Price agreed: [amount]USD for one horizontal video, one vertical video, and one cover photo (UGC content, not posted on creator pages) | Price Agreed | Active
+Panda Security x Chris: 1 video, Script Approved stage, rates/deliverables not in email chain.
+Panda Security x Valeri: 1 horizontal video, 1 vertical video, and 1 cover photo (UGC, not posted on creator pages), [amount]USD, Price Agreed stage.
 
-HOW THEY WORK: Content is coordinated and submitted directly through the Panda Security app. Videos are UGC and not posted on the creator's pages.
+HOW THEY WORK: Coordination and video submissions are handled directly through the Panda Security app or portal, but updates must also be kept over email to prevent communication gaps.
 
-WATCH OUT: Miscommunication happened when we coordinated and submitted content directly through the Panda Security app assuming updates were visible on their end, leading the brand to believe they were waiting on us. Rule: always keep them updated over email as well, do not rely solely on the app.
+WATCH OUT: Miscommunication can happen if updates are only made inside the Panda Security app without notifying the brand over email, as clients may mistake app silence for creator unresponsiveness.
 
-OPEN NOW:
-Panda Security x Chris: Waiting on brand for client video review.
-Panda Security x Valeri: Waiting on brand for Francisca to provide feedback from the client and the creative brief.
+OPEN NOW: Panda Security x Chris: waiting on the brand for client video review and feedback. Panda Security x Valeri: waiting on Francisca to provide feedback from the client and the creative brief.
 
 ## Deal with [[Chris]] (Script Approved, opened 2026-11-05)
-Last brand reply 2026-11-23, our last reply 2026-11-23.
+Last brand reply 2026-11-23, our last reply 2026-12-08.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates are not yet documented in the email chain.
 
 HISTORY:
@@ -32,10 +35,11 @@ HISTORY:
 2026-11-21: us stated the script is approved and video has been submitted via the Panda Security app.
 2026-11-23: brand confirmed everything is good and the client is reviewing the content.
 2026-11-23: us apologized for miscommunication and confirmed video submission updates.
+2026-12-08: us followed up on the video submission for client review and feedback.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: client video review.
+OPEN NOW: Waiting on brand: client video review and feedback.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-01)
 Last brand reply 2026-11-12, our last reply 2026-12-07.
@@ -58,4 +62,4 @@ BILLING: not yet
 OPEN NOW: Waiting on brand: Francisca to provide feedback from the client and the creative brief. We owe: nothing at this time.
 
 ## Inbound leads
-- Deliverables: 1 UGC video in horizontal (1-3 min) and vertical formats + 1 cover photo; rights transfer to brand for organic and paid media use · Contact Name: Camila · Next Step: Replied 2026-11-21, waiting on the brand · Platforms: Instagram, TikTok, YouTube, YouTube Shorts · Last Our Email: 2026-11-23 · Follow-ups: 3 · Last Brand Email: 2026-11-05 · Thread Subject: Paid campaign with Panda Security - thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Wants UGC: true · Brand Email: camila.molares@luagroup.com
+- Deliverables: 1 UGC video in horizontal (1-3 min) and vertical formats + 1 cover photo; rights transfer to brand for organic and paid media use · Contact Name: Camila · Next Step: Replied 2026-11-21, waiting on the brand · Platforms: Instagram, TikTok, YouTube, YouTube Shorts · Last Our Email: 2026-12-08 · Follow-ups: 3 · Last Brand Email: 2026-11-05 · Thread Subject: Paid campaign with Panda Security - thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Wants UGC: true · Brand Email: camila.molares@luagroup.com

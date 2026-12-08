@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A question inside a change-notes email still reaches Harsh
+When: A brand email carries video or script notes and also a question only Harsh can answer (dates, slots, how many videos, a price)
+Do: Handle the notes as usual (row on Changes, editor alert, fixed ack) and also ask Harsh on WhatsApp about the question, once
+Never: Never let the fixed changes ack close the email so the question is dropped
+Seen 1 time(s). Source: System check.
 ## WhatsApp: never say an email is drafted unless the draft exists; a contract answer stays within the creator asked about
 When: Harsh sends a signed contract or any file on WhatsApp and answers which brand or deal it is for
 Do: Only say an email is drafted after the PM OUTBOX row exists, and name the deal and thread it went to. If the answer picks no deal, ask the which-deal question again with that creator's deals. If the file could not be used, say so once and ask him to send it again.

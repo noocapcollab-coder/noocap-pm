@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_featol", "label": "FEATOL", "file_type": "document", "source_file": "brands/featol.md", "_origin": "semantic"}], "edges": [{"source": "creators_lindsay", "target": "brands_featol", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/featol.md", "_origin": "semantic"}], "hyperedges": []}

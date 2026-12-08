@@ -1,17 +1,18 @@
 ---
 type: deal
 ---
-Stage: Inbound
-Last brand reply 2026-12-07, our last reply none.
+Stage: Negotiating
+Last brand reply 2026-12-08, our last reply 2026-12-08.
 AGREED: None yet.
 
 HISTORY:
-2026-12-07 brand: Sent initial outreach inquiring about rates for a video integration.
+2026-12-07 brand: Sent initial outreach for a paid video integration.
+2026-12-08 us: Declined YouTube, offered a dedicated short-form video on TikTok and Reels for [amount]and asked for the brief.
+2026-12-08 brand: Replied to our rate and brief request without confirming terms.
 
 BILLING: Not yet.
 
-OPEN NOW: What is our rate for an integration.
-Waiting on brand: No, we need to reply. Wait, the prompt says "Waiting on brand:" or "We owe:". We owe: a reply with the rate.
+OPEN NOW: Waiting on brand: response to our rate and request for the brief.
 
 ## Links
 - [[Duncan]]

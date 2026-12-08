@@ -1,5 +1,5 @@
 # Brad - what performs
-Content OS, videos posted since 2026-08-09: 21 posts across platforms, average 2,845 views. Creator: [[Brad]].
+Content OS, videos posted since 2026-08-10: 22 posts across platforms, average 2,720 views. Creator: [[Brad]].
 ## 2026-11-01 👇 Comment “WEBSITES” below and I'll DM you all the links!
 Instagram Short: 34,912 views, 873 likes, 743 comments, 0 shares, 0 saves.
 ## 2026-11-10 👇 Comment "WEBSITES" and I'll send the links to your DMs
@@ -25,7 +25,7 @@ YouTube Short: 682 views, 8 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Go here for all the links!
 TikTok Short: 360 views, 17 likes, 1 comments, 6 shares, 20 saves.
 ## 2026-11-13 Turn One Photo Into Multiple Video Ads 🤯
-YouTube Short: 273 views, 1 likes, 1 comments, 0 shares, 0 saves.
+YouTube Short: 274 views, 1 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-01 🤯 10 Crazy AI Websites You Never Heard Of!
 YouTube Short: 268 views, 4 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-28 🔗 Try Luma Workflows through the link in my bio!
@@ -36,6 +36,8 @@ YouTube Short: 198 views, 4 likes, 0 comments, 0 shares, 0 saves. Brand: [[AI to
 YouTube Short: 147 views, 2 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-30 👇 Find the link in my bio to claim 2,000 free credits!
 TikTok Short: 144 views, 4 likes, 0 comments, 0 shares, 1 saves.
+## 2026-12-07 🤯 10 CRAZY AI Tools That Feel Like They’re From the Future!
+YouTube Short: 94 views, 2 likes, 0 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
 ## 2026-11-06 Generate Cinematic AI Videos With Synchronized Sound 🔊
 YouTube Short: 92 views, 2 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-10-28 Make Image Editing More Precise and Consistent 👌

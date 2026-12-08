@@ -1,18 +1,19 @@
 ---
 type: deal
 ---
-Stage: Paid
+Stage: Negotiating
 Last brand reply 2026-12-07, our last reply 2026-12-07.
-AGREED: rate: not known yet, deliverables: not known yet, usage rights: not known yet, payment terms: not known yet, agreed dates: not known yet.
+AGREED: nothing yet. OPEN QUOTE: on 2026-12-06 we quoted [amount]USD for 30 days of whitelisting; not accepted yet.
 
 HISTORY:
-2026-12-04 brand: New inquiry: ElevenLabs x Valeri, asked for our rate.
-2026-12-06 brand: Asked whether we are requesting payment for a previous collaboration or whitelisting, stating the previous collaboration was already paid.
-2026-12-07 brand: Sent payment confirmation for Valeri's collaboration with ElevenLabs.
+2026-12-04 brand: asked for Valeri's rate for 30 days of whitelisting (for the client's consideration).
+2026-12-06 us: quoted [amount]USD for 30 days of whitelisting.
+2026-12-06 brand: asked whether we were asking payment for the October reel or for whitelisting.
+2026-12-07 brand: sent the payment confirmation for the October reel (that belongs to BD-74, not this inquiry).
 
-BILLING: company: not known yet, invoice email: not known yet, address: not known yet, invoice status: not yet.
+BILLING: not yet.
 
-OPEN NOW: Waiting on brand: further details or confirmation.
+OPEN NOW: Waiting on brand: answer to the whitelisting quote. (System check Dec 7: this inquiry was wrongly set to Paid by the October reel's payment proof; moved back.)
 
 ## Links
 - [[ElevenLabs]]

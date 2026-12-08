@@ -2,6 +2,24 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-08 OBSEDIAN WITH CLAUDE
+Type: PERSONAL. Creator: [[Valeri]].
+On Screen Hook:
+    Stop re-explaining yourself to AI
+    Hook 1:
+    Stop re-explaining yourself to every new AI model, because Obsidian just fixed it.
+    Hook 2:
+    Obsidian just dropped one memory that Claude, ChatGPT and every other AI share.
+    Body:
+    So they just dropped connectors for every agent, which means all your AIs can finally read from the same notes.
+First, download Obsidian and make a vault on your machine.
+Second, inside the vault spin up three folders called raw, wiki and output.
+Third, ask the AI you use most to dump everything it knows about you into raw.
+Then have Claude Code turn raw into a linked wiki using Karpathy's LLM wiki prompt.
+Lastly, install the Obsidian connector in Claude and ChatGPT, so both of them answer from the same notes and every new model already knows you. Boom.
+    CTA:
+DM me OBSIDIAN and I'll ship the whole setup. Let's go.
+
 ## 2026-12-07 GOOGLE BEATS CLAUDE
 Type: PERSONAL. Creator: [[Valeri]].
 On Screen Hook:
@@ -157,17 +175,3 @@ DM me TOWN and I'll send the full study. Let's go.
 ### Posted to TikTok + YouTube (Nov 28, 5:41 AM IST, Hook A, with cover)
     - TikTok: https://www.tiktok.com/@valeridoesai/video/7713008317802630433
     - YouTube: https://www.youtube.com/shorts/ZZ_oGZZ-Hgo
-
-## 2026-11-18 MAUSBOT
-Type: PERSONAL. Creator: [[Valeri]].
-Hook 1:
-24,000 developers just starred the open-source version of Meta Muse and Grok Bot.
-    Hook 2:
-Somebody just killed Meta Muse and Grok Bot with one free repo. And it’s already at 24k stars on GitHub.
-    Body:
-    So basically Cue by Manus gives every agent its own computer, but it’s closed and invite-only.
-    But here’s the crazy part — this one does the same thing on the Claude subscription you already have, with no new accounts.
-    Each bot gets its own computer and its own memory, and it plugs into 500+ apps through Composio.
-    Tell it to find trending AI tools every morning and it literally runs the research on a schedule. Boom.
-    It’s called OpenMausBot, which it’s basically your own team of AI bots inside a chat app.
-    Comment MAUS and I’ll DM you the repo. Let’s go.

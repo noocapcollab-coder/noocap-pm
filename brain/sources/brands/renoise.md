@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Renoise AI app and desktop video-editing workflows, coming to us through NoxInfluencer agency.
+WHO: Renoise is an AI app and desktop video editing workflow provider. They reach out directly or through their agency, Noxinfluencer.
 
-CONTACTS: Helen, renoise@net.noxinfluencer.com, NoxInfluencer agency, we sign as Chris's Team, thread must CC renoise@net.noxinfluencer.com.
+CONTACTS: Helen, renoise@net.noxinfluencer.com, represents the Renoise AI Team. We sign as Chris's Team and must copy noocapcollab@gmail.com on all emails.
 
-DEALS: Chris | one initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows | [amount]| Brief Received | scheduled for December 28 to 31, 2026.
+DEALS: Chris | One initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows | [amount]| Script Sent | Scheduled for Dec 28-31, 2026.
 
-HOW THEY WORK: Script drafted based on their Notion campaign brief, sent in thread for review; signing contract via email; account credits provided upon sending our account email address to them.
+HOW THEY WORK: They share campaign briefs via Notion links. We send script drafts for their review via email. Post date must fall within their specified window.
 
-WATCH OUT: Mixing up separate campaign briefs, as they may update them between initial drafts and production.
+WATCH OUT: Ensure reply all is used so noocapcollab@gmail.com is always included.
 
-OPEN NOW: We owe script draft based on the shared brief.
+OPEN NOW: Waiting on brand for script approval or feedback.
 
-## Deal with [[Chris]] (Brief Received, opened 2026-11-24)
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+## Deal with [[Chris]] (Script Sent, opened 2026-11-24)
+Last brand reply 2026-12-07, our last reply 2026-12-08.
 AGREED: Rate [amount]; deliverables one initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows; usage rights not yet specified; payment terms Net 3-5 days after publication and ad code provision upon receipt of invoice; scheduled for the last week of December 2026.
 
 HISTORY:
@@ -27,13 +27,13 @@ HISTORY:
 2026-11-24 brand: Sent contract and brand references.
 2026-11-25 us: Sent the signed contract.
 2026-11-25 brand: Sent the Black Friday reference brief; final December brief to follow before production.
-2026-11-26 us: Acknowledged receipt of brief and stated intent to review.
 2026-12-07 us: Followed up asking for the final December brief.
 2026-12-07 brand: Sent the current campaign brief and noted the December version may update later.
+2026-12-08 us: Sent the script draft for brand review.
 
 BILLING: not yet
 
-OPEN NOW: We owe: script draft based on the shared brief.
+OPEN NOW: Waiting on brand: script approval or feedback.
 
 ## Inbound leads
 - Deliverables: 1 dedicated Instagram Reel (late-December posting window, plus 30 days paid ads authorization) · Contact Name: Helen · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram · Last Our Email: 2026-12-07 · Last Brand Email: 2026-11-24 · Thread Subject: [Renoise] Instagram Content Collaboration Proposal · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: renoise@net.noxinfluencer.com

@@ -3,26 +3,20 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO
-Atoms is an AI-powered platform for building and launching business tools, websites, and automations. They come to us directly.
+WHO: Atoms is an AI-powered building platform. They work with us directly.
 
-CONTACTS
-May (xiaohua su), may@atoms.dev, brand contact at Atoms. Reply all to thread with collab@automateaiconsulting.com copied.
+CONTACTS: May (xiaohua su), may@atoms.dev, point of contact for collaboration, signs all emails. Copy collab@automateaiconsulting.com on all correspondence.
 
-DEALS
-Lindsay | 1 dedicated YouTube video (English), late November sponsorship slot | [amount]USD | In Production | Agreed October 2026, publishing expected early December 2026.
+DEALS: Atoms x Lindsay, 1 dedicated YouTube video (English) including sponsorship slot, [amount], In Production, late November/early December 2026.
 
-HOW THEY WORK
-Communicate via email on the active thread, replying all and keeping collab@automateaiconsulting.com in copy. Script approval required before filming. Demo website or design mockups must be shared with May for review before filming begins. Tool access is provided via Atoms account email lindsay@automateaiconsulting.com on the Atoms MAX 200 plan. Include the Christmas Countdown promo clip and mention it in the voiceover if requested by the brand.
+HOW THEY WORK: They require high-quality, polished demonstrations. Process: Script approval via email, website demo/mockup review before filming, video production, then final review. When building, they expect: use of specific business examples (e.g., window company quote tool), explicit pricing rules (no AI-invented pricing), real end-to-end tests (including Stripe payment flow and AI advisor), and mobile demonstrations. They provide access to Atoms MAX plans for demo builds. They require the inclusion of specific promo clips/messaging when requested (e.g., Christmas Countdown).
 
-WATCH OUT
-None noted yet.
+WATCH OUT: Their contract template may contain a no-payout clause; always ensure the [amount] fee is explicitly stated before signing. Do not use result-first openings unless specifically requested, as they have underperformed on the channel.
 
-OPEN NOW
-Waiting on brand: first draft review once submitted.
+OPEN NOW: Waiting on brand: No action pending. Waiting on us: Production of video draft incorporating the Christmas Countdown mention, due approximately December 10,11.
 
 ## Deal with [[Lindsay]] (In Production, opened 2026-10-30)
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+Last brand reply 2026-12-08, our last reply 2026-12-07.
 AGREED: Rate: [amount]. Deliverables: 1 dedicated YouTube video (English), sponsorship slot in late November. Usage rights: not specified. Payment terms: not specified. Agreed dates: late November / early December 2026.
 
 HISTORY:

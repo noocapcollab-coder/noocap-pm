@@ -3,26 +3,17 @@ type: deal
 ---
 Stage: Paid
 Last brand reply 2026-12-07, our last reply 2026-12-07.
-AGREED: rate: [amount]. deliverables: publish pre-made videos (7-day one link for DMChat). usage rights: 60-day ad code. payment terms: bank transfer, due Nov 22.
+AGREED: rate [amount]; publish pre-made videos (7-day one link for DMChat), 60-day ad code; bank transfer, due Nov 22.
 
 HISTORY:
-2026-10-26 brand: Video approved, cleared to publish
-2026-11-01 us: Invoice INV-003 sent, requested bank transfer payment
-2026-11-05 us: Requested payment receipt
-2026-11-07 us: Confirmed hashtags added, asked for payment update
-2026-11-08 brand: Payment expected in 3-5 days
-2026-11-18 us: Provided ACH routing number
-2026-11-25 us: Followed up on unpaid invoice
-2026-11-25 brand: Confirmed payment for [amount]sent
-2026-11-26 us: Requested bank transfer receipt or transaction reference
-2026-12-07 brand: Requested final video adjustments and publishing with tracking link
+2026-10-26 brand: video approved, cleared to publish
+2026-11-01 us: invoice INV-003 sent
+2026-11-25 brand: confirmed the [amount]payment
+2026-11-28 us: confirmed receipt
 
-BILLING:
-Company: Katlas Media (outreach@katlasmedia.com). Invoice INV-003 sent for [amount]. Status: paid in full, no balance is due.
+BILLING: INV-003 for [amount]paid in full.
 
-OPEN NOW:
-Editor making the brand's changes and publishing the video to share the live post link.
-We owe:
+OPEN NOW: nothing. Kepan's Dec 7 emails are about the new campaign and live on BD-70.
 
 ## Links
 - [[Chris]]

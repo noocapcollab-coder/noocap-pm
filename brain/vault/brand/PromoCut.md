@@ -5,20 +5,21 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: PromoCut is an app offering editing and translation features. They operate through an agency named Quil Media.
+WHO: PromoCut, a software app featuring editing and translation tools. They work through an agency named Quil Media.
 
 CONTACTS:
-Nicole Rodrigues, nicole@quilmedia.com, Quil Media (agency), signs as Nicole / Nicole Rodrigues, no CC requirements specified.
-Hamza Tariq, hamza@quilmedia.com, Quil Media (agency), copies on partnerships@ninjaaitools.com.
+Nicole Rodrigues, nicole@quilmedia.com, Quil Media agency, signs as Nicole, copy partnerships@ninjaaitools.com and hamza@quilmedia.com
+Hamza Tariq, hamza@quilmedia.com, Quil Media agency
 
 DEALS:
-Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval target 2026-11-13, go-live 2026-11-16. Rate, terms, and usage rights not confirmed.
+Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval target 2026-11-13, go-live 2026-11-16
 
-HOW THEY WORK: Brief is provided by the brand. Script approval is required before production. Drafts are reviewed via separate links (e.g., Frame.io). Pro Plan access for tool usage can be requested for noocaptools@gmail.com.
+HOW THEY WORK:
+The agency (Quil Media) handles script approvals and relays feedback from the end client. Scripts and drafts are reviewed via email and shared links. Frame.io is used for video reviews (f.io links). Reference links to previously approved videos on Instagram are provided by the brand for stylistic guidance. Platform access for screen recordings is requested via email for noocaptools@gmail.com, and redemption codes or direct upgrades are provided by the brand.
 
-WATCH OUT: Do not put both video versions on the same review link; the brand asked for first and second versions to be shared separately for easier comparison.
+WATCH OUT: Do not put both version links in the same Frame.io link; always share the first and second video versions separately for easier comparison.
 
-OPEN NOW: Waiting on the brand (Nicole / Quil Media) and their client to review the separate video versions and share feedback or preferences.
+OPEN NOW: We owe an adjusted video version addressing the latest client feedback (more prominent screen recordings of editing and translation workflows inside PromoCut, less B-roll) by December 9 EOD.
 
 ## Decisions from Harsh
 - 2026-11-13: Brand asked: Clarify whether the redemption link works for filming the demo on noocaptools@gmail.com or if direct account access is needed; confirm receipt and status; proceed to filming if access is sufficient · Harsh answered: Brad x promo cut changes

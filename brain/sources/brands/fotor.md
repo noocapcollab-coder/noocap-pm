@@ -3,22 +3,26 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Fotor, an AI-powered photo and video editing platform (Fotor Agent), coming to us directly.
+WHO: Fotor is an AI photo editing and content creation platform, specifically promoting Fotor Agent. They come to us directly.
 
-CONTACTS: Zoey Rachel, zoey@fotor.me, brand contact for Duncan, signs as Zoey, copy zoey@fotor.me. Marina Xu, marina@fotor.me, brand contact for Chris, signs as Marina, copy collab@chriscordero.net.
+CONTACTS:
+Zoey Rachel, zoey@fotor.me, Fotor brand contact, signs as Zoey, copy zoey@fotor.me.
+Marina Xu, marina@fotor.me, Fotor brand contact, signs as Marina, copy collab@chriscordero.net.
 
 DEALS:
 Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]| Submitted | Publishing deadline extended to December 15, 2026.
-Fotor x Chris | 1 dedicated video posted on Instagram & TikTok | [amount]| Submitted | Dates not specified.
+Fotor x Chris | 1 dedicated video posted on Instagram and TikTok | [amount]| Submitted | Dates not specified.
 
-HOW THEY WORK: Fotor provides access links and redemption codes for Fotor Agent (e.g., F-3M4khlg, F-OlzhZMA), creative asset libraries in Google Drive, and motion graphics references via Instagram links. Scripts go through brand review and management approval before filming starts. Video drafts are shared via Frame.io links (f.io/nXi0d3xx, f.io/K887WgR6). Revisions are requested via email, Frame.io comments, or Google Docs. Invoices must be sent as a full PayPal invoice after the video goes live to the contract email address with the company title and video link.
+HOW THEY WORK: Brand provides briefs with multiple video concepts to choose from, or specific script templates. We select a concept, write a draft script, and send it for brand review. Brand provides script revisions and asset links. We send edited video drafts for review via Frame.io or review links. Brand provides feedback via Frame.io timecodes or Google Docs. We incorporate feedback and send revised cuts. Tool access provided via redemption codes and links (Fotor Agent Access Code: F-3M4khlg for Duncan, Code: F-OlzhZMA for Chris). Creative asset libraries and visual motion graphics references provided by the brand.
 
-WATCH OUT: None noted.
+WATCH OUT: None stated.
 
-OPEN NOW: For Fotor x Duncan, waiting on the brand to review the revised video cut. For Fotor x Chris, waiting on the brand to review the video.
+OPEN NOW:
+Fotor x Duncan: We owe sending the next video revision incorporating the latest brand feedback received on December 8.
+Fotor x Chris: We are waiting on the brand to review the latest video cut sent on December 5.
 
 ## Deal with [[Duncan]] (Submitted, opened 2026-11-18)
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+Last brand reply 2026-12-08, our last reply 2026-12-08.
 AGREED: rate: [amount]; deliverables: 1 dedicated video published on Instagram Reels, TikTok, and Facebook; usage rights: not specified; payment terms: full [amount]on a PayPal invoice after the video goes live (to contract email with company title and video link), paid within 3 working days of the invoice; agreed dates: campaign publishing deadline extended to December 15.
 
 HISTORY:
@@ -32,10 +36,11 @@ HISTORY:
 2026-11-28 us: Sent the first cut of the video for brand review.
 2026-12-01 brand: Sent feedback on the first cut and requested revisions.
 2026-12-01 us: Sent the revised cut of the video incorporating brand feedback.
+2026-12-08 brand: Sent additional revision requests on the revised cut.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the revised video cut.
+OPEN NOW: We owe: send the next video revision incorporating the latest brand feedback.
 
 ## Deal with [[Chris]] (Submitted, opened 2026-11-13)
 Last brand reply 2026-12-05, our last reply 2026-12-05.

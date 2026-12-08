@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_vmake", "label": "Vmake AI", "file_type": "document", "source_file": "brands/vmake.md", "rationale": "Managed through SSG Marketing agency."}], "edges": [{"source": "creators_lindsay", "target": "brands_vmake", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/vmake.md"}], "hyperedges": []}

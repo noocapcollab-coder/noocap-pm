@@ -1,19 +1,19 @@
 # Duncan - what performs
-Content OS, videos posted since 2026-08-09: 237 posts across platforms, average 20,204 views. Creator: [[Duncan]].
+Content OS, videos posted since 2026-08-10: 234 posts across platforms, average 20,890 views. Creator: [[Duncan]].
 ## 2026-11-15 Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude
-YouTube Long: 1,622,870 views, 13,904 likes, 247 comments, 0 shares, 0 saves.
+YouTube Long: 1,696,937 views, 14,381 likes, 256 comments, 0 shares, 0 saves.
 ## 2026-08-25 Check the pinned comment below for the GitHub repo link 👇
 TikTok Short: 400,400 views, 26,000 likes, 170 comments, 2,568 shares, 19,633 saves.
 ## 2026-10-25 What if you could turn a PDF, report, or pitch deck into an animated e
 TikTok Short: 163,300 views, 7,132 likes, 37 comments, 1,538 shares, 7,743 saves.
 ## 2026-11-29 The Most Valuable Claude Code Training You'll Ever Watch
-YouTube Long: 139,008 views, 1,941 likes, 97 comments, 0 shares, 0 saves.
+YouTube Long: 141,588 views, 1,970 likes, 97 comments, 0 shares, 0 saves.
 ## 2026-10-22 Claude Just Changed: The 10 Big Updates You Need to Know
-YouTube Long: 129,333 views, 1,243 likes, 42 comments, 0 shares, 0 saves.
+YouTube Long: 129,352 views, 1,243 likes, 42 comments, 0 shares, 0 saves.
 ## 2026-11-24 Claude Code Just Dropped Code Mode (Master it in 7 Minutes)
-YouTube Long: 120,686 views, 704 likes, 56 comments, 0 shares, 0 saves.
+YouTube Long: 121,042 views, 708 likes, 57 comments, 0 shares, 0 saves.
 ## 2026-10-21 I taught Claude how to edit videos and it's INSANE
-YouTube Long: 100,507 views, 1,394 likes, 84 comments, 0 shares, 0 saves.
+YouTube Long: 101,192 views, 1,403 likes, 84 comments, 0 shares, 0 saves.
 ## 2026-10-01 Comment “OPUS” and I’ll send you the full Claude.md prompt for free.
 Facebook Short: 85,892 views, 489 likes, 136 comments, 73 shares, 0 saves.
 ## 2026-10-29 Comment “SCAN” and I’ll send you the GitHub repo. 🔐👇
@@ -29,7 +29,7 @@ TikTok Short: 80,500 views, 3,022 likes, 30 comments, 724 shares, 3,039 saves.
 ## 2026-10-31 What if you could explain a complex technical idea using an interactiv
 TikTok Short: 80,100 views, 3,624 likes, 13 comments, 593 shares, 3,254 saves.
 ## 2026-11-27 Give Me 19 Minutes and I'll Make You Disgustingly Good at Video Editin
-YouTube Long: 70,176 views, 1,876 likes, 91 comments, 0 shares, 0 saves.
+YouTube Long: 74,508 views, 2,009 likes, 93 comments, 0 shares, 0 saves.
 ## 2026-10-25 Comment “SLASH” and I’ll send you the setup guide. 👇🎬
 Facebook Short: 62,035 views, 442 likes, 238 comments, 61 shares, 0 saves.
 ## 2026-08-22 Saved 118,000 tokens in 30 minutes. 🤯
@@ -37,13 +37,13 @@ TikTok Short: 49,100 views, 1,072 likes, 18 comments, 175 shares, 1,350 saves.
 ## 2026-10-28 Comment “OPUS” and I’ll send you all 5 links. 👇🎨
 Instagram Short: 48,847 views, 676 likes, 941 comments, 0 shares, 0 saves.
 ## 2026-11-04 How I'd Make Money With Claude (If I Got Fired Tomorrow)
-YouTube Long: 37,835 views, 810 likes, 19 comments, 0 shares, 0 saves.
+YouTube Long: 37,943 views, 813 likes, 19 comments, 0 shares, 0 saves.
 ## 2026-10-27 GPT-6.1 Terra Just Dropped. What you need to know.
-YouTube Long: 37,286 views, 268 likes, 44 comments, 0 shares, 0 saves.
+YouTube Long: 37,295 views, 269 likes, 44 comments, 0 shares, 0 saves.
 ## 2026-10-29 5 Claude Skills That Create Videos Without AI Video Models
-YouTube Short: 34,919 views, 1,109 likes, 15 comments, 0 shares, 0 saves.
+YouTube Short: 34,990 views, 1,110 likes, 15 comments, 0 shares, 0 saves.
 ## 2026-10-18 Give Me 14 Mins and I'll Save You Millions of Claude Tokens
-YouTube Long: 34,187 views, 356 likes, 20 comments, 0 shares, 0 saves.
+YouTube Long: 34,876 views, 363 likes, 20 comments, 0 shares, 0 saves.
 ## 2026-10-26 Comment “OPEN” and I’ll send you the link. 👇🎬
 Facebook Short: 31,054 views, 342 likes, 303 comments, 59 shares, 0 saves.
 ## 2026-11-05 What if you could bring your favorite business thinkers into one AI bo

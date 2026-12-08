@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Approved
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+Stage: Posted
+Last brand reply 2026-12-08, our last reply 2026-12-07.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.
@@ -23,10 +23,10 @@ HISTORY:
 2026-12-07 / us / Sent updated cut with revised thumbnail text and platform b-roll at 00:29, and asked for billing details.
 
 BILLING:
-Not yet.
+Brand has provided billing details (RiversideFM, Inc., invoice email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904). Invoice status: not yet.
 
 OPEN NOW:
-Waiting on brand: Billing details and go-ahead for the December 8 live date.
+Waiting on brand: Live YouTube link on the card.
 
 ## Links
 - [[Duncan]]

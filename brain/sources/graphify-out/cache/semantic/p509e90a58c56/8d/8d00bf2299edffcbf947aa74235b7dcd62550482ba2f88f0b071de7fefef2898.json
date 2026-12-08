@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_whisprompt", "label": "WhisPrompt", "file_type": "document", "source_file": "brands/whisprompt.md"}], "edges": [{"source": "creators_lindsay", "target": "brands_whisprompt", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/whisprompt.md"}], "hyperedges": []}

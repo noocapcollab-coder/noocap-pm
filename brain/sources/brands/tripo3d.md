@@ -3,33 +3,27 @@
 Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Tripo 3D is a brand making AI 3D modeling software, working with creators via agencies such as Jeevmedia and Superlinear.
+WHO: Tripo 3D is a 3D modeling technology brand. They work with us through an agency named Jeevmedia, and also via Superlinear (Zeelot).
 
 CONTACTS:
-Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia (Tripo contact for Lindsay), signs as Rajeshwari Sardar / Jeevmedia, copy collab@automateaiconsulting.com
-Zeelot, Zeelot@superlinear.cc, Superlinear (Tripo contact for Valeri), signs as Zeelot, copy collab@valchy.ai
+Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia, signs as Rajeshwari Sardar / Jeevmedia, copy collab@automateaiconsulting.com
+Zeelot, Zeelot@superlinear.cc, Superlinear agency contact, signs as Zeelot, copy collab@valchy.ai
 
 DEALS:
-Tripo 3D x Valeri | 2 videos, 30-day ad authorization per video, usage rights | Price Agreed | Rate: [amount] | Dates: cancelled on 2026-12-01
-Tripo 3D x Lindsay | 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights | Invoiced | Rate: [amount] | Dates: published on or around 2026-11-27
+Tripo 3D x Valeri | 2 videos, 30-day ad authorization per video, usage rights | Price Agreed | Rate: [amount] | Dates: agreed 2026-11-11, canceled by brand 2026-12-01
+Tripo 3D x Lindsay | 1 IG Reel, DM Automation, 90 days boosting, usage rights, re-editing and secondary creation rights | Invoiced | Rate: [amount] | Dates: published around 2026-11-27, invoiced 2026-12-02
 
 HOW THEY WORK:
-Briefs and reference links are provided via Feishu or email.
-Drafts are sent for review via Frame.io links (e.g., https://f.io/rVVciC9y).
-Revisions are turned around within 1 to 2 working days.
-Brand provides UTM links and invite codes (e.g., invite code 4KI9HH) to be included as on-screen subtitles.
-Ad codes are requested after the video goes live.
-Invoicing process requires filling out an agency invoice form (Google Doc link provided by brand) in PDF format, alongside sending a Stripe invoice link for payment via card or bank transfer.
-Lindsay's Tripo account email is noocaptools@gmail.com.
+Briefs are provided via external links (e.g., Feishu). Drafts are shared via Frame.io links for brand review. Feedback is sent over email and typically requires adding specific elements like invite codes as on-screen subtitles (Lindsay code: 4KI9HH). Accounts for creators may need to be registered with specific emails (Lindsay's Tripo account email: noocaptools@gmail.com). Posting is followed by sharing the UTM link and the ad code. For billing, the brand may require filling out their custom invoice form (Google Docs document) to be returned in PDF format alongside the Stripe invoice.
 
 WATCH OUT:
-Valeri's separate Tripo thread with Zeelot at Superlinear was previously attached by mistake to Lindsay's deal with Rajeshwari at Jeevmedia; keep them strictly separated as two distinct contacts and deals.
+Valeri's separate Tripo thread with Zeelot was mistakenly attached to Lindsay's deal thread in the past; ensure threads and deals for different creators are kept separate.
 
 OPEN NOW:
-Tripo 3D x Lindsay: Stripe invoice INV-006 ([amount]) has been sent and the brand (Rajeshwari) confirmed on 2026-12-05 that she will inform us as soon as payment is processed; waiting on the brand to process payment.
+Waiting on brand (Rajeshwari / Jeevmedia) to process the payment for Lindsay's invoice ([amount]).
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-16)
-Last brand reply 2026-12-01, our last reply 2026-12-01.
+Last brand reply 2026-12-01, our last reply 2026-12-08.
 AGREED: rate [amount]total ([amount]per video), deliverables: 2 videos, usage rights: 30-day ad authorization per video and distribution across all agreed platforms. Payment terms and dates: not stated.
 
 HISTORY:

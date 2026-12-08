@@ -2,6 +2,31 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-08 10/10 CLAUDE SKILL
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Hook:
+10/10 Claude skills that feel like cheating
+    Hook 1:
+10 out of 10 Claude skills, but they  get increasingly more illegal to know.
+    Body:
+The contract loophole finder reads any lease or contract and flags the clauses you can push back on, and the resume matcher rewrites your resume so it gets past job filters. The subscription killer finds every charge you forgot about and drafts the cancellations, and the Reddit buyer hunter finds people who are already asking for what you sell. The refund hunter goes through your inbox and claims money you're owed, and the bill negotiator writes the email that gets your internet bill lowered. The footprint eraser finds where your address has leaked and helps get it taken down, and the price tracker tells you the moment a competitor changes their pricing. The ad spy breaks down why a competitor's best ads work, and the replica skill builds you a simple version of any expensive app you pay for, which I think is kind of wild.
+    CTA:
+So comment "SKILLS" and I'll send you the link for all.
+    - Contract loophole finder – Anthropic's own contract-review skill. https://github.com/anthropics/knowledge-work-plugins (it's in small-business/skills/contract-review). It reads NDAs, MSAs and vendor contracts, flags non-standard terms, explains the risks in plain English and gives back a marked-up redline. vibehackers
+    - Resume matcher – ResumeSkills. https://github.com/Paramchoudhary/ResumeSkills. It's a set of career skills covering resume writing, ATS optimization, interview prep and applications, with around 852 stars. ecosyste
+    - Subscription killer – just-fucking-cancel. https://github.com/rohunvora/just-fucking-cancel. You export your card statements, and it goes through the transactions, asks about each recurrin
+
+## 2026-12-08 CLAUDE KILLED ARCHITECT
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+If you snap a picture of your floor plan and upload it to Claude, it can probably turn it into a 3D house you can walk through.
+    Hook 2:
+Claude just killed architects because one photo of a floor plan turns into a 3D model you're able to edit.
+    Body:
+So first you upload the plan and ask Claude for a 3D version you can click around in, furnished room by room. And then if you connect SketchUp from the Connectors section, Claude rebuilds that same layout as a real file you're able to edit, which I think is great for picturing a space before a renovation, though you'd still want an architect for anything you actually build.
+    CTA:
+So comment "FLOORPLAN" and I'll get you the prompts plus the connector setup.
+
 ## 2026-12-04 OBSEDIAN WITH CLAUDE
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -171,29 +196,3 @@ So comment "RUNE" and I'll send you the repo plus a short prompt that gets Claud
     - Link: https://github.com/anomalyco/rune
 
     - TikTok: https://www.tiktok.com/@davidiya.co/video/7712804810071805197
-
-## 2026-11-30 APINEX: FREE API
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-You don't need to spend like hundreds of dollars on API keys anymore, because there's a site giving you around 15 top AI models with 3 million tokens to use every day.
-    Hook 2:
-Three million free tokens a day across like 15 AI models is what one site is offering right now, and you can point Claude Code at it in a couple of minutes.
-    Body:
-So you make an account and grab the key it gives you, and then you point Claude Code or Codex at it, which typically makes sense for testing agents before you put real money behind them. The list has models like DeepSeek V4 and Kimi K3 along with a bunch of others, but I think the catch is that offers like this usually change and your code is going through someone else's servers, so for now I'd keep it for side projects and leave client builds on keys you control. The site's called Apinex.
-    CTA:
-So comment "TEST" and I'll get you the link plus the setup for Claude Code.
-
-### Posted to TikTok (30 Nov 2026, 7:47 PM IST, Hook A, with cover)
-    TikTok: https://www.tiktok.com/@davidiya.co/video/7713968434861608205
-
-## 2026-11-26 CLAUDE TRIAL REELS
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-You can now have Claude post up to 10 trial reels a day for you, and I think that's probably the fastest way to test content I've seen this year.
-    Hook 2:
-Claude can now test like 10 reel ideas a day on people who don't follow you, so by the time your followers see a reel, you already know it works.
-    Body:
-So it really comes down to two things, and number one is volume, because after you hook up your Instagram account, Claude researches ideas and builds the videos, and then it posts them as trial reels, which only go out to people who don't follow you yet. And then number two is the feedback loop, because it reads the analytics on each one to see which ones actually held people, and then it uses that to frame the next batch, so it typically learns what your audience wants a lot faster than you could by posting once a day.
-    CTA:
-Comment "TRIAL" and I'll send you the set up.
-    https://www.getripping.com/

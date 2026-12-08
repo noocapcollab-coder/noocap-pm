@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_duomai", "label": "DUOMAI", "file_type": "document", "source_file": "brands/duomai.md", "_origin": "semantic"}], "edges": [{"source": "creators_lindsay", "target": "brands_duomai", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/duomai.md", "_origin": "semantic"}], "hyperedges": []}

@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Valeri]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: KooKo AI, an AI product/service brand, coming to us directly.
+WHO: KooKo AI, an AI product, comes to us directly.
 
-CONTACTS: Sophia, creators@kooko.ai, representing The KOOKO AI Team, signs off as Sophia; Harsh (harshkoli201@gmail.com) is copied/involved on our side.
+CONTACTS: Sophia, creators@kooko.ai, representing The KOOKO AI Team, signs as Sophia. Harsh is copied on threads (harshkoli201@gmail.com).
 
-DEALS: KooKo AI x Valeri: 1 Instagram Reel, 1 TikTok, 1 YouTube Short, and 1 Facebook post; [amount]USD base rate (plus [amount]USD bonus if campaign video reaches 80K views within 7 days of publishing); Brief Received; deal locked in around November/December 2026.
+DEALS: KooKo AI x Valeri, 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post, [amount]USD base rate (plus [amount]USD bonus if the campaign video reaches 80K views within 7 days of publishing), stage Brief Received, dates: all deliverables published within 2 weeks of lock-in.
 
-HOW THEY WORK: Deliverables must be published within 2 weeks of deal lock-in. Posting requirements include adding a KOOKO UTM link in the creator's bio for 7 days, featuring a unique discount code, using hashtags #KOOKOAI #KOOKOAgent, and granting a 30-day ad authorization. They require creators to register for a KOOKO account so free credits can be topped up for hands-on experience. The standard agreement template cannot be amended, but terms confirmed through email exchange are treated as binding and prevail over the standard contract.
+HOW THEY WORK: Posting requirements include adding their KOOKO UTM link in the bio for 7 days, featuring a unique discount code, using hashtags #KOOKOAI and #KOOKOAgent, and granting a 30-day ad authorization. The brand tops up free credits to the creator account so they can try it out, after which the brand shares detailed content instructions. The contract is a standard template that cannot be amended, but email terms are binding and prevail for the collaboration.
 
-WATCH OUT: The brand's standard contract template cannot be amended, but email confirmations are binding and prevail over conflicting agreement terms (such as 30-day ad authorization instead of the template's 60-day term, and liability limited to proven breach, negligence, or willful misconduct with a reasonable cap). No physical signature on their agreement template is required; a written email reply is sufficient.
+WATCH OUT: The brand uses an unamendable standard agreement template, but confirmed via email that email terms are binding and prevail over conflicting agreement clauses (such as 30-day ad authorization overriding the 60-day agreement clause, and inclusion of fee, bonus, and liability limitations).
 
-OPEN NOW: Valeri x KooKo AI: We owe Valeri's KOOKO account registration email to the brand.
+OPEN NOW: We owe Valeri's KOOKO account registration email so the brand can top up credits and provide detailed content instructions.
 
 
 ## Links

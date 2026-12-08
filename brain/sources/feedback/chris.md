@@ -2,9 +2,20 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-08 SpeakOn AI × Chris (2)
+Brand: [[SpeakOn AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+1. The ad disclosure at the beginning can be removed; a text disclosure is enough. 2. Please send over the second draft and cover title for review.
+
 ## 2026-12-07 Dreamina × Chris
 Brand: [[Dreamina]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.
 1. Campaign logo: Display the "Dreamina AI / ∞ CREDITS UNLIMITED" logo in the top-right corner for around 5 seconds at both the beginning and the end of the video. Keep its original aspect ratio without stretching or distorting it. 2. At 24–29 seconds, during the product asset showcase, add "All these assets cost 0 credits." to both the voiceover and subtitles. Use updated tracking link: https://dreamina.capcut.com/ai-tool/canvas-home/?ug_camp=cobrand_reward&id=7682235814264311041&utm_medi
+
+## 2026-11-09 Inworld AI × Chris
+Brand: [[Inworld]]. Creator: [[Chris]]. Editor: Prabal. Revisions: 1.
+Inworld's notes on the cut:
+Fix the subtitle that says "nWorld": it should say "Inworld" (capital I, no caps on the W).
+Add the Inworld logo into the video where it fits best. Logos (several formats): https://drive.google.com/drive/folders/1CWMEKkvMGAxr9L5EPypkevKCYmkjXr9v?usp=drive_link
+Everything else is approved ("This is great now, some really minor asks").
 
 ## 2026-11-26 HoneyBook × Chris
 Brand: [[HoneyBook]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
@@ -24,13 +35,6 @@ Requests one last adjustment to show the terminal interface for Claude Code inst
 Brand: [[Dreamina]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.
 Revise the hashtags to: #Dreamina #MarketingStudio #HireDreamina #Seedance #DreaminaPartner
 Brand asked to revise hashtags for the video to: #Dreamina #MarketingStudio #HireDreamina #Seedance #DreaminaPartner
-
-## 2026-11-09 Inworld AI × Chris
-Brand: [[Inworld]]. Creator: [[Chris]]. Editor: Prabal. Revisions: 1.
-Inworld's notes on the cut:
-Fix the subtitle that says "nWorld": it should say "Inworld" (capital I, no caps on the W).
-Add the Inworld logo into the video where it fits best. Logos (several formats): https://drive.google.com/drive/folders/1CWMEKkvMGAxr9L5EPypkevKCYmkjXr9v?usp=drive_link
-Everything else is approved ("This is great now, some really minor asks").
 
 ## 2026-11-04 CapCut x ChatGPT
 Brand: [[CapCut]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.

@@ -10,10 +10,11 @@ HISTORY:
 2026-12-04 brand: Followed up via email asking for our rate for 30 days of whitelisting.
 2026-12-06 us: Replied with Valeri's rate of [amount]USD for 30 days of whitelisting.
 2026-12-07 brand: Asked for clarification on whether the rate applies to Duncan and if the name was a mistake.
+2026-12-08 us: Confirmed the rate applies to Duncan and asked if they want to add it to the campaign.
 
 BILLING: not yet.
 
-OPEN NOW: We owe: clarification on Duncan's whitelisting rate.
+OPEN NOW: Waiting on brand: response to our confirmation of Duncan's whitelisting rate.
 
 ## Links
 - [[Duncan]]
