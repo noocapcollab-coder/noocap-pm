@@ -4653,3 +4653,20 @@ test('the test bank using up the Gemini quota sends no "brand emails are waiting
   const src = (await import('node:fs')).readFileSync(new URL('../lib/gemini.js', import.meta.url), 'utf8');
   assert.match(src, /if \(\/ 429 \/\.test\(last\) && !lite && !freeOnly\.getStore\(\)\) quotaAlert\(last\);/);
 });
+
+// System check Dec 8 night: SpeakOn AI x Chris. Cassie wrote that her team's feedback was still coming; both readers
+// said video_feedback and the "passed your notes to our editor" ack went out. A promise of feedback is not notes.
+test('feedback still coming is not video feedback (SpeakOn AI x Chris, Dec 8)', async () => {
+  const { applyTextGuards } = await import('../lib/inbox.js');
+  const { feedbackComingLater } = await import('../lib/unanswered.js');
+  const cassie = "Hi Team,\n\nThanks for following up. I'm still waiting for feedback from my team and expect to get back to you tomorrow.\n\nBest,\nCassie";
+  assert.equal(feedbackComingLater(cassie), true);
+  const x = applyTextGuards({ event: 'video_feedback', feedback: 'Brand is waiting on team feedback', video_approved: false, from_role: 'brand', needs_reply: true }, { text: cassie });
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(x.feedback, null);
+  // Her real notes the same day stay video feedback
+  const notes = "Hi Chris's Team,\nThanks for the update. Just to clarify, I don't think I've provided feedback yet, so there may be a misunderstanding. My feedback is as follows:\n\n1. The ad disclosure at the beginning can be removed; a text disclosure is enough.\n2. Please send over the second draft and cover title for review.\n\nThanks,\nCassie";
+  assert.equal(feedbackComingLater(notes), false);
+  const y = applyTextGuards({ event: 'video_feedback', feedback: 'Remove the spoken ad disclosure', video_approved: false, from_role: 'brand' }, { text: notes });
+  assert.equal(y.event, 'video_feedback');
+});
