@@ -18,3 +18,15 @@ test('fixed ack wording, questions and unrelated mentions are left alone', () =>
   assert.equal(narratesEditorWork('Should our editor make the logo larger?'), false);
   assert.equal(narratesEditorWork('Here is the revised cut with the changes you asked for: https://f.io/x'), false);
 });
+
+// Afternoon check Dec 8: the test bank writer produced "We are applying those two changes now, and we will use the
+// updated tracking link." (dreamina-chris-editor-adjusting-dec7, stillBroken) with no editor named.
+test('first-person narration of applying the brand changes is held too', () => {
+  const body = "Hi Kepan,<br /><br />We are applying those two changes now, and we will use the updated tracking link.<br /><br />Best,<br />Chris's Team";
+  assert.equal(narratesEditorWork(body), true);
+  assert.ok(checkDraft({ body, creator: 'Chris' }).issues.some((i) => /what the editor is doing/.test(i)));
+  assert.equal(narratesEditorWork("We're making the final adjustments now."), true);
+  assert.equal(narratesEditorWork("Here's the revised cut with the changes you asked for: https://f.io/x"), false);
+  assert.equal(narratesEditorWork("We've made both changes and the revised cut is here: https://f.io/x"), false);
+  assert.equal(narratesEditorWork('Are we making the changes to the intro or the outro?'), false);
+});
