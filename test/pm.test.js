@@ -4670,3 +4670,19 @@ test('feedback still coming is not video feedback (SpeakOn AI x Chris, Dec 8)', 
   const y = applyTextGuards({ event: 'video_feedback', feedback: 'Remove the spoken ad disclosure', video_approved: false, from_role: 'brand' }, { text: notes });
   assert.equal(y.event, 'video_feedback');
 });
+
+test('a reply that hands the brand asks to our team is held (CapCut x Lindsay, Dec 1 case)', async () => {
+  const { passesToTeam, checkDraft } = await import('../lib/outbox.js');
+  const bad = "Hi Sophie,<br /><br />Thanks for your email. I have passed your request regarding the affiliate automation, the Ad Code for the first video, and the documentation requirements for invoicing to our team for review. We will also ensure the Dreamina giveaway information is added to the comment section of the second video as requested.<br /><br />Best,<br />Lindsay's Team";
+  assert.equal(passesToTeam(bad), true);
+  assert.ok(checkDraft({ body: bad, creator: 'Lindsay' }).issues.some((i) => /passed their asks/.test(i)));
+  // the fixed changes ack (notes to the editor) and a question stay allowed
+  assert.equal(passesToTeam("Hi Cassie,<br /><br />We've passed your notes to our editor, and the revised cut will follow.<br /><br />Best,<br />Chris's Team"), false);
+  assert.equal(passesToTeam('Have you passed your request to the brand team?'), false);
+});
+
+test('"Understood. We will wait for your update." is a hollow ack (Luma x Lindsay, Nov 26 case)', async () => {
+  const { hollowReply } = await import('../lib/unanswered.js');
+  assert.equal(hollowReply("Hi Upendra,<br /><br />Understood. We will wait for your update.<br /><br />Best,<br />Lindsay's Team"), true);
+  assert.equal(hollowReply("Hi Upendra,<br /><br />Understood. The Story screenshot is attached.<br /><br />Best,<br />Lindsay's Team"), false);
+});
