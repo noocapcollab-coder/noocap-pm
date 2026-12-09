@@ -599,7 +599,7 @@ async function signedContract(st, file, hint = '', answering = false) {
   try {
     const r = await C.sendSignedContract(deal, file);
     st.messages.push({ role: 'assistant', content: '', meta: 'contract-done', at: new Date().toISOString() });
-    await say(st, `✅ Sent the signed contract (*${file.filename}*) to ${r.to} for *${r.brand} × ${r.creator}*, in the brand's email thread.`);
+    await say(st, r.already ? `✅ *${file.filename}* already went to ${r.to} for *${r.brand} × ${r.creator}*${r.already ? ` (${r.already})` : ''}, so I didn't send it again. If they need it once more, send it from Gmail.` : `✅ Sent the signed contract (*${file.filename}*) to ${r.to} for *${r.brand} × ${r.creator}*, in the brand's email thread.`);
   } catch (e) {
     await say(st, `⚠️ Couldn't send the signed contract for *${deal.brand} × ${deal.creator}*: ${String(e.message).slice(0, 200)}`);
   }
