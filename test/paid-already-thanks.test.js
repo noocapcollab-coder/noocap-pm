@@ -13,3 +13,11 @@ test('an already-paid deal still thanks the brand that writes about the payment'
   assert.match(block, /no second alert/);
   assert.doesNotMatch(block, /await say\(/);
 });
+
+test('every payment Stripe shows is thanked, not only ones the brand wrote about (Harsh, Dec 9)', () => {
+  const src = readFileSync(new URL('../lib/invoicing.js', import.meta.url), 'utf8');
+  const i = src.indexOf("console.log('payment thanks'");
+  assert.ok(i > 0);
+  const before = src.slice(Math.max(0, i - 1500), i);
+  assert.doesNotMatch(before, /if \(\/\^Brand says it paid\//);
+});
