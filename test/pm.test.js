@@ -2929,7 +2929,9 @@ test('a brand\'s "we paid" on a deal Stripe already marked Paid sends no second 
   assert.equal(paidAlready({ stage: 'Paid', paidDate: '' }), false);
   const src = fs.readFileSync(new URL('../lib/inbox.js', import.meta.url), 'utf8');
   const c = src.slice(src.indexOf("case 'payment_confirmed': {"), src.indexOf("case 'payment_confirmed': {") + 2500);
-  assert.match(c, /if \(paidAlready\(deal\)\) \{ await patchDeal\(deal, \(set\) => common\(set\)\); did = [^;]+; break; \}/);
+  const pa = c.slice(c.indexOf('if (paidAlready(deal)) {'), c.indexOf('break;', c.indexOf('if (paidAlready(deal)) {')));
+  assert.match(pa, /await patchDeal\(deal, \(set\) => common\(set\)\)/);
+  assert.doesNotMatch(pa, /await say\(|WhatsApp|sendContract/); // still no second alert (Emergent x Chris, Dec 9: the thank-you to the brand is allowed)
   assert.ok(c.indexOf('paidAlready(deal)') < c.indexOf('stripeState'));
 });
 
