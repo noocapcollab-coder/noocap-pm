@@ -163,6 +163,11 @@ export default async function handler(req, res) {
       const batch = changes; changes = [];
       S.stats.history = await logStatusChanges(batch).catch((e) => 'error: ' + String(e.message).slice(0, 120));
     }
+    // Founder to-dos (#todo on Discord): a number tapped is marked Done and struck through within 2 minutes. Harsh,
+    // Dec 10: it ran only at the very end of the heartbeat, which hits its 250s stop first, so taps sat for hours
+    if (cron && new Date().getUTCMinutes() % 2 === 0) {
+      try { const { runFounderTodos } = await import('../lib/foundertodos.js'); const r = await runFounderTodos(); S.stats.todos = r.skipped || `ticked ${r.ticked?.length || 0}, posted ${r.posted?.length || 0}`; } catch (e) { S.stats.todos = 'error: ' + String(e.message).slice(0, 120); }
+    }
     res.setHeader('Cache-Control', 'no-store');
     return res.status(200).json({ ok: !!S.out, ...S.stats, at: S.out?.at, full_at: S.out?.full_at });
   }
