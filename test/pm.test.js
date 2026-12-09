@@ -4686,3 +4686,33 @@ test('"Understood. We will wait for your update." is a hollow ack (Luma x Lindsa
   assert.equal(hollowReply("Hi Upendra,<br /><br />Understood. We will wait for your update.<br /><br />Best,<br />Lindsay's Team"), true);
   assert.equal(hollowReply("Hi Upendra,<br /><br />Understood. The Story screenshot is attached.<br /><br />Best,<br />Lindsay's Team"), false);
 });
+
+test('no "you\'ll have the revised cut" reply once the revised cut already went (SpeakOn AI x Chris, Dec 9)', async () => {
+  const { cutAlreadyDelivered, templateBlock } = await import('../lib/replytemplates.js');
+  const rows = [
+    { kind: 'Reply', status: 'Sent', why: 'Fixed reply (sends on its own) [template:video_changes_ack]', created: '2026-12-08T21:32:00.000Z' },
+    { kind: 'Draft video', status: 'Sent', why: 'Harsh switched "SpeakOn AI × Chris (2)" to Send to Brand (revised cut, round 2).', created: '2026-12-09T04:14:58.000Z' },
+  ];
+  assert.equal(cutAlreadyDelivered(rows, 'revision_eta'), '2026-12-09');
+  assert.equal(cutAlreadyDelivered(rows, 'video_eta'), '2026-12-09');
+  // still waiting on the editor: the ack is newer than the last cut, so the ETA reply fits
+  assert.equal(cutAlreadyDelivered([rows[1], { ...rows[0], created: '2026-12-09T05:00:00.000Z' }], 'revision_eta'), '');
+  assert.equal(cutAlreadyDelivered([], 'video_eta'), '');
+  assert.equal(cutAlreadyDelivered(rows, 'script_eta'), '');
+  const t = { key: 'revision_eta', active: true, stages: ['Submitted'], days: 2 };
+  assert.match(templateBlock(t, { stage: 'Submitted', today: '2026-12-09', cutDelivered: '2026-12-09' }), /already went/);
+  assert.equal(templateBlock(t, { stage: 'Submitted', today: '2026-12-09', cutDelivered: '' }), '');
+});
+
+test('a held cut email stays in Approvals for Harsh, never rejected (Fotor x Duncan, Dec 9)', async () => {
+  const { heldCutError, SEND_HELD } = await import('../lib/brandsend.js');
+  assert.equal(heldCutError({ sent: true }), '');
+  assert.equal(heldCutError(null), '');
+  const note = heldCutError({ held: true, why: 'Second read flags: repeats something already sent' });
+  assert.match(note, /^held for Harsh: Second read flags/);
+  assert.match(note, /waits in Approvals/);
+  // the row note keeps the heartbeat from moving the row to Send to Brand again
+  assert.ok(SEND_HELD.test(`Not sent: ${note}`));
+  const src = (await import('node:fs')).readFileSync(new URL('../lib/brandsend.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(src, /if \(sent\?\.held\) throw new Error\(`held for Harsh/);
+});
