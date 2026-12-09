@@ -13,7 +13,7 @@ import { hookAllowed } from '../lib/hook.js';
 
 // The PM's own hook secret (held by n8n, never the dashboard password) may do the few things Harsh asks Claude to do
 // for him: send an approved draft and raise-and-send an invoice (Harsh, Nov 28: "that's your job not mine")
-const HOOK_ACTIONS = ['send', 'script-changes', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf', 'invoice-drop-manual-bank', 'client-calls-now', 'founder-todos-now', 'payment-thanks', 'video-changes'];
+const HOOK_ACTIONS = ['send', 'script-changes', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf', 'invoice-drop-manual-bank', 'client-calls-now', 'founder-todos-now', 'payment-thanks', 'video-changes', 'ack-reply'];
 
 export default async function handler(req, res) {
   const peek = req.method === 'POST' ? (typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body || '{}'); } catch { return {}; } })() : req.body || {}) : {};
@@ -51,6 +51,14 @@ export default async function handler(req, res) {
     if (action === 'video-changes') {
       const I = await import('../lib/inbox.js');
       try { return res.status(200).json({ ok: true, result: await I.sendVideoChanges({ brand: body.brand, creator: body.creator, feedback: body.feedback }) }); } catch (e) { return res.status(200).json({ error: e.message }); }
+    }
+    // One fixed acknowledgement (a HAND_ACKS template) on one deal's brand thread
+    if (action === 'ack-reply') {
+      const I = await import('../lib/inbox.js');
+      const { openDeals } = await import('../lib/briefs.js');
+      const deal = (await openDeals({ withClosed: true })).find((d) => String(d.id).replace(/-/g, '') === String(body.dealId || '').replace(/-/g, ''));
+      if (!deal) return res.status(404).json({ error: 'deal not found' });
+      return res.status(200).json({ ok: true, deal: `${deal.brand} × ${deal.creator}`, result: await I.ackReply(deal, String(body.template || '')) });
     }
     if (action === 'client-calls-now') {
       const C = await import('../lib/clientcalls.js');
