@@ -9,8 +9,8 @@ test('templateBlock: a deadline already passed (left from an earlier round) does
   assert.equal(templateBlock(ack, { stage: 'Submitted', deadline: '2026-11-22', today: '2026-11-27' }), '');
 });
 
-test('templateBlock: a deadline still ahead but sooner than the promise still blocks', () => {
-  assert.match(templateBlock(ack, { stage: 'Submitted', deadline: '2026-11-27', today: '2026-11-27' }), /deadline/);
-  assert.match(templateBlock(ack, { stage: 'Submitted', deadline: '2026-11-28', today: '2026-11-27' }), /deadline/);
+test('templateBlock: a deadline still ahead no longer blocks the changes ack (Harsh, Dec 10)', () => {
+  assert.equal(templateBlock(ack, { stage: 'Submitted', deadline: '2026-11-27', today: '2026-11-27' }), '');
+  assert.equal(templateBlock(ack, { stage: 'Submitted', deadline: '2026-11-28', today: '2026-11-27' }), '');
   assert.equal(templateBlock(ack, { stage: 'Submitted', deadline: '2026-12-10', today: '2026-11-27' }), '');
 });
