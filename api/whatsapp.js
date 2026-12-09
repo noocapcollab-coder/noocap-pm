@@ -558,12 +558,14 @@ async function signedContract(st, file, hint = '', answering = false) {
   // also matched Chris's Luma AI deals, nothing was picked and the chat brain claimed a draft that never existed)
   const scope = answering ? contractAskCreator(st, file) : '';
   const pool = scope ? deals.filter((d) => String(d.creator || '').toLowerCase().split(/\s+/)[0] === scope.toLowerCase().split(/\s+/)[0]) : deals;
-  let deal = C.matchDeal({ caption: hint, filename: answering ? '' : file.filename, text: answering ? '' : text }, pool);
+  const T0 = await import('../lib/contracttrack.js');
+  const openRows0 = await T0.openContracts().catch(() => []);
+  let deal = C.matchDeal({ caption: hint, filename: answering ? '' : file.filename, text: answering ? '' : text }, pool, { openRows: openRows0 });
   // "it's duncan": only the creator named. The contract text picks which of that creator's deals; if it can't, ask
   // again with that creator's deals, and never let the answer fall through to a drafted reply (Nov 22: "it's duncan"
   // became a Luma AI × Duncan email with the Fotor contract attached)
   if (!deal && answering) {
-    const pick = C.dealFromCreatorAnswer(hint, { filename: file.filename, text }, deals);
+    const pick = C.dealFromCreatorAnswer(hint, { filename: file.filename, text }, deals, { openRows: openRows0 });
     if (pick.deal) deal = pick.deal;
     else if (pick.creator) {
       const list = pick.options.map((d) => d.brand).filter(Boolean).slice(0, 8);
