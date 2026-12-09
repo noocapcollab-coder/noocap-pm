@@ -2,13 +2,22 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-08 SpeakOn AI × Chris (2)
-Brand: [[SpeakOn AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
-1. The ad disclosure at the beginning can be removed; a text disclosure is enough. 2. Please send over the second draft and cover title for review.
+## 2026-12-09 Fotor × Chris
+Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 4.
+Marina (Fotor), Dec 9: full notes in the Google Doc https://docs.google.com/document/d/14pqc0S6_yLV43f_wRlyWjw6bwtpqK5mFd4XtTghX79M/edit?tab=t.0
+Opening (first 7s): replace the two clips with ones with stronger motion graphics: https://drive.google.com/file/d/1BQUbVaY_l1YMkW93dkqJsGrd5StPHA7v/view (0-3s) and https://drive.google.com/file/d/1mH5Ec6gVA2dJKcBMI_kl1GmE5tJPJ1tu/view (0-4s)
+The middle clip at 42s: replace with https://drive.google.com/file/d/1eMXSjVZKZ0R9ct8iye2nvRDk-ocawUXn/view (0-3s)
+The URL shown at 44s is wrong: use https://www.fotor.com/agent/
+The three clips at 46-49s: explainer https://drive.google.com/file/d/1mH5Ec6gVA2dJKcBMI_kl1GmE5tJPJ1tu/view (6-9s), product promos https://drive.google.com/file/d/138f088Mu15J9hfL8-IO2X9bCaWMe8_ZC/view (0-3s), business breakdowns https://drive.google.com/file/d/1-LSnYuERb-KYI1Ua4QdpS2efVm_ff7SE/view (0-3s)
+Also check the earlier points in the same doc are all in: new hook with about five finished videos up front, keep the interface on screen at 24s ("every layer on its own track"), interface not zoomed out so details are visible, correct AI avatar creation flow
 
 ## 2026-12-07 Dreamina × Chris
 Brand: [[Dreamina]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.
 1. Campaign logo: Display the "Dreamina AI / ∞ CREDITS UNLIMITED" logo in the top-right corner for around 5 seconds at both the beginning and the end of the video. Keep its original aspect ratio without stretching or distorting it. 2. At 24–29 seconds, during the product asset showcase, add "All these assets cost 0 credits." to both the voiceover and subtitles. Use updated tracking link: https://dreamina.capcut.com/ai-tool/canvas-home/?ug_camp=cobrand_reward&id=7682235814264311041&utm_medi
+
+## 2026-12-08 SpeakOn AI × Chris (2)
+Brand: [[SpeakOn AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+1. The ad disclosure at the beginning can be removed; a text disclosure is enough. 2. Please send over the second draft and cover title for review.
 
 ## 2026-11-09 Inworld AI × Chris
 Brand: [[Inworld]]. Creator: [[Chris]]. Editor: Prabal. Revisions: 1.
@@ -20,10 +29,6 @@ Everything else is approved ("This is great now, some really minor asks").
 ## 2026-11-26 HoneyBook × Chris
 Brand: [[HoneyBook]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
 Please replace the old assistant image with the Myco one, since it's a bit outdated and the client is presenting it at Myco. And use Myco's logo instead of the woman's photo.
-
-## 2026-12-05 Fotor × Chris
-Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.
-Please review the Google Doc for detailed feedback: https://docs.google.com/document/d/14pqc0S6_yLV43f_wRlyWjw6bwtpqK5mFd4XtTghX79M/edit?tab=t.0
 
 ## 2026-11-24 Manyfast × Chris
 Brand: [[Manyfast]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 5.

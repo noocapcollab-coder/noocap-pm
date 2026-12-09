@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-YouTube Short: 5,895 views, 205 likes, 4 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
+YouTube Short: 5,926 views, 205 likes, 4 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
 
 ## Links
 - [[AI tool (agents workflow platform)]]

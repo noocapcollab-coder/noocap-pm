@@ -1,6 +1,6 @@
 # Vmake AI
 
-Brand. Works with creators: [[Lindsay]].
+Brand. Works with creators: [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
 WHO: Vmake AI is a platform offering AI video creation tools. They operate through their agency, SSG (SSG Marketing).
@@ -38,6 +38,7 @@ OPEN NOW:
 Waiting on brand: Bruce to share the campaign brief.
 
 ## Inbound leads
+- Next Step: Replied 2026-12-09, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-09 · Thread Subject: Paid Collaboration Opportunity with Vmake · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: drizzle.l@growmaxvalue.com
 - Contact Name: Bruce · Next Step: Wait for brand to send brief; prepare script and filming for Dec 10 publish date · Platforms: YouTube Shorts · Deal: 1 linked · Last Brand Email: 2026-12-08 · Thread Subject: Campaign Offer-Vmake AI · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: bruce@ssg.work
 - Deliverables: 1 Instagram Reel + community repost + pin for 7 days + ManyChat Auto-DM + affiliate commission + discount code · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram · Last Our Email: 2026-11-13 · Last Brand Email: 2026-11-26 · Thread Subject: Campaign Offer-Vmake AI · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: ana@ssgmcn.com
 

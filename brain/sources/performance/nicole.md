@@ -1,5 +1,5 @@
 # Nicole - what performs
-Content OS, videos posted since 2026-08-10: 39 posts across platforms, average 519 views. Creator: [[Nicole]].
+Content OS, videos posted since 2026-08-11: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
 ## 2026-10-29 Comment “LOGO” and I’ll send you the exact prompts I used to animate a
 Instagram Short: 1,994 views, 31 likes, 12 comments, 0 shares, 0 saves.
 ## 2026-10-25 AI writing can be grammatically perfect and still feel strangely lifel
@@ -24,6 +24,8 @@ TikTok Short: 773 views, 47 likes, 6 comments, 3 shares, 30 saves.
 TikTok Short: 766 views, 32 likes, 3 comments, 0 shares, 15 saves.
 ## 2026-10-29 Comment “REVERSE” and I’ll send you the official GitHub link. 👇🔥
 Instagram Short: 704 views, 13 likes, 4 comments, 0 shares, 0 saves.
+## 2026-12-07 Give Me 10 Minutes and I’ll Make You Better at Claude Than 99% of Peop
+YouTube Long: 445 views, 7 likes, 4 comments, 0 shares, 0 saves.
 ## 2026-10-31 Dm me “TEAM” and I'll send you links to every tool on my list. 👇
 TikTok Short: 445 views, 27 likes, 5 comments, 1 shares, 14 saves. Brand: [[AI tool (agents/workflow platform)]].
 ## 2026-10-26 Think GitHub is only for programmers? Think again. 👀
@@ -48,5 +50,3 @@ Instagram Short: 264 views, 1 likes, 0 comments, 0 shares, 0 saves.
 Facebook Short: 244 views, 0 likes, 0 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
 ## 2026-10-24 Comment “WATCH” and I’ll send you the exact steps I used to teach Clau
 Instagram Short: 239 views, 14 likes, 4 comments, 0 shares, 0 saves.
-## 2026-10-31 Your TV’s home screen doesn’t have to be a billboard. 📺
-Facebook Short: 224 views, 0 likes, 0 comments, 0 shares, 0 saves.

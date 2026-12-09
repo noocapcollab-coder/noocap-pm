@@ -3,7 +3,7 @@ type: brand
 ---
 # Vmake AI
 
-Brand. Works with creators: [[Lindsay]].
+Brand. Works with creators: [[Lindsay]], [[Chris]].
 ## Brand wiki (from every email with them)
 WHO: Vmake AI is a platform offering AI video creation tools. They operate through their agency, SSG (SSG Marketing).
 
@@ -22,4 +22,5 @@ OPEN NOW: Waiting on NOOCAP: Lindsay's team to draft and submit the script to Br
 
 
 ## Links
+- [[Chris]]
 - [[Lindsay]]

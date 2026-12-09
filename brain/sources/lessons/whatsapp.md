@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A signed contract for a brand and creator with two deals goes to the one still waiting to sign
+When: Harsh sends a signed contract and the brand and creator have an older deal (already posted or invoiced) and a new campaign deal
+Do: Pick the deal that can still take a contract: the brand's unsigned contract on it first, then the one not yet past the video, then the newest campaign
+Never: Never ask "which deal?" again after Harsh names the brand and creator, and never list the same brand twice as if they were different choices
+Seen 1 time(s). Source: Harsh correction.
 ## A question inside a change-notes email still reaches Harsh
 When: A brand email carries video or script notes and also a question only Harsh can answer (dates, slots, how many videos, a price)
 Do: Handle the notes as usual (row on Changes, editor alert, fixed ack) and also ask Harsh on WhatsApp about the question, once

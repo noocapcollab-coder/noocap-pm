@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_tipsychat_brand", "label": "Tipsy.Chat", "file_type": "concept", "source_file": "brands/tipsychat.md"}], "edges": [{"source": "brands_tipsychat_brand", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/tipsychat.md"}], "hyperedges": []}

@@ -3,23 +3,25 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Fotor is an AI photo editing and content creation platform, specifically promoting Fotor Agent. They come to us directly.
+WHO: Fotor, an AI video editing tool and agent. They come to us directly.
 
 CONTACTS:
-Zoey Rachel, zoey@fotor.me, Fotor brand contact, signs as Zoey, copy zoey@fotor.me.
-Marina Xu, marina@fotor.me, Fotor brand contact, signs as Marina, copy collab@chriscordero.net.
+Zoey Rachel, zoey@fotor.me, contact for Duncan, signs as Zoey, copy zoey@fotor.me
+Marina Xu, marina@fotor.me, contact for Chris, signs as Marina or Fotor team, copy collab@chriscordero.net
 
 DEALS:
-Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]| Submitted | Publishing deadline extended to December 15, 2026.
-Fotor x Chris | 1 dedicated video posted on Instagram and TikTok | [amount]| Submitted | Dates not specified.
+Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]| Submitted | Publishing deadline extended to December 15, 2026
+Fotor x Chris | 1 dedicated video posted on Instagram and TikTok | [amount]| Submitted | Dates not specified
 
-HOW THEY WORK: Brand provides briefs with multiple video concepts to choose from, or specific script templates. We select a concept, write a draft script, and send it for brand review. Brand provides script revisions and asset links. We send edited video drafts for review via Frame.io or review links. Brand provides feedback via Frame.io timecodes or Google Docs. We incorporate feedback and send revised cuts. Tool access provided via redemption codes and links (Fotor Agent Access Code: F-3M4khlg for Duncan, Code: F-OlzhZMA for Chris). Creative asset libraries and visual motion graphics references provided by the brand.
+HOW THEY WORK:
+They provide product access codes, asset libraries, and motion graphics references. We submit drafts via Frame.io links in the email threads. They review via Frame.io and Google Docs, sending detailed timestamps and replacement clips/links.
 
-WATCH OUT: None stated.
+WATCH OUT:
+None noted.
 
 OPEN NOW:
-Fotor x Duncan: We owe sending the next video revision incorporating the latest brand feedback received on December 8.
-Fotor x Chris: We are waiting on the brand to review the latest video cut sent on December 5.
+Fotor x Duncan: We owe sending the next video revision incorporating the latest brand feedback from Zoey.
+Fotor x Chris: Waiting on the brand to review the latest revised cut delivered by our editor based on Marina's Google Doc feedback.
 
 ## Deal with [[Duncan]] (Submitted, opened 2026-11-18)
 Last brand reply 2026-12-08, our last reply 2026-12-08.
@@ -43,8 +45,9 @@ BILLING: not yet
 OPEN NOW: We owe: send the next video revision incorporating the latest brand feedback.
 
 ## Deal with [[Chris]] (Submitted, opened 2026-11-13)
-Last brand reply 2026-12-05, our last reply 2026-12-05.
-AGREED: 1 dedicated video for Fotor posted on Instagram & TikTok. Rate, usage rights, payment terms, and dates are not specified in the deal fields or emails.
+Last brand reply 2026-12-09, our last reply 2026-12-09.
+AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram & TikTok. Usage rights, payment terms, and dates are not specified in the deal fields or emails.
+
 HISTORY:
 2026-11-17 us sent signed contract.
 2026-11-20 us sent draft script using the Talking Head concept.
@@ -54,11 +57,14 @@ HISTORY:
 2026-11-30 us sent revised video cut incorporating Frame.io notes.
 2026-12-05 brand sent Google Doc feedback on the video review.
 2026-12-05 us sent revised video cut incorporating Google Doc feedback.
+2026-12-09 brand sent new feedback via Google Doc.
+
 BILLING: not yet
-OPEN NOW: Waiting on brand: to review the video.
+
+OPEN NOW: Waiting on brand: to review the revised cut once delivered by our editor.
 
 ## Inbound leads
-- Deliverables: Short-form video · Contact Name: Marina · Next Step: Review feedback doc from Marina and apply revisions if needed · Platforms: Instagram, TikTok · Last Our Email: 2026-12-05 · Deal: 1 linked · Last Brand Email: 2026-12-05 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: marina@fotor.me
+- Deliverables: Short-form video · Contact Name: Marina · Next Step: Review feedback doc from Marina and apply revisions if needed · Platforms: Instagram, TikTok · Last Our Email: 2026-12-09 · Deal: 1 linked · Last Brand Email: 2026-12-05 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: marina@fotor.me
 - Deliverables: Short-form or Long-form video on YouTube, Instagram Reels, TikTok, or X · Contact Name: Rubywinfluenceagency · Next Step: Replied 2026-11-27, waiting on the brand · Platforms: YouTube, Instagram, TikTok, X · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-26 · Thread Subject: PAID COLLABORATION INVITATION - FOTOR · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: rubywinfluenceagency@mcn.noxinfluencer.com
 - Deliverables: 1 Instagram Reel + 7 days Link in Bio + Basic ManyChat setup · Contact Name: Marina · Next Step: None, deal declined by brand. · Platforms: Instagram · Last Our Email: 2026-11-17 · Last Brand Email: 2026-11-18 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Lost · Creator: Lindsay · Type: Paid offer · Brand Email: marina@fotor.me
 - Deliverables: One 45-60 second Instagram Reel · Contact Name: Influenca · Next Step: Reply with rate for 1 short-form video and mention availability. · Platforms: Instagram · Last Our Email: 2026-11-20 · Deal: 1 linked · Last Brand Email: 2026-11-19 · Thread Subject: Paid Instagram Collaboration Opportunity | Fotor Agent · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: BloomLogiccollab@sales.jenniefy.com

@@ -2,6 +2,38 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-09 STEAL MY [amount]/M CONTENT SYSTEM
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1 (cold open):
+    Steal my [amount]/month content agent setup in Claude Code, where eight agents handle everything from finding the topic to posting the reel.
+    On-screen text: Steal my [amount]/month content agent
+    Hook 2 (cold open):
+    Everyone is posting Claude Code prompts while I've got eight agents running a content setup that brings in like [amount] a month, and you can steal the whole thing.
+    On-screen text: 8 agents. My whole content pipeline.
+    Body:
+    It starts in the morning, where the research agent goes through recent reels from like ten creators in your niche and saves the ones that did way above their usual numbers, along with how each one opens, and then the strategy agent picks a topic you haven't covered yet. The script agent drafts it on top of an opening that's already proven itself, and a checker agent sends back any claim it can't back up, so by the time the video agent gets it, it records the whole thing with an AI clone of you, cuts it and sends it to your phone for a yes. Then once you tap approve, the posting agent puts it out when your audience is usually online and a comment agent handles the replies. A few days later the analytics agent reads the numbers and keeps one lesson, so the next video typically starts a little smarter.
+    CTA:
+    So comment "AGENT" and I'll get you every agent in the build plus the prompts, and the connector that does most of the work for you.
+
+LEAD MAGNET
+FOR LEAD MAGNET SHARE THE LINK OF SELFSCALE AND AS A FREE ALTERNATIVE SHARE THE PROMPTS AS WELL
+
+## 2026-12-09 FREE ALTERNATIVE REPOS
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+    Seven GitHub repos that can save you around [amount]a year in subscriptions, and you can run most of them yourself for free.
+    Hook 2:
+    Everyone's posting GitHub repos, but these seven actually save you around [amount]a year in subscriptions, and most of them are free to run.
+    Body:
+    First up is Twenty, which is open source Salesforce, so you get a full CRM for your clients and deals without the [amount]-per-user monthly bill.
+    Documenso is open source DocuSign, and it lets you send contracts and collect signatures from your own server.
+    Listmonk is open source Mailchimp, so you send your newsletter through your own setup and pay cents per thousand emails instead of a monthly plan.
+    Postiz replaces Buffer and schedules posts across all your accounts, while OpenCut replaces CapCut Pro so you can edit right in your browser with no watermark.
+    VoiceStudio is open source ElevenLabs, and it clones your voice in 646 languages right on your machine.
+    And the best one is Open Generative AI, which gives you about 200 image and video models in one studio, so you pay per generation instead of a Higgsfield subscription.
+    CTA:
+    So comment "7" and I'll send you all seven links.
+
 ## 2026-12-08 10/10 CLAUDE SKILL
 Type: PERSONAL. Creator: [[David Iya]].
 On Screen Hook:
@@ -166,33 +198,3 @@ So comment "TOOLKIT" and I'll get you all five links plus a note on which one to
 
 ### Posted to TikTok (1 Dec 2026, 1:44 AM IST, Hook 1, cover yes)
     https://www.tiktok.com/@davidiya.co/video/7714060393953447181
-
-## 2026-11-25 13 CLAUDE SKILLS TO START WITH
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-If you just set up Claude Code and it still has zero skills in it, these are the 12 essential ones you should install right away.
-    Hook 2:
-Most people set up Claude Code and go straight to prompting, but I'd honestly install these 12 skills first.
-    Body:
-So number one is Find Skills, which looks up the right skill whenever you ask how to do something. Number two, Anti-UI Slop, cleans up that obvious AI-template look, and number three, Frontend Design, pushes Claude toward designs that don't look like every other AI build. Number four, Caveman, makes Claude answer in fewer words so its replies cost fewer tokens. Number five, SEO Audit, checks what's keeping your site off Google, and number six, AI SEO, gets your content showing up in AI search. Number seven, Agent Browser, lets Claude click through a real website on its own. Number eight, Copywriting, writes your landing-page copy from what customers actually say, and number nine, PPTX, builds real PowerPoint decks. Number ten, Systematic Debugging, makes Claude find the root cause before patching anything, and number eleven, Skill Creator, lets it build your own skills. And number twelve is the one I'd install first, Grill Me, because it keeps asking you questions until you both agree on what you're building.
-    CTA:
-So comment "STARTER" and I'll get you all 12 links with the order I'd install them in.
-    Sources
-    - https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me
-    - https://raw.githubusercontent.com/JuliusBrussee/caveman/HEAD/README.md
-    - https://mcpservers.org/agent-skills/vercel/find-skills
-    - https://www.skills.sh/vercel-labs/agent-browser/agentcore
-    - https://buildwithclaude.com/skill/anti-ui-slop
-    - https://claudemarketplaces.com/skills/coreyhaines31/mar
-
-## 2026-11-27 GITHUB: RUNE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook:
-If you're building an app with Claude Code, there's a new open source tool that lets Claude open your app and click through it on its own to test it.
-    Body:
-So there are really two reasons I'd pay attention to this one, and number one is that apps built with it don't carry a browser around inside them, so they're typically lighter and the same code runs on your computer and even on the web. But the part that matters if you use Claude Code is that it can run your app without opening a window, so Claude can take a picture of the screen and click through every button by itself, which means you're not sitting there testing it all by hand. It's called Rune, and as far as I can tell it's from the team behind OpenCode.
-    CTA:
-So comment "RUNE" and I'll send you the repo plus a short prompt that gets Claude Code testing your app with it.
-    - Link: https://github.com/anomalyco/rune
-
-    - TikTok: https://www.tiktok.com/@davidiya.co/video/7712804810071805197

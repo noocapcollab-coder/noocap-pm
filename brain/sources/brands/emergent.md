@@ -3,21 +3,21 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Emergent is an AI app builder and developer tool platform. They come to us directly.
+WHO: Emergent makes an AI app builder tool. They come to us directly.
 
-CONTACTS: Naman Khandelwal (naman@emergent.sh, Creator Partnerships, signs), Karan Varyani (karan.v@emergent.sh, Creator Partnerships, signs, copy Gautam), Gautam Mahajan (gautam@emergent.sh).
+CONTACTS: Naman Khandelwal, naman@emergent.sh, Creator Partnerships, signs. Karan Varyani, karan.v@emergent.sh, Creator Partnerships, signs. Gautam Mahajan, gautam@emergent.sh, team member. Copy gautam@emergent.sh on emails.
 
-DEALS: Chris | One published video, usage rights per agreement | [amount]USD | Invoiced | Go-live Nov 21, 2026.
-Chris | Second video deliverable | Cancelled by brand on Dec 2, 2026 before activation.
+DEALS:
+Chris | One published video and ad rights for existing video, [amount]USD | Paid | Go-live Nov 21, 2026.
 
-HOW THEY WORK: Brief and script are sent for review; brand gives feedback on wording (e.g. naming Emergent directly, avoiding specific timeframes, placing logo or mention earlier). Tool access granted for video production via noocaptools@gmail.com. Live posts use specific UTM links provided by the brand (e.g. https://app.emergent.sh/?utm_shift=redirect&via=thechriscorder-influencer). Ad codes are generated or requested for boosting/ads. Billing details: Emergent Labs Inc, 2380 Via Espada, Pleasanton, CA 94566, US entity (no GST or Indian taxes), payment via Stripe or bank transfer per agreement Annexure 1.
+HOW THEY WORK: They provide briefs, scripts, and UTM links. Scripts need brand name mentioned and timeframes avoided. Videos are reviewed via Frame.io. Ad codes are required for boosting posts.
 
-WATCH OUT: Do not send scripts or start production before a formal brief and contract are agreed upon. Do not assume ad codes are always available if the post is already boosted from the creator end.
+WATCH OUT: Do not send scripts before agreement and brief are confirmed. Do not assume ad codes can be generated when posts are already boosted.
 
-OPEN NOW: Waiting on Karan to pay invoice INV-008 within the Net 15 window.
+OPEN NOW: Nothing is pending.
 
-## Deal with [[Chris]] (Invoiced, opened 2026-10-08)
-Last brand reply 2026-12-02, our last reply 2026-12-02.
+## Deal with [[Chris]] (Paid, opened 2026-10-08)
+Last brand reply 2026-12-09, our last reply 2026-12-09.
 AGREED: Rate: [amount]. Deliverables: One published video. Usage rights: per agreement. Payment terms: Net 15 days of receipt of invoice. Agreed dates: Go-live Nov 21, 2026.
 
 HISTORY:
@@ -30,10 +30,11 @@ HISTORY:
 2026-11-28 us confirmed December 8 works and sent revised script for the second video.
 2026-12-01 us sent signed contract for the second video via link.
 2026-12-02 brand cancelled the second video deliverable.
+2026-12-09 brand stated payment was released yesterday.
 
-BILLING: Company: Emergent Labs Inc. Invoice email: not yet. Address: not yet. Invoice status: extra [amount]sent, payment is pending within Net 15.
+BILLING: Company: Emergent Labs Inc. Invoice email: not yet. Address: not yet. Invoice status: extra [amount]paid, no balance is due.
 
-OPEN NOW: Waiting on brand: Karan to pay INV-008 within Net 15.
+OPEN NOW: Nothing is pending.
 
 ## Inbound leads
 - Deliverables: 1 short-form video (Reel/TikTok) shared across all platforms · Contact Name: Mitali · Next Step: New brand: management to reply with pricing · Platforms: Instagram, TikTok · Last Our Email: 2026-11-25 · Last Brand Email: 2026-12-02 · Thread Subject: Paid Collaboration Opportunity | Emergent X Chris Cordero · Status: Negotiating · Creator: Chris · Type: Paid offer · Brand Email: mitali@emergent.sh

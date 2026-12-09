@@ -2,10 +2,11 @@
 type: lead
 ---
 Contact Name: Lydia
-Next Step: New brand: management to reply with pricing
+Next Step: Replied 2026-12-09, waiting on the brand
+Last Our Email: 2026-12-09
 Last Brand Email: 2026-12-08
 Thread Subject: Collaboration Opportunity with DUOMAI
-Status: New offer
+Status: Waiting on brand
 Creator: Lindsay
 Type: Paid offer
 Brand Email: lydia@duomai.com

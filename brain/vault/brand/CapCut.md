@@ -5,25 +5,38 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 ## Brand wiki (from every email with them)
-WHO: CapCut App and plugin campaigns, managed partly direct and partly through agencies GrowMaxValue (Sophie Wilson, Mia Brown) and GlobeInflu (Alisa).
+WHO: CapCut short video campaigns for creators, coming through agencies GrowMaxValue and GlobeInflu.
 
-CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency; Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency; Alisa, alisa@globeinflu.com, GlobeInflu agency; Victoria Ev, victoria@mediacube.io, Mediacube. Thread CC: collab@automateaiconsulting.com, collab@chriscordero.net, collab@buildroom.ai, alilar@mediacube.io. Sign as creator team.
+CONTACTS:
+Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency (for Lindsay).
+Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency (for Chris). CC: collab@chriscordero.net.
+Victoria Ev, victoria@mediacube.io, Mediacube agency (for Duncan). CC: collab@buildroom.ai, alilar@mediacube.io.
+Alisa, alisa@globeinflu.com, GlobeInflu agency (for Brad).
 
 DEALS:
-CapCut x Lindsay: 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, [amount]total, stage Posted, November/December 2026.
-CapCut x Chris: 3 short-form videos, [amount]total, stage Invoiced, November/December 2026.
-CapCut x Duncan: 1 short-form video with 3-month ad code, [amount]stage Invoiced, October/November 2026.
-CapCut x Brad: 3 videos (Ninja AI Tools / CapCut x ChatGPT workflow), [amount]per video ([amount]total), stage Submitted, November/December 2026.
+CapCut x Lindsay: 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, [amount]total ([amount]per video), Posted stage, Dec 7 2026.
+CapCut x Chris: 3 short-form videos, [amount]total, Invoiced stage, Nov 25 2026.
+CapCut x Duncan: 1 short-form video with 3-month ad code, [amount]Invoiced stage, Oct 23 2026.
+CapCut x Brad: 3 short-form videos (CapCut x ChatGPT workflow), [amount]total ([amount]per video), Submitted stage, Nov 17 2026.
 
-HOW THEY WORK: Script approval needed before filming, up to 2 revisions. Publish within stated days of approval. Include required text/titles/thumbnails/comment info (like Dreamina giveaway, Zeely AI review, or CapCut plugin details). Use official brand logos from brief links. Ad code authorization per video. Invoices for partial deliveries must match signed contract details exactly (payee, bank details, company name, address, tax ID). Send invoices with full text details, bank info, or Stripe links.
+HOW THEY WORK:
+Briefs and script approvals happen via email threads and Feishu/wiki links.
+Videos undergo review before publishing; up to 2 revisions allowed.
+Publishing rules require specific titles, captions, and inclusion of giveaway info or tracking links/ad codes as requested by the brand in briefs.
+Use official branding assets (such as official CapCut and GPT logos, avoiding outdated green GPT logos).
+Invoices must match contract details exactly (company names, payee, bank details, and W-9/W-8 forms).
 
-WATCH OUT: Do not mismatch invoice payee or company details with the signed contract; finance teams require exact consistency across contract, invoice, and W-9/W-8. Do not use outdated logos (like the old green GPT logo) or prohibited concepts (like the GTA 6 concept for Lindsay's third video). Do not start scripts with ChatGPT directly to avoid shifting focus away from CapCut. Keep billing amounts aligned with published video counts ([amount]for two videos, remaining [amount]after the third).
+WATCH OUT:
+Never start scripts directly with ChatGPT to avoid shifting viewer focus to ChatGPT.
+Do not use the GTA 6 concept for Lindsay's third video.
+Ensure exact consistency between contracts, invoices, and W-9/W-8 tax forms to prevent finance team rejection.
+Avoid incorrect affiliate links; generate exclusive CPS affiliate links via the official creator backend.
 
 OPEN NOW:
-CapCut x Lindsay: We owe updated [amount]invoice, script for the third video, video 2 comment update, and video 2 OneLink. Waiting on brand: nothing pending.
-CapCut x Chris: Waiting on brand to approve the revised script for the third video.
-CapCut x Duncan: Awaiting [amount]final payment or proof of payment for Invoice INV-003. Waiting on brand to provide payment confirmation or transfer receipt.
-CapCut x Brad: We owe video draft for review. Waiting on brand: nothing pending.
+Lindsay deal: We owe the updated [amount]invoice, script for the third video, video 2 comment update, and video 2 OneLink. Waiting on brand: nothing pending.
+Chris deal: Waiting on brand to approve the revised script for the third video.
+Duncan deal: Awaiting [amount]final payment or proof of payment for Invoice INV-003. Waiting on brand to provide payment confirmation or transfer receipt.
+Brad deal: We owe the video draft for review. Waiting on brand: nothing pending.
 
 ## Decisions from Harsh
 - 2026-11-20: Brand asked: an answer to: Brand approved the second script. (wants third video published by 2026-11-22) · Harsh answered: Hi

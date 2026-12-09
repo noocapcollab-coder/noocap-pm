@@ -2,6 +2,30 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-09 30 BEST CLAUDE PLUGINS
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK 1]
+Forget using Claude at ten percent, because these thirty repos are what unlock the other ninety.
+    [HOOK 2]
+Here are the thirty best Claude plugins on GitHub, sorted by the job they do.
+    [BODY]
+    They're sorted into seven rows by what they actually do for you.
+    The first row is design, where Impeccable and Taste sit right next to UI UX Pro Max.
+    The second row is for big codebases — Graphify, Understand Anything, REA and Claude-Mem, plus Context7 so Claude stops guessing at docs.
+    The third row is tokens, with Caveman and Headroom, and Ponytail rounding it out.
+    The fourth row is your foundation, which is Anthropic's Skills, Matt Pocock's skills, Karpathy's skills and ECC.
+    The fifth row is content, so you get Humanizer, PPT Master, HyperFrames for video and Archify.
+    The sixth row is planning and shipping, which is the biggest one — Superpowers, GSD, the BMAD Method, gstack, SuperClaude and Task Master, then Claude Squad for running agents side by side and Playwright MCP so it can test in a real browser.
+    And the seventh row is research and growth, where Last Thirty Days and Marketing Skills sit alongside Career Ops.
+    Here's the thing — all thirty are free, and you only add the row that matches the work on your plate.
+    [CTA]
+Comment "PLUGINS" below and I'll send you the GitHub link to all thirty.
+
+    - Keyword: PLUGINS
+    - Guide: https://noocap.notion.site/Claude-30-Plugins-Starter-Guide-42f508e99dda819c804febdd22d5e8e1
+    Instagram / Facebook caption:
+    Most people use Claude at a fraction of what it can do, and these thirty free GitHub repos are what fill that gap. They're sorted into seven rows by the job they help with, so you only add the row that matches the work you're doing right now. Comment "PLUGINS" and I'll s
+
 ## 2026-12-08 3 PLUGINS FOR CLAUDE
 Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK] - ALREADY PROVEN REFERENCE: https://www.instagram.com/reel/De-ARXfko-g/
@@ -138,30 +162,3 @@ Comment "LINK" below and I'll send you the GitHub repo.
 
     - TikTok: https://www.tiktok.com/@lindsaygonzales_ai/video/7715049552654634254
     - YouTube Shorts: https://www.youtube.com/watch?v=6oKRAwV6mpo (Zernio post 6b115cb794aa0f5dbba85f4a)
-
-## 2026-11-24 Higgsfield × Lindsay
-Type: SPONSOR. Creator: [[Lindsay]].
-You've got three days three days of unlimited images and videos inside Claude before it switches over to usage credits, so here are the four things I'd build before that happens.
-    Number one, I gave Claude five websites I'm obsessed with and it built mine in that exact style, because web design is where Claude really shows off.
-    Number two is my favorite, because I had Claude edit my own Reel with Higgsfield Shorts Studio and it cut every single word and dropped in a fresh graphic every two seconds — you just type slash shorts-studio.
-    Number three, I made a four K film scene with Higgsfield Seedance two point five, and if you want to make an AI film in twenty twenty-seven, start with a shot like this.
-    And number four, I took one plain product photo and turned it into a GTA-style ad, so here are the exact commands behind this shot.
-    Here's the thing — you can try every one of these yourself by connecting Higgsfield MCP to Claude, and new users get three days of free, unlimited generation plus seventy percent off in the Black Friday sale.
-    If you want the Black Friday sale link, comment BLACK FRIDAY and I'll send it over — just make sure you're following so you actually see my DM.
-
-## 2026-12-02 CHINA’S NEW OPEN SOURCE AI MODEL
-Creator: [[Lindsay]].
-[HOOK 1]
-China quietly dropped an AI tool that just beat ChatGPT and Gemini at answering medical questions.
-    [HOOK 2]
-Ant Group just dropped an open-source AI that beat Opus 5.5, Gemini 4 Argon, and GPT-6 Astra at being a doctor.
-    [BODY]
-It's called LingSante, and it comes from Ant Group, the company behind Alipay. You can ask it any health question and it thinks the problem through step by step like a doctor would, and it shows you where every answer comes from so you're not just taking its word for it. You can also upload a X-ray and it writes up a report on what it's seeing. It's fully open source, so anyone can use it and businesses are even allowed to build their own apps on top of it.
-    [CTA]
-Comment "FLASH" below and I'll send you the link to try it.
-    CAPTION ON HOLD (Claude, Nov 26): the closest real model is Ling-3.0 Flash Sante from InclusionAI (Ant Group), and I couldn't confirm the script's claims that it beat Opus 5.5, Gemini 4 Argon and GPT-6 Astra on medical questions or that it accepts X-ray uploads. Valeri's card on the same model is on hold for the same reason. Please confirm the exact model name, the benchmark it won and whether it reads images, then delete this line and the daily caption task will write the caption.
-
-    - Keyword: FLASH
-    - Guide: https://noocap.notion.site/LingSante-Guide-429508e99dda81d186adccdbee4c56fa
-    Instagram / Facebook caption:
-    Ant Group, the company behind Alipay, just open-sourced a medical AI called LingSante, and on Ant's own tests it came out ahead of Opus 5.5, Gemini 4 Argon and GPT-6 Astra on three tough medical benchmarks. It works through a health question step by step and shows you the evidence behind its answer, and a sister model can read images like X-rays. Comment "FLASH" and I'll send you t

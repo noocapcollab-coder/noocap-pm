@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_breakrgg_brand", "label": "Breakr.gg", "file_type": "concept", "source_file": "brands/breakrgg.md"}], "edges": [{"source": "brands_breakrgg_brand", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/breakrgg.md"}], "hyperedges": []}

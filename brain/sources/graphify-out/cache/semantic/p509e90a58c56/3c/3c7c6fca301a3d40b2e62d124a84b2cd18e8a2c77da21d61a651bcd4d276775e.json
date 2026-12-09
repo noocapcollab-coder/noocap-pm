@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_chatgpt_brand", "label": "ChatGPT", "file_type": "concept", "source_file": "brands/chatgpt.md"}], "edges": [{"source": "brands_chatgpt_brand", "target": "creators_duncan", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/chatgpt.md"}], "hyperedges": []}

@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Feedback the brand points at (a doc link, "below", attached) goes to the editor after a cut, to the writer after a script
+When: A brand writes "please check the feedback here" with a Google Doc or other link, or says notes are below or attached, without spelling the notes out
+Do: Check the last thing we sent in the thread: a cut means the notes go to the editor (Video Intake to Changes), a script means they go to the script writer. A doc can gain new notes, so the same link sent again is still new feedback
+Never: Never file it as a plain brand reply or a nudge because the link was sent before, and never let it sit as "We owe" without the editor or writer being told
+Seen 1 time(s). Source: Harsh correction.
+## A held cut email waits in Approvals; it is never thrown away
+When: The second reader or a send guard holds a revised cut email that Harsh switched to Send to Brand.
+Do: Keep the cut email as a Draft marked Needs you so Harsh can tap Send; his Send moves the row to With Brand. A cut email that only hands over the new cut after the brand's changes is not a repeat of the earlier 'passed your notes to our editor' acknowledgement.
+Never: Reject a held cut email and put the row back on In Review with nothing left to send, or read the revised cut as a repeat of the changes acknowledgement.
+Seen 2 time(s). Source: System check.
 ## An EDIT TRACKER row takes its brand contacts from its own video card's deal
 When: A creator has more than one deal with the same brand (different agencies or campaigns)
 Do: Match the row to the deal whose Linked Video is the row's video card, then prefer open deals over finished ones
@@ -11,7 +21,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible') with no notes or link in the email
 Do: Treat it as a brand reply that needs no answer; wait for the real notes, then put the row on Changes and send the fixed changes ack once
 Never: Send 'we've passed your notes to our editor' or put a row on Changes before the notes themselves arrive, and never send that ack a second time the same day
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## An approval with no extra note leaves the Approval Note empty, never "null"
 When: A brand approves a cut and says nothing else (no date, code or version)
 Do: Leave the Approval Note empty, or write what the brand actually said ("approved as is").
@@ -216,4 +226,4 @@ Seen 1 time(s). Source: Rulebook.
 When: A brand sends notes on a cut or a script
 Do: Put the notes on the right video row and send them to the editor (cut) or the script writer (script). Reply to the brand with the fixed acknowledgement from Reply Templates (video_changes_ack / script_changes_ack: thanks, revised cut or script in 1 to 2 working days), every round, on its own. After the editor is done, send the revised-cut email.
 Never: Write an AI reply to change notes (no promises of reshoots, new presenters or 'we'll check with our editor'). The fixed acknowledgement is NOT this: it always goes (Harsh, Nov 26).
-Seen 5 time(s). Source: Rulebook.
+Seen 6 time(s). Source: Rulebook.

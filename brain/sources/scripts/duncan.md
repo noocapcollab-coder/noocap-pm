@@ -2,6 +2,21 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-09 TRUN CLAUDE INTO EXPERT CONTENT MARKETER - SELFSCALE
+Type: PERSONAL. Creator: [[Duncan]].
+Hook:
+    You can now turn Claude into an expert-level storyteller with this one plugin.
+    Hook:
+    You can now turn Claude into an expert-level storyteller that writes content to pull in views and turn them into buyers.
+    Body:
+    So here's the deal: one of my recent videos did over 700,000 views, and instead of guessing why it popped, I dropped it into Claude next to my other videos on the same topic. I ran a skill and it came back with the exact pattern that made that one win, and you'd never spot something like that in your own writing, right? What's really cool about this is it works on any channel, because all you have to do is connect Self Scale in Claude so it pulls in your post data, and Claude finds the patterns behind the videos bringing you buyers so you can just make more of them, which is pretty freaking cool.
+    CTA:
+    Comment AUDIT and I'll send you the skill plus the Self Scale setup.
+    CAPTION CHECK (Claude, Dec 7): the script says one of Duncan's recent videos did over 700,000 views. I couldn't verify which video or the number, so the copy says "one of my recent videos took off" instead. Add the number back if Duncan confirms it.
+
+### Posted to TikTok (Dec 9, 2026, 8:04 PM IST, Hook A, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7717312507362184461
+
 ## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -93,6 +108,23 @@ Comment SEO and I'll send you the connector link.
 
 ### Posted to TikTok (Dec 8, 2026, 6:04 PM IST, Hook B, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7716910373894475021
+
+## 2026-12-09 TRUN CLAUDE TO CONTENT MACHINE
+Type: PERSONAL. Creator: [[Duncan]].
+On-screen hook - FOR BOTH THE HOOKS
+Turn Claude into a social media machine
+    Hook 1:
+This is how you turn Claude into a social media machine, because most people have no idea which content in their niche is actually bringing in clients right now.
+    Hook 2:
+Claude can now study what's working for every creator in your niche and turn it into a week of reels built to bring you leads.
+    Body:
+So here's the deal. Add a custom connector in Claude, paste in the link and hook up your socials. Drop in the creators already landing clients in your niche, and Claude pulls their uploads from the last two weeks that did double their usual views, then checks how your own posts did so it knows what your audience responds to. Tell it to write the reels and it drafts them in your voice and queues them up for you to approve, so every reel you post is built around what's already bringing buyers in.
+    CTA:
+Comment PLUGIN and I'll send you the setup.
+    https://selfscale.app/
+
+### Posted to TikTok (9 Dec 2026, 6:04 PM IST, Hook B, cover no)
+    https://www.tiktok.com/@duncanrogoff/video/7717281645799148813
 
 ## 2026-12-07 10/10 CLAUDE SKILL
 Type: PERSONAL. Creator: [[Duncan]].
@@ -200,23 +232,3 @@ Comment PAPER and I'll send you the GitHub link.
 
 ### Posted to TikTok (30 Nov 2026, 11:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7714019265887636750
-
-## 2026-12-05 MCP IS DEAD (2)
-Type: TRIALS. Creator: [[Duncan]].
-ON SCREEN HOOK:
-MCP is officially cooked. Cloudflare just replaced it, runs on a thousand tokens instead of 1.17 million, and the whole industry is quietly adopting it.
-    Hook 1:
-MCP is officially cooked. Cloudflare just replaced it, runs on a thousand tokens instead of 1.17 million, and the whole industry is quietly adopting it.
-    Hook 2:
-Stop building AI agents on MCP. The whole industry is moving to a new standard, and here's exactly how it works.
-    Body:
-So here's the deal. With MCP, your agent fires off tool call one, pings the model, fires off tool call two, pings the model again, and just the tool manifest starts eating your context. Cloudflare hit this running 2,500 endpoints, with the old approach burning 1.17 million tokens on a single workflow. So they built CodeMode. MCP tools get exposed as a TypeScript API, the model writes one script that chains them, and the whole thing runs inside a sandbox. Same job, two tools, around a thousand tokens. Pretty freaking cool. Anthropic is already baking this into Claude under programmatic tool calling, and Block Goose is going the same way. MCP as we knew it is done.
-    CTA:
-Comment LINK and I'll send you Cloudflare's full breakdown plus access to Claude Code Club.
-    NOTES: 
-    VARIATION 1 (ADD ONLY ONSCREEN)
-Cloudflare killed MCP
-    VARIATION 2 (ADD ONLY ONSCREEN)
-Claude killed MCP
-    VARIATION 3 & 4 DIFFERENT VISUAL HOOK 
-    VARIATION 5 IS HOOK 2

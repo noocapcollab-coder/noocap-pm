@@ -3,24 +3,30 @@
 Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Tripo is a global AI 3D modeling platform. They come to us through an agency named Tec-Do.
+WHO: Tripo is an AI 3D modeling platform. They come to us through an agency named Tec-Do.
 
-CONTACTS: Nina writes to us from collab@creativault.vip representing Tec-Do for Tripo, who must be copied on emails is collab@valchy.ai, and we sign as Valeri's Team.
+CONTACTS:
+Nina, collab@creativault.vip, Tec-Do, signs as Nina, copy collab@valchy.ai
 
-DEALS: Tripo x Valeri, 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code, [amount], Price Agreed, no dates agreed yet.
+DEALS:
+Valeri | 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code | [amount] | Price Agreed | dates: none agreed yet
 
-HOW THEY WORK: Agentic Canvas direction link is https://biu6ihvvco.feishu.cn/docx/FrlnduiiaogXJbxX5hoclEGqnlb.
+HOW THEY WORK:
+Agentic Canvas direction link: https://biu6ihvvco.feishu.cn/docx/FrlnduiiaogXJbxX5hoclEGqnlb
 
-WATCH OUT: On Dec 6, the PM filed this email on the Partnerly deal named Valchy AI by mistake.
+WATCH OUT:
+The PM filed the first email on the Partnerly deal named Valchy AI by mistake on December 6, 2026.
 
-OPEN NOW: Waiting on brand: for the contract and brief.
+OPEN NOW:
+Waiting on brand: for the contract and brief.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-12-06)
-Last brand reply none, our last reply 2026-12-06.
+Last brand reply none, our last reply 2026-12-09.
 AGREED: rate: [amount]; deliverables: 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code; usage rights: not specified in deal fields; payment terms: not specified in deal fields; dates: none agreed yet.
 
 HISTORY:
 2026-12-06 us: Asked Nina to share the brief and contract in the thread.
+2026-12-09 us: Checked in with Nina on the brief and contract.
 
 BILLING: billing details: not yet; invoice status: not yet.
 

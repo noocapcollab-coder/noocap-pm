@@ -21,6 +21,7 @@ Hook: Someone just figured out how to make Claude run an entire Black Friday cam
     📌 Brand notes 2026-11-27
     📌 Brand notes 2026-12-07
     📌 Brand notes 2026-12-07
+    📌 Brand notes 2026-12-09
 
 ## Links
 - [[Chris]]

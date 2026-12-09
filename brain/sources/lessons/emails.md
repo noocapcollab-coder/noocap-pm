@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Once the cut has gone, never tell the brand the cut is still coming
+When: A brand writes after we already sent the cut or revised cut (asking for a thumbnail, title, caption, or anything else), and a fixed 'you'll have the revised cut within 1 to 2 working days' (revision_eta / video_eta) reply looks like it fits.
+Do: Check the thread for our latest Draft video email. If it went after the brand's last changes, the cut is delivered: answer what they asked now. A thumbnail, cover title or caption ask is team work for the editor, and the brand hears back when it exists.
+Never: Send revision_eta or video_eta after the cut they ask about already went; never read 'thumbnail' or 'cover title' as a chase for the revised cut.
+Seen 1 time(s). Source: System check.
+## A brand's bare 'thank you' after our own email needs no reply
+When: The brand's newest email only thanks us ('Thank you for your reply') and asks nothing, a few hours after we sent the rate, script, cut or question
+Do: Write nothing. The deal keeps waiting on the brand, and any check-in counts 3 days from our own last email.
+Never: Answer a bare thanks by repeating our offer or asking again for what we just asked for (the brief, feedback, billing details).
+Seen 2 time(s). Source: System check.
 ## A "wrote in the creator's inbox" note stops counting once we've answered that email
 When: A brand email also lands in the creator's own inbox, so the deal's Next Action becomes "Waiting on us: <brand> wrote in <creator>'s inbox on "
 Do: As soon as our side replies after that email, put the deal back to waiting on the brand and keep the normal chase going (every 3 days while a script or cut waits for approval)
@@ -10,8 +20,8 @@ Seen 1 time(s). Source: Harsh correction.
 ## A follow-up asks only for what the brand still owes
 When: Writing a follow-up while waiting on the brand
 Do: Check the deal history: name only what is still outstanding (the brief, feedback on a cut sent on a date), and drop anything the brand already sent or confirmed
-Never: Never ask again for a document the thread shows was already exchanged, like a contract both sides signed
-Seen 1 time(s). Source: System check.
+Never: Never ask again for a document the thread shows was already exchanged, like a contract both sides signed, and never chase a script or cut the brand already approved when what they owe is a go-ahead or a date
+Seen 2 time(s). Source: System check.
 ## Every path that records an email in the deal history files our creator's own mail as the creator's team, never the brand
 When: An email from a creator domain (collab@chriscordero.net) or our inbox goes through any reader path, including the brief update
 Do: Use memoryWho for the transcript label, so the hourly reply check never treats our own email as the brand's
@@ -161,7 +171,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: Replying to a brand that cleared the video for posting or asked to publish it
 Do: Say only what is true now. If the video is live, give the live post link; if it is not, leave posting out (the post date is Harsh's call).
 Never: Write 'we have published the video', 'it is now live' or 'the reel has been posted' when there is no live post link and the deal is not at Posted.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## Never quote a brand a price nobody gave
 When: A brand asks about a rate, a package or how things are progressing on a deal still in negotiation, and the price is not in the thread, the deal or Harsh's WhatsApp answer
 Do: Use only a price that is written in the thread, on the deal or in Harsh's answer, word for word. If our side already sent a price, the deal is waiting on the brand. If no price exists, ask Harsh once on WhatsApp and draft nothing until he answers.
@@ -271,7 +281,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand email asks us something, inside a brief, script approval or video feedback
 Do: Ask Harsh on WhatsApp with the brand's words and draft the email from his answer
 Never: Never write an AI reply to the question before Harsh has answered it, because those drafts were rejected almost every time and cost two AI calls each
-Seen 2 time(s). Source: Harsh correction.
+Seen 3 time(s). Source: Harsh correction.
 ## A script, invoice or file email is never held for a missing attachment
 When: The second check reads a Script, Invoice or File email before it reaches Approvals
 Do: Remember the file goes on at send time (Script PDF from the card, Invoice from Stripe, Send File); judge the email with that file attached.
@@ -476,4 +486,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 32 time(s). Source: Rulebook.
+Seen 34 time(s). Source: Rulebook.

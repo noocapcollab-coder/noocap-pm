@@ -119,3 +119,24 @@ HISTORY: 2026-10-17 us: price agreed at 700. 2026-10-22 brand: sent collaboratio
 BILLING: Billing details on file (provided 2026-10-30). Invoice issued and sent 2026-10-31.
 
 OPEN NOW: Waiting on brand: finance team processing payment. Brand noted manual processing may take several business days. No action required from us until payment received or brand requests follow-up.
+
+## Inbound leads
+- Deliverables: 1 Instagram Reel in English featuring ElevenLabs with 1 month usage rights (Partnership Ads) · Contact Name: Masaki · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-09 · Thread Text: From: "Chris Cordero" <collab@chriscordero.net>
+Date: 2026-12-09
+
+Sounds great, thank you!
+
+On Wed, Dec 9, 2026 at 10:28 PM Masaki Shiokawa <masaki@megaevolution.io>
+wrote:
+
+> Hi Chris,
+>
+> Thank you so much for sharing your rate and confirming the timeline! 😊
+> We’ll take it to the brand and get back to you if the collaboration is
+> confirmed.
+>
+> Thank you!
+>
+> Best regards,
+> Mason
+> · Thread Subject: ElevenLabs Paid Collaboration: Rate Inquiry [MegaEvolution] · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: masaki@megaevolution.io
