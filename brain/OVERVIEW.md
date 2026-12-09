@@ -1,4 +1,4 @@
-# NOOCAP second brain (rebuilt 5 Dec 2026)
+# NOOCAP second brain (rebuilt 9 Dec 2026)
 
 The agency's knowledge in one place, rebuilt every night. **No money is stored in it** (amounts are replaced with [amount]); live stages, rates and payments stay in the PM's tools and the revenue dashboard.
 
@@ -8,12 +8,12 @@ The agency's knowledge in one place, rebuilt every night. **No money is stored i
 - PM on WhatsApp / HQ chat: the `search_brain` tool answers "how do we…", brand history, creator styles, SOPs, rules and lessons
 
 ## What is in it
-Size on 5 Dec 2026: 686 pages on the team page, 2,314 Obsidian notes in vault/, and a graph of 903 nodes and 859 edges in 199 communities.
-- brands/: one page per brand (614): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
+Size on 9 Dec 2026: 719 pages on the team page, 2,425 Obsidian notes in vault/, and a graph of 795 nodes and 920 edges in 44 communities.
+- brands/: one page per brand (647): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
 - creators/: each creator and the brands they worked with
 - editing/: house style, graphics, and Chris, Lindsay, Nicole, Valeri style files and playbooks (motion-studio)
 - rules/ and lessons/: PM memory (what Harsh and Pratham taught it) and the PM's lessons from mistakes
-- pages/: the SOP Library and its 14 SOPs, plus the Lindsay and Valeri design files
+- pages/: the SOP Library and its SOPs, plus the Lindsay and Valeri design files
 - systems/: the n8n automations
 
 ## How it is rebuilt
@@ -36,7 +36,7 @@ Size on 5 Dec 2026: 686 pages on the team page, 2,314 Obsidian notes in vault/, 
 - **Flova Brand Variations** — brands_flova [INFERRED 0.90]
 - **Fotor Brand Variations** — brands_fotor, brands_fotoragent [INFERRED 0.90]
 
-## Communities (snapshot from 13 Nov; the 5 Dec graph has 199, see graphify-out/GRAPH_REPORT.md)
+## Communities (snapshot from 13 Nov; the 9 Dec graph has 44, see graphify-out/GRAPH_REPORT.md)
 
 ### Community 0 - "Chris brand deals"
 Cohesion: 0.01
