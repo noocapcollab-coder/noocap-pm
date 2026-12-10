@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-11-02, our last reply 2026-12-07.
+Last brand reply 2026-11-02, our last reply 2026-12-10.
 AGREED: Rate, deliverables, usage rights, payment terms, and dates are currently under dispute. Brand claims long-form video, while creator maintains short-form video was confirmed in previous correspondence.
 
 HISTORY:

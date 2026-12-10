@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+Last brand reply 2026-12-10, our last reply 2026-12-07.
 AGREED: [amount]per video (total [amount]for three videos); 100% payment due within 7 days after video publication, upon receipt of 7-day performance metrics and payment documentation (W-9/W-8, payment details, invoice). Deliverable: CapCut x ChatGPT workflow video.
 
 HISTORY:

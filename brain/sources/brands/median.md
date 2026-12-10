@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Median.co, a brand that comes to us directly.
+WHO: Median.co, comes to us directly via email.
 
-CONTACTS: Hamads email is creators@median.co, he represents Median.co Creator Program and signs as Hamad. Thread CC includes harshkoli201@gmail.com.
+CONTACTS: Hamad, creators@median.co, Median.co Creator Program, signs as Hamad/Beat, CC harshkoli201@gmail.com.
 
-DEALS: Duncan, deliverables not known yet, rate not known yet, stage Script Sent, dates include outline due December 7, unlisted draft due December 9, publishing due date December 10.
+DEALS: Duncan, deliverables not known yet, rate not known yet, stage Script Sent, publishing due date December 10 (dates: outline December 7, unlisted draft December 9, publishing December 10).
 
-HOW THEY WORK: Contract requires legal name, channel name and URLs, full mailing address, email, outline due date, unlisted draft due date, and publishing due date. Contract email is collab@buildroom.ai.
+HOW THEY WORK: Contract required before diving into script; requires legal name, channel names and URLs, full mailing address, email, confirmed outline due date, confirmed unlisted draft due date, and confirmed publishing due date.
 
-WATCH OUT: Brand previously decided not to move forward due to a missing mailing address; the rule is to provide the full mailing address (6132 Bridgewood Dr, Santa Rosa, CA 94509, USA) immediately when requested for contracts.
+WATCH OUT: Brand previously decided not to move forward due to a missing mailing address delay; ensure all contract details including full mailing address are provided promptly to avoid cancellation.
 
-OPEN NOW: Waiting on Hamad to respond to the provided mailing address and contract details to resume the partnership.
+OPEN NOW: Waiting on brand: Hamad to respond to the follow-up regarding the contract and brief.
 
 ## Deal with [[Duncan]] (Script Sent, opened 2026-11-26)
-Last brand reply 2026-12-06, our last reply 2026-12-06.
+Last brand reply 2026-12-06, our last reply 2026-12-10.
 AGREED:
 rate: not known yet
 deliverables: not known yet
@@ -34,13 +34,14 @@ HISTORY:
 2026-12-05 brand: Hamad requested legal name, channel URLs, full mailing address, email, and confirmed dates for outline, draft, and publishing
 2026-12-06 us: provided legal name, channels, mailing address as N/A, email, and dates
 2026-12-06 brand: Hamad said they still had no mailing address and decided not to move forward
-2026-12-06 us: Harsh apologized, provided the mailing address (6132 Bridgewood Dr, Santa Rosa, CA 94509, USA) and all requested contract details
+2026-12-06 us: Harsh apologized, provided the mailing address and all requested contract details
+2026-12-10 us: Harsh followed up on the contract details and asked when to expect the contract and brief
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Hamad to respond to the provided mailing address and contract details to resume the partnership
+Waiting on brand: Hamad to respond to the follow-up regarding contract and brief
 
 ## Inbound leads
 - Deliverables: Dedicated YouTube tutorial video showing how to turn a Lovable project into a mobile app using Median; cross-posted to YouTube Shorts, Instagram, and TikTok · Next Step: Needs you: Median says [amount]is their rate for a long-form dedicated video; we quoted [amount]for short-form cross-posted to multiple platforms. Need clarity on format, scope and whether their budget matches what we're offering. (reply waiting in Approvals) · Platforms: YouTube · Last Our Email: 2026-10-20 · Last Brand Email: 2026-10-21 · Thread Subject: Paid YouTube collaboration with Median.co · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: creators@median.co

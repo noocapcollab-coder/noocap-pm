@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: In Production
-Last brand reply 2026-12-09, our last reply 2026-12-09.
+Last brand reply 2026-12-10, our last reply 2026-12-10.
 AGREED:
 Rate: not known yet
 Deliverables: not known yet

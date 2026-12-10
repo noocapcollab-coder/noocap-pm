@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Stop chasing an address that bounced
+When: A follow-up or chase is due on a deal and our last email in its thread came back as a bounce (Delivery Status Notification, address not found), with no brand email since
+Do: Skip the follow-up, set the deal's Next Action to a Needs-you asking Harsh for a working contact (or to close the deal), and wait for him or for the brand to write again
+Never: Never send another follow-up to the address that bounced, and never reply under the bounce notice's subject
+Seen 1 time(s). Source: System check.
+## Once brand notes reach the editor or writer, the brand always gets the saved acknowledgement
+When: A brand sends notes on a cut or a script and they are passed to the editor or script writer
+Do: Send the saved Notion template (video_changes_ack or script_changes_ack) in the thread, even when the brand's deadline is close. Notes on "the revised draft" after we sent a cut are cut notes, unless they say script
+Never: Never hold the acknowledgement because of a deadline, and never send cut notes to the script writer
+Seen 1 time(s). Source: Harsh correction.
 ## Once the cut has gone, never tell the brand the cut is still coming
 When: A brand writes after we already sent the cut or revised cut (asking for a thumbnail, title, caption, or anything else), and a fixed 'you'll have the revised cut within 1 to 2 working days' (revision_eta / video_eta) reply looks like it fits.
 Do: Check the thread for our latest Draft video email. If it went after the brand's last changes, the cut is delivered: answer what they asked now. A thumbnail, cover title or caption ask is team work for the editor, and the brand hears back when it exists.
@@ -205,8 +215,8 @@ Seen 1 time(s). Source: Harsh correction.
 ## Never send an email that says nothing beyond a greeting, thanks and a sign-off
 When: A guard takes made-up details, filler or a foreign link out of a draft and little is left, or a reply is written to a brand email that only acknowledges something or asks for a fact only Harsh has
 Do: Write the email again saying what it is for and leave out only the part we have no facts for; the missing fact goes to Harsh. If the brand only acknowledged ("sounds good", "thanks for the update"), write no reply at all. If the brand asked for something only Harsh has (an account email, a date), ask Harsh instead of sending thanks.
-Never: Never save or send a draft whose body is just 'Hi X,' and 'Best, X's Team', or only 'thanks / great news / we'll keep an eye out / we look forward / we saw your message / it was a pleasure working with you'
-Seen 4 time(s). Source: System check.
+Never: Never save or send a draft whose body is just 'Hi X,' and 'Best, X's Team', or only 'thanks for X / great news / we'll keep an eye out / we look forward / we saw your message / it was a pleasure or great working with you / we enjoyed working with you / we'd love to collaborate again'
+Seen 5 time(s). Source: System check.
 ## A draft the last send check refuses goes to Harsh once, it is not retried forever
 When: Autopilot tries to send a waiting draft and a pre-send check refuses it ("Not sent: ...", e.g. the scripts already went, someone already replied, wrong amount)
 Do: Mark the draft Needs you with the reason the check gave and post one hold card, so Harsh decides and Approvals stops saying it will send on its own

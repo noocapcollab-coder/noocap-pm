@@ -1,5 +1,8 @@
 # Nicole - what performs
-Content OS, videos posted since 2026-08-11: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
+Content OS, videos posted since 2026-08-12: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
+## Hook types by average views
+- Result first: 130 average over 2 posts (30% of this creator's average)
+- Stop doing this: 17 average over 2 posts (4% of this creator's average)
 ## 2026-10-29 Comment “LOGO” and I’ll send you the exact prompts I used to animate a
 Instagram Short: 1,994 views, 31 likes, 12 comments, 0 shares, 0 saves.
 ## 2026-10-25 AI writing can be grammatically perfect and still feel strangely lifel
@@ -26,6 +29,8 @@ TikTok Short: 766 views, 32 likes, 3 comments, 0 shares, 15 saves.
 Instagram Short: 704 views, 13 likes, 4 comments, 0 shares, 0 saves.
 ## 2026-12-07 Give Me 10 Minutes and I’ll Make You Better at Claude Than 99% of Peop
 YouTube Long: 445 views, 7 likes, 4 comments, 0 shares, 0 saves.
+Topic: Claude, Productivity
+Why it worked: No spoken words could be read from this video, so only the topic was tagged.
 ## 2026-10-31 Dm me “TEAM” and I'll send you links to every tool on my list. 👇
 TikTok Short: 445 views, 27 likes, 5 comments, 1 shares, 14 saves. Brand: [[AI tool (agents/workflow platform)]].
 ## 2026-10-26 Think GitHub is only for programmers? Think again. 👀

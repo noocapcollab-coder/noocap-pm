@@ -2,9 +2,9 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-11-27 PromoCut × Brad
-Brand: [[PromoCut]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 5.
-Editing demonstration: Show the actual editing process inside PromoCut, including how you make adjustments within the app, rather than just showing the final result. Translation demonstration: Walk viewers through the actual translation workflow inside the app, not just the finished translated video. Product visibility: Put more emphasis on showcasing the app's features and how they work, with less reliance on B-roll.
+## 2026-12-09 PromoCut × Brad
+Brand: [[PromoCut]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 6.
+Nicole (PromoCut client), Dec 9, on round 6: When he gets to translation, show which language he picks and let us hear a couple of seconds of the translated clip (the voice clone screen is already there, so this shows what the translation actually sounds like). With that the video is approved and can go live.
 
 ## 2026-11-18 VIRASH
 Brand: [[Virash AI]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 2.

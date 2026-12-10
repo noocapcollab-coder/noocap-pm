@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An e-sign service's own fonts and logos are never the contract's sign link
+When: A brand's contract arrives through HelloSign, DocuSign, PandaDoc or another e-sign service whose email HTML loads fonts, logos or stylesheets from the same domain
+Do: Send Harsh the real signing page (app.hellosign.com/sign/..., the Review & Sign button link), or the attached PDF
+Never: Never pass a .woff, .png, .css or cdn./static. URL to WhatsApp as a sign link, and never key the once-per-contract claim on one
+Seen 1 time(s). Source: System check.
+## A signed contract goes to the brand once, however many times it is mentioned
+When: Harsh sends a signed contract on WhatsApp and later replies again to the same "which deal?" question, or the file comes up again
+Do: Check PM OUTBOX for a WhatsApp contract send of that file to that deal before sending; if it went, tell Harsh it already went and when
+Never: Never email the same signed contract to the same brand twice
+Seen 1 time(s). Source: Harsh correction.
 ## A signed contract for a brand and creator with two deals goes to the one still waiting to sign
 When: Harsh sends a signed contract and the brand and creator have an older deal (already posted or invoiced) and a new campaign deal
 Do: Pick the deal that can still take a contract: the brand's unsigned contract on it first, then the one not yet past the video, then the newest campaign

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "scripts_lindsay", "label": "Lindsay Scripts", "file_type": "code", "source_file": "scripts/lindsay.md", "rationale": "Final scripts for videos posted by Lindsay."}], "edges": [{"source": "scripts_lindsay", "target": "lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "scripts/lindsay.md"}], "hyperedges": []}

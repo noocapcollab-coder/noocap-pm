@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Riverside, a platform for recording and editing video and audio. They come to us directly.
+WHO: Riverside is a video and audio recording platform. They come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, contact at Riverside. We sign off as Duncan's Team. Copy collab@buildroom.ai.
+CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, represents Riverside, signs emails. CC collab@buildroom.ai.
 
-DEALS: Riverside x Duncan | [amount] | Posted | Go-live date: 2026-12-08.
+DEALS: Riverside x Duncan, deliverables per deal fields, [amount], stage Posted, go-live date set for 2026-12-08.
 
-HOW THEY WORK: Scripts are reviewed and approved via email thread. First cut and revised cuts are reviewed via Frame.io (https://f.io/v5m3om8Z). Captions, cover pages, and thumbnails are sent for review in the email thread. Tool access is provided by the brand (account upgrade on noocaptools@gmail.com). Billing details provided: RiversideFM, Inc., invoice email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904.
+HOW THEY WORK: We send the script in this thread for review and approval. We request tool access for recording by providing an email address to the brand. Drafts are reviewed via Frame.io links sent in the thread. They request changes on script points, b-roll footage, prompt text size, thumbnail text, and captions. Go-live date is agreed upon in the thread. Billing details provided: company name RiversideFM, Inc., contact name Jackie Cohen, email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904, country code US.
 
-WATCH OUT: None.
+WATCH OUT: None listed.
 
-OPEN NOW: Waiting on brand: Live YouTube link on the card. Next move: We need to send the invoice with the billing details provided and share the live YouTube link once posted.
+OPEN NOW: Waiting on brand: Live YouTube link on the card.
 
 ## Deal with [[Duncan]] (Posted, opened 2026-11-16)
-Last brand reply 2026-12-08, our last reply 2026-12-07.
+Last brand reply 2026-12-10, our last reply 2026-12-07.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.

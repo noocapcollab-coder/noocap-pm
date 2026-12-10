@@ -34,6 +34,30 @@ Hook 1:
     CTA:
     So comment "7" and I'll send you all seven links.
 
+## 2026-12-10 CLAUDE SKILL KILLED GAME STUDIO
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+Claude just killed game design 🎮
+    Hook 1:
+This GitHub repo lets Claude build an entire game for you, and it does it with 49 AI agents that each have their own job.
+    Hook 2:
+Claude Code just killed game design, because there's a GitHub repo with like 42,000 stars that builds an entire game for you.
+    Body:
+So you describe the game you want, something like a city racing game, and a lead agent plans the whole project before handing pieces out to the rest. The art agents typically build it up in layers, starting with the streets and working up to the vehicles and finally your driver, and then the tester agents go looking for bugs before you ever press play, which makes sense because that's usually where solo builds fall apart. I'd probably treat what comes out as a first draft of a game for now, but for a free repo it gets you pretty far.
+    CTA:
+So comment "AGENTS" and I'll get you the repo link plus how I'd set it up.
+
+## 2026-12-10 Antropic Fellows Program
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Anthropic will pay you like [amount]a week to get trained by their own researchers for four months.
+    Hook 2:
+Anthropic runs a four-month program where its own researchers mentor you on real projects and pay you close to [amount] a week while you do it.
+    Body:
+So you don't need a research background for this, although a technical one probably helps, and you're working on real projects with mentors from their team plus around [amount]a month in compute, so it's typically closer to a job than a class. It's open in the US, UK and Canada, remote or from their London and Berkeley offices, and it's called the Anthropic Fellows Program, but I'd check the current terms on their page before you plan around it.
+    CTA:
+So comment "FELLOWS" and I'll get you the application link.
+
 ## 2026-12-08 10/10 CLAUDE SKILL
 Type: PERSONAL. Creator: [[David Iya]].
 On Screen Hook:
@@ -184,17 +208,3 @@ So comment "SCENE" and I'll get you the repo and a few scene ideas to start with
 
 ### TikTok post failed (3 Dec 2026, 3:10 PM IST, Hook B)
     Zernio returned ACCOUNT_DISCONNECTED: David's TikTok (davidiya.co) access token is no longer valid, so nothing was posted. Reconnect the account in Zernio, then set TikTok Status back to "To post" to retry. Video (TikTok Hook 2.mp4) and COVER.jpg both validated fine.
-
-## 2026-11-30 5 PLUGINS TO 10X THE CLAUDE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-If you want to get really good at Claude Code before 2027 hits, these are the five plugins I'd set up right away.
-    Hook 2:
-Most people are probably running Claude Code with no plugins at all, and these five are what I'd set up first if I were starting over today.
-    Body:
-So number one is Last 30 Days, which checks places like Reddit and X for what people are actually saying about a topic, so I think you go a lot deeper than a Google search ever would. Number two is Claudic's Loop, where a top Claude model and a top ChatGPT model push back on each other's plan until they agree, and number three is Impeccable, which catches that generic AI look in your front end before a client ever sees it. Then Playwright from Microsoft lets Claude open its own browser and click through what it just built, and the last one is HyperFrames, which lets you make and edit videos right inside Claude Code.
-    CTA:
-So comment "TOOLKIT" and I'll get you all five links plus a note on which one to install first.
-
-### Posted to TikTok (1 Dec 2026, 1:44 AM IST, Hook 1, cover yes)
-    https://www.tiktok.com/@davidiya.co/video/7714060393953447181

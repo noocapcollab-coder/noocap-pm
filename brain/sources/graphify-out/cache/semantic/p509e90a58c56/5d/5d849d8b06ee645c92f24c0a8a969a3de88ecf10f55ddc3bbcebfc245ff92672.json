@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_deevid_deevid", "label": "DeeVid", "file_type": "document", "source_file": "brands/deevid.md"}], "edges": [{"source": "brands_deevid_deevid", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/deevid.md"}], "hyperedges": []}

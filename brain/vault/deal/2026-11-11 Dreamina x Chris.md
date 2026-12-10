@@ -2,12 +2,10 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-06, our last reply 2026-12-08.
+Last brand reply 2026-12-06, our last reply 2026-12-10.
 AGREED: Rate: [amount]. Deliverables: 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team). Usage rights: None stated. Payment terms: Net 7 after delivery and publication on Instagram. Agreed dates: None stated.
 
 HISTORY:
-2026-11-16 us sent revised video; brand approved video.
-2026-11-17 us sent updated cover; brand approved and provided UTM link.
 2026-11-18 brand requested hashtag changes and urged publication.
 2026-11-24 brand requested contract and payment information form.
 2026-11-27 us provided contract details and requested brand billing details for Stripe invoice.
@@ -17,10 +15,11 @@ HISTORY:
 2026-12-06 us confirmed payment goes to a company account, provided the published video link, and sent the [amount]invoice billed to ViralVibe LLC.
 2026-12-06 brand stated their US entity does not process bank transfers, preferring PayPal or an alternative billing entity.
 2026-12-08 us requested details for the alternative billing entity to proceed with bank transfer and reissue the invoice.
+2026-12-10 us followed up on the pending invoice and requested payment status.
 
 BILLING: Brand has given company name (ViralVibe LLC). Invoice status: extra [amount]sent, waiting for payment.
 
-OPEN NOW: What is pending after the latest message, and say plainly who owes the next move: Waiting on brand: details of the alternative billing entity for bank transfer.
+OPEN NOW: Waiting on brand: details of the alternative billing entity for bank transfer.
 
 ## Links
 - [[Chris]]

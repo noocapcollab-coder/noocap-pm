@@ -1,7 +1,7 @@
 ---
 type: lead
 ---
-Deliverables: 1 Instagram Reel in English featuring ElevenLabs with 1 month usage rights (Partnership Ads)
+Deliverables: Same scope (as previously discussed)
 Contact Name: Masaki
 Next Step: Replied 2026-12-09, waiting on the brand
 Platforms: Instagram

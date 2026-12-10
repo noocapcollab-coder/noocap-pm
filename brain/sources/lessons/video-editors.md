@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Tag editors by their known Discord ID, not by searching their name
+When: A video is assigned to an editor and the Editor Ping posts 'Assigned to:'
+Do: Use the editor's saved Discord ID (Sumith, Prabal, Vicky, Parvez, Abhishek, Prateek); search the server only for a new editor
+Never: Never rely on Discord's member search alone: it only finds names that start with the query
+Seen 1 time(s). Source: Harsh correction.
+## A video sent back to an editor pings their channel, not only its old thread
+When: A card goes to 7- In Edit again for an editor who already has a Discord thread for that video
+Do: Post the "sent to you again" message in the video's thread and also a short line in the editor's channel that links to the thread. Every editor message tags the editor: "Assigned to: @Prabal" in the ping, the tag on PM notes in the thread (Harsh, Dec 10)
+Never: Never rely on a post inside an old thread alone: Discord auto-archives threads after 7 days and thread posts don't notify the editor
+Seen 1 time(s). Source: Harsh correction.
+## Notes that arrive after we sent a cut are notes on the cut, for the editor
+When: A brand or its client sends notes or asks for a small addition while the last thing we sent in the thread was a cut (draft video, revised cut) and the script was approved long ago
+Do: File it as video_feedback: the edit row goes to Changes with the notes in Brand Feedback, the board card goes to 8- Changes, the editor is alerted and the brand gets the fixed video_changes_ack
+Never: Never call it script_changes or send it to the script writer just because it talks about what the creator should show or say; only notes that name the script, sent while a script is the latest thing we sent, are script notes
+Seen 1 time(s). Source: System check.
 ## Feedback the brand points at (a doc link, "below", attached) goes to the editor after a cut, to the writer after a script
 When: A brand writes "please check the feedback here" with a Google Doc or other link, or says notes are below or attached, without spelling the notes out
 Do: Check the last thing we sent in the thread: a cut means the notes go to the editor (Video Intake to Changes), a script means they go to the script writer. A doc can gain new notes, so the same link sent again is still new feedback

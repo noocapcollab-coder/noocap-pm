@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-08, our last reply 2026-12-07.
+Last brand reply 2026-12-10, our last reply 2026-12-07.
 AGREED:
 Rate: Per deal fields.
 Deliverables: Per deal fields.

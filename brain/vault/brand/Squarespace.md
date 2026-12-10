@@ -5,17 +5,18 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: Squarespace is a website building and e-commerce platform. We work with them through their agency, Marigold Influence.
+WHO: Squarespace promotes Forma, a product developed by Squarespace, coming through Marigold Influence.
 
-CONTACTS: Gabbie Bradford (gabbie@marigoldinfluence.com) is the primary contact. Jordana Morfin (jordana@marigoldinfluence.com) is Director of Account and Project Management. Copy creators@marigoldinfluence.com and collab@buildroom.ai on all emails.
+CONTACTS: Gabbie Bradford, gabbie@marigoldinfluence.com, Marigold Influence; Jordana Morfin, jordana@marigoldinfluence.com, Director of Account and Project Management at Marigold; creators@marigoldinfluence.com, Marigold Influence. We copy collab@buildroom.ai.
 
-DEALS: Duncan: 1 dedicated YouTube Short (45-60s) for [amount]cross-posted to IG, TikTok, and FB; 6 months paid/organic usage; paid ads on YouTube run only from Squarespace channel; In Production; First draft due 12/9, go-live 1/19.
+DEALS:
+Duncan | 1 dedicated YouTube Short (45-60 seconds), cross-posted to Instagram, TikTok, and Facebook, [amount]6 months of paid and organic usage rights with paid YouTube ads run from Squarespace's own channel only | In Production | First draft due 12/11, private upload due 12/15, goes public 1/19.
 
-HOW THEY WORK: Concept approval is required before filming. Script notes include: name "Forma, a product developed by Squarespace" on first mention, then just "Forma"; avoid showing full devices or device logos; no "iPhone" mentions; show clear close-ups of features with text overlays. Content must demonstrate the user flow from description to agent draft to approval. Forma access is granted via tryforma.com/new using noocaptools@gmail.com.
+HOW THEY WORK: Concept must be approved before filming. Spoken CTA is "Try Forma now" in creator's own words. First mention must name Forma, a product developed by Squarespace, then just Forma after that. Do not show the full phone or computer, logos, or say iPhone. Show close-ups of features and add text overlays as headlines. Send caption with the video, leaving a spot for the tracked Forma link. Forma login is tryforma.com/new using noocaptools@gmail.com.
 
-WATCH OUT: Do not film before concept approval. Do not include device branding. Ensure signature pages are complete (SOW and agreement signature blocks).
+WATCH OUT: None listed.
 
-OPEN NOW: We owe: Signed page 14 of the agreement, Duncan's confirmation of Forma login once access is active, and the first draft video. Brand owes: Resolving the technical issue preventing Forma access for noocaptools@gmail.com.
+OPEN NOW: Waiting on brand to fix and grant Forma access for noocaptools@gmail.com and send the countersigned agreement.
 
 
 ## Links

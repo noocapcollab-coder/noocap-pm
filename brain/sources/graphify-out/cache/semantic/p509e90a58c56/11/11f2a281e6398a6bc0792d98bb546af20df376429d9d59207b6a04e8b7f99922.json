@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_natuamora_natuamora", "label": "Natuamora", "file_type": "document", "source_file": "brands/natuamora.md"}], "edges": [{"source": "brands_natuamora_natuamora", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/natuamora.md"}], "hyperedges": []}

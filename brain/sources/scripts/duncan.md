@@ -17,6 +17,18 @@ Hook:
 ### Posted to TikTok (Dec 9, 2026, 8:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7717312507362184461
 
+## 2026-12-10 Claude for Content - selfscale
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+    A faceless finance channel pulled in close to 6 million views in its first nine days, and you can now build something just like it inside Claude.
+    Hook 2:
+    You can now turn Claude into a faceless cartoon studio that pulls in views and turns them into buyers, and almost nobody is using this strategy yet.
+    Body:
+    So here's the deal: there's a channel called Paper Billions that pulled in close to 6 million views in its first nine days with just five uploads, and it's all finance, which is one of the highest-paying niches on YouTube. Now think about it, if you've got a finance SaaS or anything finance-related to sell, views like that can pay you in ad revenue and bring in buyers for your product at the same time. You can make something similar super easily, because you just pick a trending finance story like a market crash or a big IPO and Claude turns it into a script, and then my Claude skill renders the full cartoon video without you ever showing your face. You don't have to stitch together a bunch of tools for the buyer side either, because all you do is connect Self Scale to Claude so it pulls in your post data and shows you which videos are bringing in buyers, which is pretty freaking cool.
+    CTA:
+    Comment CARTOON and I'll send you the skill plus the Self Scale setup.
+    CAPTION CHECK (Claude, Dec 7): I couldn't confirm "close to 6 million views in its first nine days with five uploads". Public channel data shows Paper Billions at about 7.2 million total views from around ten videos, so the copy says "more than 7 million views from about ten videos". I also added "This isn't financial advice" because it's finance content. Please check the spoken hook.
+
 ## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -216,19 +228,3 @@ Comment DISTILL and I'll send you the full setup guide.
 
 ### Posted to TikTok (2 Dec 2026, 7:05 AM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7714514011617840398
-
-## 2026-11-30 PAPERCRAFT CLAUDE ANIMATION
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Someone just dropped a free Claude skill on GitHub that turns any idea into a paper pop-up animation, and you can install it in about ten seconds.
-    Hook 2:
-A new Claude skill turns one sentence into a paper pop-up animation, hinges and all.
-    Body:
-So here's the deal. You drop this new skill into Claude Code with one line from the GitHub repo, then you describe any pop-up scene you want, like a lighthouse town waking up at dawn as a vertical reel. Claude cuts the whole set out of paper, hinges the parts that need to move, drops in soft shadows and swings a tiny miniature camera through the scene. The wild part is none of this runs through an image generator. It's all code underneath, which means you can nudge a hinge or a shadow and it rebuilds the frame on the spot. Pretty freaking cool.
-    CTA:
-Comment PAPER and I'll send you the GitHub link.
-    This is most likely the repo: https://github.com/xikhar/papercraft
-
-
-### Posted to TikTok (30 Nov 2026, 11:04 PM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7714019265887636750

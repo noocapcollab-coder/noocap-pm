@@ -5,30 +5,20 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: PromoCut, an app providing video editing and translation features. They come to us through their agency, Quil Media.
+WHO: PromoCut is an app offering video editing and translation features. They work through an agency called Quil Media.
 
 CONTACTS:
-Nicole Rodrigues, nicole@quilmedia.com, Quil Media
-Hamza Tariq, hamza@quilmedia.com, Quil Media
-Thread CC: partnerships@ninjaaitools.com
+Nicole Rodrigues, nicole@quilmedia.com, agency (Quil Media), signs as Nicole / Nicole Rodrigues, must be copied with partnerships@ninjaaitools.com and hamza@quilmedia.com.
+Hamza Tariq, hamza@quilmedia.com, agency (Quil Media), signs as Hamza, must be copied.
 
 DEALS:
-PromoCut x Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval target 2026-11-13, go-live 2026-11-16 (timeline ongoing)
+Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval target 2026-11-13, go-live 2026-11-16 (dates shifted due to revisions).
 
-HOW THEY WORK:
-Script approval via shared Google Doc before production begins.
-Draft videos are submitted for review via Frame.io links in the email thread. First and second versions should be shared separately for easy comparison.
-Product demonstrations must be prominent with minimal B-roll, including screen recordings showing the actual editing process and translation workflow (choosing a language and hearing a couple of seconds of the translated clip) inside the PromoCut app.
-Access to the Pro Plan for recording is provided via app redeem links (activated via noocaptools@gmail.com). Web version is accessed at app.promocut.com.
-Unique assigned tracking link to use in caption or bio: https://dg887.app.link/ninjaaitools-nov
-Tag @withpromocut and include required campaign hashtags.
-Send the live post URL and ad code if applicable after publishing.
+HOW THEY WORK: Draft videos are reviewed via Frame.io links shared in the email thread. Feedback is provided by the agency/client. Posting rules: use unique assigned tracking link in caption or bio (https://dg887.app.link/ninjaaitools-nov), tag @withpromocut, include campaign hashtags, and send the live post URL and ad code once published. Tool access: app accessed via web at app.promocut.com, Pro Plan access granted to noocaptools@gmail.com.
 
-WATCH OUT:
-None noted.
+WATCH OUT: None stated.
 
-OPEN NOW:
-We owe: to incorporate the final translation adjustment (showing language selection and hearing a couple of seconds of the translated clip) and submit the final video version to Nicole Rodrigues at Quil Media.
+OPEN NOW: Editor Prateek needs to add the language pick and a few seconds of translated audio to the video, then send the final cut to Nicole.
 
 ## Decisions from Harsh
 - 2026-11-13: Brand asked: Clarify whether the redemption link works for filming the demo on noocaptools@gmail.com or if direct account access is needed; confirm receipt and status; proceed to filming if access is sufficient · Harsh answered: Brad x promo cut changes

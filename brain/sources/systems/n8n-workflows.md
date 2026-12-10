@@ -70,3 +70,6 @@ Active. Pulls creators' social video stats into Content OS.
 
 ## NOOCAP — PM watchdog (is Vercel up?)
 Active. Every 15 minutes checks the PM on Vercel is answering and its heartbeat ran in the last 35 minutes; posts to Discord alerts once if not, and again when it's back.
+
+## NOOCAP — Reel intake (DM → Notion card)
+Active. Called by Hooked (@harshhh__ai) when Pratham shares a reference reel for a creator: makes the card on that creator's Notion board (title, REF, transcript, 3- Transcript, PERSONAL) and returns its link.

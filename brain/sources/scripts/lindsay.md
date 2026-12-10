@@ -2,6 +2,16 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-09 10K AI WEBSITE
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON-SCREEN HOOK] - NOT TO BE SPOKEN
+    How my [amount] AI website books clients
+    [BODY — cold open]
+    At eleven p.m., a driver uploads a photo of the dent in her bumper to a body shop's website, and an estimate agent gives her a repair range and asks which day she can drop the car off. Ninety seconds later, a booking agent texts her and locks in a slot for Thursday morning. The night before, a reminder agent sends her two repairs just like hers along with a quick clip of the paint booth, so she pulls in already sold. By the time she hands over the keys, a parts agent has ordered the bumper and a scheduling agent has a technician ready to start. After pickup, a review agent asks how it went, and once that review lands, a content agent turns the before-and-after into a post that an SEO agent pushes into Google and ChatGPT, so the next driver with a dented bumper finds this shop first.
+    Here's the thing — agencies charge ten grand for a website, and this one actually runs the business after the click.
+    [CTA]
+    Comment "BUILD" below and I'll send you the whole stack.
+
 ## 2026-12-09 30 BEST CLAUDE PLUGINS
 Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK 1]
@@ -126,39 +136,3 @@ Follow me so the DM can reach you.
 #claudecode #webdesign #claudeai #aitools #figma
     TikTok caption:
     Claude stops building the same purple AI website once you give it some taste, a couple of free design skills and a browser s
-
-## 2026-12-03 COPY ANYONES EDITNG STYLE
-Type: PERSONAL. Creator: [[Lindsay]].
-[ON SCREEN HOOK]
-Steal any creator's editing style
-    [HOOK 1]
-    Someone just dropped a Claude skill that clones any creator's editing style from one link, and it's honestly scary how close it gets.
-    [HOOK 2]
-    There's a Claude skill that can look at any creator's video and rebuild their editing style from scratch, and I tested it on my favorite creator last night.
-    [BODY]
-    You find a creator whose edits you love, paste their YouTube, Reel or TikTok link into Claude Code and type slash style, then let it run overnight, and when you wake up their whole look is sitting in your folder as a preset. What it's doing while you sleep is going through the video one edit at a time every cut, every transition, every graphic mapping it all out and rebuilding each one from scratch using HyperFrames.
-    Then you drop your brand colors onto that preset, and your next ten videos already look just like that creator's edits.
-    [CTA]
-    Comment "STYLE" below and I'll send you the skill. 
-
-    - Keyword: STYLE
-    - Guide: https://noocap.notion.site/Copy-Style-Guide-427508e99dda813d9cd1e9c2b6f8dbbc
-    Instagram / Facebook caption:
-    Find a creator whose editing you love, paste their video link into Claude Code, and this free skill studies it frame by frame and then makes you a brand new example in that same style. You can ask it to swap in your own brand colors, so you end up learning how great editors build their look instead of guessing. Comment "STYLE" and I'll send you the skill.
-Follow me so the DM can reach you.
-#claudecode #videoediting #contentcreator #aitools #hyperframes
-    TikTok caption:
-    Paste a creator's video link into Claude Code and this free skill copies their editing style into a brand new example video you can put your own colors on.
-Get the fre
-
-## 2026-12-01 GOOGLE OPEN SOURCE: ARTEMIS
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK]
-Google quietly dropped a free tool that puts a real Android phone under your AI agent's control, with just plain English commands.
-    [BODY]
-Here's how it works. Give it a command like "open the camera and send me a photo," and it taps through the phone for you. Or something bigger — "install my app, log in, and screenshot anything that breaks during checkout." There's an MCP server, so it runs inside Claude Code, Cursor and most other agents. You get a quick mode for small taps and a pro mode that plans everything out and checks its own work. Google says it finishes over ninety-nine percent of tasks on one of the top Android tests out there. It's called Artemis, Google hosts it on their own GitHub, and it's completely free.
-    [CTA]
-Comment "LINK" below and I'll send you the GitHub repo. 
-
-    - TikTok: https://www.tiktok.com/@lindsaygonzales_ai/video/7715049552654634254
-    - YouTube Shorts: https://www.youtube.com/watch?v=6oKRAwV6mpo (Zernio post 6b115cb794aa0f5dbba85f4a)

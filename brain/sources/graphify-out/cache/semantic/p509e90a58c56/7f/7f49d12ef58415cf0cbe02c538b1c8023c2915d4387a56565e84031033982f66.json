@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_geelark_geelark", "label": "GeeLark", "file_type": "document", "source_file": "brands/geelark.md"}], "edges": [{"source": "brands_geelark_geelark", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/geelark.md"}], "hyperedges": []}
