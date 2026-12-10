@@ -45,3 +45,20 @@ test('morning lines say how long each contract has waited', () => {
   assert.equal(lines[1], 'Panda Security × Chris · waiting since today · with the creator');
   assert.equal(ageDays('2026-11-12T00:27:00Z', now), 2);
 });
+
+// Bug hunter, Dec 10: a HelloSign email's HTML loads its fonts from cdn.hellosign.com, and those font files were taken as
+// the "sign link". The WhatsApp contract message listed ".../fonts/atlasgrotesk-regular-web.woff" instead of the real
+// signing page, and the once-per-contract key became that font URL (the same in every HelloSign email), so the next
+// HelloSign contract within a day would have been skipped as "already sent".
+test('font, image and stylesheet files on an e-sign CDN are never the sign link (HelloSign, Dec 9)', async () => {
+  const { contractKey } = await import('../lib/inbox.js');
+  const html = '<style>@font-face{font-family:Atlas;src:url(https://cdn.hellosign.com/46128ab8d5f986a18dc51f6369d603f184c28988/fonts/atlasgrotesk-regular-web.woff) format("woff")}@font-face{src:url(https://cdn.hellosign.com/46128ab8d5f986a18dc51f6369d603f184c28988/fonts/atlasgrotesk-bold-web.woff2)}</style>'
+    + '<img src="https://cdn.hellosign.com/46128ab8d5f986a18dc51f6369d603f184c28988/images/email/logo.png">'
+    + '<a href="https://app.hellosign.com/sign/9f2c1e7d0b4a4c6e8f1a2b3c4d5e6f70?token=abc">Review &amp; Sign</a>';
+  const email = { threadId: 't1', text: 'Gabbie Bradford has requested your signature on Squarespace Creator Agreement. Review & Sign', html, attachments: [] };
+  const c = contractIn(email);
+  assert.deepEqual(c.links, ['https://app.hellosign.com/sign/9f2c1e7d0b4a4c6e8f1a2b3c4d5e6f70?token=abc']);
+  assert.equal(contractKey(c, email), 'app.hellosign.com/sign/9f2c1e7d0b4a4c6e8f1a2b3c4d5e6f70');
+  // An email whose only e-sign URLs are its own fonts and logo has no sign link at all
+  assert.equal(contractIn({ text: 'Thanks for the update!', html: '<style>src:url(https://cdn.hellosign.com/x/fonts/a.woff)</style><img src="https://cdn.docusign.net/x/logo.png">', attachments: [] }), null);
+});
