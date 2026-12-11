@@ -13,7 +13,7 @@ import { hookAllowed } from '../lib/hook.js';
 
 // The PM's own hook secret (held by n8n, never the dashboard password) may do the few things Harsh asks Claude to do
 // for him: send an approved draft and raise-and-send an invoice (Harsh, Nov 28: "that's your job not mine")
-const HOOK_ACTIONS = ['send', 'script-changes', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf', 'invoice-drop-manual-bank', 'client-calls-now', 'founder-todos-now', 'payment-thanks', 'video-changes', 'ack-reply'];
+const HOOK_ACTIONS = ['send', 'script-changes', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf', 'invoice-drop-manual-bank', 'client-calls-now', 'founder-todos-now', 'payment-thanks', 'video-changes', 'ack-reply', 'wa-drop-contract'];
 
 export default async function handler(req, res) {
   const peek = req.method === 'POST' ? (typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body || '{}'); } catch { return {}; } })() : req.body || {}) : {};
@@ -32,6 +32,8 @@ export default async function handler(req, res) {
     if (req.method !== 'POST') return res.status(405).json({ error: 'GET or POST' });
     const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {};
     const { id, action, subject, body: text, to, cc } = body;
+    // Cancel a contract still queued for a closed WhatsApp chat (it wasn't a contract)
+    if (action === 'wa-drop-contract') { const W = await import('../lib/whatsapp.js'); return res.status(200).json({ dropped: await W.dropQueuedDocs(body.match) }); }
     if (action === 'founder-todos-now') {
       const F = await import('../lib/foundertodos.js');
       try { return res.status(200).json(await F.runFounderTodos(Date.now(), { forceRemind: !!body.remind })); } catch (e) { return res.status(200).json({ error: e.message }); }
