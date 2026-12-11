@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A held follow-up never stops a script, brief or contract chase for good
+When: A follow-up for a script, brief or contract the brand owes us on an agreed deal was held by the second check and sits in Approvals
+Do: After a day, retire the held follow-up and write a fresh one, so the brand is still chased every 3 days until they answer, also while they say it is with their client
+Never: Never let one held follow-up block every later chase on the deal
+Seen 1 time(s). Source: System check.
+## A brief or campaign guide PDF is never a contract
+When: A brand sends PDFs named brief / guide / guideline / deck, or a PDF whose only legal wording is 'terms and conditions'
+Do: File it as the brief; send the brief acknowledgement only
+Never: Never save it to CONTRACTS, send it to WhatsApp to sign, or reply 'thanks for sending the contract, we'll review and sign it'
+Seen 1 time(s). Source: Harsh correction.
 ## Stop chasing an address that bounced
 When: A follow-up or chase is due on a deal and our last email in its thread came back as a bounce (Delivery Status Notification, address not found), with no brand email since
 Do: Skip the follow-up, set the deal's Next Action to a Needs-you asking Harsh for a working contact (or to close the deal), and wait for him or for the brand to write again
@@ -106,7 +116,7 @@ Seen 1 time(s). Source: Draft rejected.
 When: Deciding whether to chase a brand that told us when it would answer or asked us to wait for its go-ahead
 Do: Wait until the time the brand named has fully passed (the end of the week it named, the event it named, its own confirmation) before any follow-up.
 Never: Chase on the first day of the window the brand gave ('early next week'), chase a brief the brand said comes later, chase a go-ahead the brand said it will give, or chase a project the brand paused ('I'll reach out as soon as I have an update').
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Do not send redundant replies to already addressed brand inquiries
 When: Drafting a response to a brand email that follows an existing confirmation or answer.
 Do: Check the thread for an existing response or confirmation before drafting any reply. If the brand's inquiry was already addressed or the information was already provided, drop the draft.
@@ -216,7 +226,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A guard takes made-up details, filler or a foreign link out of a draft and little is left, or a reply is written to a brand email that only acknowledges something or asks for a fact only Harsh has
 Do: Write the email again saying what it is for and leave out only the part we have no facts for; the missing fact goes to Harsh. If the brand only acknowledged ("sounds good", "thanks for the update"), write no reply at all. If the brand asked for something only Harsh has (an account email, a date), ask Harsh instead of sending thanks.
 Never: Never save or send a draft whose body is just 'Hi X,' and 'Best, X's Team', or only 'thanks for X / great news / we'll keep an eye out / we look forward / we saw your message / it was a pleasure or great working with you / we enjoyed working with you / we'd love to collaborate again'
-Seen 5 time(s). Source: System check.
+Seen 6 time(s). Source: System check.
 ## A draft the last send check refuses goes to Harsh once, it is not retried forever
 When: Autopilot tries to send a waiting draft and a pre-send check refuses it ("Not sent: ...", e.g. the scripts already went, someone already replied, wrong amount)
 Do: Mark the draft Needs you with the reason the check gave and post one hold card, so Harsh decides and Approvals stops saying it will send on its own
@@ -451,7 +461,7 @@ Seen 1 time(s). Source: System check.
 When: Replying in a thread where the brand's latest email changes the subject (hands payment to a colleague, pitches a new brand, asks a rate)
 Do: Read the newest message first. Greet and address whoever wrote it, answer exactly what it asks, and send a rate or new-brand question to Harsh (it opens its own Inbound deal).
 Never: Answer an older question nobody asked again, greet someone who did not write, or skip the question the brand actually asked.
-Seen 9 time(s). Source: System check.
+Seen 10 time(s). Source: System check.
 ## Copy the deal's full Thread CC on every draft
 When: Writing any email to a brand, including a resend from a creator's inbox
 Do: Put every address in the deal's Thread CC into Cc, plus noocapcollab when the brand was asked to reply all.
@@ -496,4 +506,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 34 time(s). Source: Rulebook.
+Seen 35 time(s). Source: Rulebook.

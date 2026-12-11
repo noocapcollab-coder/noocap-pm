@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-11-25, our last reply 2026-11-26.
+Last brand reply 2026-11-25, our last reply 2026-12-11.
 AGREED:
 Rate: [amount]Deliverables: 1x Instagram Reel
 Usage rights: 30 days of Partnership Ads
@@ -18,6 +18,7 @@ HISTORY:
 2026-11-23 brand: confirmed Mateo handling script feedback
 2026-11-25 brand: Mateo confirmed script is pending client approval
 2026-11-26 us: acknowledged feedback wait
+2026-12-11 us: followed up on script status
 
 BILLING:
 Company: CORD Creations

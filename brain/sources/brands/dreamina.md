@@ -3,29 +3,25 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Dreamina, an AI tool/platform. They come to us through an agency named Katlas Media (and another contact via ViralVibe LLC).
+WHO: Dreamina, an AI tool (agency: Katlas Media / ViralVibe).
 
 CONTACTS:
-Jenny Guo, jenny@viralvibe.llc, representing ViralVibe LLC, signs/handles billing. Camila, Charlotte, Emma copied.
-Kepan, outreach@katlasmedia.com, representing Katlas Media, writes to us and reviews content. Siyu and Silvia copied. Xinyue Wei (admin@katlasmedia.com) is the contact person for billing.
-Chris Cordero (creator), collab@chriscordero.net.
+Jenny Guo, jenny@viralvibe.llc, ViralVibe (agency)
+Kepan, outreach@katlasmedia.com, Katlas Media
+Siyu, siyu@katlasmedia.com, Katlas Media (CC)
+Silvia, silvia@katlasmedia.com, Katlas Media (CC)
+Xinyue Wei (admin@katlasmedia.com), Katlas Media billing contact
 
 DEALS:
-Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount]USD | Invoiced | Published Nov 18, 2026.
-Chris | 1 video posted on TikTok and Instagram (Unlimited Seedance campaign) | [amount]USD | Posted | Draft reviewed Dec 2026, awaiting publish/invoice.
-Chris | Pre-made videos (7-day one link for DMChat), 60-day ad code | [amount]USD | Paid | Invoiced Nov 1, 2026, Paid Nov 28, 2026.
+Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Invoiced | Published Nov 18, 2026
+Dreamina x Chris | 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok | [amount] | Invoiced | Published Dec 11, 2026
+Dreamina x Chris | pre-made videos (7-day one link for DMChat), 60-day ad code | [amount] | Paid | Published Oct 2026
 
-HOW THEY WORK:
-For Katlas Media campaigns, script review is sometimes required or waived (Kepan waived it for the Unlimited Seedance campaign). Videos are filmed from the brief, drafts are reviewed via Frame.io links (e.g., https://f.io/HOY35pOX), and logo/voiceover/subtitle adjustments are made if requested. Required hashtags must be included and spelled correctly: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner. Specific tracking links must be used. Videos are posted on TikTok and Instagram.
-Billing details required by Katlas Media include company name, tax ID/EIN, registered address, billing email, and contact person.
+HOW THEY WORK: Deliverables posted on Instagram. Some campaigns require script review before filming, others go straight from brief to video draft review. Includes tracking links, specific campaign hashtags, and logo/watermark requirements. Invoices are billed to the provided company details and sent via Stripe link or direct bank transfer/PayPal details.
 
-WATCH OUT:
-ViralVibe's US entity does not process direct bank transfers and prefers PayPal or an alternative billing entity.
-Katlas Media requested a 9-digit ACH routing number (e.g., 211370150) for bank transfers.
+WATCH OUT: Payment issues with entity mismatch (US entity vs bank transfer preference).
 
-OPEN NOW:
-For the ViralVibe deal ([amount]), we are waiting on the brand to provide details of the alternative billing entity for bank transfer so we can reissue the invoice.
-For the Katlas Media Unlimited Seedance deal ([amount]), we owe the brand the live post link and the invoice (since billing details have now been provided by Katlas Media Limited).
+OPEN NOW: Waiting on brand (Jenny Guo / ViralVibe) for alternative billing entity details to settle the pending [amount]invoice. Waiting on brand (Katlas Media) for payment of the [amount]invoice sent on Dec 11, 2026.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-11)
 Last brand reply 2026-12-06, our last reply 2026-12-10.
@@ -47,9 +43,9 @@ BILLING: Brand has given company name (ViralVibe LLC). Invoice status: extra [am
 
 OPEN NOW: Waiting on brand: details of the alternative billing entity for bank transfer.
 
-## Deal with [[Chris]] (Posted, opened 2026-11-08)
-Last brand reply 2026-12-10, our last reply 2026-12-09.
-AGREED: Rate [amount]. Deliverables: 1 video posted on TikTok and Instagram (Unlimited Seedance campaign); script review waived by Kepan on Dec 1. Usage rights, payment terms: not specified.
+## Deal with [[Chris]] (Invoiced, opened 2026-11-08)
+Last brand reply 2026-12-10, our last reply 2026-12-11.
+AGREED: Rate [amount]. Deliverables: 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok. Usage rights, payment terms: not specified. Agreed dates: none specified.
 
 HISTORY:
 2026-11-20 brand: proposed [amount]for the Unlimited Seedance campaign.
@@ -61,10 +57,11 @@ HISTORY:
 2026-12-09 brand: asked to publish with the tracking link and hashtags, and requested the live post link.
 2026-12-09 us: confirmed posting soon, asked for billing details.
 2026-12-10 brand: provided billing details.
+2026-12-11 us: sent the live Instagram link and Stripe invoice for [amount].
 
-BILLING: Brand has given billing details (Katlas Media Limited, admin@katlasmedia.com, 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780). Invoice status: not yet invoiced.
+BILLING: Brand has given billing details (Katlas Media Limited, admin@katlasmedia.com, 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780). Invoice status: Stripe invoice sent for [amount]unpaid.
 
-OPEN NOW: We owe: the live post link and invoice.
+OPEN NOW: Waiting on brand: payment of the invoice.
 
 ## Deal with [[Chris]] (Paid, opened 2026-09-28)
 Last brand reply 2026-12-07, our last reply 2026-12-07.
@@ -82,7 +79,7 @@ OPEN NOW: nothing. Kepan's Dec 7 emails are about the new campaign and live on B
 
 ## Inbound leads
 - Deliverables: One short-form video cross-posted to YouTube Shorts, Instagram, and TikTok · Contact Name: Vera · Next Step: Replied 2026-12-08, waiting on the brand · Platforms: YouTube Shorts, Instagram, TikTok · Last Our Email: 2026-12-08 · Last Brand Email: 2026-12-08 · Thread Subject: [Collaboration Opportunity] Dreamina | New AI Model Launch · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: vera@photuramedia.com
-- Deliverables: 1 video cross-posted on IG Reels and TikTok, 7-day link in bio, 30-day usage rights · Contact Name: Liu · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: Instagram, YouTube · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-09 · Thread Subject: Paid Collaboration Invitation from Dreamina · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: hannah@katlasmedia.com
+- Deliverables: 1 dedicated video, 30-day link in bio, 30-day promo code, usage rights · Contact Name: Liu · Next Step: Replied 2026-12-11, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-11 · Last Brand Email: 2026-12-11 · Thread Subject: Chris Cordero | AI Educator & Creator  x Paid Instagram Collaboration with Dreamina · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: lori@mcn.noxinfluencer.com
 - Deliverables: 1 Instagram Reel · Contact Name: Xponential · Next Step: Replied 2026-12-04, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-04 · Last Brand Email: 2026-12-03 · Thread Subject: Paid Collaboration with ByteDance · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: creator@xponential-lab.com
 - Deliverables: 1 Instagram Reel with 90-day ad code and DM automation · Next Step: Replied 2026-11-27, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-27 · Thread Subject: Paid Instagram Collaboration Opportunity | Dreamina AI Drama studio · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: leqee.mkt@gmail.com
 - Deliverables: 1 x Instagram Reel, 1 x TikTok cross-post, 30-day global ad usage, 3-day Link in Bio · Contact Name: Trisha · Next Step: Replied 2026-11-30, waiting on the brand · Platforms: Instagram, TikTok · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-27 · Thread Subject: thechriscordero x Dreamina - Instagram | Collaboration Opportunity · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: trisha@contentlab.xyz

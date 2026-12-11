@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A payment chase only asks for an invoice that went out and is still unpaid
+When: Writing any payment chase on a deal billed in parts (one invoice per video or per payment), or after the brand sent proof that it paid
+Do: Chase only the invoice part that was actually sent and is still open, with that part's number and amount. If the brand sent payment proof after the invoice, nothing is chased: tell Harsh the money is in so he can mark it paid in Stripe
+Never: Never chase the deal's full rate or a Stripe draft that was never sent, never ask for money for a video that is not made or invoiced yet, and never chase an invoice the brand already showed proof of paying
+Seen 1 time(s). Source: System check.
+## An email the PM sends on its own never skips a Needs you hold
+When: Any new code path that sends a brand email by itself (auto-send of invoices, cuts, scripts, chases)
+Do: Send through autoSend (lib/outbox.js), which holds a draft whose Why starts with Needs you and runs autoHoldReason; keep approveAndSend for Harsh's own Send tap
+Never: Call approveAndSend from a heartbeat or any automatic step, because it sends whatever the draft's flags say
+Seen 1 time(s). Source: System check.
+## A posted sponsor video sends its invoice and live link on its own
+When: A sponsor deal is Posted, its live link is on the card or deal, and the brand's billing details are in
+Do: Raise the invoice and send it with the live link in the brand's thread straight away; tell Harsh once on Discord. If a check stops it, leave it in Approvals and tell Harsh what's missing
+Never: Never park a posted sponsor invoice in Approvals waiting for a tap when every check passes
+Seen 1 time(s). Source: Harsh correction.
 ## The invoice check must not stop a correct partial invoice or a company the brand sent in a file
 When: An invoice covers some of the videos on a multi-video deal, or the billed-to company came from the brand's template, contract or attachment
 Do: Count the videos whatever words describe them, accept an amount the brand itself asked for, and accept billing details whose source is a file the brand sent

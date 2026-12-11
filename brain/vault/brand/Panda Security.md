@@ -5,26 +5,22 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Valeri]].
 ## Brand wiki (from every email with them)
-WHO: Panda Security, an internet security and antivirus software brand, coming to us through agency Lua Group (also referred to as Numucorp Spain S.L.).
+WHO: Panda Security, coming through agency Lua Group.
 
 CONTACTS:
-Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group, signs as Camila.
-Lucia Fernandez, lucia.fernandez@luagroup.com, Lua Group colleague.
-Francisca Vitoria, francisca.vitoria@luagroup.com, Lua Group colleague.
-no-reply@luagroup.com, business@luagroup.com, cc addresses.
-noocapcollab@gmail.com, our agency address to be copied on threads.
-collab@chriscordero.net, creator Chris Cordero contact.
-collab@valchy.ai, creator Valeri contact.
+Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group, signs as Camila or Camila Molares, copy no-reply@luagroup.com, business@luagroup.com, collab@chriscordero.net, collab@valchy.ai, and noocapcollab@gmail.com.
+Lucia Fernandez, lucia.fernandez@luagroup.com, Lua Group.
+Francisca Vitoria, francisca.vitoria@luagroup.com, Lua Group, signs as Francisca.
 
 DEALS:
-Panda Security x Chris | Script Approved | Deliverables, rates, terms, and dates not documented in email chain | Script approved, video submitted for client review
-Panda Security x Valeri | Price Agreed | One horizontal video, one vertical video, one cover photo for [amount]USD (UGC content, not posted on creator pages) | Declined | Profile not approved by client on December 10, 2026
+Panda Security x Chris | Script approved, video submitted | stage Script Approved | channel Email
+Panda Security x Valeri | [amount]USD for one horizontal video, one vertical video, and one cover photo (UGC, not posted on creator pages) | stage Price Agreed (Declined by client) | 2026-10-01 to 2026-12-10
 
-HOW THEY WORK: Script approval and video review submissions are coordinated directly through the Panda Security app, though email updates should also be provided to avoid communication gaps.
+HOW THEY WORK: Coordination happens through the Panda Security app for submissions and reviews. Campaign inquiries go to community@luagroup.com and billing inquiries to finance@luagroup.com.
 
-WATCH OUT: Miscommunication can happen if video submissions and review status updates are handled exclusively in the Panda Security app without notifying the agency team over email. Always keep email threads updated alongside app actions.
+WATCH OUT: Do not rely solely on app submissions without email updates, as the brand may miss notifications and assume unresponsiveness. Automated replies from Lua Group direct campaign matters to community@luagroup.com and billing to finance@luagroup.com.
 
-OPEN NOW: Waiting on brand: client video review and feedback for the Chris deal.
+OPEN NOW: Chris deal: waiting on brand for client video review and feedback. Valeri deal: nothing pending as the client declined the profile.
 
 
 ## Links

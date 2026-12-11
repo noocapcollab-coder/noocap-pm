@@ -17,6 +17,29 @@ Hook:
 ### Posted to TikTok (Dec 9, 2026, 8:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7717312507362184461
 
+## 2026-12-10 AD - VIRAL VIDEOS WITH CLAUDE
+Type: PERSONAL. Creator: [[Duncan]].
+On-screen hook (over the open):
+    Claude animated all 10 of these
+    Visual open (0–4s): REFERENCE FOR THIS: https://www.instagram.com/p/DfZ_iPdttLt/
+    - Paper Cutout
+    - Stained Glass
+    - Neon Synthwave
+    - Watercolor
+    - Blueprint
+    - Origami
+    - Game Boy
+    - Chalkboard
+    - Low Poly
+    - Glitch VHS
+    Hook (Duncan on camera, right after the cut):
+    Everything you just saw, Claude animated in ten different styles from one single prompt, and I was a motion designer for brands like Apple and PlayStation for over 15 years, so this still feels insane to me.
+    Body:
+    So here's the deal. Each one is a single HTML file Claude writes in code, with no image or video model anywhere in it. [Cut to screen recording of the prompt] You paste in one prompt, and the only line you change is the style, so a paper cutout turns into stained glass or a Game Boy game by swapping one word. [Back to camera] Inside Claude Code Club you get the starter version of my editing skill and my full course on how Claude edits video, so you can turn these into finished reels alongside 12,000+ members building and selling with Claude Code.
+    CTA:
+    Comment CCC and I'll send the prompt right over, plus an invite to Claude Code Club.
+    CAPTION CHECK (Claude, Dec 10): the script says Claude Code Club has "12,000+ members", which I couldn't confirm from a public source, so the copy leaves the number out. Please check the voiceover. The "no image or video model" line describes how the prompt works and is kept.
+
 ## 2026-12-10 Claude for Content - selfscale
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -28,6 +51,18 @@ Hook 1:
     CTA:
     Comment CARTOON and I'll send you the skill plus the Self Scale setup.
     CAPTION CHECK (Claude, Dec 7): I couldn't confirm "close to 6 million views in its first nine days with five uploads". Public channel data shows Paper Billions at about 7.2 million total views from around ten videos, so the copy says "more than 7 million views from about ten videos". I also added "This isn't financial advice" because it's finance content. Please check the spoken hook.
+
+## 2026-12-11 FULL AI AGENCY
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+This free GitHub repo is an entire marketing agency that plugs straight into Claude Code. We are talking web designers, ad writers, Reddit community agents, the full roster.
+    Hook 2:
+A new open-source repo already past a hundred thousand GitHub stars just dropped a full stack of specialist agents you plug into Claude Code.
+    Body:
+So here's the deal. Inside this repo is a whole lineup of specialist agents, from front-end developers who actually build your pages to Reddit community agents that know how to work a subreddit, and each one comes with its own personality and its own way of getting the job done. It plugs straight into Claude Code, and it even ships with a desktop app that installs the whole team on your laptop with a click, which is pretty freaking cool. Rather than paying monthly seats for some bloated SaaS tool, you own the whole stack outright. The repo is called The Agency, it's completely open source, and it's sitting at well over 100,000 stars.
+    CTA:
+Comment AGENCY and I'll send you the repo link.
+    CAPTION CHECK (Claude, Dec 10): the repo (msitarzewski/agency-agents) has about 171k stars, so "well past 100,000" holds, but it's been around for months, so I dropped "just dropped" from Hook 2 in all copy. Please check the on-screen text.
 
 ## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
@@ -197,34 +232,3 @@ Comment FIGURE and I'll send you the repo link.
 
 ### Posted to TikTok (2 Dec 2026, 11:04 PM IST, Hook B, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7714761234666556686
-
-## 2026-12-01 FUNDING SKILLS
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-A Claude skill with 11 agents can now run the entire fundraising process for you and just hand you the investor call.
-    Hook 2:
-
-1. You never have to chase a billionaire VC for funding again, because this Claude skill with 11 agents does all the chasing for you.
-    Body:
-So here's the deal. This one Claude skill ships with 11 agents, and every one of them owns a different piece of fundraising. One tears apart your competitors and finds their weak points. Another pulls a shortlist of investors that actually match your idea. A third turns your rough idea into a full business plan and a pitch deck. And the closer is where it gets wild. That agent writes personalized outreach to every investor, runs the back and forth, chases the follow-ups, and only taps you on the shoulder when a call is on the calendar. You install it by pasting one link inside Claude Code. Pretty freaking cool.
-    CTA:
-Comment FUND and I'll send you the install link.
-
-### Posted to TikTok (2 Dec 2026, 3:04 AM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7714452078529219853
-
-## 2026-12-01 SKILL DISTILL - CLAUDE TEACHES OPEN SOURCE MODEL
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-The latest Claude skill quietly teaches your free open-source model to do Claude's exact job.
-    Hook 2:
-Claude just killed Claude, because this free repo makes Claude teach an open-source model to do its exact job.
-    Body:
-So here's the deal. All the repetitive work you've been burning Opus and Fable credits on can now run on a cheap open-source model, and Claude is the one training it. Once Claude Code finishes a job, you run the skill and point it at a model like Qwen or DeepSeek. Claude writes up what it just did as a skill and watches the open-source model try it on its own, grading every attempt against its own answer. Whenever the smaller model gets something wrong, Claude rewrites the skill and sends it back through, and it keeps looping until that model gets the job right. Pretty freaking cool.
-    CTA:
-Comment DISTILL and I'll send you the full setup guide.
-    https://github.com/sybil-solutions/skill-distill
-
-
-### Posted to TikTok (2 Dec 2026, 7:05 AM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7714514011617840398

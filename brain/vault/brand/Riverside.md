@@ -7,15 +7,15 @@ Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
 WHO: Riverside is a video and audio recording platform. They come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, represents Riverside, signs emails. CC collab@buildroom.ai.
+CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, Riverside, signs as Jackie, send copies to collab@buildroom.ai.
 
-DEALS: Riverside x Duncan, deliverables per deal fields, [amount], stage Posted, go-live date set for 2026-12-08.
+DEALS: Riverside x Duncan: Deliverables not specified, Rate: [amount], Stage: Invoiced, Go-live date: 2026-12-08.
 
-HOW THEY WORK: We send the script in this thread for review and approval. We request tool access for recording by providing an email address to the brand. Drafts are reviewed via Frame.io links sent in the thread. They request changes on script points, b-roll footage, prompt text size, thumbnail text, and captions. Go-live date is agreed upon in the thread. Billing details provided: company name RiversideFM, Inc., contact name Jackie Cohen, email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904, country code US.
+HOW THEY WORK: Scripts are reviewed via email attachments. Drafts are reviewed via Frame.io links (f.io/v5m3om8Z). They require account access during production, sent to noocaptools@gmail.com. Captions, cover pages, and thumbnails are reviewed via email. Promotional details include code DUNCAN and link creators.riverside.com/duncanrogoff. Invoices are sent via Stripe with attached PDF.
 
 WATCH OUT: None listed.
 
-OPEN NOW: Waiting on brand: Live YouTube link on the card.
+OPEN NOW: Waiting on brand: payment via Stripe; no one owes the next move beyond payment.
 
 
 ## Links

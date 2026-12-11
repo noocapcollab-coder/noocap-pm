@@ -1,9 +1,9 @@
 ---
 type: deal
 ---
-Stage: Posted
-Last brand reply 2026-12-10, our last reply 2026-12-09.
-AGREED: Rate [amount]. Deliverables: 1 video posted on TikTok and Instagram (Unlimited Seedance campaign); script review waived by Kepan on Dec 1. Usage rights, payment terms: not specified.
+Stage: Invoiced
+Last brand reply 2026-12-10, our last reply 2026-12-11.
+AGREED: Rate [amount]. Deliverables: 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok. Usage rights, payment terms: not specified. Agreed dates: none specified.
 
 HISTORY:
 2026-11-20 brand: proposed [amount]for the Unlimited Seedance campaign.
@@ -15,10 +15,11 @@ HISTORY:
 2026-12-09 brand: asked to publish with the tracking link and hashtags, and requested the live post link.
 2026-12-09 us: confirmed posting soon, asked for billing details.
 2026-12-10 brand: provided billing details.
+2026-12-11 us: sent the live Instagram link and Stripe invoice for [amount].
 
-BILLING: Brand has given billing details (Katlas Media Limited, admin@katlasmedia.com, 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780). Invoice status: not yet invoiced.
+BILLING: Brand has given billing details (Katlas Media Limited, admin@katlasmedia.com, 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780). Invoice status: Stripe invoice sent for [amount]unpaid.
 
-OPEN NOW: We owe: the live post link and invoice.
+OPEN NOW: Waiting on brand: payment of the invoice.
 
 ## Links
 - [[Chris]]

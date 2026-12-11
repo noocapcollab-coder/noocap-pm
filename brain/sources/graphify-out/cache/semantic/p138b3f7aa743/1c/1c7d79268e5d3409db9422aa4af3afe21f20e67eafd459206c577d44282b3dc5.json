@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_desktronic", "label": "Desktronic", "file_type": "document", "source_file": "brands/desktronic.md", "_origin": "semantic"}], "edges": [{"source": "brands_desktronic", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/desktronic.md", "_origin": "semantic"}], "hyperedges": []}

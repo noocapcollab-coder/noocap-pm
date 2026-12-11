@@ -5,17 +5,25 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Manus AI is an AI software company. They work with us through an agency called EezyCollab.
+WHO: Manus AI, an AI product, working through agency EezyCollab.
 
-CONTACTS: Ocean from EezyCollab (creators@eezycollab.com) handles communication. Chris Cordero (contact@chriscordero.net, collab@chriscordero.net) is the creator; emails to him should CC these addresses.
+CONTACTS:
+Ocean, creators@eezycollab.com, EezyCollab Partnership.
+Tina, creators@eezycollab.com, EezyCollab.
+Chris Cordero, contact@chriscordero.net and collab@chriscordero.net, creator (copy to these).
 
-DEALS: Chris: One Instagram Story re-share of official Black Friday post, rate not discussed, posted 2026-11-24.
+DEALS:
+Chris | one Instagram Story re-sharing the official Manus Black Friday discount post | rate: not discussed | stage: Posted | campaign started 2026-11-24.
 
-HOW THEY WORK: They provide a link to an official post and request a re-share to an Instagram Story. They require a link to the Story as proof of completion.
+HOW THEY WORK:
+For story reshares, they provide the official post link and request a quick reshare on Instagram Story without extra filming or editing. Reply with the Story link after posting.
+For the new Kling 4.5 campaign: one Instagram Reel; they provide case videos generated with Kling 4.5 as material; creator adds voiceover sharing impressions, comparisons, features, and excitement; voiceover script needs approval first; then video draft is reviewed; publish once draft approved; must be published before 12:00 noon on December 13 (Beijing time, UTC+8) or it cannot be paid; rate needs to be shared with them before 12:00 noon on December 12 (Beijing time, UTC+8).
 
-WATCH OUT: None.
+WATCH OUT:
+None noted.
 
-OPEN NOW: Nothing is pending.
+OPEN NOW:
+The Manus Black Friday campaign deal with Chris is posted and closed. A new urgent paid campaign for Kling (Kling 4.5) has been offered by Tina at EezyCollab, requiring Chris's latest rate before 12:00 noon on December 12 (Beijing time, UTC+8). Chris's team owes the next move to respond regarding the Kling campaign.
 
 
 ## Links

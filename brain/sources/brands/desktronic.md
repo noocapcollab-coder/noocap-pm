@@ -13,7 +13,7 @@ recently.
 If you’d like to move forward, please click the link below to review the
 campaign details and submit an application.
 Apply now: here
-<https://desktronic.aspireiq.com/join/desktronic-gifting?memberId=252886082&token=a4383047-b44b-4c20-b608-57eef181fae9&utmSource=member_hub_invite_reminder>
+<https://desktronic.aspireiq.com/join/desktronic-gifting?memberId=252886082&utmSource=member_hub_invite_reminder>
 We hope you will consider collaborating with us!
 
 Best,

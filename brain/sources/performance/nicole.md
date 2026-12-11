@@ -1,8 +1,11 @@
 # Nicole - what performs
-Content OS, videos posted since 2026-08-12: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
+Content OS, videos posted since 2026-08-13: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
 ## Hook types by average views
 - Result first: 130 average over 2 posts (30% of this creator's average)
-- Stop doing this: 17 average over 2 posts (4% of this creator's average)
+- Stop doing this: 24 average over 4 posts (6% of this creator's average)
+## Topics by average views
+- Claude, Productivity: 240 average over 2 posts
+- Make Money with AI: 125 average over 2 posts
 ## 2026-10-29 Comment “LOGO” and I’ll send you the exact prompts I used to animate a
 Instagram Short: 1,994 views, 31 likes, 12 comments, 0 shares, 0 saves.
 ## 2026-10-25 AI writing can be grammatically perfect and still feel strangely lifel

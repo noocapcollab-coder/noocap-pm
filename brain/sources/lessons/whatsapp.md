@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A line from the brief's video guide is direction for the script, not a question for Harsh
+When: A brief or brief update holds a content guide with sample lines, hooks or questions the viewer asks ("Pose the exact question viewers ask themselves: How do I actually [ACHIEVE GOAL]?")
+Do: Pass the whole guide to the script writer with the brief, and ask Harsh only about questions the brand puts to us (a date, an account email, a decision)
+Never: Send Harsh a WhatsApp ask built from a hook, a sample question, or a line with a [PLACEHOLDER] in it
+Seen 1 time(s). Source: System check.
 ## An e-sign service's own fonts and logos are never the contract's sign link
 When: A brand's contract arrives through HelloSign, DocuSign, PandaDoc or another e-sign service whose email HTML loads fonts, logos or stylesheets from the same domain
 Do: Send Harsh the real signing page (app.hellosign.com/sign/..., the Review & Sign button link), or the attached PDF

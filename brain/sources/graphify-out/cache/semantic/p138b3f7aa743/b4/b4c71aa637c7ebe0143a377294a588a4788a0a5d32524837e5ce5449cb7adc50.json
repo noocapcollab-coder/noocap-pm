@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_mediamz", "label": "Mediamz", "file_type": "document", "source_file": "brands/mediamz.md", "_origin": "semantic"}], "edges": [{"source": "brands_mediamz", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/mediamz.md", "_origin": "semantic"}], "hyperedges": []}

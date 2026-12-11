@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_clawnest", "label": "ClawNest", "file_type": "document", "source_file": "brands/clawnest.md"}], "edges": [{"source": "brands_clawnest", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/clawnest.md"}], "hyperedges": []}

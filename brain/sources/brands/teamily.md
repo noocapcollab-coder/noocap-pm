@@ -3,19 +3,19 @@
 Brand. Works with creators: [[Lindsay]], [[Brad]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Teamily / Teamily AI is a multi-agent AI collaboration platform that allows users to build and manage multiple AI agents in one shared workspace, featuring real-time multi-user collaboration and workflow automation. They work with us through their agency, Widely.
+WHO: Teamily AI is a multi-agent AI collaboration platform for building and managing multiple AI agents in one workspace, featuring real-time collaboration and workflow automation. They come to us through the agency Widely.
 
-CONTACTS: Evan, evan@withwidely.com (also evan@getwidely.com), Influencer Marketing Manager at Widely. Alyssa Salazar, alyssa@withwidely.com, from Widely (handles accounting and script/content approvals). We sign as Lindsay's Team or Brad's Team. Copy collab@automateaiconsulting.com, alyssa.salazar@videoplusinc.ai, evan.g@videoplusinc.ai, partnerships@ninjaaitools.com, and noocapcollab@gmail.com.
+CONTACTS: Evan writes as Influencer Marketing Manager at Widely, email evan@withwidely.com or evan@getwidely.com. Alyssa Salazar writes as part of Widely, email alyssa.salazar@videoplusinc.ai or alyssa@getwidely.com or alyssa@withwidely.com. We sign as Lindsay's team or Brad's team. Emails must be copied to collab@automateaiconsulting.com and partnerships@ninjaaitools.com.
 
 DEALS:
-Teamily x Lindsay: 45 to 60 second YouTube integration, [amount]Negotiating, video published in the last week of December 2026. Community promotion is excluded.
-Teamily AI x Brad: Instagram Reel, stage In Production.
+Teamily x Lindsay | 45 to 60 second YouTube integration | Rate: [amount]| Stage: Negotiating | Published in the last week of December 2026. Community promotion is excluded.
+Teamily AI x Brad | Instagram Reel | Stage: Submitted | First draft submitted for review on December 11, 2026.
 
-HOW THEY WORK: Scripts are submitted via email attachment for brand review and feedback. Once approved, creators proceed to filming. For tool access, the brand's policy is that creators must subscribe to Teamily AI Premium using their own account first, and the brand will reimburse the subscription cost together with the invoice payment. Video drafts are shared via email for review. For Instagram Reels, captions must include #Teamily and tag @Teamily, the disclosure line must spell "Teamily" correctly (not Teamly), the live site link goes in the comments and must be tested as public, and real people/businesses used must consent.
+HOW THEY WORK: Scripts are reviewed and feedback is provided by the brand team. For tool access, creators subscribe using their own account first, and the brand reimburses the subscription cost together with the invoice payment afterward. Video drafts are reviewed via Frame.io links.
 
-WATCH OUT: Do not bundle community promotion into the integration price without charging the extra rate ([amount]quoted). Ensure tool access requests are handled via self-subscription and reimbursement rather than waiting for account invites.
+WATCH OUT: The brand requires exact details in demos, such as naming real businesses, showing real triggers rather than automatic updates, and ensuring client participation is visible through their own account. Fix spelling from Teamly to Teamily in disclosure lines.
 
-OPEN NOW: For the Teamily x Lindsay deal, the creator declined the [amount]counteroffer and stuck to the [amount]rate for the integration alone; the brand owes the next move (contract or reply). For the Teamily AI x Brad deal, the video is in production and the brand is waiting to review the first draft once submitted by the creator.
+OPEN NOW: Teamily x Lindsay: Creator declined the [amount]counteroffer and stuck to the [amount]rate for the integration alone; creator owes the next move or contract finalization. Teamily AI x Brad: Waiting on the brand to review the first draft of the video.
 
 ## Deal with [[Lindsay]] (Negotiating, opened 2026-11-05)
 Last brand reply 2026-12-01, our last reply 2026-11-30.
@@ -40,8 +40,8 @@ HISTORY:
 BILLING: not yet
 
 OPEN NOW: Creator declined the [amount]counteroffer and stuck to the [amount]
-## Deal with [[Brad]] (In Production, opened 2026-10-20)
-Last brand reply 2026-12-03, our last reply 2026-12-03.
+## Deal with [[Brad]] (Submitted, opened 2026-10-20)
+Last brand reply 2026-12-11, our last reply 2026-12-11.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Only what both sides have confirmed.
 
 HISTORY:
@@ -51,14 +51,13 @@ HISTORY:
 2026-11-17 brand: provided script feedback.
 2026-11-23 us: sent revised script for review.
 2026-11-26 brand: approved script and provided final production requirements.
-2026-11-26 us: requested Teamily AI account access for noocaptools@gmail.com to record the demo.
-2026-11-26 brand: stated policy to subscribe using our own account first and get reimbursed with invoice payment.
-2026-12-03 brand: checked in on video production progress.
 2026-12-03 us: replied that the video is in production and the first draft will be shared within 3 to 4 working days.
+2026-12-11 us: sent first draft of the video for review.
+2026-12-11 brand: acknowledged receipt of the video draft and submitted it for review.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the first draft of the video once submitted.
+OPEN NOW: Waiting on brand: review the first draft of the video.
 
 ## Inbound leads
 - Deliverables: 1 dedicated short-form video cross-posted to Instagram Reels, TikTok and YouTube Shorts, with 90 days of paid ads usage rights and 30 days of link-in-bio placement · Contact Name: Glow · Next Step: Replied 2026-12-07, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-07 · Last Brand Email: 2026-12-07 · Thread Subject: Paid Collaboration with Teamily: Humans and AI Agents Working Together · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: stella@theglowpartners.com

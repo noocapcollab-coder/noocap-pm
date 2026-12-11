@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand re-sending a brief we already scripted is pointed to the script we sent
+When: The brand sends a brief (often the same file again) and asks for the script, but our script for that brief has already gone out in the thread
+Do: Check the thread for a script we already sent. If it was built on the same brief, reply that the script went on that date in this thread and ask them to approve it or send changes. Only a brief that really changes the content goes to the writer as a brief change.
+Never: Never answer it as a contract, never promise a new script by their date for work already sent, and never send the brief to the writer again as if nothing was done.
+Seen 1 time(s). Source: System check.
 ## When the brief lands on a card that is waiting for it, the card moves to Script Draft
 When: A brand sends the brief (PDF or link) in the thread of a deal whose card is at 1- Idea or 2- Waiting For Brief
 Do: Put the file on the card, move it to 4- Script Draft, fill the Brief field with the link or the file's name, and ping the writer with 'Brief in'
@@ -101,7 +106,7 @@ Seen 2 time(s). Source: Harsh correction.
 When: A brand email carries a PDF and talks about a contract or agreement
 Do: Treat it as a contract only when the file is named or written as one, or the brand says it is the contract to sign. If the email calls the file a brief or says the agreement comes later ("once you confirm, I will share the formal agreement"), it is a brief: file it on the deal's card and answer what the brand asked (usually a date for Harsh).
 Never: Send "thanks for sending the contract, we'll review and sign it" or a Contract alert for a brief.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## The brand's brief file always lands on the card and reaches the script writer
 When: A brand sends the brief as a PDF, Word or slides file, in any email of the thread
 Do: Attach the file on the video card inside the brief and tell the script writer it's there; if the email with the file was held or too big, fetch it from Gmail

@@ -6,7 +6,7 @@ Mistakes the PM made once and the rule that came out of each.
 When: A creator's inbox gets a bulk or marketing email (year in review, newsletter, product news, with an unsubscribe line) from the same address as a live deal's Brand Email, such as a sponsorship platform (Faved, creator.co) that also sends the deal's notices
 Do: Treat it as not about the deal unless its subject names the deal's brand or deal: leave Last Brand Reply, Next Action and Needs Check alone, add nothing to the deal's history and ask Harsh nothing
 Never: Match a newsletter to a deal by sender address alone, or set 'Waiting on us: <brand> wrote ...' from a marketing email
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A reaction with no words asks nothing
 When: A brand answers with only an emoji or reaction (a heart, a handshake, a thumbs up), in any inbox
 Do: Record it in the deal history and leave the deal's Next Action and stage as they were
@@ -18,10 +18,10 @@ Do: Put change notes, cuts, briefs and questions on the newest deal still in the
 Never: Never file a new campaign's notes on last month's paid deal, and never mark an inquiry Paid from the old campaign's payment proof
 Seen 1 time(s). Source: System check.
 ## A brand walking away changes the deal at once, however short its email
-When: A brand writes that it won't move forward, cancels or ends the partnership, even in one or two lines
+When: A brand writes that it won't move forward, cancels or ends the partnership, or that its client did not approve or select the creator, even in one or two lines
 Do: Record it in Deal Memory history and OPEN NOW, set Next Action to a Needs-you for Harsh (win it back or close), and hold any close-out reply for him
 Never: Treat a short decline as a trivial thank-you and leave 'Waiting on brand' in the record, or close the deal or answer the brand without Harsh
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## A Thread ID is one id, never a list
 When: A deal or draft is made from an email whose References header comes as one comma-joined string
 Do: Take only the first message id from References as the thread, and check a Thread ID has no commas before saving it.

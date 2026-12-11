@@ -3,26 +3,26 @@
 Brand. Works with creators: [[Duncan]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Median.co, comes to us directly via email.
+WHO: Median.co is a product/brand, coming to us directly.
 
-CONTACTS: Hamad, creators@median.co, Median.co Creator Program, signs as Hamad/Beat, CC harshkoli201@gmail.com.
+CONTACTS: Hamad writes from creators@median.co representing Median.co Creator Program. We copy harshkoli201@gmail.com.
 
-DEALS: Duncan, deliverables not known yet, rate not known yet, stage Script Sent, publishing due date December 10 (dates: outline December 7, unlisted draft December 9, publishing December 10).
+DEALS: Duncan | outline due Dec 13, draft due Dec 16, publishing due Dec 18, rate and deliverables not known yet | stage Script Sent | Dec 2026.
 
-HOW THEY WORK: Contract required before diving into script; requires legal name, channel names and URLs, full mailing address, email, confirmed outline due date, confirmed unlisted draft due date, and confirmed publishing due date.
+HOW THEY WORK: Contract required before script review. Requires legal name, channel URLs (Instagram, YouTube, Facebook), full mailing address, email, outline due date, unlisted draft due date, and publishing due date to write up a contract.
 
-WATCH OUT: Brand previously decided not to move forward due to a missing mailing address delay; ensure all contract details including full mailing address are provided promptly to avoid cancellation.
+WATCH OUT: They require a full mailing address (residence or office) to proceed with the contract and will cancel the partnership if it is missing.
 
-OPEN NOW: Waiting on brand: Hamad to respond to the follow-up regarding the contract and brief.
+OPEN NOW: Waiting on brand to send the contract and brief based on the updated dates.
 
 ## Deal with [[Duncan]] (Script Sent, opened 2026-11-26)
-Last brand reply 2026-12-06, our last reply 2026-12-10.
+Last brand reply 2026-12-10, our last reply 2026-12-10.
 AGREED:
 rate: not known yet
 deliverables: not known yet
 usage rights: not known yet
 payment terms: not known yet
-agreed dates: publishing due date December 10 (per latest details provided)
+agreed dates: none confirmed yet
 
 HISTORY:
 2026-11-26 brand: Hamad asked for a mailing address for the contract, revised dates and TikTok link
@@ -36,12 +36,14 @@ HISTORY:
 2026-12-06 brand: Hamad said they still had no mailing address and decided not to move forward
 2026-12-06 us: Harsh apologized, provided the mailing address and all requested contract details
 2026-12-10 us: Harsh followed up on the contract details and asked when to expect the contract and brief
+2026-12-10 brand: Hamad asked to revise the passed dates so he can send out the contract today
+2026-12-10 us: provided updated contract details with outline due Dec 13, draft due Dec 16, and publishing due Dec 18
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Hamad to respond to the follow-up regarding contract and brief
+Waiting on brand: to send the contract and brief based on the updated dates
 
 ## Inbound leads
 - Deliverables: Dedicated YouTube tutorial video showing how to turn a Lovable project into a mobile app using Median; cross-posted to YouTube Shorts, Instagram, and TikTok · Next Step: Needs you: Median says [amount]is their rate for a long-form dedicated video; we quoted [amount]for short-form cross-posted to multiple platforms. Need clarity on format, scope and whether their budget matches what we're offering. (reply waiting in Approvals) · Platforms: YouTube · Last Our Email: 2026-10-20 · Last Brand Email: 2026-10-21 · Thread Subject: Paid YouTube collaboration with Median.co · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: creators@median.co

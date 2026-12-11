@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: In Production
-Last brand reply 2026-12-03, our last reply 2026-12-03.
+Stage: Submitted
+Last brand reply 2026-12-11, our last reply 2026-12-11.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Only what both sides have confirmed.
 
 HISTORY:
@@ -12,14 +12,13 @@ HISTORY:
 2026-11-17 brand: provided script feedback.
 2026-11-23 us: sent revised script for review.
 2026-11-26 brand: approved script and provided final production requirements.
-2026-11-26 us: requested Teamily AI account access for noocaptools@gmail.com to record the demo.
-2026-11-26 brand: stated policy to subscribe using our own account first and get reimbursed with invoice payment.
-2026-12-03 brand: checked in on video production progress.
 2026-12-03 us: replied that the video is in production and the first draft will be shared within 3 to 4 working days.
+2026-12-11 us: sent first draft of the video for review.
+2026-12-11 brand: acknowledged receipt of the video draft and submitted it for review.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the first draft of the video once submitted.
+OPEN NOW: Waiting on brand: review the first draft of the video.
 
 ## Links
 - [[Brad]]

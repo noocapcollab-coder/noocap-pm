@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-11-25, our last reply 2026-11-25.
+Last brand reply 2026-12-11, our last reply 2026-11-25.
 AGREED: rate: not yet discussed. deliverables: one Instagram Story re-sharing the official Manus Black Friday discount post. usage rights: not yet discussed. payment terms: not yet discussed. agreed dates: campaign started 2026-11-24.
 
 HISTORY:

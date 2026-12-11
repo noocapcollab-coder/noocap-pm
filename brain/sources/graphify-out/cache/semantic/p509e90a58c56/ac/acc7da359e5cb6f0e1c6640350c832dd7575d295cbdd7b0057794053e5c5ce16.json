@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_challengeme", "label": "ChallengeMe", "file_type": "document", "source_file": "brands/challengeme.md"}], "edges": [{"source": "brands_challengeme", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/challengeme.md"}], "hyperedges": []}

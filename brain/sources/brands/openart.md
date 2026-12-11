@@ -3,7 +3,7 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 
 ## Inbound leads
-- Contact Name: Emma · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: YouTube · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-09 · Thread Subject: Collaboration Opportunity - OpenArt AI x Automate AI Consulting · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: marketing@creators-heekentertainmenthub.com
+- Deliverables: Dedicated YouTube video · Contact Name: Emma · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-11 · Thread Subject: Collaboration Opportunity - OpenArt AI x Automate AI Consulting · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: marketing@creators-heekentertainmenthub.com
 - Deliverables: 1x Dedicated Video, 1x Integrated Video · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-11-21 · Thread Text: From: omm mandal <omm@growthivemedia.in>
 Date: 2026-11-21
 

@@ -2,24 +2,23 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-07, our last reply 2026-12-10.
+Last brand reply 2026-12-11, our last reply 2026-12-11.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Latest publication deadline extended to November 30 for video 1.
 
 HISTORY:
-2026-11-28 us sent the further revised cut for video 1.
 2026-11-30 brand approved video 1 and requested publication before November 30 Beijing time.
 2026-12-01 us published video 2, provided its link and ad code, requested billing info for a [amount]invoice, and asked about the third video.
-2026-12-01 brand addressed video 2 checks, asked for video 1's ad code, directed us to the signed contract and W-9 form for billing, and noted the third brief was coming.
 2026-12-02 brand sent the third video brief with a December 25 deadline.
-2026-12-02 us acknowledged receipt of the updated brief and stated we will work from it.
 2026-12-03 brand followed up for video 1 ad code, video 2 comment giveaway info, and video 2 OneLink.
 2026-12-07 brand stated they did not receive the invoice, requested a [amount]invoice for two published videos, and reiterated billing and video 2 requirements.
 2026-12-10 us sent the [amount]Stripe invoice and W-9 to the brand, and noted the third video script is in progress.
 2026-12-10 us sent the script for the third video for approval.
+2026-12-11 brand acknowledged the invoice and W-9, requested our bank address for bank transfer processing instead of Stripe, and approved the third video script.
+2026-12-11 us confirmed production for the third video and stated the first draft will be shared within 3 to 4 working days.
 
 BILLING: Brand has given billing details (GrowMaxValue Inc). Invoice status: sent via Stripe for [amount]unpaid.
 
-OPEN NOW: Waiting on brand: approval of the third video script, video 2 comment update, video 2 OneLink, and payment of the [amount]invoice.
+OPEN NOW: We owe: our bank address for the invoice payment.
 
 ## Links
 - [[CapCut]]

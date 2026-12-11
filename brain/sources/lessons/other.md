@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## The test bank judges an old email against how the deal stood then, never today's wiki status
+When: The test bank replays a saved brand email from an earlier point in a deal that has since moved on
+Do: Give the writer the brand wiki without its DEALS and OPEN NOW sections (stableWiki), keeping who the brand is, how they work and WATCH OUT
+Never: Let today's OPEN NOW steer a reply to an old email and then switch off the newest lessons as if they caused it
+Seen 1 time(s). Source: System check.
 ## A tapped number on the #todo checklist must tick the task within minutes
 When: Harsh or Pratham taps a number under their founder to-do checklist on Discord
 Do: Run the tap check on its own fast schedule (every 2 minutes from the boards cron), never as the last step of a long job
