@@ -13,8 +13,10 @@ const gamut = {
 
 test('a writer case the heartbeat would never draft is not scored (Gamut x Lindsay live link)', () => {
   assert.match(heartbeatSkip(gamut), /live link/);
-  assert.equal(heartbeatSkip({ ...gamut, deal: { ...gamut.deal, linksSent: '2026-11-21' } }), '', 'links already sent: the chase is real');
+  assert.equal(heartbeatSkip({ ...gamut, deal: { ...gamut.deal, linksSent: '2026-11-21', invoiceSent: '2026-11-20' } }), '', 'links already sent: the chase is real');
   assert.equal(heartbeatSkip({ ...gamut, expect: { kind: 'Reply' } }), '', 'only payment chases');
-  assert.equal(heartbeatSkip({ ...gamut, email: { text: 'Hi, invoice received, paying Friday.' } }), '');
+  assert.equal(heartbeatSkip({ ...gamut, deal: { ...gamut.deal, invoiceSent: '2026-11-20' }, email: { text: 'Hi, invoice received, paying Friday.' } }), '');
+  // Bug hunter Dec 11: the heartbeat never chases a deal whose invoice did not go out
+  assert.match(heartbeatSkip({ ...gamut, email: { text: 'Hi, invoice received, paying Friday.' } }), /no invoice that went out/);
   assert.equal(heartbeatSkip({}), '');
 });
