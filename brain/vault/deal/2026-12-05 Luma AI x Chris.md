@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: In Production
-Last brand reply 2026-12-10, our last reply 2026-12-10.
+Stage: Submitted
+Last brand reply 2026-12-12, our last reply 2026-12-12.
 AGREED:
 Rate: not known yet
 Deliverables: not known yet
@@ -18,13 +18,15 @@ HISTORY:
 2026-12-07 us: Sent the script for review
 2026-12-09 brand: Approved the script and stated we can move forward with producing content using existing Luma account
 2026-12-09 us: Acknowledged script approval and stated the first draft will be sent within 3 to 4 working days
+2026-12-12 us: Sent the cut of video 2 for review
+2026-12-12 brand: Acknowledged receipt of the video and stated they will share it with their team for review and approval
 
 BILLING:
 Billing details: on file
 Invoice status: not yet
 
 OPEN NOW:
-We owe: Film and edit the video
+Waiting on brand: Review and approve the video
 
 ## Links
 - [[Chris]]

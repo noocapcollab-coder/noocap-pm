@@ -12,6 +12,9 @@ Hook 1:
     Comment CARTOON and I'll send you the skill plus the Self Scale setup.
     CAPTION CHECK (Claude, Dec 7): I couldn't confirm "close to 6 million views in its first nine days with five uploads". Public channel data shows Paper Billions at about 7.2 million total views from around ten videos, so the copy says "more than 7 million views from about ten videos". I also added "This isn't financial advice" because it's finance content. Please check the spoken hook.
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718
+
 ## Links
 - [[Duncan]]
 - [[Duncan - posted scripts]]

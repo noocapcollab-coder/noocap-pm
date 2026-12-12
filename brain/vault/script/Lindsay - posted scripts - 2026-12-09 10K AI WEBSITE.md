@@ -10,6 +10,10 @@ Type: PERSONAL. Creator: [[Lindsay]].
     [CTA]
     Comment "BUILD" below and I'll send you the whole stack.
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@lindsaygonzales_ai/video/7718196399963245837
+YouTube: https://www.youtube.com/watch?v=wWEiBG1aXFg
+
 ## Links
 - [[Lindsay]]
 - [[Lindsay - posted scripts]]

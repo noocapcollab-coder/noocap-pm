@@ -3,30 +3,21 @@
 Brand. Works with creators: [[Duncan]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO
-HubSpot makes CRM and inbound marketing software, coming to us through agency Redthread.
+WHO: HubSpot is a brand coming to us through Red Thread agency.
 
-CONTACTS
-Piers Moore, piers@redthread.co, Redthread
-Joe Stratton, joe@redthread.co, Redthread
-Copy: collab@buildroom.ai
+CONTACTS: Piers Moore, piers@redthread.co, Red Thread, signs. Joe Stratton, joe@redthread.co, Red Thread. Copy collab@buildroom.ai.
 
-DEALS
-HubSpot x Duncan | one dedicated sponsored video plus two Instagram Story frames | [amount]USD ([amount]dedicated video + [amount]for two Story frames) | Submitted | Dates not known yet
+DEALS:
+HubSpot x Duncan | 1 dedicated sponsored video + 2 Instagram Story frames | [amount]USD ([amount]video + [amount]for 2 stories) | Submitted | Dec 2026
 
-HOW THEY WORK
-Draft review: via Frame.io link.
-Product access: provided to noocaptools@gmail.com.
-CTA: upcoming webinar link (https://offers.hubspot.com/startups/chatgpt-pipeline).
+HOW THEY WORK: Draft contracts are shared via Google Docs. Scripts are sent as PDF attachments in the email thread for review. First drafts are reviewed via Frame.io links (https://f.io/Ggo1nUg6). Product access for creators is requested at noocaptools@gmail.com.
 
-WATCH OUT
-None listed.
+WATCH OUT: none recorded yet.
 
-OPEN NOW
-Waiting on brand to review the first draft video.
+OPEN NOW: Waiting on brand (Piers and Joe) to review the first draft video sent on December 4th; NOOCAP owes the next move if they reply with feedback.
 
 ## Deal with [[Duncan]] (Submitted, opened 2026-11-20)
-Last brand reply 2026-12-07, our last reply 2026-12-07.
+Last brand reply 2026-12-07, our last reply 2026-12-12.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames

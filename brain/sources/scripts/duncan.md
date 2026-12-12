@@ -2,6 +2,23 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-12 USE CLAUDE TO POST 100 TRIAL REELS - SELFSCALE
+Type: PERSONAL. Creator: [[Duncan]].
+On Screen Hook:
+Claude posts 100 trial reels for you
+    Hook 1:
+You can now hand Claude your app once and have it make and post 100 video ads a month, which puts your product in front of about half a million people.
+    Hook 2:
+You can now turn Claude into a content machine for your app with this one tool, and it'll post 100+ trial reels a month for you.
+    Body:
+So here's the deal. You describe your brand and your app once, and this tool turns that into a steady stream of reels and schedules them across all your accounts. The part most people miss is that it reads how each post performed and feeds that into the next batch, so the videos get sharper the more you post. Now picture 100 reels in a month, and even at just 5,000 views each that's half a million people looking at your product, so all you have to do is turn a small slice of them into customers. It's called SelfScale, you connect it to Claude once and it takes the content side off your plate, which is pretty freaking cool.
+    CTA:
+Comment SCALE and I'll send you the exact system I use to crank these out.
+
+### Posted (Dec 12, 2026, 6:04 PM IST, Hook A, cover no)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718394718547135757
+YouTube: https://www.youtube.com/watch?v=s9O-zjeBpiA
+
 ## 2026-12-09 TRUN CLAUDE INTO EXPERT CONTENT MARKETER - SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook:
@@ -40,6 +57,24 @@ On-screen hook (over the open):
     Comment CCC and I'll send the prompt right over, plus an invite to Claude Code Club.
     CAPTION CHECK (Claude, Dec 10): the script says Claude Code Club has "12,000+ members", which I couldn't confirm from a public source, so the copy leaves the number out. Please check the voiceover. The "no image or video model" line describes how the prompt works and is kept.
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718197086449061134
+YouTube: https://www.youtube.com/watch?v=QWJXp5VjL_A
+
+## 2026-12-11 AI IS BAD AT WRITING CONTENT
+Type: PERSONAL. Creator: [[Duncan]].
+On-screen hook:
+Your Claude still sucks at content?
+    Hook 1:
+Your Claude still sucks at writing content, even after you've fed it every viral hook out there and trained it on all of them.
+    Hook 2:
+I spent the last 500+ hours figuring out why Claude is so bad at content, even after I fed it every viral hook out there and the fix took me about five minutes to set up.
+    Body:
+So here's the deal. When you hand Claude a pile of viral videos, all it really picks up is the template, like a bold claim at the top and a CTA at the end, and it completely misses why those videos worked for that audience in the first place. Most people keep feeding it more hooks thinking that'll fix it, but every new hook just teaches Claude the same template again, and your content ends up sounding like everyone else's. The fix that's worked best for me is to stop giving Claude someone else's formula and let it learn from my own numbers instead. I connected a tool to Claude that reads how every one of my posts performed, so it can see which ones took off and which ones flopped with my audience, and it feeds that straight into the next batch of scripts. What's really cool about this is it also keeps track of my past winners alongside what's trending, and every draft waits for my approval before anything goes out, so I'm still the one calling the shots. In the last 30 days my videos pulled in around 1.5 million views, and more importantly they stopped sounding like AI wrote them, which is pretty freaking cool. It's called SelfScale, and once you connect it to Claude it gets sharper about your audience every time you post.
+    CTA:
+Comment SCALE and I'll send you the skill.
+    CAPTION CHECK (Claude, Dec 10): I couldn't verify the "500+ hours" and "around 1.5 million views in the last 30 days"
+
 ## 2026-12-10 Claude for Content - selfscale
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -52,6 +87,9 @@ Hook 1:
     Comment CARTOON and I'll send you the skill plus the Self Scale setup.
     CAPTION CHECK (Claude, Dec 7): I couldn't confirm "close to 6 million views in its first nine days with five uploads". Public channel data shows Paper Billions at about 7.2 million total views from around ten videos, so the copy says "more than 7 million views from about ten videos". I also added "This isn't financial advice" because it's finance content. Please check the spoken hook.
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718
+
 ## 2026-12-11 FULL AI AGENCY
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -63,6 +101,12 @@ So here's the deal. Inside this repo is a whole lineup of specialist agents, fro
     CTA:
 Comment AGENCY and I'll send you the repo link.
     CAPTION CHECK (Claude, Dec 10): the repo (msitarzewski/agency-agents) has about 171k stars, so "well past 100,000" holds, but it's been around for months, so I dropped "just dropped" from Hook 2 in all copy. Please check the on-screen text.
+
+### Auto-post note (12 Dec 2026, 00:04 IST, Hook A, cover no)
+    TikTok: sent via Zernio (post id 6b1c4223c6918bc527d98c18). Zernio shows it published but hasn't returned the TikTok link yet, so TikTok Status is left as is and the next run will check this post instead of posting again.
+YouTube: not posted because the HOOK-A folder only has TIK-TOK.mp4 and INSTAGRAM.mp4, with no YouTube .mp4. YouTube Status set to Failed. Add the YouTube file and reset YouTube Status if it should go out.
+
+### Posted (12 
 
 ## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
@@ -206,29 +250,3 @@ Comment THIRTY and I'll send you the full rundown.
 
 ### Posted to TikTok (Dec 2, 2026, 12:04 AM IST, Hook B, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7714405719759539470
-
-## 2026-12-02 CLAUDE SOLVES THE HARDEST PROB OF HISTORY
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-A [amount]illion math problem that stood for 167 years just got cracked, and Claude wrote most of the proof.
-    Hook 2:
-Claude just helped prove the Riemann Hypothesis, a math problem with a million dollar bounty that nobody had solved since 1859.
-    Body:
-So here's the deal. The Riemann Hypothesis is one of the Millennium Problems, a tiny list of the hardest math questions in the world, each with a million dollar prize attached. Nobody had cracked it in 167 years. Then LeBen Alpaget, a mathematician at Anthropic, pointed Claude at it and used the model to carry the heavy lifting line by line. The proof came out to 250,000 pages, way too long for anyone to read by hand, so they had Claude rewrite the whole thing in Lean, a programming language where the computer checks every single step. That version ran to 17 million lines, and when the Lean team ran their own checks, they said they're fully confident it's correct. Pretty freaking cool.
-    CTA:
-If you want to keep up with everything Claude does next, comment CCC and I'll send you the invite to the Claude Code Club.
-    CAPTION ON HOLD (Claude, Nov 29): the script says Claude helped prove the Riemann Hypothesis with a 250,000-page proof and 17 million lines of Lean. That isn't what happened. Anthropic's research post (Aug 10, 2026) says an unreleased Claude did NOT prove the hypothesis; it raised the proven share of zeta zeros on the critical line from 41.6% to 67.2%, with a Lean formalization done with Eric Easley and review by Anthropic mathematicians Levent Alpöge and Ralph Furman (the script's "LeBen Alpaget"). The prompt came from Jarred Sumner, and it's also not a November launch. Please rewrite the hook and body around the real result (anthropic.com/research/riemann-zeta), then remove this line and the dai
-
-## 2026-12-02 STICK ANIMATION WITH CLAUDE SKILL
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-This free Claude skill builds stick-figure animations from one line, and every frame lines up on its own.
-    Hook 2:
-Any stick-figure scene you can describe in one sentence, Claude will now animate it inside your project.
-    Body:
-So here's the deal. The skill is called Stick Scene, it's free, MIT licensed, and the whole thing is open source. You grab the npx install line from the GitHub repo, drop it into Claude Code, and it's running in seconds. From there you type slash stick dash scene and describe what you want, like a figure yanking a lever or vaulting a wall. Before Claude draws anything, it reads through your repo, hands you a couple of directions to pick from, then renders the scene one frame at a time and checks each one so nothing overlaps or runs off the screen. Pretty freaking cool.
-    CTA:
-Comment FIGURE and I'll send you the repo link.
-
-### Posted to TikTok (2 Dec 2026, 11:04 PM IST, Hook B, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7714761234666556686

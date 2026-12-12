@@ -12,6 +12,12 @@ So here's the deal. Inside this repo is a whole lineup of specialist agents, fro
 Comment AGENCY and I'll send you the repo link.
     CAPTION CHECK (Claude, Dec 10): the repo (msitarzewski/agency-agents) has about 171k stars, so "well past 100,000" holds, but it's been around for months, so I dropped "just dropped" from Hook 2 in all copy. Please check the on-screen text.
 
+### Auto-post note (12 Dec 2026, 00:04 IST, Hook A, cover no)
+    TikTok: sent via Zernio (post id 6b1c4223c6918bc527d98c18). Zernio shows it published but hasn't returned the TikTok link yet, so TikTok Status is left as is and the next run will check this post instead of posting again.
+YouTube: not posted because the HOOK-A folder only has TIK-TOK.mp4 and INSTAGRAM.mp4, with no YouTube .mp4. YouTube Status set to Failed. Add the YouTube file and reset YouTube Status if it should go out.
+
+### Posted (12
+
 ## Links
 - [[Duncan]]
 - [[Duncan - posted scripts]]

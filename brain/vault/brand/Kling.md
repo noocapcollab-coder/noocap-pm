@@ -5,22 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Kling, an AI tool (Kling AI/Kling 4.5 launch), coming through agency EezyCollab.
+WHO: Kling AI via agency EezyCollab.
 
-CONTACTS:
-Tina, creators@eezycollab.com, EezyCollab, signs as Tina EezyCollab, copy collab@chriscordero.net and contact@chriscordero.net.
+CONTACTS: Tina at creators@eezycollab.com for EezyCollab. Chris Cordero signs for Chris. Copy collab@chriscordero.net and contact@chriscordero.net.
 
-DEALS:
-Chris x Kling | One Instagram Reel with creator voiceover added to provided case videos | [amount]proposed | Cancelled | Proposed publish deadline before Dec 13, 2026, 12:00 noon Beijing time (UTC+8).
+DEALS: Kling x Chris | One Instagram Reel | [amount]| Negotiating | Reel publishes before December 15.
 
-HOW THEY WORK:
-Voiceover script needs approval first, then video draft review, then publish.
+HOW THEY WORK: One Instagram Reel with creator voiceover added to provided case videos. Voiceover script needs approval first, then video draft review, then publish.
 
-WATCH OUT:
-The campaign was cancelled by the brand.
+WATCH OUT: The brand previously cancelled and reinstated the campaign.
 
-OPEN NOW:
-Nothing is pending as the campaign has been cancelled by the brand.
+OPEN NOW: Waiting on brand to send the brief and case videos.
 
 
 ## Links

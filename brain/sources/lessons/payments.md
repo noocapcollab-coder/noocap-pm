@@ -106,7 +106,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: Writing any payment chase or follow-up where the brand asked us to fill in a vendor form, payment platform (Trolley, Tipalti, W-9) or other onboarding step
 Do: Ask for the payment date only. Say the form is done only when our own email in the thread or Harsh said so.
 Never: Never write 'we have updated / filled out / submitted the form or details' because the deal's Next Action mentions the step.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## Deal Memory billing follows the invoice actually paid, not the split the brand first proposed
 When: A brand proposes split payments (50% upfront, 50% after posting) but the invoice that went out and got paid was for the full amount
 Do: Write in Deal Memory and Payment Terms what was invoiced and paid (amount, invoice number, date) and that no balance is due

@@ -18,6 +18,10 @@ Lastly, install the Obsidian connector in Claude and ChatGPT, so both of them an
     CTA:
 DM me OBSIDIAN and I'll ship the whole setup. Let's go.
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7718195389387607329
+YouTube: https://www.youtube.com/watch?v=W3LAHlO09A4
+
 ## Links
 - [[Valeri]]
 - [[Valeri - posted scripts]]

@@ -31,6 +31,10 @@ DM me DESIGN and I'll send you the stack. Let's go.
     Unslop
     - GitHub: https://github.com/0design/unslop-skill
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7718195291823803681
+YouTube: https://www.youtube.com/watch?v=GHri3xc-Lqg
+
 ## Links
 - [[Valeri]]
 - [[Valeri - posted scripts]]

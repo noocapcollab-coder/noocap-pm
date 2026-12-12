@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An old finished campaign on the same thread never stops the new deal's follow-ups
+When: A brand runs a new campaign in the same email thread as an earlier deal that is already Posted, Invoiced or Paid, and the new deal waits on the brand (script approval, cut feedback, brief)
+Do: Chase the new deal on its own rhythm (every 3 days for an owed script or cut). Only a sibling row for the SAME campaign that is further along holds the nudge
+Never: Never skip the new deal's follow-up because the old campaign's deal on that thread is at Invoiced or Paid
+Seen 1 time(s). Source: System check.
 ## A held follow-up never stops a script, brief or contract chase for good
 When: A follow-up for a script, brief or contract the brand owes us on an agreed deal was held by the second check and sits in Approvals
 Do: After a day, retire the held follow-up and write a fresh one, so the brand is still chased every 3 days until they answer, also while they say it is with their client
@@ -461,7 +466,7 @@ Seen 1 time(s). Source: System check.
 When: Replying in a thread where the brand's latest email changes the subject (hands payment to a colleague, pitches a new brand, asks a rate)
 Do: Read the newest message first. Greet and address whoever wrote it, answer exactly what it asks, and send a rate or new-brand question to Harsh (it opens its own Inbound deal).
 Never: Answer an older question nobody asked again, greet someone who did not write, or skip the question the brand actually asked.
-Seen 10 time(s). Source: System check.
+Seen 11 time(s). Source: System check.
 ## Copy the deal's full Thread CC on every draft
 When: Writing any email to a brand, including a resend from a creator's inbox
 Do: Put every address in the deal's Thread CC into Cc, plus noocapcollab when the brand was asked to reply all.
@@ -506,4 +511,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 35 time(s). Source: Rulebook.
+Seen 36 time(s). Source: Rulebook.

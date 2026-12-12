@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-09, our last reply 2026-12-09.
+Last brand reply 2026-12-12, our last reply 2026-12-09.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code; net 15 payment terms.
 
 HISTORY:
@@ -18,10 +18,11 @@ HISTORY:
 2026-12-05 brand provided billing details.
 2026-12-06 us shared live link, invoice, and sent ad code.
 2026-12-09 brand stated net 15 payment SLA and re-sent billing details.
+2026-12-12 brand sent a Ramp invite to collect tax details and us asked to resend the invite or share a direct link.
 
 BILLING: Brand provided billing details (DevTools Global LLC, invoice@devtoolsacademy.com, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States). Invoice status: invoiced ([amount]sent via Stripe), awaiting payment within net 15 terms.
 
-OPEN NOW: Waiting on brand: payment of the invoice.
+OPEN NOW: Waiting on brand: to resend the Ramp tax details invite or share a direct link.
 
 ## Links
 - [[Chris]]

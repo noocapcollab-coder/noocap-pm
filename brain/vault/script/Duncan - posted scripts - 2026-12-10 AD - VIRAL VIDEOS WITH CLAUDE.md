@@ -23,6 +23,10 @@ On-screen hook (over the open):
     Comment CCC and I'll send the prompt right over, plus an invite to Claude Code Club.
     CAPTION CHECK (Claude, Dec 10): the script says Claude Code Club has "12,000+ members", which I couldn't confirm from a public source, so the copy leaves the number out. Please check the voiceover. The "no image or video model" line describes how the prompt works and is kept.
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718197086449061134
+YouTube: https://www.youtube.com/watch?v=QWJXp5VjL_A
+
 ## Links
 - [[Duncan]]
 - [[Duncan - posted scripts]]

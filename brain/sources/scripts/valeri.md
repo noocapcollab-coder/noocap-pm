@@ -49,6 +49,10 @@ DM me DESIGN and I'll send you the stack. Let's go.
     Unslop
     - GitHub: https://github.com/0design/unslop-skill
 
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7718195291823803681
+YouTube: https://www.youtube.com/watch?v=GHri3xc-Lqg
+
 ## 2026-12-08 OBSEDIAN WITH CLAUDE
 Type: PERSONAL. Creator: [[Valeri]].
 On Screen Hook:
@@ -66,6 +70,10 @@ Then have Claude Code turn raw into a linked wiki using Karpathy's LLM wiki prom
 Lastly, install the Obsidian connector in Claude and ChatGPT, so both of them answer from the same notes and every new model already knows you. Boom.
     CTA:
 DM me OBSIDIAN and I'll ship the whole setup. Let's go.
+
+### Posted (Dec 12, Hook A)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7718195389387607329
+YouTube: https://www.youtube.com/watch?v=W3LAHlO09A4
 
 ## 2026-12-07 GOOGLE BEATS CLAUDE
 Type: PERSONAL. Creator: [[Valeri]].
@@ -116,28 +124,3 @@ So comment EFFECT and I'll DM you all the links to drop straight into Claude. Le
 ### Posted (Dec 5, 2026, 7:09 PM IST, Hook B, cover yes)
     TikTok: https://www.tiktok.com/@valeridoesai/video/7715814095215168807
 YouTube: https://www.youtube.com/watch?v=nD1nWmOQbPA
-
-## 2026-12-04 10/10 CLAUDE SKILL
-Type: PERSONAL. Creator: [[Valeri]].
-Hook 1:
-These are the 25 Claude skills that feel borderline illegal to know.
-    Hook 2:
-25 Claude skills that feel illegal, and nobody on your team is using them.
-    Body:
-    If you sell anything, start with this first row, because it finds buyers before your competitors do: Reddit Buyer Hunter, Trigger Hunting, Review Recon, Competitor Profiling and Cold Email.
-    If you run ads, there's Ad Spy, Ad Creative, Marketing Psychology, Competitor Alternatives and AI SEO, which gets ChatGPT to recommend your brand.
-    If you make content, there's Humanizer, Watermark Remover, Watch, Content Repurposer and Kinetic Multicam.
-    If you're on YouTube, there's YouTube SEO, Holy Trifecta, YouTube Strategy, Niche Validator and Launch Optimization.
-    And if you build, there's Replica, Frontend Design, Skill Creator, Deep Research and Brand Email Collector, which digs every brand deal out of your inbox. Boom.
-    CTA:
-    Comment SKILLS and I'll send you all 25 links. Let's go.
-    Selling
-    - Reddit Buyer Hunter: https://github.com/gooseworks-ai/goose-skills (the skill is called community-signals)
-    - Competitor Profiling: https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-profiling
-    - Cold Email: https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email
-    Ads
-    - Ad Spy: https://github.com/agricidaniel/claude-ads/tree/main/skills/ads-competitor
-    - Ad Creative: https://github.com/coreyhaines31/marketingskills/tree/main/skills/ad-creative
-    - Marketing Psychology: https://github.com/coreyhaines31/marketingskills/tree/main/skills/marketing-psychology
-    - Competitor Alternatives: https://github.com/coreyhaines31/marketingskills/tree/main/skills/competitor-alternatives
-    - AI SEO: https://github.com/coreyhaines31/ma

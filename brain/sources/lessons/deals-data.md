@@ -122,11 +122,11 @@ When: A brand or agency contact who already has a live deal writes on a new thre
 Do: Treat it as a new inquiry: file it on its own lead or deal for that product, take the rate or terms question to Harsh, and leave the old deal's stage, Next Action and memory as they were
 Never: Match it to the old deal only because the sender's address is the same, or set the old deal to Waiting on us with the other product's terms
 Seen 1 time(s). Source: System check.
-## A script we offer once the brand sends the brief is not a script we owe
-When: Our side (creator's team or NOOCAP) asks the brand for the contract or brief and says we will start the script once it arrives
+## Nothing we make is owed while we wait on the brand's brief
+When: Our side (creator's team or NOOCAP) asks the brand for the brief, case videos or contract and says we will get started once it arrives, even without naming the script
 Do: Record the brand as owing the brief and contract; Next Action is waiting on the brand, and follow-ups chase the brief on the normal 3-day rhythm.
-Never: Turn it into 'Send <brand> the Script (promised today)', write 'We owe: contract and brief' in Deal Memory, or tell Harsh a script is due.
-Seen 1 time(s). Source: System check.
+Never: Turn it into 'Send <brand> the Script / video draft / reel (promised today)', write 'We owe: contract and brief' in Deal Memory, or tell Harsh a script is due.
+Seen 2 time(s). Source: System check.
 ## Inbox reader lists can arrive as one string
 When: Filing an email from the reader's answer
 Do: Treat summary, we_promised and delivers as lists whatever shape the reader returns

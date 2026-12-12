@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-09, our last reply 2026-12-09.
+Last brand reply 2026-12-09, our last reply 2026-12-12.
 AGREED: Rate [amount]. Deliverables not specified. Usage rights not specified. Payment terms net upon invoice submission. No agreed dates.
 
 HISTORY:
@@ -13,11 +13,12 @@ HISTORY:
 2026-12-01 brand said they will look into it and get back shortly.
 2026-12-02 us requested payment be expedited and closed within the week.
 2026-12-04 us followed up on invoice INV-004 payment status, and brand followed up with AP team.
-2026-12-09 us followed up on invoice INV-004, and brand replied stating AP needs a vendor form for The Build Room Inc. instead of Duncan.
+2026-12-09 us followed up on invoice INV-004, and brand replied stating AP needs a vendor form for The Build Room Inc. instead of Duncan, and asked which email to send the Trolley invite to.
+2026-12-12 us auto-sent a chase for INV-004 that said the Vendor Form for The Build Room Inc. was resubmitted with noocapcollab@gmail.com; nobody on our side confirmed this (system check, Dec 12).
 
-BILLING: On file. Invoice status: extra [amount]sent, pending payment via Trolley.
+BILLING: On file. Invoice status: INV-004 [amount]sent, pending payment via Trolley.
 
-OPEN NOW: Waiting on brand: Confirm receipt of the vendor form for The Build Room Inc. and the email ID used, and provide the payment timeline.
+OPEN NOW: Waiting on us: the Vendor Form must be filled as The Build Room Inc. and Delton told which email gets the Trolley invite (Harsh).
 
 ## Links
 - [[ChatGPT]]

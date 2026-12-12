@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: CodeRabbit, represented through DevTools Academy and DevTools Global LLC, coming directly to us.
+WHO: CodeRabbit is a tool/product represented by DevTools Academy, coming to us directly.
 
-CONTACTS: Riya Tyagi, riya@devtoolsacademy.com, Head of Growth at DevTools Academy, signs off and copies everyone; Ankur Tyagi, ankur@devtoolsacademy.com, Founder of DevTools Academy; coderabbit@devtoolsacademy.com, brand alias; invoice@devtoolsacademy.com, billing email; collab@chriscordero.net, creator copy.
+CONTACTS: Riya Tyagi, riya@devtoolsacademy.com, Head of Growth at DevTools Academy; Ankur Tyagi, ankur@devtoolsacademy.com, Founder of DevTools Academy; Divyanshu Yadav, divyanshu@devtoolsacademy.com; sign as Riya or Ankur or Divyanshu; CC coderabbit@devtoolsacademy.com, collab@chriscordero.net, invoice@devtoolsacademy.com, riya@devtoolsacademy.com, ankur@devtoolsacademy.com, contact@chriscordero.net.
 
-DEALS: CodeRabbit x Chris: 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label, and partnership ad code, [amount]USD, Invoiced, agreed and executed between Oct 2026 and Dec 2026.
+DEALS: Chris | 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code, [amount] | Invoiced | Agreed Oct 2026, live Dec 6, 2026.
 
-HOW THEY WORK: Script is sent as a PDF for review; brief and editable links provided by them; video drafts reviewed via Frame.io (f.io/u0qhi5jz); UTM tracking links provided by brand (coderabbit.link/thechriscordero-002); invoice sent via Stripe with live link; billing details are DevTools Global LLC, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States, invoice@devtoolsacademy.com; emails must reply all to Riya, Ankur, and the general alias.
+HOW THEY WORK: Brief and requirements shared via Google Doc; script reviewed and approved via email/Google Doc; video draft reviewed via Frame.io (https://f.io/u0qhi5jz); includes UTM link (https://coderabbit.link/thechriscordero-002); billing details: DevTools Global LLC, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States, invoice@devtoolsacademy.com.
 
-WATCH OUT: Ensure invoices are sent to invoice@devtoolsacademy.com with Riya and Ankur CC'd, billed to DevTools Global LLC. Respect the net 15 payment SLA.
+WATCH OUT: None listed.
 
-OPEN NOW: Waiting on brand for payment of the [amount]invoice sent via Stripe on Dec 6, 2026.
+OPEN NOW: Waiting on brand to resend the Ramp tax details invite or share a direct link for Chris.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-16)
-Last brand reply 2026-12-09, our last reply 2026-12-09.
+Last brand reply 2026-12-12, our last reply 2026-12-09.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code; net 15 payment terms.
 
 HISTORY:
@@ -32,11 +32,12 @@ HISTORY:
 2026-12-05 brand provided billing details.
 2026-12-06 us shared live link, invoice, and sent ad code.
 2026-12-09 brand stated net 15 payment SLA and re-sent billing details.
+2026-12-12 brand sent a Ramp invite to collect tax details and us asked to resend the invite or share a direct link.
 
 BILLING: Brand provided billing details (DevTools Global LLC, invoice@devtoolsacademy.com, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States). Invoice status: invoiced ([amount]sent via Stripe), awaiting payment within net 15 terms.
 
-OPEN NOW: Waiting on brand: payment of the invoice.
+OPEN NOW: Waiting on brand: to resend the Ramp tax details invite or share a direct link.
 
 ## Inbound leads
 - Contact Name: Sultan · Next Step: Replied 2026-12-02, waiting on the brand · Platforms: YouTube, YouTube Shorts · Last Our Email: 2026-12-02 · Last Brand Email: 2026-12-02 · Thread Subject: Chris x CodeRabbit · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: sultan@linkmediatalent.co
-- Deliverables: Short-form video · Contact Name: Riya · Next Step: Deal opened by system check 2026-11-16 (brief came Oct 29); reply to Riya waiting in Approvals · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-12-09 · Deal: 1 linked · Last Brand Email: 2026-12-04 · Thread Subject: Collaboration Opportunity · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: riya@devtoolsacademy.com
+- Deliverables: Short-form video · Contact Name: Divyanshu · Next Step: Deal opened by system check 2026-11-16 (brief came Oct 29); reply to Riya waiting in Approvals · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-12-12 · Deal: 1 linked · Last Brand Email: 2026-12-12 · Thread Subject: Collaboration Opportunity · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: divyanshu@devtoolsacademy.com

@@ -3,10 +3,10 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Contact Name: Bugra · Next Step: None (ignore or unsubscribe) · Last Brand Email: 2026-12-05 · Thread Text: From: Bugra <bugra@evaonline.ai>
-Date: 2026-12-05
+- Contact Name: Bugra · Next Step: None (ignore or unsubscribe) · Last Brand Email: 2026-12-11 · Thread Text: From: Bugra <bugra@evaonline.ai>
+Date: 2026-12-11
 
-Hi Automate AI Consulting, one more nudge. If it helps, I can set up your free Plus account so you can run one of your own prompts across a few models side by side and see if it fits your audience.
+Hi Automate AI Consulting, a video idea in case it's useful: one prompt, several AI models answering side by side, and your viewers pick the best answer. EVA shows that on one screen. Want me to activate your free Plus to try it?
 
 Bugra
 
