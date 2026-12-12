@@ -4718,3 +4718,15 @@ test('a held cut email stays in Approvals for Harsh, never rejected (Fotor x Dun
   const src = (await import('node:fs')).readFileSync(new URL('../lib/brandsend.js', import.meta.url), 'utf8');
   assert.doesNotMatch(src, /if \(sent\?\.held\) throw new Error\(`held for Harsh/);
 });
+
+test('waiting on the brief means no script, draft or reel is owed yet (Kling x Chris, Dec 12)', async () => {
+  const { scriptPromiseKept, waitsOnBrandForBrief } = await import('../lib/inbox.js');
+  const latest = "No worries at all on the back and forth! I'm still interested and available to publish the Instagram Reel before December 15, and our $1,800 rate still applies.\n\nPlease send over the brief and case videos as soon as the brand confirms so we can get started right away.";
+  assert.equal(waitsOnBrandForBrief(latest), true);
+  const r = scriptPromiseKept(['script for brand approval', 'video draft for brand review', 'final Instagram Reel by December 15'], 'creator', latest);
+  assert.deepEqual(r.promised, []);
+  // a real promise of something else on the same email still counts
+  assert.deepEqual(scriptPromiseKept(['signed contract', 'script'], 'creator', latest).promised, ['signed contract']);
+  // no brief wait: a promised video stays a promise
+  assert.deepEqual(scriptPromiseKept(['video draft'], 'creator', "We'll send the video draft tomorrow.").promised, ['video draft']);
+});
