@@ -23,7 +23,7 @@ OPEN NOW: Waiting on brand: review of the round 4 video revision.
 Stage: Paid
 Last brand reply 2026-11-26, our last reply 2026-11-28.
 AGREED:
-Rate: 1500
+Rate: [amount]
 Deliverables: One short-form video/reel, cross-posted to YouTube Shorts, Instagram and TikTok
 Usage rights: Not specified
 Payment terms: 100% payable within fourteen (14) days after execution of the production and publication of the production, with receipt of a valid invoice
@@ -35,7 +35,7 @@ HISTORY:
 2026-11-21 brand: Approved script and sent contract for signature
 2026-11-26 brand: Approved the video
 2026-11-26 brand: Provided billing details and asked about posting status
-2026-11-28 us: Sent published Instagram link and invoice for 1500
+2026-11-28 us: Sent published Instagram link and invoice for [amount]
 2026-11-30 brand: Acknowledged receipt of invoice and forwarded to finance for processing
 
 BILLING:

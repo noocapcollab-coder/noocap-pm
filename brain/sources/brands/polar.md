@@ -12,7 +12,7 @@ OPEN NOW: Waiting on brand for company billing details (registered company name,
 
 ## Deal with [[Valeri]] (Posted, opened 2026-09-29)
 Last brand reply 2026-12-04, our last reply 2026-12-07.
-AGREED: Rate 2000 total for both videos. Deliverables: 2 UGC videos with whitelisting. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
+AGREED: Rate [amount] total for both videos. Deliverables: 2 UGC videos with whitelisting. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
 
 HISTORY:
 2026-11-03 us checked in on second video.

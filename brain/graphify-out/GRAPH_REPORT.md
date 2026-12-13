@@ -4,15 +4,15 @@
 - Large corpus: 742 files · ~170,465 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
 
 ## Summary
-- 838 nodes · 952 edges · 61 communities (17 shown, 44 thin omitted)
+- 839 nodes · 953 edges · 61 communities (16 shown, 45 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 6 edges (avg confidence: 0.88)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
 - Lindsay brand deals
 - Chris brand deals
-- Brad brand deals
 - Duncan brand deals
+- Brad brand deals
 - David Iya - posted scripts / Duncan - posted scripts
 - Valeri brand deals
 - NOOCAP Systems — SOP Library / 02 — Video Review & Approval
@@ -24,10 +24,10 @@
 - CodeRabbit / Chris - posted scripts
 - Kling / EezyCollab
 - OneUp / David - what performs
-- Readdy AI / Lindsay x Readdy Deal
 - Claude / LINDSAY — DESIGN FILE (Motion Graphics)
-- Hyper3D / NoxInfluencer
 - Asana / The Shelf
+- Hyper3D / NoxInfluencer
+- Joylo / Closedune
 - Velanir / Botero Labs, Inc.
 - Nicole reels: the playbook / tools/nicole-reels: the Nicole reel pipeline
 - Auto-send safety via lib/outbox.js / lib/outbox.js
@@ -72,7 +72,7 @@
 - Metricool
 
 ## God Nodes (most connected - your core abstractions)
-1. `Lindsay` - 382 edges
+1. `Lindsay` - 381 edges
 2. `Chris` - 374 edges
 3. `Duncan` - 25 edges
 4. `David Iya - posted scripts` - 19 edges
@@ -86,8 +86,8 @@
 ## Surprising Connections (you probably didn't know these)
 - `Lindsay` --links to--> `Abacus`  [EXTRACTED]
   creators/lindsay.md → brands/abacus.md
-- `Lindsay` --links to--> `AgentHelp.ai`  [EXTRACTED]
-  creators/lindsay.md → brands/agenthelp.md
+- `Lindsay` --links to--> `Aderra`  [EXTRACTED]
+  creators/lindsay.md → brands/aderra.md
 - `Lindsay` --links to--> `Alibaba.com`  [EXTRACTED]
   creators/lindsay.md → brands/alibaba.md
 - `Lindsay` --links to--> `ARTOZIS`  [EXTRACTED]
@@ -118,11 +118,11 @@
 - **Billing and Invoicing Workflow** — lessons_payments_md_billing_on_approval, lessons_payments_md_billing_details_source, lessons_payments_md_multi_video_billing, lessons_payments_md_payment_reminder_persistence [INFERRED 0.85]
 - **Claude Ecosystem Tools** — selfscale, sellbird, distribb_io, graphify, humanizer_repo [INFERRED 0.85]
 - **NOOCAP Automation Flow** — systems_n8n-workflows, noocap_pm, scripts_david-iya, scripts_duncan [INFERRED 0.85]
-- **Agency-Creator Partnerships** — brands_elevenlabs_kudos_narratives, brands_luma_nj_agency, brands_framiapro_luminary_sm [INFERRED 0.90]
 - **Content OS Creators** — performance_david_david, creators_duncan, creators_emtech, creators_lindsay, creators_nicole, creators_valeri [INFERRED 0.90]
+- **Creator-Brand Partnerships** — brands_elevenlabs, brands_hyper3d, brands_joylo, brands_oiioii, brands_polar, brands_readdy, brands_runway, brands_topview, brands_weglot [INFERRED 0.90]
 - **PM Workflow Primary Actors** — harsh, rudraksh [INFERRED 0.90]
 
-## Communities (61 total, 44 thin omitted)
+## Communities (61 total, 45 thin omitted)
 
 ### Community 0 - "Lindsay brand deals"
 Cohesion: 0.01
@@ -130,23 +130,23 @@ Nodes (313): 100k Auctions HQ, AI-3D online generator, AI 3D Platform, 3D printe
 
 ### Community 1 - "Chris brand deals"
 Cohesion: 0.01
-Nodes (307): AI 3D Creation Platform, Abacus, ACASIS, Accio Work, Aeocky, Agency 313, AgentHelp.ai, AIFY Media (+299 more)
+Nodes (306): AI 3D Creation Platform, Abacus, ACASIS, Accio Work, Aderra, Aeocky, Agency 313, AIFY Media (+298 more)
 
-### Community 2 - "Brad brand deals"
-Cohesion: 0.08
-Nodes (31): Quil Media, Aries, Bison, Buzzy AI, CapCut, Luma AI, Faved, NJ Agency (+23 more)
+### Community 2 - "Duncan brand deals"
+Cohesion: 0.06
+Nodes (36): Marigold Influence, Red Thread, Avori, ChatGPT, Dreamina, Emergent, Fish Audio, Flova AI (+28 more)
 
-### Community 3 - "Duncan brand deals"
+### Community 3 - "Brad brand deals"
 Cohesion: 0.08
-Nodes (30): Marigold Influence, Red Thread, Avori, ChatGPT, Dreamina, Emergent, Flova AI, Fotor (+22 more)
+Nodes (32): Quil Media, Aries, Bison, Buzzy AI, CapCut, Luma AI, Faved, NJ Agency (+24 more)
 
 ### Community 4 - "David Iya - posted scripts / Duncan - posted scripts"
-Cohesion: 0.07
-Nodes (30): Claude Code, Claude Code Club, AI Learns, David Iya, Distribb, Documenso, Graphify, Humanizer (+22 more)
+Cohesion: 0.08
+Nodes (28): Claude Code, Claude Code Club, AI Learns, David Iya, Distribb, Documenso, Graphify, Humanizer (+20 more)
 
 ### Community 5 - "Valeri brand deals"
 Cohesion: 0.12
-Nodes (20): Partnerly, ElevenLabs, Kudos Narratives, Yulia Sheremeteva, Fish Audio, Higgsfield, Holo AI, Kimi (+12 more)
+Nodes (18): Partnerly, ElevenLabs, Kudos Narratives, Higgsfield, Holo AI, Kimi, KooKo AI, Lovart (+10 more)
 
 ### Community 6 - "NOOCAP Systems — SOP Library / 02 — Video Review & Approval"
 Cohesion: 0.17
@@ -184,33 +184,29 @@ Nodes (3): EezyCollab, Kling, Manus AI
 Cohesion: 0.67
 Nodes (3): OneUp, David - what performs, David
 
-### Community 15 - "Readdy AI / Lindsay x Readdy Deal"
-Cohesion: 0.67
-Nodes (3): Readdy AI, Harper Collins, Lindsay x Readdy Deal
-
-### Community 16 - "Claude / LINDSAY — DESIGN FILE (Motion Graphics)"
+### Community 15 - "Claude / LINDSAY — DESIGN FILE (Motion Graphics)"
 Cohesion: 0.67
 Nodes (3): LINDSAY — DESIGN FILE (Motion Graphics), VALERI — DESIGN FILE (Motion Graphics), Claude
 
 ## Knowledge Gaps
-- **664 isolated node(s):** `David Iya`, `AI Learns`, `Dmytro`, `Suleiman`, `Nicole` (+659 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 664 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **44 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **666 isolated node(s):** `David Iya`, `AI Learns`, `Dmytro`, `Suleiman`, `Nicole` (+661 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 666 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **45 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Lindsay` connect `Lindsay brand deals` to `Chris brand deals`, `Brad brand deals`, `Duncan brand deals`, `David Iya - posted scripts / Duncan - posted scripts`, `Valeri brand deals`, `Emtech / Emtech - what performs`, `Kling / EezyCollab`, `OneUp / David - what performs`, `Readdy AI / Lindsay x Readdy Deal`, `Hyper3D / NoxInfluencer`, `Asana / The Shelf`, `Velanir / Botero Labs, Inc.`?**
-  _High betweenness centrality (0.553) - this node is a cross-community bridge._
+- **Why does `Lindsay` connect `Lindsay brand deals` to `Chris brand deals`, `Duncan brand deals`, `Brad brand deals`, `David Iya - posted scripts / Duncan - posted scripts`, `Valeri brand deals`, `Emtech / Emtech - what performs`, `Kling / EezyCollab`, `OneUp / David - what performs`, `Asana / The Shelf`, `Hyper3D / NoxInfluencer`, `Velanir / Botero Labs, Inc.`?**
+  _High betweenness centrality (0.550) - this node is a cross-community bridge._
 - **What connects `David Iya`, `AI Learns`, `Dmytro` to the rest of the system?**
-  _664 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _666 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Lindsay brand deals` be split into smaller, more focused modules?**
   _Cohesion score 0.006389776357827476 - nodes in this community are weakly interconnected._
-- **Why does `Chris` connect `Chris brand deals` to `Lindsay brand deals`, `Brad brand deals`, `Duncan brand deals`, `Valeri brand deals`, `Emtech / Emtech - what performs`, `CodeRabbit / Chris - posted scripts`, `Kling / EezyCollab`, `Hyper3D / NoxInfluencer`?**
-  _High betweenness centrality (0.519) - this node is a cross-community bridge._
+- **Why does `Chris` connect `Chris brand deals` to `Lindsay brand deals`, `Duncan brand deals`, `Brad brand deals`, `Valeri brand deals`, `Emtech / Emtech - what performs`, `CodeRabbit / Chris - posted scripts`, `Kling / EezyCollab`, `Hyper3D / NoxInfluencer`, `Joylo / Closedune`?**
+  _High betweenness centrality (0.521) - this node is a cross-community bridge._
 - **Should `Chris brand deals` be split into smaller, more focused modules?**
-  _Cohesion score 0.006514657980456026 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.006535947712418301 - nodes in this community are weakly interconnected._
 - **Why does `Lindsay - posted scripts` connect `David Iya - posted scripts / Duncan - posted scripts` to `Lindsay brand deals`?**
   _High betweenness centrality (0.042) - this node is a cross-community bridge._
-- **Should `Brad brand deals` be split into smaller, more focused modules?**
-  _Cohesion score 0.08172043010752689 - nodes in this community are weakly interconnected._
+- **Should `Duncan brand deals` be split into smaller, more focused modules?**
+  _Cohesion score 0.06349206349206349 - nodes in this community are weakly interconnected._
