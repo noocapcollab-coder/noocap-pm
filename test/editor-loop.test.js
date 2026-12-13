@@ -61,14 +61,14 @@ test('his reply is confirmed, then silence until his time', () => {
   assert.match(late.text, /you said Mon 14 Dec 6:00 pm IST, and the revised cut isn't done yet/);
 });
 
-test('no reply: one nudge after 3 hours, then daily with #editors-club', () => {
+test('no reply: one nudge after 3 hours, then daily, only in the video thread', () => {
   const thread = [msg(10, bot, 'x\n-# PM ask · changes r4', '2026-12-14T09:30:00Z')];
   const st = threadState(thread, 'changes r4', { botId: '1' });
   assert.equal(decide({ row, s, st, now: ist('2026-12-14T16:00') }), null);
   const n = decide({ row, s, st, now: ist('2026-12-14T18:30') });
-  assert.equal(n.type, 'noeta'); assert.equal(n.also, false);
+  assert.equal(n.type, 'noeta');
   const d1 = decide({ row, s, st, now: ist('2026-12-15T16:00') });
-  assert.equal(d1.type, 'noeta-daily'); assert.equal(d1.day, 1); assert.equal(d1.also, true);
+  assert.equal(d1.type, 'noeta-daily'); assert.equal(d1.day, 1); assert.equal(d1.also, undefined);
   assert.notEqual(n.text, d1.text);
 });
 
