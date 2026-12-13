@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseEta, checklistItems, threadState, openItems, decide, stageKey, niceIst } from '../lib/editorloop.js';
+import { parseEta, checklistItems, threadState, openItems, decide, stageKey, niceIst, isSponsored } from '../lib/editorloop.js';
 
 const IST = 5.5 * 36e5;
 const ist = (s) => Date.parse(s + 'Z') - IST; // "2026-12-14T15:00" read as IST
@@ -80,8 +80,8 @@ test('open checklist numbers come from the reactions', () => {
   assert.deepEqual(openItems(st.checklist, 3), [2]);
 });
 
-test('go-live tomorrow and behind: every 3 hours, saying what is open', () => {
-  const r2 = { ...row, goLive: '2026-12-15' };
+test('personal video, go-live tomorrow and behind: every 3 hours, saying what is open', () => {
+  const r2 = { title: '7 REPOS FOR MOTION DESIGN', creator: 'Valerie', goLive: '2026-12-15', sponsored: false };
   const st = threadState([msg(10, bot, 'x\n-# PM ask · changes r4', '2026-12-14T05:00:00Z')], 'changes r4', { botId: '1' });
   const d = decide({ row: r2, s, st, now: NOW });
   assert.equal(d.type, 'urgent');
@@ -93,3 +93,23 @@ test('long-gone videos get nothing', () => {
 });
 
 test('IST times read naturally', () => { assert.equal(niceIst(ist('2026-12-15T14:00')), 'Tue 15 Dec 2:00 pm IST'); });
+
+// Harsh, Dec 14: a sponsored video goes live when the brand approves it, so no date and no "goes live" pressure
+test('sponsored video: never a go-live date, never the 3-hourly push', () => {
+  const sp = { ...row, goLive: '2026-12-15', sponsored: true };
+  const ask = decide({ row: sp, s, st: threadState([], 'changes r4'), now: NOW, items: ['a'] });
+  assert.doesNotMatch(ask.text, /goes live|TOMORROW|TODAY/);
+  assert.match(ask.text, /the changes are in\.\nReply here/);
+  const st = threadState([msg(10, bot, 'x\n-# PM ask · changes r4', '2026-12-14T05:00:00Z')], 'changes r4', { botId: '1' });
+  const d = decide({ row: sp, s, st, now: NOW });
+  assert.equal(d.type, 'noeta');
+  assert.doesNotMatch(d.text, /goes live|TOMORROW/);
+  // an old POST DATE never silences a sponsored video's reminders either
+  assert.ok(decide({ row: { ...sp, goLive: '2026-12-01' }, s, st, now: NOW }));
+});
+
+test('sponsored: a Brand × Creator title or a matching brand deal', () => {
+  assert.equal(isSponsored({ title: 'Fotor × Chris' }), true);
+  assert.equal(isSponsored({ title: '7 REPOS FOR MOTION DESIGN', creator: 'Valerie' }), false);
+  assert.equal(isSponsored({ title: 'UPFLUENCE DUNCAN 2', creator: 'Duncan' }, [{}], () => ({ id: 'd' })), true);
+});
