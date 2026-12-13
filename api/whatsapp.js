@@ -2,7 +2,7 @@
 // Meta > WhatsApp > Configuration > Webhook: Callback URL https://<your app>/api/whatsapp, Verify token = WA_VERIFY_TOKEN,
 // then subscribe to the "messages" field.
 import {
-  waOn, personByNumber, loadState, saveState, sendText, sendButtons, sendDigest, markRead, validSignature,
+  waOn, personByNumber, loadState, saveState, sendText, sendButtons, sendDigest, markRead, keepTyping, endTyping, validSignature,
   draftCard, draftButtons, windowOpen, sentId, catchUp, flushPending,
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
@@ -117,7 +117,12 @@ async function readBurst(person, mine) {
 
 const say = async (st, text) => { await sendText(st.person.number, text); st.messages.push({ role: 'assistant', content: text, meta: 'wa', at: new Date().toISOString() }); };
 
+// The message is fully handled (answered, handed to a newer message in its burst, or ignored): stop its "typing…"
 async function handleMessage(m) {
+  try { return await handleOne(m); } finally { endTyping(m.id); }
+}
+
+async function handleOne(m) {
   const person = personByNumber(m.from);
   if (!person) { console.log('WhatsApp: ignored message from unknown number', m.from); return; }
   const st = await loadState(person);
@@ -162,6 +167,7 @@ async function handleMessage(m) {
   st.messages.push(mine);
   await saveState(st); // saved first, so a retry from Meta is recognised
   markRead(m.id).catch(() => {});
+  keepTyping(person.number, m.id);
 
   // Messages sent together are read together (Harsh, Nov 13: a forwarded note with "Brad x promo cut changes" right
   // after it was handled as two messages, so the notes went to the wrong deal and the label became a brand reply).
