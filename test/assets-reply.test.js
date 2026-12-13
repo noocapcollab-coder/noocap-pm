@@ -44,3 +44,14 @@ test('a missed ask is found in the deal history, and only until it is answered',
   assert.equal(missedAssetAsk(t + "\n\n📨 2026-12-14 · us (NOOCAP) · Re: SpeakOn<br />Hi Cassie,<br /><br />Title: X<br /><br />Thumbnail: attached", now), null);
   assert.equal(missedAssetAsk(t, Date.parse('2026-12-25T00:00:00Z')), null);
 });
+
+test('a "looking forward" email after the ask does not hide it (SpeakOn AI x Chris, Dec 9-11)', () => {
+  const t = [
+    "📨 2026-12-09 · brand (\"Cassie\" <heduodd@gmail.com>) · Re: SpeakOn<br />Hi Team,<br /><br />Could you share the thumbnail and title for this video?<br /><br />Best,<br />Cassie",
+    "📨 2026-12-09 · us (NOOCAP) · Re: SpeakOn<br />Hi Cassie,<br /><br />Our editor is working through your feedback and you'll have the revised cut within 1 to 2 working days.",
+    "📨 2026-12-11 · brand (\"Cassie\" <heduodd@gmail.com>) · Re: SpeakOn<br />Hi Team,<br /><br />Looking forward about it!<br /><br />Best,<br />Cassie<br />发件人: noocap collab",
+  ].join('\n\n');
+  const m = missedAssetAsk(t, Date.parse('2026-12-14T00:00:00Z'));
+  assert.equal(m.date, '2026-12-09');
+  assert.deepEqual(m.want, ['title', 'thumbnail']);
+});
