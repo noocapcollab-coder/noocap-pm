@@ -68,8 +68,11 @@ test('the heartbeat checks the brand clock before drafting a Follow-up', () => {
   assert.match(src.slice(i, i + 1500), /followupWaitsForBrand\(transcript\)[\s\S]*?return;/);
 });
 
-test('Renoise x Chris, Dec 11: "we\'ll send you the final version as soon as it\'s ready" holds the script chase', () => {
+// Harsh, Dec 14: "we should have followed up since we shared the script". The hold only stands while nothing was sent since.
+test('Renoise x Chris, Dec 11: "we\'ll send you the final version as soon as it\'s ready" holds the chase until we send something', () => {
   const t = "📨 2026-12-07 · brand (\"Helen\" <renoise@net.noxinfluencer.com>) · Re: [Renoise] Proposal\nHi Chris and team,\n\nThanks for checking in! The brief for the last week of December may still change, as we're updating it based on the latest product features and campaign plans. We'll send you the final version as soon as it's ready, and we can then agree on the content direction together before you start working on the script.\n\n📨 2026-12-08 · us (NOOCAP) · Re: [Renoise] Proposal\nAttached is the script draft for your review.";
-  assert.match(followupWaitsForBrand(t, '2026-12-11'), /go-ahead or brief/);
-  assert.equal(followupWaitsForBrand(t, '2026-12-21'), null);
+  const held = t.split('\n\n📨 2026-12-08')[0];
+  assert.match(followupWaitsForBrand(held, '2026-12-11'), /go-ahead or brief/);
+  assert.equal(followupWaitsForBrand(held, '2026-12-21'), null);
+  assert.equal(followupWaitsForBrand(t, '2026-12-11'), null); // the script went on Dec 8: it is chased
 });
