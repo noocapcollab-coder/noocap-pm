@@ -4730,3 +4730,11 @@ test('waiting on the brief means no script, draft or reel is owed yet (Kling x C
   // no brief wait: a promised video stays a promise
   assert.deepEqual(scriptPromiseKept(['video draft'], 'creator', "We'll send the video draft tomorrow.").promised, ['video draft']);
 });
+
+// ---------- Weglot x Lindsay, Dec 13: no Posted links email to a platform inbox ----------
+test('a Faved or creator.co deal never gets a Posted links email: the platform takes the live links (Weglot x Lindsay, Dec 13)', async () => {
+  const { platformTracksLinks } = await import('../lib/heartbeat.js');
+  assert.equal(platformTracksLinks({ brand: 'Weglot', brandEmail: 'creators@faved.com' }), true);
+  assert.equal(platformTracksLinks({ brand: 'Example', brandEmail: 'team@example.com', notes: 'Booked via creator.co' }), true);
+  assert.equal(platformTracksLinks({ brand: 'Fotor', brandEmail: 'zoey@fotor.me' }), false);
+});
