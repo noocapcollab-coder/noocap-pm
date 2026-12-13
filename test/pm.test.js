@@ -4738,3 +4738,17 @@ test('a Faved or creator.co deal never gets a Posted links email: the platform t
   assert.equal(platformTracksLinks({ brand: 'Example', brandEmail: 'team@example.com', notes: 'Booked via creator.co' }), true);
   assert.equal(platformTracksLinks({ brand: 'Fotor', brandEmail: 'zoey@fotor.me' }), false);
 });
+
+test('title, pinned comment and tag edits on a live video are team work, never a Harsh ask or an eta reply (Riverside x Duncan, Dec 13)', async () => {
+  const { teamWorkOnly, owedItem } = await import('../lib/owed.js');
+  const { templateForWork } = await import('../lib/inbox.js');
+  const need = 'Edit video title, add pinned comment with link and coupon code, tag Riverside on YouTube Shorts';
+  assert.equal(teamWorkOnly(need), true);
+  assert.equal(templateForWork(need), null);
+  assert.equal(owedItem({ id: 'd', stage: 'Invoiced', memory: `OPEN NOW: We owe: ${need}`, lastBrand: '2026-12-13T15:59', lastOur: '2026-12-10T18:31' }, '2026-12-13'), null);
+  // facts only we have still reach Harsh
+  assert.equal(teamWorkOnly('Share the live link of the first video and the 60-day ad code'), false);
+  assert.equal(teamWorkOnly('send us the coupon code for the description'), false);
+  // ordinary cut work keeps its timing reply
+  assert.equal(templateForWork('Send the revised cut'), 'revision_eta');
+});
