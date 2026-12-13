@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: In Production
-Last brand reply 2026-12-12, our last reply 2026-12-11.
+Last brand reply 2026-12-12, our last reply 2026-12-13.
 AGREED: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Rate, usage rights, payment terms, and agreed dates are not specified in the deal fields.
 
 HISTORY:

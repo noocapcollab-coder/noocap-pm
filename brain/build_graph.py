@@ -42,6 +42,10 @@ for attempt in range(3):
 nodes, edges, hyper, unc = check_semantic_cache(docs, root=str(ROOT), prompt_file=SPEC)
 if unc:
     print(f'WARNING: {len(unc)} files still not extracted: {", ".join(Path(u).name for u in unc[:10])}')
+bad = [e for e in edges if not e.get('source') or not e.get('target')]
+if bad:
+    print(f'WARNING: dropped {len(bad)} malformed edge(s) from Gemini (missing source or target)')
+    edges = [e for e in edges if e.get('source') and e.get('target')]
 
 # 2. One node per source file, and [[links]] as edges
 byfile = {}

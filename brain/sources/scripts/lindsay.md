@@ -87,6 +87,20 @@ Follow me so the DM can reach you.
     TikTok caption:
     A few free libraries plug
 
+## 2026-12-12 CLAUDE - LONG FORMS
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN HOOK]
+Claude makes hour-long YouTube Vids
+    [HOOK 1]
+Forget hiring animators, because with the right setup, Claude can build an entire cartoon episode for YouTube in code.
+    [HOOK 2]
+Claude can now make hour-long YouTube cartoons, and it doesn't use a single video model to do it.
+    [BODY]
+    You give Claude one idea, and it writes the story and the characters before building each scene in code, with paper textures and stars that slowly drift across the sky. Then it adds a calm narrator over soft background music, sound effects included. If you want a longer episode, you just say "keep going" and it writes the next scene, and if you want it after dark, you type "make it night" and the whole set changes. Since it's all code that Claude renders itself, you never touch a video AI or burn a single credit, and when it's done you just upload the file to YouTube.
+    It all runs on one Claude subscription, so the whole channel lives on your laptop.
+    [CTA]
+Comment "CARTOON" below and i’ll send you the setup.
+
 ## 2026-12-07 CLAUDE X GEMINI
 Type: PERSONAL. Creator: [[Lindsay]].
 [ON SCREEN HOOK] - use this for both the hooks
@@ -133,8 +147,3 @@ Follow me so the DM can reach you.
 #claudecode #leadgeneration #coldemail #opensource #aiagents
     TikTok caption:
     Sellbird is a free open-source agent for Claude Code that finds customers who
-
-## 2026-11-30 Higgsfield × Lindsay #2
-Creator: [[Lindsay]].
-- Sub-page: [[SCRIPT ]]
-    CAPTION WRITTEN (Dec 1) using the script's "up to 75%" wording. Old hold note kept below for reference only, nothing for the daily task to do: the script's CTA says "up to seventy-five percent off a Higgsfield subscription" this Cyber Monday, but every public source I could find for Higgsfield's Black Friday / Cyber Monday 2026 sale shows up to 64–65% off (mainly on annual plans), and the brief page wouldn't load for me to check. The brief's assigned concept is also "Free Claude Ultra Plan", which the script doesn't mention. Please confirm the exact offer wording from Higgsfield (the %, "up to", annual-only or not, and the end date, since go-live was Nov 30) plus any required hashtag or @handle, then remove this line and the daily caption task will write the Caption, YT and TikTok copy.

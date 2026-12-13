@@ -3,37 +3,38 @@
 Brand. Works with creators: [[Chris]], [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Framia Pro, an agency or brand represented by Luminary SM, coming to us directly.
+WHO: Framia Pro, an app or software product. They come to us through an agency named Luminary SM.
 
-CONTACTS: Vera, email vera@luminarysm.com, from Luminary SM representing Framia Pro. We sign as the creator's team and copy noocapcollab@gmail.com.
+CONTACTS: Vera, email: vera@luminarysm.com, role: Luminary SM agency.
 
 DEALS:
-Chris: one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code, rate [amount]USD, stage Price Agreed, payment terms full payment within 15 days after Reel goes live, dates unconfirmed.
-Duncan: 1 video, YouTube reposting on brand official channel, 3-month paid advertising and official reposting on brand channels, derivative edits with creator final approval on all edits before going live, 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook, rate [amount]USD, stage Price Agreed, payment terms unconfirmed, dates unconfirmed.
+Framia Pro x Chris, one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code, rate [amount]USD, stage Price Agreed, payment terms: full payment within 15 days after the Reel goes live.
+Framia Pro x Duncan, 1 video with YouTube reposting on brand official channel, 3-month paid advertising and official reposting on brand channels, derivative edits permitted with creator final approval on all edits before going live, 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook, rate [amount]USD, stage Price Agreed.
 
-HOW THEY WORK: Brand sends the brief and contract after terms are aligned.
+HOW THEY WORK: Payment terms for Chris are full payment within 15 days after the Reel goes live. Derivative edits for Duncan require creator final approval on all edits before going live, with feedback and approvals provided within a 3 to 4 day turnaround window.
 
-WATCH OUT: None listed.
+WATCH OUT: None.
 
 OPEN NOW:
-Framia Pro x Chris: We owe a reply to confirm whether we can accommodate the 30-day bio link placement.
-Framia Pro x Duncan: Waiting on brand response regarding bio link requirements.
+Framia Pro x Chris: Waiting on brand to reply whether a 7-day bio link placement works for them. Brand owes the next move.
+Framia Pro x Duncan: Waiting on brand response regarding bio link requirements. Brand owes the next move.
 
 ## Deal with [[Chris]] (Price Agreed, opened 2026-12-09)
-Last brand reply 2026-12-10, our last reply 2026-12-09.
+Last brand reply 2026-12-10, our last reply 2026-12-13.
 AGREED: rate [amount]; deliverables: one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code; usage rights: not specified; payment terms: full payment within 15 days after the Reel goes live; agreed dates: none confirmed.
 
 HISTORY:
 2026-12-09 creator: Confirmed collaboration at [amount]package including 30-day IG Partnership Ad code and DM automation instead of link in bio.
 2026-12-09 us: Took over collaboration and asked brand to share brief and contract.
-2026-12-10 brand: Reaffirmed rate and Ad code, stated brand requires a 30-day UTM bio link instead of DM automation, and asked if we can accommodate this before sharing the brief and contract.
+2026-12-10 brand: Reaffirmed rate and Ad code, stated brand requires a 30-day UTM bio link instead of DM automation, and asked if we can accommodate this.
+2026-12-13 us: Offered a 7-day bio link placement with UTM tracking via DM automation and asked if this works for the brand.
 
 BILLING:
 Billing details: not yet.
 Invoice status: not yet.
 
 OPEN NOW:
-We owe: Confirm whether we can accommodate the 30-day bio link placement.
+Waiting on brand: Reply whether a 7-day bio link placement works for them.
 
 ## Deal with [[Duncan]] (Price Agreed, opened 2026-11-16)
 Last brand reply 2026-12-07, our last reply 2026-12-06.

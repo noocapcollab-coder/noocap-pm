@@ -121,14 +121,4 @@ BILLING: Billing details on file (provided 2026-10-30). Invoice issued and sent 
 OPEN NOW: Waiting on brand: finance team processing payment. Brand noted manual processing may take several business days. No action required from us until payment received or brand requests follow-up.
 
 ## Inbound leads
-- Deliverables: Same scope (as previously discussed) · Contact Name: Masaki · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-09 · Thread Text: From: "Chris Cordero" <collab@chriscordero.net>
-Date: 2026-12-09
-
-Hi Mason,
-
-Thanks for checking. I can work with [amount]for the same scope: 1 Instagram Reel with 1 month of Partnership Ads usage rights. The timeline of script by Dec 15, draft by Dec 19, and posting by Dec 23 works for me.
-
-Looking forward to hearing back once the brand confirms. Let me know if anything else is needed.
-
-Best,
-Chris · Thread Subject: ElevenLabs Paid Collaboration: Rate Inquiry [MegaEvolution] · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: masaki@megaevolution.io
+- Deliverables: Same scope (as previously discussed) · Contact Name: Masaki · Next Step: New brand: management to reply with pricing · Platforms: Instagram · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-13 · Thread Subject: ElevenLabs Paid Collaboration: Rate Inquiry [MegaEvolution] · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: masaki@megaevolution.io

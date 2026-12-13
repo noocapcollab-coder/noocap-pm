@@ -3,20 +3,33 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Atoms, a product/platform for building AI-powered business tools (such as quote and estimate apps with integrated Stripe payments and AI advisors). They come to us directly.
+WHO: Atoms is a brand/product that provides an AI-powered building tool/platform. They come to us directly.
 
-CONTACTS: May (xiaohua su), may@atoms.dev, brand contact, signs as May / Lindsay's Team (in internal replies), must be copied on collab@automateaiconsulting.com.
+CONTACTS:
+May (xiaohua su, may@atoms.dev), role: brand contact / review team. Signs as May or Lindsay's Team depending on the reply side.
+Thread CC: collab@automateaiconsulting.com, noocapcollab@gmail.com.
 
-DEALS: Atoms x Lindsay | 1 dedicated YouTube video (English) with sponsorship slot, late November / early December 2026 slot | [amount]USD | In Production | Agreed 28 Oct 2026.
+DEALS:
+Lindsay | 1 dedicated YouTube video (English), sponsorship slot in late November / early December 2026 | Rate: [amount] | Stage: In Production | Agreed dates: late November / early December 2026.
 
-HOW THEY WORK: We coordinate by email on the thread (reply all). The process includes agreeing on a build idea, sending a script for review, gaining design/demo approval before filming, filming the video with specific requirements (such as showing the tool in action, mobile demonstration of quote page and dashboard, AI advisor and Stripe payment flow), and reviewing drafts. May activated the Atoms MAX 200 plan for our account (lindsay@automateaiconsulting.com). Added requirements for this deal include featuring a short promo clip and voiceover mention for the Atoms Christmas Countdown in the closing CTA (December 15 to 24).
+HOW THEY WORK:
+Communication happens over email (reply all on the thread).
+Process: Contract signing, sharing Atoms account email for plan upgrade, 2 to 3 build ideas for approval, website demo or design mockups review before filming, script approval (with mid and end CTAs), filming, first draft review, revised draft, final posting.
+Contract template: Mentions no payout in the legal template, but agreed fee is [amount]USD.
+Deliverables include showing the website build, AI advisor, Stripe payment flow, and Atoms Remix workflow with real screen recordings rather than screenshots.
+Includes a Christmas Countdown mention and promotional clip in the closing CTA (December 15 to 24).
+Account details: Atoms MAX 200 plan activated for lindsay@automateaiconsulting.com.
 
-WATCH OUT: Their contract template contains a clause stating no payout, which must be overridden to state our agreed [amount]fee. Do not send revised scripts back to May after the final feedback round; only website demos or design mockups need to be reviewed before filming.
+WATCH OUT:
+The compensation clause in their contract template states no payout, but this is just their legal template and the [amount]fee is agreed upon. Read carefully before signing.
+Do not use screenshots for the Atoms build section or Remix workflow; use actual screen recordings.
+Keep the Skool mention to one or two sentences total.
 
-OPEN NOW: Waiting on brand for the first draft review (sent via Google Drive link on December 10, 2026).
+OPEN NOW:
+We owe: revised video draft incorporating requested edits (replacing screenshots with screen recordings for 05:06 to 08:57, shortening Skool mention, showing full Atoms Remix workflow around 16:50, and replacing the Christmas clip with the 4K version).
 
 ## Deal with [[Lindsay]] (In Production, opened 2026-10-30)
-Last brand reply 2026-12-08, our last reply 2026-12-10.
+Last brand reply 2026-12-13, our last reply 2026-12-13.
 AGREED: Rate: [amount]. Deliverables: 1 dedicated YouTube video (English), sponsorship slot in late November. Usage rights: not specified. Payment terms: not specified. Agreed dates: late November / early December 2026.
 
 HISTORY:
@@ -27,10 +40,12 @@ HISTORY:
 2026-12-07 us confirmed moving into production with the first draft expected in 3 to 4 working days.
 2026-12-08 brand requested a specific voiceover mention for the Christmas Countdown in the closing CTA.
 2026-12-10 us sent the first draft video for review.
+2026-12-13 brand provided four required edits on the first draft.
+2026-12-13 us acknowledged the feedback and confirmed working on the revised draft.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: first draft review.
+OPEN NOW: We owe: revised video draft incorporating requested edits.
 
 ## Inbound leads
 - Deliverables: dedicated YouTube video · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-11-23 · Thread Subject: Paid AI collaboration with Atoms · Status: New offer · Creator: Lindsay · Type: Paid offer · Brand Email: wujiajin@metagptx.com

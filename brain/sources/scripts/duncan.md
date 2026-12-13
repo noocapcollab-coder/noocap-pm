@@ -108,6 +108,21 @@ YouTube: not posted because the HOOK-A folder only has TIK-TOK.mp4 and INSTAGRAM
 
 ### Posted (12 
 
+## 2026-12-12 CLAUDE SKILL KILLED GAME STUDIO
+Type: PERSONAL. Creator: [[Duncan]].
+On Screen Text:
+Your own game studio inside Claude
+    Hook 1:
+A new GitHub repo drops you a full 49-person game studio for free, a project boss, artists, QA testers, every one of them running inside Claude.
+    Hook 2:
+You can now build entire video games with Claude, and this free GitHub repo gives you a 49-agent game studio to do it.
+    Body:
+So here's the deal. It is called an AI game studio, 42,000 stars already, and inside the repo are 49 specialist agents that each hold down one real job. One acts as your project boss and maps the whole build. Artists then lay out the world piece by piece, roads first, then cars, then your main character. A full team of QA testers inside the repo plays the build and hunts every bug before you ever load it up. You literally type something in, like build me a superhero action game set in a full open world, and 49 agents handle the rest. Pretty freaking cool.
+    CTA:
+Comment STUDIO and I'll send you the repo link.
+    CAPTION CHECK (Claude, Dec 11): the script says 42,000 stars, but recent counts were around 37,000 to 39,000, so the copy says "tens of thousands". I also softened "type build me an open-world superhero game and 49 agents handle the rest", since you still steer it and the art has to be made separately. Please check the voiceover.
+    AUTO-POST HELD (Dec 13, 02:05 IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags a factual problem in the voiceover (42,000 stars vs about 37,000–39,000). Set TikTok/YouTube Status back to "To post" once the video is confirmed or fixed.
+
 ## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -235,18 +250,4 @@ Comment ILLEGAL and I'll send all six over.
     - Footprint eraser: https://github.com/NousResearch/hermes-agent
     - Competitor ad spy: https://github.com/ComposioHQ/awesome-claude-skills
     - Replica skill: https://github.com/JCodesMore/ai-website-cloner-template
-    CAPTION CHECK (Claude, Dec 4): I kept the ILLEGAL keyword but made the copy say clearly that all six skills are legal tools. I added that the contract reviewer isn't legal advice and that the site cloner is for learning or building your own version. The footprint eraser (Unbroker) runs in Hermes Agent rather than 
-
-## 2026-12-01 CLAUDE’S LAST 30 DAYS LAUNCHES
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Anthropic dropped 10 major updates in 30 days, and if you blinked, you missed half of them.
-    Hook 2:
-Anthropic shipped ten major updates in 30 days and still found time to go public on Nasdaq.
-    Body:
-So here's the deal. On November 9, Anthropic dropped Fable 5.2, and the next day Sheets, Whiteboards and Data went live inside Claude, with apps like Canva and Asana opening right in the chat. November 12, Claude Meetings started joining Google Meet calls to take notes, and a day later everyone on the US Duet waitlist got their invite. November 19, Anthropic listed on Nasdaq, and four days later Claude Ship launched to review and fix GitHub pull requests. A day after that, artifacts became apps you can install on Mac and Windows. All of that happened in 30 days, and honestly, the pace is only getting faster from here. Pretty freaking cool.
-    CTA:
-Comment THIRTY and I'll send you the full rundown.
-
-### Posted to TikTok (Dec 2, 2026, 12:04 AM IST, Hook B, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7714405719759539470
+    CAPTION CHECK (Claude, Dec 4): I kept the ILLEGAL keyword but made the copy say clearly that all six skills are legal tools. I added that the contract reviewer isn't legal advice and that the site cloner is for learning or building your own version. The footprint eraser (Unbroker) runs in Hermes Agent rather than

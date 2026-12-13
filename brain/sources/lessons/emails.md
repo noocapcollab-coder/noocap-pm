@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A deal booked through a platform gets its live links on the platform, never by email
+When: A sponsor video booked through Faved or creator.co goes live, or the platform sends a nudge, and the deal has posted links but no Links Sent Date
+Do: Treat the platform's 'Submitted Live Video' notice as the links delivered; if a link still needs submitting, tell Harsh once to add it on the platform's deal page. A nudge naming another deal id (deal-ceqxmo, '2nd partnership') belongs to that campaign, not the posted one
+Never: Email posted links to creators@faved.com or another platform inbox, or set a posted deal to 'Waiting on us' from another campaign's nudge
+Seen 1 time(s). Source: System check.
+## A follow-up first answers any question the brand asked that we never answered
+When: Writing a follow-up or chase in a thread where the brand asked us something (what a quote or request is for, which deal a payment is about) and our later emails never answered it directly
+Do: Open with one plain sentence answering their open question from the facts on the deal, then ask for what they still owe. Judge the follow-up by the deal's real stage, never a template for another stage (a Negotiating quote is not a video at Submitted)
+Never: Never chase the brand while their own question to us is still unanswered in the thread, and never leave them guessing whether we are asking for money they already paid
+Seen 1 time(s). Source: System check.
 ## An old finished campaign on the same thread never stops the new deal's follow-ups
 When: A brand runs a new campaign in the same email thread as an earlier deal that is already Posted, Invoiced or Paid, and the new deal waits on the brand (script approval, cut feedback, brief)
 Do: Chase the new deal on its own rhythm (every 3 days for an owed script or cut). Only a sibling row for the SAME campaign that is further along holds the nudge
