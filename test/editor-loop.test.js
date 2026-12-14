@@ -36,77 +36,72 @@ test('the Fotor notes become a checklist', () => {
 const bot = { id: '1', bot: true };
 const ed = { id: '2' };
 const msg = (id, author, content, ts = '2026-12-14T09:30:00Z', reactions) => ({ id: String(id), author, content, timestamp: ts, reactions });
-const row = { title: 'Fotor × Chris', creator: 'Chris', goLive: '2026-12-22' };
-const s = { stage: 'changes', round: 4, since: ist('2026-12-09T21:26') };
+// Harsh, Dec 14: only a video the editor started (Start the Edit) or one with changes waiting; first "what's the status?"
+// 4 working hours in, then at most once a working day; only Mon-Sat 9 am - 7 pm IST
+const edit = { title: '7 REPOS FOR MOTION DESIGN', creator: 'Valerie', status: 'Manual editing', startedAt: new Date(ist('2026-12-14T10:00')).toISOString(), goLive: '2026-12-16' };
+const sEdit = { stage: 'edit' };
+const keyE = stageKey(sEdit, ist('2026-12-14T10:00'));
+const none = threadState([], keyE);
 
-test('first run asks once for a time, with the checklist', () => {
-  const st = threadState([], 'changes r4');
-  const d = decide({ row, s, st, now: NOW, items: ['a', 'b'] });
+test('nothing before 4 working hours, then one "what\'s the status?"', () => {
+  assert.equal(decide({ row: edit, s: sEdit, st: none, now: ist('2026-12-14T13:30') }), null);
+  const d = decide({ row: edit, s: sEdit, st: none, now: ist('2026-12-14T14:05') });
   assert.equal(d.type, 'ask');
-  assert.match(d.text, /Reply here with when you'll have it the revised cut is done/);
-  assert.match(d.text, /-# PM ask · changes r4$/);
-  assert.equal(stageKey(s), 'changes r4');
+  assert.match(d.text, /What's the status of \*\*7 REPOS FOR MOTION DESIGN\*\* \(Valerie\)\? You started it Mon 14 Dec 10:00 am IST\. It goes live Wed 16 Dec/);
 });
 
-test('his reply is confirmed, then silence until his time', () => {
-  const thread = [msg(10, bot, 'x\n-# PM ask · changes r4'), msg(11, ed, 'on it, 6pm', '2026-12-14T09:35:00Z')];
-  const d = decide({ row, s, st: threadState(thread, 'changes r4', { botId: '1', editorId: '2' }), now: NOW });
-  assert.equal(d.type, 'eta');
-  assert.equal(d.at, ist('2026-12-14T18:00'));
-  assert.match(d.text, /Noted: \*\*Fotor × Chris\*\* \(Chris\) by Mon 14 Dec 6:00 pm IST/);
-  const after = [...thread, msg(12, bot, `ok\n-# PM eta · changes r4 · ${d.at}`)];
-  assert.equal(decide({ row, s, st: threadState(after, 'changes r4', { botId: '1' }), now: ist('2026-12-14T18:20') }), null);
-  const late = decide({ row, s, st: threadState(after, 'changes r4', { botId: '1' }), now: ist('2026-12-14T19:00') });
-  assert.equal(late.type, 'late');
-  assert.match(late.text, /you said Mon 14 Dec 6:00 pm IST, and the revised cut isn't done yet/);
+test('only started videos: not Assigned, not Editor review (already done)', () => {
+  assert.equal(decide({ row: { ...edit, status: 'Editor review' }, s: sEdit, st: none, now: NOW }), null);
+  assert.equal(decide({ row: { ...edit, startedAt: null }, s: sEdit, st: none, now: NOW }), null);
+  assert.equal(decide({ row: edit, s: { stage: 'start' }, st: none, now: NOW }), null);
+  assert.equal(decide({ row: { ...edit, startedAt: new Date(ist('2026-12-01T10:00')).toISOString() }, s: sEdit, st: none, now: NOW }), null);
 });
 
-test('no reply: one nudge after 3 hours, then daily, only in the video thread', () => {
-  const thread = [msg(10, bot, 'x\n-# PM ask · changes r4', '2026-12-14T09:30:00Z')];
-  const st = threadState(thread, 'changes r4', { botId: '1' });
-  assert.equal(decide({ row, s, st, now: ist('2026-12-14T16:00') }), null);
-  const n = decide({ row, s, st, now: ist('2026-12-14T18:30') });
-  assert.equal(n.type, 'noeta');
-  const d1 = decide({ row, s, st, now: ist('2026-12-15T16:00') });
-  assert.equal(d1.type, 'noeta-daily'); assert.equal(d1.day, 1); assert.equal(d1.also, undefined);
-  assert.notEqual(n.text, d1.text);
+test('working hours only: 4 hours counted Mon-Sat 9-7 IST, and nothing sent outside them', () => {
+  const late = { ...edit, startedAt: new Date(ist('2026-12-14T17:00')).toISOString() };
+  const k = threadState([], stageKey(sEdit, ist('2026-12-14T17:00')));
+  assert.equal(decide({ row: late, s: sEdit, st: k, now: ist('2026-12-14T21:30') }), null); // after 7 pm
+  assert.equal(decide({ row: late, s: sEdit, st: k, now: ist('2026-12-15T10:30') }), null); // 3.5 working hours
+  assert.equal(decide({ row: late, s: sEdit, st: k, now: ist('2026-12-15T11:05') }).type, 'ask');
+  const sat = { ...edit, startedAt: new Date(ist('2026-12-19T17:00')).toISOString() };
+  const k2 = threadState([], stageKey(sEdit, ist('2026-12-19T17:00')));
+  assert.equal(decide({ row: sat, s: sEdit, st: k2, now: ist('2026-12-20T12:00') }), null); // Sunday
+  assert.equal(decide({ row: sat, s: sEdit, st: k2, now: ist('2026-12-21T11:05') }).type, 'ask'); // Monday
+});
+
+test('a time is confirmed, silence until it, then one check; no reply: once a working day', () => {
+  const asked = msg(10, bot, `x\n-# PM ask · ${keyE}`, new Date(ist('2026-12-14T14:05')).toISOString());
+  const thread = [asked, msg(11, ed, 'on it, 6pm', new Date(ist('2026-12-14T14:20')).toISOString())];
+  const e = decide({ row: edit, s: sEdit, st: threadState(thread, keyE, { botId: '1', editorId: '2' }), now: ist('2026-12-14T14:25') });
+  assert.equal(e.type, 'eta'); assert.equal(e.at, ist('2026-12-14T18:00'));
+  const after = [...thread, msg(12, bot, `ok\n-# PM eta · ${keyE} · ${e.at}`)];
+  const stA = threadState(after, keyE, { botId: '1' });
+  assert.equal(decide({ row: edit, s: sEdit, st: stA, now: ist('2026-12-14T18:20') }), null);
+  const l = decide({ row: edit, s: sEdit, st: stA, now: ist('2026-12-14T18:45') });
+  assert.equal(l.type, 'late'); assert.match(l.text, /you said Mon 14 Dec 6:00 pm IST\. What's the status\?/);
+  const stN = threadState([asked], keyE, { botId: '1' });
+  assert.equal(decide({ row: edit, s: sEdit, st: stN, now: ist('2026-12-14T18:30') }), null);
+  assert.equal(decide({ row: edit, s: sEdit, st: stN, now: ist('2026-12-15T14:10') }).type, 'noeta');
+});
+
+test('changes: the checklist comes with the first status question', () => {
+  const sC = { stage: 'changes', round: 4, since: ist('2026-12-14T09:30') };
+  const d = decide({ row: { title: 'Fotor × Chris', creator: 'Chris', sponsored: true, goLive: '2026-12-15' }, s: sC, st: threadState([], stageKey(sC, sC.since)), now: NOW, items: ['a', 'b'] });
+  assert.equal(d.type, 'ask');
+  assert.match(d.text, /status of the changes on \*\*Fotor × Chris\*\*/);
+  assert.match(d.text, /Tap each number below/);
+  assert.doesNotMatch(d.text, /goes live|TOMORROW/); // sponsored: never a go-live date
 });
 
 test('open checklist numbers come from the reactions', () => {
-  const list = msg(13, bot, '📋 **Checklist · round 4**\n1️⃣ a\n2️⃣ b\n3️⃣ c\n-# PM checklist · changes r4', undefined, [
+  const list = msg(13, bot, '📋 **Checklist · round 4**\n1️⃣ a\n2️⃣ b\n3️⃣ c\n-# PM checklist · wchanges r4', undefined, [
     { emoji: { name: '1️⃣' }, count: 2, me: true }, { emoji: { name: '2️⃣' }, count: 1, me: true }, { emoji: { name: '3️⃣' }, count: 2, me: true },
   ]);
-  const st = threadState([msg(10, bot, 'x\n-# PM ask · changes r4'), list], 'changes r4', { botId: '1' });
+  const st = threadState([msg(10, bot, 'x\n-# PM ask · wchanges r4'), list], 'wchanges r4', { botId: '1' });
   assert.deepEqual(openItems(st.checklist, 3), [2]);
 });
 
-test('personal video, go-live tomorrow and behind: every 3 hours, saying what is open', () => {
-  const r2 = { title: '7 REPOS FOR MOTION DESIGN', creator: 'Valerie', goLive: '2026-12-15', sponsored: false };
-  const st = threadState([msg(10, bot, 'x\n-# PM ask · changes r4', '2026-12-14T05:00:00Z')], 'changes r4', { botId: '1' });
-  const d = decide({ row: r2, s, st, now: NOW });
-  assert.equal(d.type, 'urgent');
-  assert.match(d.text, /goes live Tue 15 Dec \(TOMORROW\), and the revised cut isn't done yet/);
-});
-
-test('long-gone videos get nothing', () => {
-  assert.equal(decide({ row: { ...row, goLive: '2026-12-01' }, s, st: threadState([], 'changes r4'), now: NOW }), null);
-});
-
 test('IST times read naturally', () => { assert.equal(niceIst(ist('2026-12-15T14:00')), 'Tue 15 Dec 2:00 pm IST'); });
-
-// Harsh, Dec 14: a sponsored video goes live when the brand approves it, so no date and no "goes live" pressure
-test('sponsored video: never a go-live date, never the 3-hourly push', () => {
-  const sp = { ...row, goLive: '2026-12-15', sponsored: true };
-  const ask = decide({ row: sp, s, st: threadState([], 'changes r4'), now: NOW, items: ['a'] });
-  assert.doesNotMatch(ask.text, /goes live|TOMORROW|TODAY/);
-  assert.match(ask.text, /the changes are in\.\nReply here/);
-  const st = threadState([msg(10, bot, 'x\n-# PM ask · changes r4', '2026-12-14T05:00:00Z')], 'changes r4', { botId: '1' });
-  const d = decide({ row: sp, s, st, now: NOW });
-  assert.equal(d.type, 'noeta');
-  assert.doesNotMatch(d.text, /goes live|TOMORROW/);
-  // an old POST DATE never silences a sponsored video's reminders either
-  assert.ok(decide({ row: { ...sp, goLive: '2026-12-01' }, s, st, now: NOW }));
-});
 
 test('sponsored: a Brand × Creator title or a matching brand deal', () => {
   assert.equal(isSponsored({ title: 'Fotor × Chris' }), true);
