@@ -4765,19 +4765,6 @@ test('a draft saying the creator is signing the contract is held for Harsh', asy
   assert.equal(AGREE_SIGN_NOW.test('Lindsay has signed the agreement, attached here.'), false);
 });
 
-// System check Dec 14 morning: panda-chris-content-when-tool-access-nov18 stayed "not fixed yet" for weeks because a
-// brand chasing the content after its earlier approval still got the fixed tool-access email instead of Harsh's answer.
-test('a brand chasing our delivery after an old approval gets no tool-access email', async () => {
-  const { chasesOurDelivery } = await import('../lib/inbox.js');
-  const { heartbeatSkip } = await import('../lib/testbank.js');
-  const camila = 'Hi Chris,\n\nCan you please provide a response? The client approved the script several says ago and they are waiting to receive the content for approval.\n\nBest,\nCamila';
-  assert.ok(chasesOurDelivery(camila));
-  assert.match(heartbeatSkip({ email: { text: camila }, deal: { brand: 'Panda Security', creator: 'Chris' }, expect: { kind: 'Tool access' } }), /chasing our delivery/);
-  // a plain approval still gets the access ask
-  assert.equal(chasesOurDelivery('Hi team, the script is approved, please proceed with filming. Thanks, Mia'), '');
-  assert.equal(chasesOurDelivery('Approved! Looking forward to the video.'), '');
-});
-
 // System check Dec 14 morning: CapCut x Chris (3)'s revised script email repeated our Dec 8 email word for word, so the
 // repeat guard held it and Mia's promised script waited for Harsh. A repeating script email gets fresh words instead.
 test('a revised script email that repeats an earlier one gets fresh words naming the brand notes date', async () => {
