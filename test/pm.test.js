@@ -4148,6 +4148,16 @@ test('token review: Cloudflare alerts are system emails, skipped without AI (D1 
   assert.notEqual(gate({ from: 'jane@mycloudflaretool.com', subject: 'Sponsored video for Chris', text: 'We would love to sponsor a video. What is your rate?' }, []).why, 'system email');
 });
 
+// ---------- token review, Dec 14 ----------
+test('token review: Skool invites and YouTube policy reminders are skipped without AI, other YouTube mail is not', () => {
+  assert.equal(gate({ from: 'Skool <noreply@skool.com>', subject: 'Suleiman Najim invited you to join AI Business Hub', text: 'Join the community. Partner programme, paid tiers.' }, []).why, 'system email');
+  assert.equal(gate({ from: 'YouTube <no-reply@youtube.com>', subject: 'Quarterly reminder about YouTube’s Terms of Service', text: 'Community Guidelines, privacy policy, paid promotion rules' }, []).why, 'system email');
+  // BrandConnect or any other YouTube email still reaches the reader
+  assert.notEqual(gate({ from: 'YouTube BrandConnect <brandconnect-noreply@youtube.com>', subject: 'New campaign offer for your channel', text: 'A brand wants to sponsor your next video. Budget $2,000.' }, []).why, 'system email');
+  // a brand whose domain only contains "skool" is not caught
+  assert.notEqual(gate({ from: 'ana@myskooltool.com', subject: 'Sponsored video for Chris', text: 'We would love to sponsor a video. What is your rate?' }, []).why, 'system email');
+});
+
 test('token review: an email the AI skipped minutes ago is not read again by an overlapping sweep', async () => {
   const { freshAiSkip } = await import('../lib/briefs.js');
   const now = Date.parse('2026-11-29T19:30:00Z');
