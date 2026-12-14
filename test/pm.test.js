@@ -4777,3 +4777,19 @@ test('a brand chasing our delivery after an old approval gets no tool-access ema
   assert.equal(chasesOurDelivery('Hi team, the script is approved, please proceed with filming. Thanks, Mia'), '');
   assert.equal(chasesOurDelivery('Approved! Looking forward to the video.'), '');
 });
+
+// System check Dec 14 morning: CapCut x Chris (3)'s revised script email repeated our Dec 8 email word for word, so the
+// repeat guard held it and Mia's promised script waited for Harsh. A repeating script email gets fresh words instead.
+test('a revised script email that repeats an earlier one gets fresh words naming the brand notes date', async () => {
+  const { freshScriptBody, repeatsEarlier } = await import('../lib/repeatguard.js');
+  const same = "Hi Mia,\n\nPlease find the revised script for the third video attached, with your feedback worked in. Let us know if you would like to approve it or if you have any further feedback.\n\nBest,\nChris's Team";
+  const transcript = `📨 2026-12-08 · us (NOOCAP) · Re: CapCut<br />${same.replace(/\n/g, '<br />')}\n📨 2026-12-11 · brand ("Mia Brown" <mia@x.com>) · Re: CapCut<br />Here are our revision comments for your script`;
+  assert.ok(repeatsEarlier(same, transcript));
+  const fresh = freshScriptBody(same, transcript);
+  assert.equal(repeatsEarlier(fresh, transcript), null);
+  assert.match(fresh, /^Hi Mia,/);
+  assert.match(fresh, /December 11/);
+  assert.match(fresh, /Chris's Team$/);
+  // a script email that says something new is left alone
+  assert.equal(freshScriptBody('Hi Mia,\n\nHere is the first script for the third video.\n\nBest,\nChris\'s Team', transcript), 'Hi Mia,\n\nHere is the first script for the third video.\n\nBest,\nChris\'s Team');
+});
