@@ -4837,3 +4837,12 @@ test('an automated no-reply address is never To or Cc', async () => {
   assert.equal(r.cc, 'business@luagroup.com, collab@chriscordero.net');
   assert.equal(dropNoReply('mia@capcut.com', 'collab@chriscordero.net', 'mia@capcut.com').changed, false);
 });
+
+// Runway AI x Chris, Dec 14 night check: the tool-access ask went To the payments inbox, not Natalie who approved
+test('tool access goes To the person who approved the script', async () => {
+  const { toolAccessDeal } = await import('../lib/inbox.js');
+  const deal = { id: 'd', threadId: '1a10b62317ed0bf2', brandEmail: 'payments@houseofmarketers.com', messageRfc: '<a@b>' };
+  assert.equal(toolAccessDeal(deal, { from: 'Natalie Brown <natalie.brown@houseofmarketers.co.uk>', threadId: 'chris-inbox-thread', messageId: '<n@hom>' }).brandEmail, 'natalie.brown@houseofmarketers.co.uk');
+  assert.equal(toolAccessDeal(deal, { from: 'Payments Team <payments@houseofmarketers.com>', threadId: '1a10b62317ed0bf2', messageId: '<p@hom>' }).brandEmail, 'payments@houseofmarketers.com');
+  assert.equal(toolAccessDeal(deal, { from: 'noocap collab <noocapcollab@gmail.com>' }).brandEmail, 'payments@houseofmarketers.com');
+});
