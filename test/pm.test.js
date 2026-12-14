@@ -4816,3 +4816,15 @@ test('promise to send our bank address separately is held (CapCut x Lindsay, Dec
   assert.equal(promisesWork('Here are our bank details for invoice INV-010.'), false);
   assert.equal(promisesWork('Could you share your bank details?'), false);
 });
+
+// System check Dec 14 night: a brand that only says it will come back to us needs no reply (HubSpot x Duncan, ElevenLabs x Valeri)
+test('a brand saying only that an update is coming needs no reply', async () => {
+  const { noReplyNeeded } = await import('../lib/unanswered.js');
+  assert.equal(noReplyNeeded("Hey guys,\n\nSo sorry for the delayed response - The client is just reviewing a few\nthings internally, they have a meeting tomorrow so I will have an update\nfor you then.\n\nBut all in all the video is absolutely spot on!\n\nOn Sat, Dec 12, 2026 at 10:00 AM noocap collab <noocapcollab@gmail.com> wrote:\n> Hi Piers,"), true);
+  assert.equal(noReplyNeeded("Hi Valeri and team!\n\nThanks so much for clarifying! I've noted your rate of $350 USD for 30 days\nof whitelisting.\n\nIf ElevenLabs decides to move forward with paid advertising for your Reel,\nI'll get back to you to discuss the next steps.\n\nOn Mon, Dec 14, 2026 at 8:06 AM noocap collab <noocapcollab@gmail.com>\nwrote:"), true);
+  // an ask, an approval or notes still get answered
+  assert.equal(noReplyNeeded("The video is approved! I'll let you know the post date tomorrow."), false);
+  assert.equal(noReplyNeeded("I'll get back to you on the date. Could you send the invoice meanwhile?"), false);
+  assert.equal(noReplyNeeded("We'll get back to you once you send the revised cut."), false);
+  assert.equal(noReplyNeeded("Please change the hook, and I'll get back to you with the rest."), false);
+});
