@@ -4790,3 +4790,12 @@ test('a revised script email that repeats an earlier one gets fresh words naming
   // a script email that says something new is left alone
   assert.equal(freshScriptBody('Hi Mia,\n\nHere is the first script for the third video.\n\nBest,\nChris\'s Team', transcript), 'Hi Mia,\n\nHere is the first script for the third video.\n\nBest,\nChris\'s Team');
 });
+
+// System check Dec 14: test bank dreamina-chris-editor-adjusting-dec7 BROKEN at 07:40 UTC with "We have received your
+// notes and will incorporate the logo placements ... into the video": "and will <edit verb>" narrates the editor's work too.
+test('editor narration: "received your notes and will incorporate ... into the video" is held (Dreamina x Chris, Dec 14)', async () => {
+  const { narratesEditorWork } = await import('../lib/outbox.js');
+  assert.equal(narratesEditorWork("Hi Kepan,\n\nWe have received your notes and will incorporate the logo placements and the subtitle text into the video. We will also make sure to use the updated tracking link provided.\n\nBest,\nChris's Team"), true);
+  assert.equal(narratesEditorWork("Thanks for the notes. We've passed them to our editor and you'll have the revised cut within 1 to 2 working days."), false);
+  assert.equal(narratesEditorWork("Thanks for approving, and will share the live link once it is posted."), false);
+});
