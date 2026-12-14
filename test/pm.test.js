@@ -4799,3 +4799,12 @@ test('editor narration: "received your notes and will incorporate ... into the v
   assert.equal(narratesEditorWork("Thanks for the notes. We've passed them to our editor and you'll have the revised cut within 1 to 2 working days."), false);
   assert.equal(narratesEditorWork("Thanks for approving, and will share the live link once it is posted."), false);
 });
+
+// System check Dec 14 (Fotor x Duncan): a cover / caption ask while the brand reviews the cut is not change notes.
+test('cover and caption ask on a cut under review is an assets ask, not change notes (Fotor x Duncan, Dec 14)', async () => {
+  const { assetOnlyAsk } = await import('../lib/assetsreply.js');
+  const zoey = "Thanks for sharing the updated cut! We'll review it. In the meantime, could you also prepare and share the cover image and final posting caption for the video? The cover should include the text \"Motion Graphics\" and the official Fotor Agent logo. Hashtags: #FotorAgent plus #MotionGraphics or #MotionDesign. We're preparing to move forward with publication, so please send over the cover image and caption as soon as possible.";
+  assert.equal(assetOnlyAsk(zoey), true);
+  assert.equal(assetOnlyAsk('Please change the music at 0:12 and remove the watermark. Also send the caption.'), false);
+  assert.equal(assetOnlyAsk('Please trim the intro by two seconds.'), false);
+});
