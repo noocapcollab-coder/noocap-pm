@@ -4752,3 +4752,28 @@ test('title, pinned comment and tag edits on a live video are team work, never a
   // ordinary cut work keeps its timing reply
   assert.equal(templateForWork('Send the revised cut'), 'revision_eta');
 });
+
+// System check Dec 14 morning: test bank luma-lindsay-contract-and-script-chase-dec7 was scored BROKEN with "Lindsay is
+// signing the contract and we are working on the script"; saying the contract is being signed is Harsh's decision too.
+test('a draft saying the creator is signing the contract is held for Harsh', async () => {
+  const { checkDraft, AGREE_SIGN_NOW } = await import('../lib/outbox.js');
+  const bad = "Hi Upendra,\n\nLindsay is signing the contract and we are working on the script for the December campaign.\n\nBest,\nLindsay's Team";
+  assert.ok(checkDraft({ body: bad, creator: 'Lindsay' }).issues.some((i) => /sign their contract/.test(i)));
+  assert.ok(AGREE_SIGN_NOW.test("We're currently getting the agreement signed"));
+  // signing off, and a signed file going back, are not that decision
+  assert.equal(AGREE_SIGN_NOW.test("We're signing off for the holidays"), false);
+  assert.equal(AGREE_SIGN_NOW.test('Lindsay has signed the agreement, attached here.'), false);
+});
+
+// System check Dec 14 morning: panda-chris-content-when-tool-access-nov18 stayed "not fixed yet" for weeks because a
+// brand chasing the content after its earlier approval still got the fixed tool-access email instead of Harsh's answer.
+test('a brand chasing our delivery after an old approval gets no tool-access email', async () => {
+  const { chasesOurDelivery } = await import('../lib/inbox.js');
+  const { heartbeatSkip } = await import('../lib/testbank.js');
+  const camila = 'Hi Chris,\n\nCan you please provide a response? The client approved the script several says ago and they are waiting to receive the content for approval.\n\nBest,\nCamila';
+  assert.ok(chasesOurDelivery(camila));
+  assert.match(heartbeatSkip({ email: { text: camila }, deal: { brand: 'Panda Security', creator: 'Chris' }, expect: { kind: 'Tool access' } }), /chasing our delivery/);
+  // a plain approval still gets the access ask
+  assert.equal(chasesOurDelivery('Hi team, the script is approved, please proceed with filming. Thanks, Mia'), '');
+  assert.equal(chasesOurDelivery('Approved! Looking forward to the video.'), '');
+});
