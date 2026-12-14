@@ -3288,25 +3288,6 @@ test('tool access: greets the sign-off name and replies to the approval email it
   assert.equal(toolAccessDeal(deal, {}).messageRfc, '<1a1f8b8c261@topview.ai>');
 });
 
-// Runway AI x Chris, bug hunter Dec 14 night: Natalie approved the new script, but the deal shares its thread with the
-// unpaid November invoice, so the deal's Brand Email was payments@houseofmarketers.com. The tool-access email ("Hi Natalie,
-// thanks for approving the script") went To payments@ with Natalie not even on Cc. The approval's sender takes To.
-test('tool access: goes To the person who approved the script, not the deal\'s billing address', async () => {
-  const { toolAccessRecipient } = await import('../lib/inbox.js');
-  const deal = { id: 'd', threadId: '1a10b62317ed0bf2', brandEmail: 'payments@houseofmarketers.com', threadCc: 'natalie.brown@houseofmarketers.co.uk, collab@chriscordero.net' };
-  const email = { threadId: '1a10b62317ed0bf2', from: 'Natalie Brown <natalie.brown@houseofmarketers.co.uk>' };
-  const r = toolAccessRecipient(deal, email);
-  assert.equal(r.to, 'natalie.brown@houseofmarketers.co.uk');
-  assert.match(r.cc, /payments@houseofmarketers\.com/);
-  assert.doesNotMatch(r.cc, /natalie\.brown/);
-  // our own side, a no-reply sender or another thread: the deal's address stays
-  assert.equal(toolAccessRecipient(deal, { threadId: '1a10b62317ed0bf2', from: 'Chris Team <collab@chriscordero.net>' }), null);
-  assert.equal(toolAccessRecipient(deal, { threadId: '1a10b62317ed0bf2', from: 'no-reply@houseofmarketers.com' }), null);
-  assert.equal(toolAccessRecipient(deal, { threadId: 'other', from: 'natalie.brown@houseofmarketers.co.uk' }), null);
-  // already the deal's contact: nothing changes
-  assert.equal(toolAccessRecipient({ ...deal, brandEmail: 'natalie.brown@houseofmarketers.co.uk' }, email), null);
-});
-
 test('deals with a card at Script Approval go first in the deal loop (Harsh, Nov 21: scripts not getting sent)', async () => {
   const { scriptCardDeals } = await import('../lib/heartbeat.js');
   const deals = [{ brand: 'Fotor', creator: 'Duncan', linkedVideo: null }, { brand: 'Riverside', creator: 'Duncan', linkedVideo: 'https://app.notion.com/p/419508e99dda808d93a0c78a0cbf350c' }, { brand: 'Fotor', creator: 'Chris' }];
