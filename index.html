@@ -929,6 +929,9 @@
   .tr-t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tr-d{color:var(--muted);font-size:12px}.tr-b table{margin-top:8px}
   @media (max-width:900px){.tr-ms{grid-template-columns:repeat(3,minmax(0,1fr))}.tr-b summary{grid-template-columns:1fr auto}.tr-b summary .tr-d,.tr-b summary .num:last-child{display:none}}
   @media (max-width:520px){.tr-ms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  /* Editors' Trial reels link: no HQ menus, only the Trial reels page */
+  body.trials-only .snav, body.trials-only #tabs, body.trials-only #tabbar, body.trials-only .hstat{display:none!important}
+  body.trials-only .view:not(#trials){display:none!important}
 </style>
 </head>
 <body>
@@ -1287,7 +1290,14 @@
     del(k) { try { localStorage.removeItem(k); } catch {} },
   };
   let key = store.get('pmKey') || '';
-  const headers = () => ({ 'content-type': 'application/json', 'x-pm-key': key });
+  // Editors' link (index.html?ek=<key>): only the Trial reels page, nothing else of HQ (Harsh, Dec 15).
+  // The key is checked on the server by /api/trials only; every other API still needs the HQ password.
+  const ekParam = new URLSearchParams(location.search).get('ek');
+  if (ekParam) { store.set('trialsKey', ekParam); history.replaceState(null, '', location.pathname + '#trials'); }
+  const editorKey = ekParam || (!key && store.get('trialsKey')) || '';
+  const trialsOnly = !!editorKey;
+  if (trialsOnly) { document.body.classList.add('trials-only'); document.title = 'Trial reels · NOOCAP'; document.querySelectorAll('.brand small, .logo span').forEach((e) => { e.textContent = 'Trial reels'; }); }
+  const headers = () => trialsOnly ? { 'content-type': 'application/json', 'x-editor-key': editorKey } : { 'content-type': 'application/json', 'x-pm-key': key };
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const usd = (n) => '$' + Math.round(n || 0).toLocaleString('en-US');
 
@@ -1298,11 +1308,14 @@
     store.set('pmKey', key); $('gate').classList.remove('show');
     boot();
   };
-  function needPassword() { store.del('pmKey'); key = ''; $('gateErr').textContent = 'Password needed.'; $('gate').classList.add('show'); }
+  function needPassword() {
+    if (trialsOnly) { store.del('trialsKey'); $('trErr').textContent = 'This link no longer works. Ask Harsh for the new Trial reels link.'; return; }
+    store.del('pmKey'); key = ''; $('gateErr').textContent = 'Password needed.'; $('gate').classList.add('show'); }
 
   // ---------- tabs ----------
   let view = 'overview';
   function show(v) {
+    if (trialsOnly) v = 'trials';
     if (!['overview', 'hq', 'team', 'billing', 'leads', 'followups', 'pricing', 'active', 'deals', 'revenue', 'outreach', 'brain', 'spend', 'trials', 'posting', 'skool', 'runs', 'flow', 'chat', 'approvals'].includes(v)) v = 'overview';
     if (v === 'deals') v = 'leads'; // the old Brand deals board is now Leads + Active brands
     view = v;
@@ -3380,6 +3393,7 @@
 
   // ---------- start ----------
   function boot() {
+    if (trialsOnly) { show('trials'); return; }
     show(location.hash.slice(1) || 'overview');
     loadHQ();
     loadApprovals();
@@ -3388,9 +3402,9 @@
   // Every page drawn from the HQ snapshot refreshes every minute while it is open (Active brands used to keep the copy it
   // first loaded, so a cut sent hours earlier still showed "we haven't replied", Nov 4)
   const HQ_VIEWS = ['overview', 'hq', 'deals', 'active', 'leads', 'billing', 'team', 'revenue'];
-  setInterval(() => { if (document.visibilityState === 'visible') { if (HQ_VIEWS.includes(view)) loadHQ(); if (view === 'flow') loadFlow(); loadApprovals(true); } }, 60000);
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && HQ_VIEWS.includes(view)) loadHQ(); });
-  setInterval(() => { if (hqData) { $('upd').textContent = 'updated ' + since(hqData.generated_at); renderLive(); } }, 20000);
+  setInterval(() => { if (!trialsOnly && document.visibilityState === 'visible') { if (HQ_VIEWS.includes(view)) loadHQ(); if (view === 'flow') loadFlow(); loadApprovals(true); } }, 60000);
+  document.addEventListener('visibilitychange', () => { if (!trialsOnly && document.visibilityState === 'visible' && HQ_VIEWS.includes(view)) loadHQ(); });
+  setInterval(() => { if (!trialsOnly && hqData) { $('upd').textContent = 'updated ' + since(hqData.generated_at); renderLive(); } }, 20000);
   boot();
 </script>
 </body>

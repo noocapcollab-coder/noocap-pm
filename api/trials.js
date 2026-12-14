@@ -2,12 +2,13 @@
 // POST /api/trials { action: 'check' | 'post', accountId, creator, link, caption, gapHours, allowNoMagnet } -> add a trial
 // reel from a Drive link (Harsh, Nov 30)
 import { trialsData, trialCheck, trialPost } from '../lib/trials.js';
-import { checkAuth } from '../lib/auth.js';
+import { checkAuth, checkEditorKey } from '../lib/auth.js';
 
 export const config = { maxDuration: 60 };
 
 export default async function handler(req, res) {
-  if (!checkAuth(req)) return res.status(401).json({ error: 'Wrong or missing password' });
+  // Harsh's password, or the editors' Trial reels key (this endpoint only)
+  if (!checkAuth(req) && !checkEditorKey(req)) return res.status(401).json({ error: 'Wrong or missing password' });
   res.setHeader('Cache-Control', 'no-store');
   try {
     if (req.method === 'POST') {
