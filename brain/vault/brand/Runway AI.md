@@ -5,13 +5,18 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Runway AI, an agency or brand working through House of Marketers.
-CONTACTS: Natalie Brown, natalie.brown@houseofmarketers.co.uk, agency contact; Pavinder / Payments Team, payments@houseofmarketers.com, billing; Ed Robotham, ed@houseofmarketers.com, copied; Chris Cordero, collab@chriscordero.net, creator; agreements@houseofmarketers.legal.
+WHO: Runway AI is an artificial intelligence research company offering creative tools for video generation. They come to us through House of Marketers.
+
+CONTACTS: Natalie Brown writes from natalie.brown@houseofmarketers.co.uk as Campaign Manager; Payments Team writes from payments@houseofmarketers.com; House of Marketers Legal writes from agreements@houseofmarketers.legal; Ed Robotham is copied at ed@houseofmarketers.com; Chris Cordero is our creator, signing off as Chris's Team and reachable at collab@chriscordero.net.
+
 DEALS:
-Chris | November rerun, like for like: 2 short videos cross-posted to TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, 90 days paid usage, [amount] | Signed / Script Sent / Invoiced | Nov-Oct 2026.
-HOW THEY WORK: Contract signed via House of Marketers; promo code is CHRIS50; written concept sent using their script template; freshness code Runway MAX + credits is F58D85A00D0D2836; briefs in Google Drive; mention Runway early in own voice, no scripted reads or AI voiceovers; say Runway, never Runway ML or Runway AI; show Runway on screen with prompts and final outputs, uploading a reference image of product or logo when prompting; follow Hook, Problem, Solution, CTA structure ending with Comment keyword and I will DM you the code; use current logo from runway.com/brand-guidelines; show Runway helping people work faster or do more, never replacing anyone job; no exclusivity stopping work with competitors.
-WATCH OUT: Do not use agreements@houseofmarketers.legal domain for threads as it causes duplicate tracking issues. Ensure bank details match beneficiary name (Chris Cordero / CORD Creations) to avoid wire mismatches.
-OPEN NOW: Waiting on brand: script review and feedback from the client, response regarding invoice INV-007, payment recall status for INV-001, and response regarding exclusivity.
+Runway AI x Chris | [amount] | November rerun, like for like: 2 short videos cross-posted to TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, 90 days paid usage | In Production | Draft video review by Dec 17, 2026, go-live by Dec 20, 2026.
+
+HOW THEY WORK: Briefs and script templates are shared via Google Docs and Google Drive. Promo code: CHRIS50. Fresh Runway MAX plus credits code: F58D85A00D0D2836. Videos must mention Runway early in own voice with no scripted reads or AI voiceovers. Always say Runway, never Runway ML or Runway AI. Show Runway on screen with prompts and final outputs, uploading a reference image of the product or logo when prompting. Follow a Hook, Problem, Solution, CTA structure ending with comment keyword and I will DM you the code. Use current Runway logo from runway.com/brand-guidelines. Show Runway helping people work faster or do more, never replacing anyone's job.
+
+WATCH OUT: Incorrect bank details were entered on a previous payment, causing a transfer to an unintended account requiring a beneficiary name mismatch recall via Wise; ensure correct beneficiary details are always used.
+
+OPEN NOW: Waiting on brand: to provide Runway AI account access for noocaptools@gmail.com, provide an update on invoice INV-007 and payment recall status, and respond regarding exclusivity and agreement signature on the rerun deal.
 
 
 ## Links

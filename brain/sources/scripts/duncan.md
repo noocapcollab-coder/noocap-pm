@@ -2,6 +2,19 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-14 Antropic Fellows Program
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Anthropic just opened a program that hands you [amount]every single week to train with the people who built Claude.
+    Hook 2:
+You do not need an AI bootcamp anymore. Anthropic just opened applications for a four-month program that pays you [amount]a week to train with their team.
+    Body:
+So here's the deal. It is called the Anthropic Fellows Program. The whole thing runs for four months, the next cohort kicks off in January 2027, and it is built for complete beginners. No AI background, no technical résumé, nothing. You get paired up with Anthropic's own researchers, ship real projects alongside them, and walk out with everything they know. And here is the part that makes this insane. Last round, over a third of fellows got picked up for full roles at Anthropic the moment the program ended. 
+    CTA:
+Comment FELLOW and I'll send you the application link.
+    CAPTION CHECK (Claude, Dec 11): the script says [amount]a week and "built for complete beginners, no technical résumé". Anthropic's posting lists about [amount]a week in the US and asks for fluent Python and a technical background, so all copy uses [amount]and says you don't need a PhD. Please fix the on-screen hook and voiceover.
+    AUTOPOST HELD (Dec 14, 5:30 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the hook and voiceover still claim [amount]a week and "complete beginners", so the video needs fixing (or Harsh's OK) before it goes out.
+
 ## 2026-12-12 USE CLAUDE TO POST 100 TRIAL REELS - SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
 On Screen Hook:
@@ -196,58 +209,3 @@ Comment FLAT and I'll send you the repo so you can watch your old clips in 3D.
 
 ### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7715175162869484814
-
-## 2026-12-08 REV - SEO
-Type: PERSONAL. Creator: [[Duncan]].
-On Screen Hook:
-Steal your competitor's SEO with Claude
-    Hook 1:
-You can now point Claude at your competitor's site and it'll reverse engineer every SEO move they're winning with.
-    Hook 2:
-Claude can now reverse engineer your competitor's SEO.
-    Body:
-So here's the deal. Add slash sitemap dot xml after any competitor's domain and you'll see every page they've got and the last day they touched it. Now switch on the SEO connector inside Claude and it goes way deeper, reading every one of those pages along with the search volume behind it, then lining that up against your Search Console to find the keywords they rank for where you don't show up at all. Tell it to fill those gaps and it writes the articles and schedules them on your calendar, so they go live without you writing a word, which is pretty freaking cool.
-    CTA:
-Comment SEO and I'll send you the connector link.
-    https://distribb.io/
-    CAPTION CHECK (Claude, Dec 4): The script calls Distribb a "connector", but what I could verify is a Claude Code skill that uses Distribb's API, so the copy says skill. I softened "without you writing a word". Keyword research needs a DataForSEO or Ahrefs key, which the copy mentions.
-
-### Posted to TikTok (Dec 8, 2026, 6:04 PM IST, Hook B, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7716910373894475021
-
-## 2026-12-09 TRUN CLAUDE TO CONTENT MACHINE
-Type: PERSONAL. Creator: [[Duncan]].
-On-screen hook - FOR BOTH THE HOOKS
-Turn Claude into a social media machine
-    Hook 1:
-This is how you turn Claude into a social media machine, because most people have no idea which content in their niche is actually bringing in clients right now.
-    Hook 2:
-Claude can now study what's working for every creator in your niche and turn it into a week of reels built to bring you leads.
-    Body:
-So here's the deal. Add a custom connector in Claude, paste in the link and hook up your socials. Drop in the creators already landing clients in your niche, and Claude pulls their uploads from the last two weeks that did double their usual views, then checks how your own posts did so it knows what your audience responds to. Tell it to write the reels and it drafts them in your voice and queues them up for you to approve, so every reel you post is built around what's already bringing buyers in.
-    CTA:
-Comment PLUGIN and I'll send you the setup.
-    https://selfscale.app/
-
-### Posted to TikTok (9 Dec 2026, 6:04 PM IST, Hook B, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7717281645799148813
-
-## 2026-12-07 10/10 CLAUDE SKILL
-Type: PERSONAL. Creator: [[Duncan]].
-On Screen Hook:
-10/10 Claude skills but each one gets more illegal
-    Hook 1:
-Six Claude skills that each get a little more illegal than the last.
-    Hook 2:
-I tested six Claude skills so underground your work laptop would probably flag them. Here's every one.
-    Body:
-So here's the deal. Every one of these skills is free and open source. The first is a contract reader that flags the clauses that would screw you over, and the second is a Reddit buyer hunter that finds threads of people asking for exactly what you sell. Third is a competitor ad spy that breaks down the pattern behind their best ads, and fourth is a footprint eraser that finds your address on data broker sites and files the removal requests for you. Fifth scrubs the hidden characters that give away ChatGPT text, and the sixth is the replica skill, where you hand Claude any app's website and it rebuilds the whole design from scratch so you can make your own version, which is pretty freaking cool.
-    CTA:
-Comment ILLEGAL and I'll send all six over.
-    - Reddit buyer hunter: https://github.com/gooseworks-ai/goose-skills
-    - ChatGPT scrubber: https://github.com/guillaumemeyer/watermarks-remover
-    - Contract reader: https://github.com/anthropics/knowledge-work-plugins
-    - Footprint eraser: https://github.com/NousResearch/hermes-agent
-    - Competitor ad spy: https://github.com/ComposioHQ/awesome-claude-skills
-    - Replica skill: https://github.com/JCodesMore/ai-website-cloner-template
-    CAPTION CHECK (Claude, Dec 4): I kept the ILLEGAL keyword but made the copy say clearly that all six skills are legal tools. I added that the contract reviewer isn't legal advice and that the site cloner is for learning or building your own version. The footprint eraser (Unbroker) runs in Hermes Agent rather than

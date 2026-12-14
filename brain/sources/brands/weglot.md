@@ -36,21 +36,7 @@ OPEN NOW: The brand confirmed receipt of the invoice and stated it will be paid 
 Waiting on brand: payment.
 
 ## Inbound leads
-- Deliverables: Instagram Reel · Contact Name: Faved · Next Step: Submit video topic on Faved · Platforms: Instagram · Last Our Email: 2026-11-26 · Thread Text: From: Faved <creators@faved.com>
-Date: 2026-12-13
-
-Hi Automate AI Consulting,
-
-Hope all is well! Just a gentle nudge on this sponsorship – we're excited to see your submission! 🙌
-
-Your creator score is 1356 (down) - https://www.faved.com/creator-score/144936-81f513c74dda4cd9
-
-Thanks,
-Faved
-
-The #1-rated sponsorship platform · Trusted by 40,000+ creators · 300+ brands on Faved · 100s of 5-star reviews
-
-Manage your email preferences: https://www.faved.com/creators/unsubscribe/144936-382686b5a3ade527 · Thread Subject: Weglot Paid Sponsorship x Automate AI Consulting - deal-ceqxmo (2nd partnership) · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: creators@faved.com
+- Deliverables: Instagram Reel · Contact Name: Faved · Next Step: Submit video topic on Faved · Platforms: Instagram · Last Our Email: 2026-12-14 · Thread Subject: Weglot Paid Sponsorship x Automate AI Consulting - deal-ceqxmo (2nd partnership) · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: creators@faved.com
 - Last Brand Email: 2026-10-28 · Thread Subject: Weglot Paid Sponsorship x Automate AI Consulting - deal-ceqxmo (2nd partnership) · Status: New offer · Creator: Lindsay · Notes: PM double-check: the PM wrongly skipped this as outreach on Oct 28. Added back by hand on Nov 2. Reply to Faved in this thread. · Type: Paid offer · Brand Email: creators@faved.com
 - Deliverables: Short-form video · Contact Name: Faved · Next Step: This is platform admin/reminder email, not a brand lead. No action needed unless Lindsay wants to engage with Faved's platform. · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-10-26 · Deal: 1 linked · Last Brand Email: 2026-11-23 · Thread Text: From: Faved <creators@faved.com>
 Date: 2026-12-03

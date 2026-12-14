@@ -3,4 +3,4 @@
 Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
-- Deliverables: YouTube review, 5–8 minutes · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-12-13 · Thread Subject: Paid YouTube Review Collaboration — POPUP.AI · Status: New offer · Creator: Chris · Type: Paid offer · Brand Email: support@popup-ai.com
+- Deliverables: Dedicated YouTube review (5-8 min) · Next Step: Archive or keep in mind for future if budget increases · Platforms: YouTube · Last Our Email: 2026-12-14 · Last Brand Email: 2026-12-14 · Thread Subject: Paid YouTube Review Collaboration — POPUP.AI · Status: Lost · Creator: Chris · Type: Paid offer · Brand Email: support@popup-ai.com

@@ -5,19 +5,32 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Teamily AI is a multi-agent AI collaboration platform for building and managing multiple AI agents in one workspace, featuring real-time collaboration and workflow automation. They come to us through the agency Widely.
+WHO
+Teamily / Teamily AI is a multi-agent AI collaboration platform for building and managing AI agents in a shared workspace with real-time multi-user collaboration and workflow automation. They reach out and manage campaigns through the agency Widely.
 
-CONTACTS: Evan writes as Influencer Marketing Manager at Widely, email evan@withwidely.com or evan@getwidely.com. Alyssa Salazar writes as part of Widely, email alyssa.salazar@videoplusinc.ai or alyssa@getwidely.com or alyssa@withwidely.com. We sign as Lindsay's team or Brad's team. Emails must be copied to collab@automateaiconsulting.com and partnerships@ninjaaitools.com.
+CONTACTS
+Evan, evan@withwidely.com / evan@getwidely.com, Influencer Marketing Manager at Widely, signs as Evan.
+Alyssa Salazar, alyssa.salazar@videoplusinc.ai / alyssa@withwidely.com, agency representative / accounting contact, signs as Alyssa.
+Additional thread contacts to copy or involve: collab@automateaiconsulting.com, partnerships@ninjaaitools.com, noocapcollab@gmail.com.
 
-DEALS:
-Teamily x Lindsay | 45 to 60 second YouTube integration | Rate: [amount]| Stage: Negotiating | Published in the last week of December 2026. Community promotion is excluded.
-Teamily AI x Brad | Instagram Reel | Stage: Submitted | First draft submitted for review on December 11, 2026.
+DEALS
+Teamily x Lindsay | Rate: [amount]| Deliverables: 45 to 60 second YouTube integration | Stage: Negotiating | Dates: video published in the last week of December 2026.
+Teamily AI x Brad | Rate: unknown | Deliverables: Instagram Reel | Stage: Submitted | Dates: contract sent October 2026, first draft submitted December 11, 2026.
 
-HOW THEY WORK: Scripts are reviewed and feedback is provided by the brand team. For tool access, creators subscribe using their own account first, and the brand reimburses the subscription cost together with the invoice payment afterward. Video drafts are reviewed via Frame.io links.
+HOW THEY WORK
+For script approval, send the script PDF for review; the brand returns detailed feedback points (such as correcting brand name spelling to Teamily, using real business examples, and ensuring correct product trigger sequences).
+For video review, drafts are shared via links (such as Frame.io) and submitted to the brand team for approval.
+For tool access, the brand's standard policy is that creators subscribe to a Teamily AI Premium subscription using their own account first, and the brand reimburses the subscription cost together with the invoice payment afterward.
+Captions must include required disclosures and specific benefits as requested during review.
 
-WATCH OUT: The brand requires exact details in demos, such as naming real businesses, showing real triggers rather than automatic updates, and ensuring client participation is visible through their own account. Fix spelling from Teamly to Teamily in disclosure lines.
+WATCH OUT
+Do not agree to bundle community promotion without adjusting the rate; community posts are quoted at an extra fee (such as [amount]) or declined if the brand counters below the agreed integration price.
+Ensure brand name spelling is verified as Teamily in all disclosures and scripts.
+Confirm real entities and permission if using named businesses or individuals in demos.
 
-OPEN NOW: Teamily x Lindsay: Creator declined the [amount]counteroffer and stuck to the [amount]rate for the integration alone; creator owes the next move or contract finalization. Teamily AI x Brad: Waiting on the brand to review the first draft of the video.
+OPEN NOW
+Teamily x Lindsay: Creator declined the [amount]counteroffer and stuck to the [amount]integration-only rate; pending brand response on the contract.
+Teamily AI x Brad: We owe sending the updated caption with the requested benefits added.
 
 
 ## Links

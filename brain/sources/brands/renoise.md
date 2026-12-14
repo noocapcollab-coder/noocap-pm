@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Renoise is an AI app and desktop video editing workflow provider. They reach out directly or through their agency, Noxinfluencer.
+WHO: Renoise AI app and desktop video-editing workflows, coming through NoxInfluencer.
 
-CONTACTS: Helen, renoise@net.noxinfluencer.com, represents the Renoise AI Team. We sign as Chris's Team and must copy noocapcollab@gmail.com on all emails.
+CONTACTS: Helen, renoise@net.noxinfluencer.com, Renoise AI Team. We sign as Chris Cordero | AI Educator and Creator. Thread CC: collab@chriscordero.net and noocapcollab@gmail.com.
 
-DEALS: Chris | One initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows | [amount]| Script Sent | Scheduled for Dec 28-31, 2026.
+DEALS: Renoise x Chris: one initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows, [amount]Script Sent stage, scheduled for the last week of December 2026.
 
-HOW THEY WORK: They share campaign briefs via Notion links. We send script drafts for their review via email. Post date must fall within their specified window.
+HOW THEY WORK: Brief provided via Notion; script sent for brand review; brand offers account credits and desktop installer access upon providing the account email address.
 
-WATCH OUT: Ensure reply all is used so noocapcollab@gmail.com is always included.
+WATCH OUT: Brand sometimes confuses campaign briefs or experiences delays updating product features. Always reply all to include noocapcollab@gmail.com.
 
-OPEN NOW: Waiting on brand for script approval or feedback.
+OPEN NOW: Waiting on brand: script feedback and OS confirmation for the installer/credits.
 
 ## Deal with [[Chris]] (Script Sent, opened 2026-11-24)
-Last brand reply 2026-12-07, our last reply 2026-12-08.
+Last brand reply 2026-12-14, our last reply 2026-12-14.
 AGREED: Rate [amount]; deliverables one initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows; usage rights not yet specified; payment terms Net 3-5 days after publication and ad code provision upon receipt of invoice; scheduled for the last week of December 2026.
 
 HISTORY:

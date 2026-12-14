@@ -1,25 +1,24 @@
 ---
 type: deal
 ---
-Stage: Script Sent
-Last brand reply 2026-12-07, our last reply 2026-12-07.
-AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, usage rights not known yet, payment terms not known yet, agreed dates: deadline for contract signature and script submission was Friday 2026-11-20 at 12pm ET.
+Stage: In Production
+Last brand reply 2026-12-14, our last reply 2026-12-14.
+AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921 (2 short form videos), usage rights not known yet, payment terms not known yet, agreed dates: draft video review by 2026-12-17, go-live by 2026-12-20.
 
 HISTORY:
 2026-11-11 brand: Initiated request for rerun of campaign.
-2026-11-17 us: Brief filed for Runway AI x Chris.
-2026-11-17 creator: Reported payment failure for INV-001 and requested recall.
-2026-11-17 brand: Confirmed recall request submitted for INV-001.
-2026-11-17 brand: Sent contract for the new campaign.
+2026-11-17 brand: Confirmed payment recall request for INV-001 and sent contract.
 2026-11-17 us: Acknowledged receipt and committed to signing and script delivery.
-2026-11-18 brand: Set firm deadline of Friday 12pm ET for contract and script.
-2026-11-19 brand: Followed up requesting written concepts.
+2026-11-18 brand: Set firm deadline for contract and script.
 2026-11-20 us: Submitted script for review.
-2026-12-04 brand: Reported that Wise funds for INV-001 have not yet been returned.
+2026-12-04 brand: Reported Wise funds for INV-001 not yet returned.
+2026-12-07 brand: Stated concept with client and confirmed no exclusivity.
+2026-12-14 brand: Approved script, requested draft video submission by 2026-12-17, and targeted 2026-12-20 go-live.
+2026-12-14 us: Requested Runway AI account access for noocaptools@gmail.com to record the demo.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: Script review and feedback.
+OPEN NOW: What is pending after the latest message, and say plainly who owes the next move: Waiting on brand: to provide Runway AI account access for noocaptools@gmail.com.
 
 ## Links
 - [[Chris]]

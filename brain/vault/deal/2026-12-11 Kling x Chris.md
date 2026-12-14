@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Negotiating
-Last brand reply 2026-12-12, our last reply 2026-12-12.
+Last brand reply 2026-12-14, our last reply 2026-12-14.
 AGREED:
 Rate: [amount]Deliverables: One Instagram Reel
 Usage rights: Not discussed
@@ -15,6 +15,7 @@ HISTORY:
 2026-12-11 brand: Cancelled the campaign and stated they will not be going ahead with it
 2026-12-12 brand: Re-offered the campaign with publication before December 15 and asked for confirmation of interest and rate
 2026-12-12 creator: Confirmed interest, availability, and that the [amount]rate still applies for publication before December 15
+2026-12-14 brand: Stated that the brand finalized its selection for this round and they will not be moving forward together
 
 BILLING:
 Company: not yet
@@ -23,7 +24,7 @@ Address: not yet
 Invoice status: not yet
 
 OPEN NOW:
-Waiting on brand: to send the brief and case videos.
+Nothing is pending (deal not moving forward).
 
 ## Links
 - [[Chris]]

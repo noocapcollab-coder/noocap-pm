@@ -2,9 +2,65 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-11 Fotor × Duncan
+## 2026-12-14 Fotor × Duncan
 Brand: [[Fotor]]. Creator: [[Duncan]]. Editor: PRATEEK. Revisions: 3.
-Points 3 and 4 from the December 8 revision notes haven't been fully implemented according to our feedback. Please take another look at these two sections in our previous revision notes. We also wanted to check whether our instructions and visual references are clear enough for your editor. Is there anything unclear or any specific part you'd like us to explain further?
+Hi Duncan's Team,
+
+Thanks for sharing the updated cut! We'll review it.
+
+In the meantime, could you also prepare and share the *cover image and
+final posting caption* so we can get everything ready for publication?
+
+*1. Cover Image*
+
+   -
+
+   Please include the text *“Motion Graphics”* and the official *Fotor
+   Agent logo*.
+   -
+
+   Feel free to be creative with the overall design!
+
+*2. Posting Caption & Hashtags*
+
+Please make sure to include these hashtags:
+
+   -
+
+   #FotorAgent
+   -
+
+   Either #MotionGraphics or #MotionDesign (your choice)
+
+For the remaining 1–2 hashtags, please choose based on your account's niche
+and video content. Here are some suggestions:
+
+   -
+
+   #ContentCreator
+   -
+
+   #VideoEditing
+   -
+
+   #ContentCreation
+   -
+
+   #AIVideo
+   -
+
+   #VideoProduction
+
+We're preparing to move forward with publication, so please send over the
+cover image and caption as soon as possible.
+
+Thanks again!
+
+Best,
+Zoey
+
+On Mon, Dec 14, 2026 at 11:17 AM noocap collab <noocapcollab@gmail.com>
+wrote:
 
 ## 2026-12-06 Riverside × Duncan
 Brand: [[Riverside]]. Creator: [[Duncan]]. Editor: Sumith. Revisions: 3.

@@ -5,25 +5,21 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 ## Brand wiki (from every email with them)
-WHO: CapCut short video promotions for creators. Deals come directly or through agencies GrowMaxValue (Sophie Wilson, Mia Brown), GlobeInflu (Alisa), and Mediacube (Victoria Ev).
+WHO: CapCut is a video editing app, running creator campaigns with us through agencies GrowMaxValue and GlobeInflu.
 
-CONTACTS: Sophie Wilson (sophie.wilson@growmaxvalue.com, GrowMaxValue agency, signs as Sophie, CC collab@automateaiconsulting.com); Mia Brown (mia.brown@growmaxvalue.com, GrowMaxValue agency, signs as Mia Brown | BD GrowMaxValue Agency, CC collab@chriscordero.net); Victoria Ev (victoria@mediacube.io, Mediacube, signs as Victoria, CC collab@buildroom.ai, alilar@mediacube.io); Alisa (alisa@globeinflu.com, GlobeInflu, signs as Alisa / Business Development Manager).
+CONTACTS: Sophie Wilson writes from sophie.wilson@growmaxvalue.com for Lindsay and Chris. Mia Brown writes from mia.brown@growmaxvalue.com for Chris. Victoria Ev writes from victoria@mediacube.io for Duncan. Alisa writes from alisa@globeinflu.com for Brad.
 
 DEALS:
-CapCut x Lindsay: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, [amount] total ([amount]per video), Invoiced for the first two published ([amount]), Dec 10 2026.
-CapCut x Chris: 3 short-form videos, [amount] total ([amount]per video), Invoiced for first two ([amount]), Nov 30 2026.
-CapCut x Duncan: 1 short-form video with 3-month ad code for CapCut, [amount] total, Invoiced for final [amount]Nov 3 2026.
-CapCut x Brad: 3 short-form videos for Ninja AI Tools (CapCut x ChatGPT workflow), [amount] total ([amount]per video), Submitted draft stage.
+CapCut x Lindsay | 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, script approval, up to 2 revisions, published within 3 days of approval, 60-day ad code authorization | [amount] | Invoiced | 2026-12-07 to 2026-12-25
+CapCut x Chris | 3 short-form videos | [amount] | Invoiced | 2026-11-25 onwards
+CapCut x Duncan | 1 short-form video (Zeely AI review) with 3-month ad code | [amount] | Invoiced | Go-live 2026-10-30
+CapCut x Brad | 3 short-form videos (CapCut x ChatGPT workflow) | [amount] ([amount]per video) | Submitted | Nov-Dec 2026
 
-HOW THEY WORK: Brief format varies by agency link (Feishu/Google docs). Script approval required before filming (up to 2 revisions for Lindsay). Drafts reviewed via links (e.g. Frame.io). Publish within 3 days of approval for Lindsay. Ad code authorization required per video (60 days for Lindsay, 3 months for Duncan). Promo text placement rules apply (e.g., pinning comments instead of captions, adding Dreamina giveaway info to comment section, exclusive CPS affiliate links via backend). Official brand assets and logos must be used (avoiding outdated green GPT logos). Invoices must match exact contract details and company info in text format.
+HOW THEY WORK: Scripts require approval before filming. Revisions are reviewed via thread or Frame.io. Deliverables require specific titles, tags, comment section disclosures (like Dreamina giveaway or promo text), exclusive CPS affiliate links or OneLinks from the creator backend, and official logo assets without outdated versions or plus signs. Subtitles must use blue or white, avoiding yellow. Ad codes and performance metrics must be provided after publication. Invoices must include both parties company info and payment details in text format.
 
-WATCH OUT: Do not use the GTA 6 concept for Lindsay. Do not start with ChatGPT directly in the hook for Chris or mention that editing capabilities belong to ChatGPT itself. Ensure all contract details, payee names, and bank information match the signed contract exactly. Do not use QR codes or links for billing details with Mediacube finance.
+WATCH OUT: Do not use the GTA 6 concept for Lindsay. Do not start the video with ChatGPT directly or use old green GPT logos for Chris and Brad. Ensure exact consistency between signed contract details and invoice payee/bank details. Do not use QR codes or links on invoices for Mediacube since their finance team requires text format.
 
-OPEN NOW:
-Lindsay: We owe our bank address for invoice payment.
-Chris: We owe the revised script for the third video within 2 to 3 working days.
-Duncan: Waiting on brand to provide payment confirmation or transfer receipt for the [amount]final payment.
-Brad: Waiting on brand to review the submitted video draft.
+OPEN NOW: For Lindsay, we owe our bank address for the invoice payment and the first draft of the third video within 3 to 4 working days. For Chris, we owe the revised script for the third video within 2 to 3 working days. For Duncan, we are awaiting the final [amount]payment or proof of payment from Mediacube for Invoice INV-003. For Brad, we owe the revised video cut based on brand feedback.
 
 ## Decisions from Harsh
 - 2026-11-20: Brand asked: an answer to: Brand approved the second script. (wants third video published by 2026-11-22) · Harsh answered: Hi

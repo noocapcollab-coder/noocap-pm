@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-12-11, our last reply 2026-12-11.
+Last brand reply 2026-12-14, our last reply 2026-12-11.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Only what both sides have confirmed.
 
 HISTORY:
@@ -15,10 +15,11 @@ HISTORY:
 2026-12-03 us: replied that the video is in production and the first draft will be shared within 3 to 4 working days.
 2026-12-11 us: sent first draft of the video for review.
 2026-12-11 brand: acknowledged receipt of the video draft and submitted it for review.
+2026-12-14 brand: requested to add a description of some benefits users gain by joining the group in the caption.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the first draft of the video.
+OPEN NOW: We owe: send the updated caption with the requested benefits added.
 
 ## Links
 - [[Brad]]

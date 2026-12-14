@@ -3,22 +3,21 @@
 Brand. Works with creators: [[Brad]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: PromoCut is an app offering video editing and translation features. They operate through their agency Quil Media.
+WHO: PromoCut is an AI video editing and translation tool. They work with us through their agency, Quil Media.
 
-CONTACTS: Nicole Rodrigues, nicole@quilmedia.com, Quil Media agency. Hamza Tariq, hamza@quilmedia.com, Quil Media agency. CC partnerships@ninjaaitools.com. We sign as Brad's Team.
+CONTACTS: Nicole Rodrigues (nicole@quilmedia.com) and Hamza Tariq (hamza@quilmedia.com) are at Quil Media representing the brand. We sign off as Brad's Team. Thread must copy partnerships@ninjaaitools.com and hamza@quilmedia.com.
 
-DEALS: Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | Submitted | Draft due 2026-11-12, final approval target 2026-11-13, go-live date 2026-11-16. Rate, payment terms, and usage rights not confirmed.
+DEALS: Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | [amount]| Approved | Live date targeted for December 14 or 15, 2026.
 
-HOW THEY WORK: Scripts require client approval through their agency. Videos require prominent product demonstrations and screen recordings showing editing and translation features inside the PromoCut app rather than excessive B-roll. Reference examples provided by the brand use specific Instagram posts. Revisions take 1 to 2 working days. When submitting multiple versions, send separate links for comparison. Posting rules require using the unique assigned tracking link in caption or bio (https://dg887.app.link/ninjaaitools-nov), tagging @withpromocut, including campaign hashtags, and sending the live post URL and ad code after publishing.
+HOW THEY WORK: We send script for review, brand gets client approval, we film using their app with Pro Plan access on noocaptools@gmail.com, we submit drafts via File.io links, brand gives feedback, we revise, brand approves, we post, and send live URL, ad codes, invoice, and tax form. Tracking link to use in caption or bio is https://dg887.app.link/ninjaaitools-nov. Tag @withpromocut.
 
-WATCH OUT: Do not rely heavily on B-roll; client demands prominent product demonstrations with screen recordings of features in action.
+WATCH OUT: Avoid excessive B-roll; client requires prominent screen recordings demonstrating actual editing and translation workflows inside the PromoCut app. Ensure separate links are provided if comparing multiple draft versions.
 
-OPEN NOW: Waiting on brand (Nicole Rodrigues) to review the latest revised video cut sent on December 12 with the translated audio in hook 1.
+OPEN NOW: We owe posting the video (target Dec 14-15), then sending the live post URL, ad codes, invoice ([amount]), and tax form (W-9 or W-8BEN) to Nicole and Hamza.
 
-## Deal with [[Brad]] (Submitted, opened 2026-11-04)
-Last brand reply 2026-12-11, our last reply 2026-12-12.
-AGREED: 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts. Draft video due 2026-11-12, final approval target 2026-11-13, go-live date 2026-11-16. Rate, payment terms, and usage rights not confirmed.
-
+## Deal with [[Brad]] (Approved, opened 2026-11-04)
+Last brand reply 2026-12-14, our last reply 2026-12-12.
+AGREED: [amount]rate; 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts.
 HISTORY:
 2026-11-13 us submitted video draft for review
 2026-11-19 us asked brand to grant Pro Plan access to noocaptools@gmail.com, and brand confirmed adding it to the upgrade list
@@ -29,10 +28,9 @@ HISTORY:
 2026-12-11 us sent the revised cut with the requested language pick and translated audio
 2026-12-11 brand stated they could not see the translated audio part in hook 1
 2026-12-12 us sent the revised cut with the translated audio in hook 1
-
+2026-12-14 brand approved the video, asked us to post today or latest tomorrow, and requested invoice and tax form upon posting
 BILLING: not yet
-
-OPEN NOW: Waiting on brand to review the video.
+OPEN NOW: We owe: publishing the video, then sending the live post URL, ad codes, invoice, and tax form.
 
 ## Inbound leads
 - Next Step: Wait for brand to provide project details · Last Our Email: 2026-10-28 · Last Brand Email: 2026-10-27 · Thread Subject: PromoCut Discord + Potential Paid UGC Opportunity! · Status: Waiting on brand · Creator: Chris · Type: Unclear · Wants UGC: true · Brand Email: renzo.rodriguez@promocut.com

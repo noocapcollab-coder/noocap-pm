@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-12-07, our last reply 2026-12-08.
+Last brand reply 2026-12-14, our last reply 2026-12-14.
 AGREED: Rate [amount]; deliverables one initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows; usage rights not yet specified; payment terms Net 3-5 days after publication and ad code provision upon receipt of invoice; scheduled for the last week of December 2026.
 
 HISTORY:

@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand asking for the title or thumbnail gets them from the video card
+When: The brand asks for the video's title, thumbnail / cover (or cover title), caption or description, and the email is not change notes
+Do: Reply in the brand's thread with the saved reply assets_share: the title, captions or description copied word for word from the video card, and the card's cover image attached. If the card lacks what was asked or two videos could be meant, send nothing and let it take the normal path
+Never: Never answer an ask for the title or thumbnail with a 'revised cut in 1 to 2 working days' reply, and never leave it unanswered when the card already has them
+Seen 3 time(s). Source: Harsh correction.
+## Never send the same words twice in one thread
+When: Any brand email in a thread where we already wrote, above all a revised cut sent with the same review link, or a saved reply already used in that thread
+Do: Say something new: a revised cut names the round and what changed, says the same review link now opens the updated cut, and closes with a line about this round. An email that matches an earlier one of ours word for word (greeting and sign-off aside) waits in Approvals for Harsh
+Never: Never resend a saved reply or reuse the last cut email's closing lines word for word in the same thread: Gmail hides the repeat behind ••• and the brand sees an empty email
+Seen 2 time(s). Source: Harsh correction.
 ## A deal booked through a platform gets its live links on the platform, never by email
 When: A sponsor video booked through Faved or creator.co goes live, or the platform sends a nudge, and the deal has posted links but no Links Sent Date
 Do: Treat the platform's 'Submitted Live Video' notice as the links delivered; if a link still needs submitting, tell Harsh once to add it on the platform's deal page. A nudge naming another deal id (deal-ceqxmo, '2nd partnership') belongs to that campaign, not the posted one
@@ -46,7 +56,7 @@ Seen 1 time(s). Source: System check.
 When: The brand's newest email only thanks us ('Thank you for your reply') and asks nothing, a few hours after we sent the rate, script, cut or question
 Do: Write nothing. The deal keeps waiting on the brand, and any check-in counts 3 days from our own last email.
 Never: Answer a bare thanks by repeating our offer or asking again for what we just asked for (the brief, feedback, billing details).
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## A "wrote in the creator's inbox" note stops counting once we've answered that email
 When: A brand email also lands in the creator's own inbox, so the deal's Next Action becomes "Waiting on us: <brand> wrote in <creator>'s inbox on "
 Do: As soon as our side replies after that email, put the deal back to waiting on the brand and keep the normal chase going (every 3 days while a script or cut waits for approval)
@@ -130,7 +140,7 @@ Seen 1 time(s). Source: Draft rejected.
 ## When the brand says when it will come back, the follow-up waits for that
 When: Deciding whether to chase a brand that told us when it would answer or asked us to wait for its go-ahead
 Do: Wait until the time the brand named has fully passed (the end of the week it named, the event it named, its own confirmation) before any follow-up.
-Never: Chase on the first day of the window the brand gave ('early next week'), chase a brief the brand said comes later, chase a go-ahead the brand said it will give, or chase a project the brand paused ('I'll reach out as soon as I have an update').
+Never: Chase a brief the brand said comes later, or chase feedback on work the brand said should wait for its final brief. EXCEPTION (Harsh, Dec 14): once we have sent them a script, cut or review link after their message, they owe us an answer on it and the normal 3-day chase applies.
 Seen 3 time(s). Source: System check.
 ## Do not send redundant replies to already addressed brand inquiries
 When: Drafting a response to a brand email that follows an existing confirmation or answer.
@@ -230,8 +240,8 @@ Seen 1 time(s). Source: System check.
 ## Never tell a brand we will sign their contract on our own
 When: Any reply, follow-up or draft built from a file Harsh sent, when the brand has shared a contract, agreement or brief
 Do: Leave signing to Harsh: hold the draft as Needs you and ask him on WhatsApp
-Never: Write "we're ready to sign", "we're happy to sign", "we'll sign it" or "we can review it and sign it" in an email that sends itself, and never state a payment method (PayPal yes/no, bank transfer only) nobody on our side chose
-Seen 5 time(s). Source: System check.
+Never: Write "we're ready to sign", "we're happy to sign", "we'll sign it", "we can review it and sign it" or "Lindsay is signing the contract" in an email that sends itself, and never state a payment method (PayPal yes/no, bank transfer only) nobody on our side chose
+Seen 6 time(s). Source: System check.
 ## Keep chasing until the brand answers or pays
 When: A brand goes quiet on a follow-up, an on-hold check-in or an unpaid invoice
 Do: Keep sending on the 3 / 5 / 9 weekday gaps, then every 9 weekdays, until they answer or pay
@@ -281,7 +291,7 @@ Seen 1 time(s). Source: Draft rejected.
 When: Drafting or sending an email reply
 Do: Check if the thread or deal already has our response or if no reply is needed before drafting; drop unnecessary replies.
 Never: Send unneeded or duplicate reply emails when the thread requires no further answer
-Seen 3 time(s). Source: Draft rejected.
+Seen 4 time(s). Source: Draft rejected.
 ## Never agree to the brand's timeframe on our own
 When: A brand asks whether the video can be made within their window (this week or next, by a deadline)
 Do: Send the timeline ask to Harsh on WhatsApp and write only from his answer
@@ -521,4 +531,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 36 time(s). Source: Rulebook.
+Seen 37 time(s). Source: Rulebook.

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-06, our last reply 2026-12-10.
+Last brand reply 2026-12-14, our last reply 2026-12-10.
 AGREED: Rate: [amount]. Deliverables: 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team). Usage rights: None stated. Payment terms: Net 7 after delivery and publication on Instagram. Agreed dates: None stated.
 
 HISTORY:
@@ -16,10 +16,11 @@ HISTORY:
 2026-12-06 brand stated their US entity does not process bank transfers, preferring PayPal or an alternative billing entity.
 2026-12-08 us requested details for the alternative billing entity to proceed with bank transfer and reissue the invoice.
 2026-12-10 us followed up on the pending invoice and requested payment status.
+2026-12-14 brand sent invoice requirements and their ViralVibe LLC billing details.
 
-BILLING: Brand has given company name (ViralVibe LLC). Invoice status: extra [amount]sent, waiting for payment.
+BILLING: Brand has given billing details (ViralVibe LLC, 30 N Gould St Ste R, Sheridan, WY 82801). Invoice status: extra [amount]sent, waiting for payment.
 
-OPEN NOW: Waiting on brand: details of the alternative billing entity for bank transfer.
+OPEN NOW: We owe: updating and reissuing the invoice with the required compliance details and ViralVibe LLC info.
 
 ## Links
 - [[Chris]]

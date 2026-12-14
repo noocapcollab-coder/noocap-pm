@@ -2,6 +2,29 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-14 EVERY AI AGENT A FIRM NEEDS
+Type: PERSONAL. Creator: [[Lindsay]].
+https://www.instagram.com/p/Dfzlb-WmfWv/ - FOR BOTH THE HOOKS HAVE SOME SORT OF SETUP LIKE THIS IN SPLIT SCREEN
+    On-screen:
+Every architecture firm needs these
+    [HOOK 1]
+An architecture firm pays a studio manager, a bookkeeper and a project coordinator. Seven AI agents on one page do their work.
+    [HOOK 2]
+Every architecture firm needs these seven AI agents installed right now.
+    [BODY]
+    Inquiries. It answers every new project the same day, asks about site and budget, books the first meeting. Proposals. It drafts the fee letter from your templates and follows up a week later. Briefs. It turns kickoff notes into a written brief and sends it to the client to sign. Permits. It tracks every council filing, chases the planner, logs every request. Consultants. It emails engineers and surveyors, chases their reports. Invoicing. It bills each stage the day it signs off. And every morning, one dashboard shows what's due, what's stuck, and which projects are waiting on you.
+    [CTA]
+Comment "MAP" below and I'll send you the whole board. 
+
+    - Keyword: MAP
+    - Guide: https://noocap.notion.site/Architecture-Firm-AI-Agents-Starter-Guide-434508e99dda818b9bb1f9b80ea44eaf
+    Instagram / Facebook caption:
+    Most of the admin that eats an architecture studio's week can run on seven AI agents, from same-day replies to new inquiries through to permit tracking and stage invoicing, with one morning dashboard sitting on top. Keep a human check on anything that goes to a client or the council, and start with inquiries because that's where you'll feel it first. Comment "MAP" and I'll send you the whole board.
+    Follow me so the DM can reach you.
+    #architecture #aiagents #aiautomation #smallbusiness #architects
+    TikTok caption:
+    Seven AI agents can take the admin 
+
 ## 2026-12-09 10K AI WEBSITE
 Type: PERSONAL. Creator: [[Lindsay]].
 [ON-SCREEN HOOK] - NOT TO BE SPOKEN
@@ -100,50 +123,3 @@ Claude can now make hour-long YouTube cartoons, and it doesn't use a single vide
     It all runs on one Claude subscription, so the whole channel lives on your laptop.
     [CTA]
 Comment "CARTOON" below and i’ll send you the setup.
-
-## 2026-12-07 CLAUDE X GEMINI
-Type: PERSONAL. Creator: [[Lindsay]].
-[ON SCREEN HOOK] - use this for both the hooks
-Connect Claude to Gemini. Thank me later
-    [HOOK 1]
-I just made Claude create images, watch YouTube videos, and record voiceovers — and the trick is one connector to Gemini.
-    [HOOK 2]
-Claude plus Gemini is the most underrated combo in AI right now, because once you connect them, Claude can make images and even watch YouTube videos for you.
-    [BODY]
-    Here’s how it works. You tell Claude what you want, and it passes your idea over to Gemini's Nano Banana. Four images come back in your style, ready to pick from. Need a voiceover for that reel? Gemini reads Claude's script out loud and drops the audio file right back into your project. Need to know why a reel went viral? Gemini watches the YouTube link and hands Claude a breakdown of the hook, pacing, and payoff. 
-    It's one setup two models stacked and Claude goes from text-only to a full creative pipeline.
-    [CTA]
-Comment "DUO" below and I'll send you the prompts. 
-
-    - Keyword: DUO
-    - Guide: https://noocap.notion.site/Claude-Gemini-Starter-Guide-42b508e99dda810f850aff87bab91e0e
-    Instagram / Facebook caption:
-    Claude can't make images or watch videos on its own, but once you connect it to Gemini it hands those jobs over and uses whatever comes back. Nano Banana makes the images and Gemini turns your script into a voiceover, and it can even watch a YouTube video and tell Claude why it went viral. Comment "DUO" and I'll send you the prompts.
-Follow me so the DM can reach you.
-#claudeai #gemini #nanobanana #aitools #contentcreation
-    TikTok caption:
-    Once Claude is connected to Gemini it can make images with Nano Banana and even watch a YouTube video to tell you why it went viral.
-Get the free guide: https://noocap.notion.site/Claude-Gemini-Starter-
-
-## 2026-12-07 SELLBIRD - REPO
-Type: PERSONAL. Creator: [[Lindsay]].
-[ON SCREEN] - USE THIS FOR BOTH THE HOOKS
-This agent finds your clients
-    [HOOK 1]
-Forget paying for lead lists, because there's an open-source Claude Code agent with almost seven thousand GitHub stars that finds your customers for you.
-    [HOOK 2]
-Someone open-sourced a Claude Code agent that finds your next customers and writes the emails for you.
-    [BODY]
-Here's how it works. You point it at your website and tell it who you sell to, and it hunts down prospects with a clear reason to buy, like a missing booking page or a company that's hiring. It finds the owner, verifies their email and writes them a short personal message that waits in your outbox for approval. Flip autopilot on and it handles follow-ups and replies every fifteen minutes. Here's the thing — it runs on the Claude or ChatGPT plan you already pay for, so there's no API bill. It's called Sellbird, and setup is one sentence inside Claude Code.
-    [CTA]
-Comment "LEADS" below and I'll send you the repo. 
-    - Link: https://github.com/ethanplusai/sellbird
-
-    - Keyword: LEADS
-    - Guide: https://noocap.notion.site/Sellbird-Guide-42b508e99dda8121bf69fea26f33c0da
-    Instagram / Facebook caption:
-    There's a free open-source agent called Sellbird that runs inside Claude Code and finds businesses with a real reason to buy from you, like a missing booking page or a job they're hiring for. It tracks down the owner, checks their email and writes them a short personal message that waits in your outbox until you approve it, all on the Claude plan you already pay for. Comment "LEADS" and I'll send you the repo.
-Follow me so the DM can reach you.
-#claudecode #leadgeneration #coldemail #opensource #aiagents
-    TikTok caption:
-    Sellbird is a free open-source agent for Claude Code that finds customers who

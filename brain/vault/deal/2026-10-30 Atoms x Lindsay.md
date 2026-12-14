@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: In Production
-Last brand reply 2026-12-13, our last reply 2026-12-13.
+Last brand reply 2026-12-14, our last reply 2026-12-14.
 AGREED: Rate: [amount]. Deliverables: 1 dedicated YouTube video (English), sponsorship slot in late November. Usage rights: not specified. Payment terms: not specified. Agreed dates: late November / early December 2026.
 
 HISTORY:
