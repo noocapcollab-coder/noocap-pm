@@ -4828,3 +4828,12 @@ test('a brand saying only that an update is coming needs no reply', async () => 
   assert.equal(noReplyNeeded("We'll get back to you once you send the revised cut."), false);
   assert.equal(noReplyNeeded("Please change the hook, and I'll get back to you with the rest."), false);
 });
+
+// Panda Security x Chris, Dec 14 night check: a follow-up went To Lua Group's no-reply address
+test('an automated no-reply address is never To or Cc', async () => {
+  const { dropNoReply } = await import('../lib/outbox.js');
+  const r = dropNoReply('no-reply+noreply@luagroup.com', 'camila.molares@luagroup.com, no-reply@luagroup.com, business@luagroup.com, collab@chriscordero.net', 'camila.molares@luagroup.com');
+  assert.equal(r.to, 'camila.molares@luagroup.com');
+  assert.equal(r.cc, 'business@luagroup.com, collab@chriscordero.net');
+  assert.equal(dropNoReply('mia@capcut.com', 'collab@chriscordero.net', 'mia@capcut.com').changed, false);
+});
