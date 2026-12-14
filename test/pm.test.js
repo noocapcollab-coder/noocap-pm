@@ -4808,3 +4808,11 @@ test('cover and caption ask on a cut under review is an assets ask, not change n
   assert.equal(assetOnlyAsk('Please change the music at 0:12 and remove the watermark. Also send the caption.'), false);
   assert.equal(assetOnlyAsk('Please trim the intro by two seconds.'), false);
 });
+
+// System check Dec 14 (CapCut x Lindsay): a chase promising "we're getting our bank address to you separately" is held.
+test('promise to send our bank address separately is held (CapCut x Lindsay, Dec 14)', async () => {
+  const { promisesWork } = await import('../lib/outbox.js');
+  assert.equal(promisesWork("It looks like you'll be processing it via bank transfer through your finance team, and we're getting our bank address to you separately so you have everything you need."), true);
+  assert.equal(promisesWork('Here are our bank details for invoice INV-010.'), false);
+  assert.equal(promisesWork('Could you share your bank details?'), false);
+});
