@@ -41,3 +41,12 @@ test('the checklist has one item per change, links ride with the item before the
   assert.match(items[1], /switch positions.*see the links and files in the notes above/);
   assert.match(items[2], /motion graphics/);
 });
+
+test('long notes are split into Discord-sized posts, the heading first', async () => {
+  const { notesAsWrittenPosts } = await import('../lib/inbox.js');
+  const posts = notesAsWrittenPosts('HEAD', Array.from({ length: 30 }, (_, i) => `line ${i} ` + 'x'.repeat(100)));
+  assert.ok(posts.length > 1);
+  assert.ok(posts[0].startsWith('HEAD'));
+  assert.ok(posts.every((p) => p.length <= 1900));
+  assert.equal(posts.join('\n').match(/line \d+/g).length, 30);
+});
