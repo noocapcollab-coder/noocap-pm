@@ -1442,6 +1442,18 @@ test('a WhatsApp message naming another creator is not the answer to this creato
   assert.equal(infoAskFor(st, ask, 'Chris checked it, it is live'), ask);
 });
 
+test('a question Harsh asks the PM is not the answer to the ask above it (Squarespace x Duncan, Dec 14)', async () => {
+  const { infoAskFor } = await import('../api/whatsapp.js');
+  const at = new Date(Date.now() - 5 * 60e3).toISOString();
+  const ask = { role: 'assistant', meta: 'info-ask', at, content: '🙋 Squarespace × Duncan is asking for: login confirmation', infoAsk: { brand: 'Squarespace', creator: 'Duncan', dealId: 's1', need: 'Duncan to confirm whether he can log in after the access reset' } };
+  const st = { messages: [ask] };
+  assert.equal(infoAskFor(st, null, "Do you know everything about what's going on in the agency ?"), null);
+  assert.equal(infoAskFor(st, null, 'how is the pipeline today'), null);
+  // A plain answer still counts, and a swipe-reply onto the ask always does
+  assert.equal(infoAskFor(st, null, 'he logged in fine now'), ask);
+  assert.equal(infoAskFor(st, ask, 'can he? yes, he is in'), ask);
+});
+
 test('a WhatsApp "Lindsay X Higgsfield" note is not the answer to the Tripo 3D × Lindsay ask (system check, Nov 18)', async () => {
   const { infoAskFor, labelNamesOtherBrand: namesOtherBrand } = await import('../api/whatsapp.js');
   const at = new Date(Date.now() - 96 * 60e3).toISOString();
@@ -4845,4 +4857,14 @@ test('tool access goes To the person who approved the script', async () => {
   assert.equal(toolAccessDeal(deal, { from: 'Natalie Brown <natalie.brown@houseofmarketers.co.uk>', threadId: 'chris-inbox-thread', messageId: '<n@hom>' }).brandEmail, 'natalie.brown@houseofmarketers.co.uk');
   assert.equal(toolAccessDeal(deal, { from: 'Payments Team <payments@houseofmarketers.com>', threadId: '1a10b62317ed0bf2', messageId: '<p@hom>' }).brandEmail, 'payments@houseofmarketers.com');
   assert.equal(toolAccessDeal(deal, { from: 'noocap collab <noocapcollab@gmail.com>' }).brandEmail, 'payments@houseofmarketers.com');
+});
+
+import { normalizeRead as normalizeReadDec15 } from '../lib/inbox.js';
+test('an event name outside the list is mapped: "video_approved" is a video approval (PromoCut x Brad, Dec 14)', () => {
+  const a = normalizeReadDec15({ event: 'video_approved', summary: 'approved' });
+  assert.equal(a.event, 'video_feedback');
+  assert.equal(a.video_approved, true);
+  assert.equal(normalizeReadDec15({ event: 'something_new' }).event, 'brand_reply');
+  assert.equal(normalizeReadDec15({ event: 'Video_Feedback' }).event, 'video_feedback');
+  assert.equal(normalizeReadDec15({ event: 'brief' }).event, 'brief');
 });

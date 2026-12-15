@@ -672,6 +672,10 @@ export function infoAskFor(st, replyTo, text = '') {
   const asking = /\?\s*$/.test(String(text).trim()) || /^(any|what|when|where|did|has|have|is|are|can|could|how|why|status|update|whats|what's)\b/i.test(String(text).trim());
   const named = asking ? [] : open.filter((x) => { const b = brandKey(x.infoAsk.brand || ''); return b.length >= 3 && brandKey(text).includes(b) && !forOther(x); });
   if (named.length === 1) return named[0];
+  // A question Harsh asks the PM is never the answer to the ask above it unless he swipe-replies onto that ask
+  // (Squarespace x Duncan, Dec 14: "Do you know everything about what's going on in the agency ?" became "Duncan just
+  // logged in and was able to access Forma successfully" to Gabbie, a fact nobody gave; morning system check Dec 15, rule 13)
+  if (asking && !replyTo) return null;
   const last = [...st.messages].reverse().find((x) => x.role === 'assistant' && !['pending-doc', 'nudge', 'alert'].includes(x.meta));
   return last?.meta === 'info-ask' && last.infoAsk && !last.resolved && !forOther(last) && Date.now() - Date.parse(last.at) < 2 * 36e5 ? last : null;
 }
