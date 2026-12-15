@@ -4898,3 +4898,14 @@ test('receiptOrRouteOnly: a receipt or a platform-route note needs no reply, rea
   assert.equal(receiptOrRouteOnly('Hi,\n\nWe received the cut. Could you post it on Thursday?\n\nBest'), false);
   assert.equal(receiptOrRouteOnly('Hi Chris,\n\nThe hook section needs to be revised as follows.\n\nBest'), false);
 });
+
+// System check Dec 15 night (Fotor x Duncan): a brand handing over its final file, caption and schedule has approved the video
+test('publishPackage keeps the approval when the brand sends everything to publish', async () => {
+  const { publishPackage, applyTextGuards } = await import('../lib/inbox.js');
+  const zoey = "Hi Duncan's Team,\n\nWe've now prepared everything for publishing:\n\n*Final Video:* Please publish the updated video we've prepared for you using the link below.\n*Publishing Platforms: Please publish the video on TikTok, Instagram, and YouTube.*\n*Cover:* The cover image is attached to this email.\n*Caption:* Please use the following caption:\n\nAI can now create professional motion graphics\n\n*Publishing Schedule*\nWe'd love to have the video published this Wednesday or Thursday.";
+  assert.equal(publishPackage(zoey), true);
+  const x = applyTextGuards({ event: 'video_feedback', feedback: 'Use our caption and cover, publish Dec 16-17', video_approved: false }, { text: zoey });
+  assert.equal(x.video_approved, true);
+  assert.equal(publishPackage('Please change the caption and the cover before we approve the final video.'), false);
+  assert.equal(publishPackage('Could you also prepare and share the cover image and final posting caption so we can get everything ready for publication?'), false);
+});
