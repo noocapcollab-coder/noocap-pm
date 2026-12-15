@@ -4882,3 +4882,19 @@ test('walkAwayNotSkipped turns a not_relevant decline on a deal thread into bran
   assert.equal(walkAwayNotSkipped({ event: 'not_relevant' }, { ...email, threadId: 'other' }, deals).event, 'not_relevant');
   assert.equal(walkAwayNotSkipped({ event: 'not_relevant' }, { threadId: '1a219223d80f6200', text: 'Thanks, talk soon' }, deals).event, 'not_relevant');
 });
+
+// System check Dec 15 night: a receipt or a "send it through the platform" note fired the fixed change acks from the
+// hourly reply check, word for word our earlier email (Renoise x Chris, Panda Security x Chris)
+test('receiptOrRouteOnly: a receipt or a platform-route note needs no reply, real notes still do', async () => {
+  const { receiptOrRouteOnly, noReplyNeeded } = await import('../lib/unanswered.js');
+  const renoise = 'Hi Chris and team,\n\n Thank you so much for revising the script so quickly! 😊\n\n We\'ve received the updated version and will get back to you within one day.\n\n Thank you!\n\n Best,\n Helen\n Renoise AI Team\n\n on 2026-12-15 20:55:11 , Chris Cordero wrote\n\n Hi Helen';
+  const panda = 'Hi,\n\nPlease share the amended video through the platform, not through this\nthread.\n\nBest,\nCamila\n--\n\nCamila Molares | Senior Request Manager';
+  const panda2 = 'Hi,\n\nI have followed up with the client but any feedback will be communicated\nthrough the chat on the platform.\n\nBest,\nCamila';
+  assert.equal(receiptOrRouteOnly(renoise), true);
+  assert.equal(receiptOrRouteOnly(panda), true);
+  assert.equal(receiptOrRouteOnly(panda2), true);
+  assert.equal(noReplyNeeded(renoise), true);
+  assert.equal(receiptOrRouteOnly('Hi,\n\nThanks for the revised cut. Please change the intro music and remove the logo at 0:12.\n\nBest,\nMia'), false);
+  assert.equal(receiptOrRouteOnly('Hi,\n\nWe received the cut. Could you post it on Thursday?\n\nBest'), false);
+  assert.equal(receiptOrRouteOnly('Hi Chris,\n\nThe hook section needs to be revised as follows.\n\nBest'), false);
+});
