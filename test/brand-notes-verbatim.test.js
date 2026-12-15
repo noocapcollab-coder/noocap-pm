@@ -102,3 +102,11 @@ test('an address of ours inside the brand\'s own text is left out, theirs stays'
   assert.ok(!/noocapcollab/.test(lines.join(' ')));
   assert.ok(/marina@fotor\.me/.test(lines.join(' ')));
 });
+
+test('a video n8n lists by name only is named to the editor and never fetched from Gmail', async () => {
+  const { needsFetch } = await import('../lib/gmailfiles.js');
+  const sample = { filename: 'Fotor sample edit.mp4', mimeType: 'video/mp4', nameOnly: true };
+  assert.equal(needsFetch(sample), false);
+  const lines = brandNotesVerbatim({ text: 'Please follow the sample edit I attached for the opening.', attachments: [sample] });
+  assert.ok(lines.includes("📎 Attached to the brand's email: Fotor sample edit.mp4"));
+});
