@@ -4868,3 +4868,17 @@ test('an event name outside the list is mapped: "video_approved" is a video appr
   assert.equal(normalizeReadDec15({ event: 'Video_Feedback' }).event, 'video_feedback');
   assert.equal(normalizeReadDec15({ event: 'brief' }).event, 'brief');
 });
+
+// System check Dec 15 night: a brand walking away on a live deal's thread is never skipped as not_relevant
+// (median-duncan-brand-walks-away-dec6 read as not_relevant by the free reader; production skips those before any guard)
+test('walkAwayNotSkipped turns a not_relevant decline on a deal thread into brand_reply', async () => {
+  const { walkAwayNotSkipped } = await import('../lib/inbox.js');
+  const email = { threadId: '1a219223d80f6200', text: 'Hi,\n\nAfter several follow-ups, we still haven’t received your mailing address.\nWe’ve decided not to move forward with this partnership.\nBest wishes,\nHamad' };
+  const deals = [{ brand: 'Median.co', threadId: '1a219223d80f6200' }];
+  const x = walkAwayNotSkipped({ event: 'not_relevant', confidence: 'low', deal_number: null }, email, deals);
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(x.deal_number, 1);
+  // a newsletter on another thread stays skipped, and a normal message is left alone
+  assert.equal(walkAwayNotSkipped({ event: 'not_relevant' }, { ...email, threadId: 'other' }, deals).event, 'not_relevant');
+  assert.equal(walkAwayNotSkipped({ event: 'not_relevant' }, { threadId: '1a219223d80f6200', text: 'Thanks, talk soon' }, deals).event, 'not_relevant');
+});
