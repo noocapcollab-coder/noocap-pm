@@ -6,7 +6,7 @@ Mistakes the PM made once and the rule that came out of each.
 When: A brand (or its agency) replies to our invoice with requirements: Bill To company, publishing date, account or post link, payee legal name, email and billing address, sometimes with its own bank or Wise details
 Do: Treat it as a request to reissue that invoice with those fields. Ask Harsh once to reissue it, quoting the fields word for word, and keep the deal at Invoiced.
 Never: Answer with our own bank details, put the brand's bank details on our invoice as where to pay, or chase the old invoice as if nothing was asked.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A payment chase only asks for an invoice that went out and is still unpaid
 When: Writing any payment chase on a deal billed in parts (one invoice per video or per payment), or after the brand sent proof that it paid
 Do: Chase only the invoice part that was actually sent and is still open, with that part's number and amount. If the brand sent payment proof after the invoice, nothing is chased: tell Harsh the money is in so he can mark it paid in Stripe
@@ -201,7 +201,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: Writing any email, above all a payment chase that goes to a finance or payments address rather than the usual contact
 Do: Greet whoever is in To by the name they signed with (the payments team's Pavinder, not the campaign contact), and keep the usual contact on Cc
 Never: Never open with the campaign contact's name while the email goes to a different person or team address, and never greet a company's mailbox name ("Katlas Media" is not a person)
-Seen 5 time(s). Source: System check.
+Seen 6 time(s). Source: System check.
 ## A due date in a brand email comes from the brand's terms
 When: Writing a payment chase or reminder that names a due date
 Do: Quote a due date only when the thread or the deal's Payment Terms give it (Net 30 agreed, the brand's own 'paid on 13/11'). When no terms were agreed, ask when we can expect the payment instead. Match the count: two invoices sent = 'the two invoices'.

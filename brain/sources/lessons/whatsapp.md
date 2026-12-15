@@ -100,8 +100,8 @@ Seen 1 time(s). Source: Harsh correction.
 ## A WhatsApp message only answers the question it replies to
 When: The PM asked Harsh for something a brand needs (an account email, a code) and Harsh then sends an unrelated message or link
 Do: Use a message as the answer only when it swipe-replies to the question or plainly gives what was asked for; otherwise ask again.
-Never: Never put an unrelated link or text into a brand email as the answer, and never turn a bare "Okay", "noted" or a greeting like "Hi" into a reply that promises or agrees to anything.
-Seen 4 time(s). Source: Harsh correction.
+Never: Never put an unrelated link or text into a brand email as the answer, never turn a bare "Okay", "noted", a greeting like "Hi" or a question Harsh asks you ("do you know what's going on?") into a reply, and never write a fact ("he logged in fine") that Harsh did not type.
+Seen 5 time(s). Source: Harsh correction.
 ## Reject wins over Send, and never say nothing was sent when it was
 When: Send and Reject are tapped on the same draft within seconds
 Do: Check the draft just before it leaves and stop if it was rejected; if it already went, say so plainly and offer a correction.

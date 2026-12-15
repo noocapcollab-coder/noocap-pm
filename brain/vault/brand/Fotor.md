@@ -5,25 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Fotor is an online photo editing and design platform promoting Fotor Agent. They come to us directly.
+WHO: Fotor is an AI photo and video editing tool featuring Fotor Agent, coming to us directly.
 
-CONTACTS:
-Zoey Rachel, zoey@fotor.me, Fotor team, signs as Zoey, copy zoey@fotor.me
-Marina Xu, marina@fotor.me, Fotor team, signs as Marina or Fotor | Everimaging Co., Ltd.
+CONTACTS: Zoey Rachel, zoey@fotor.me, Fotor brand team, signs as Zoey. Marina Xu, marina@fotor.me, Fotor brand team, signs as Marina. Chris Cordero, collab@chriscordero.net, creator team, must be copied on Chris threads.
 
-DEALS:
-Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Submitted | Publishing deadline December 15, 2026
-Fotor x Chris | 1 dedicated video for Fotor posted on Instagram and TikTok | [amount]USD | Submitted | Publishing deadline December 17, 2026
+DEALS: Fotor x Duncan, 1 dedicated video published on Instagram Reels, TikTok, and Facebook, rate [amount]USD, stage Approved, publishing deadline extended to December 15, 2026. Fotor x Chris, 1 dedicated video posted on Instagram and TikTok, rate [amount]USD, stage Submitted, publishing deadline December 17, 2026.
 
-HOW THEY WORK:
-They provide access links and codes (Fotor video access link: https://www.fotor.com/video/, code: F-OlzhZMA). They offer multiple video concepts to choose from, such as All-in-One and Talking Head. Drafts and revisions are reviewed through Frame.io, Google Docs, or direct email links. For cover images, they require the text Motion Graphics and the official Fotor Agent logo. Captions require specific mandatory hashtags (#FotorAgent plus #MotionGraphics or #MotionDesign, plus 1 to 2 niche hashtags).
+HOW THEY WORK: Drafts are reviewed via Frame.io or Google Docs. Publishing captions require specific hashtags like #FotorAgent, #MotionGraphics or #MotionDesign, and tracking links such as fotor.me/Dun for Duncan.
 
-WATCH OUT:
-Nothing is currently recorded under watch out.
+WATCH OUT: None stated.
 
-OPEN NOW:
-For Fotor x Duncan, we owe: send the cover image and final posting caption. Fotor owes: final approval of the video cut.
-For Fotor x Chris, we owe: revised video cut with requested clip replacements and added motion graphics, plus the cover image and caption. Fotor owes: review of the upcoming revision.
+OPEN NOW: For Duncan, we owe publishing the final video using the brand provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube for December 16 to 17. For Chris, we owe the revised video cut incorporating the latest feedback, and the brand owes review of that revised cut.
 
 
 ## Links

@@ -2,6 +2,41 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A fixed acknowledgement that would repeat our earlier email word for word is reworded around what the brand just sent
+When: A fixed reply (script_changes_ack, video_changes_ack and the like) is about to go into a thread where the same wording already went out
+Do: Keep the template's promise and timing, but open by naming what the brand just did in this email (comments on the review page, an activated account, new notes) so Gmail shows a fresh email, and answer any other line they wrote with facts on file
+Never: Never hold a brand's new notes for Harsh only because the fixed reply matches an older email, and never send the exact same text twice in one thread
+Seen 1 time(s). Source: System check.
+## Never write that we are working on something nobody on our side confirmed
+When: A brand asks for something extra before filming or payment (a demo, mockups, how to pay us)
+Do: Give the thing if it is on file; otherwise leave the sentence out and let the ask reach Harsh. 'How do we pay you?' is Harsh's answer, never a request for the brand's billing details
+Never: Never write 'I am working on the mockups to share with you' or 'we need your company name and billing address' as the answer to 'how should we pay you?'
+Seen 1 time(s). Source: System check.
+## A brand asking for the caption gets the caption, taken from the approved script on the card
+When: A brand asks for the post caption, or for something added to it, and the card has no Post Caption but the approved script on the card has a CAPTION section
+Do: Write the reply carrying the full caption: start from the CAPTION in the approved script, make the change the brand asked for using only what the approved script and brand notes already say, and apply any earlier brand notes on the caption (spelling of the brand, tags, hashtags)
+Never: Never answer a caption ask with a promise to send it later, and never say the card has no caption without reading the approved script
+Seen 1 time(s). Source: System check.
+## A brand that only confirms it got something and waits for our next delivery is owed no email
+When: The brand's latest email only says it received what we sent and looks forward to the next thing ("we've received the cover and caption, we look forward to the revised video"), while that next thing is with our editor
+Do: Send nothing; the revised cut goes when the editor finishes, and the deal's Next Action stays on the editor
+Never: Never answer it with the changes acknowledgement again, above all one that repeats an earlier email word for word
+Seen 1 time(s). Source: System check.
+## The tool-access email goes to the person who approved the script
+When: A brand approves our script and the PM writes the 'thanks for approving, please give access on noocaptools@gmail.com' email, above all in a thread shared with another deal (an older invoice, a payments contact)
+Do: Address it To the brand person whose email approved the script and greet that same person; the deal's other brand addresses go on Cc
+Never: Never send it To the deal's billing or payments address while greeting someone else, and never leave the approver off the email
+Seen 1 time(s). Source: System check.
+## A brand saying it will come back to us needs no reply
+When: The brand's newest email only tells us an update is coming ("they have a meeting tomorrow so I will have an update for you then", "if the client decides to move forward I'll get back to you") and asks nothing, sends nothing and gives no notes
+Do: Write nothing. Note what they said in Deal Memory, set Next Action to waiting on the brand until the time they named, and chase only once that time has passed
+Never: Never draft a reply that only thanks them and says we're ready or we'll wait, and never send it to Harsh as a Needs-you reply
+Seen 1 time(s). Source: System check.
+## An automated no-reply address is never the To
+When: The newest message in a deal's thread is an automated notice from a no-reply address ("this address cannot receive messages, write to community@...")
+Do: Send the next email To the deal's real brand contact and copy the address the notice names; take the no-reply address out of the deal's Thread CC
+Never: Never address or copy a no-reply address, and never tell the brand in the email where they can reach us
+Seen 1 time(s). Source: System check.
 ## A brand asking for the title or thumbnail gets them from the video card
 When: The brand asks for the video's title, thumbnail / cover (or cover title), caption or description, and the email is not change notes
 Do: Reply in the brand's thread with the saved reply assets_share: the title, captions or description copied word for word from the video card, and the card's cover image attached. If the card lacks what was asked or two videos could be meant, send nothing and let it take the normal path
@@ -451,7 +486,7 @@ Seen 2 time(s). Source: System check.
 When: Writing a follow-up or reply that refers to an earlier step (a contract, brief, script, invoice)
 Do: Check the deal history for who sent it. If the brand still owes it, name it as theirs: 'any news on the contract and brief from the OiiOii team?'
 Never: Never write 'the brief and contract we sent' when our email only asked for them, and never record our ask as 'us: sent contract' in Deal Memory.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## An email we send only answers what it was about
 When: The PM sends an automatic email (tool access, follow-up, script) in a thread where another draft is waiting with a brand question for Harsh
 Do: Keep the waiting question alive: the auto email only closes drafts of its own kind, and a brand question about a date, money or files still goes to Harsh on WhatsApp.

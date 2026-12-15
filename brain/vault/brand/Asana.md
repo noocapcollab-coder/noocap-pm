@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Asana is a work management platform. They come to us through the agency The Shelf.
+WHO: Asana comes through the agency The Shelf.
 
-CONTACTS: Olivia Adams, olivia.adams@theshelf.com, agency, signs, copy Skye Flory skye.flory@theshelf.com and Alex Laskey alexlaskey@theshelf.com.
+CONTACTS: Skye Flory, skye.flory@theshelf.com, The Shelf. Olivia Adams, olivia.adams@theshelf.com, The Shelf. Alex Laskey, alexlaskey@theshelf.com, The Shelf. influencerpayments@theshelf.com, The Shelf.
 
-DEALS: Lindsay, 1 YouTube Integration (60-90s mid-roll), [amount]USD, Paid, aired.
+DEALS: Asana x Lindsay, deliverables and rate not stated in thread, stage Posted, dates not stated.
 
-HOW THEY WORK: Payment is handled by The Shelf through influencerpayments@theshelf.com.
+HOW THEY WORK: Usage rights include featuring excerpts of Asana content in campaign case study and sizzle reel for Webby Awards submission and related award showcases and publicity per original agreement.
 
-WATCH OUT: None.
+WATCH OUT: None stated.
 
-OPEN NOW: None, the deal is paid.
+OPEN NOW: Waiting on us: confirm approval of usage for Webby Awards submission, case study, sizzle reel, award showcases, and publicity.
 
 
 ## Links

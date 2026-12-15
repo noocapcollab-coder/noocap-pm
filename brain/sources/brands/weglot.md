@@ -17,7 +17,7 @@ OPEN NOW: Weglot x Lindsay deal-ceqmqr is posted and the invoice has been submit
 
 ## Deal with [[Lindsay]] (Posted, opened 2026-10-27)
 Last brand reply 2026-12-13, our last reply 2026-12-03.
-AGREED: Rate: [amount]. Deliverables: Paid sponsorship video for Automate AI Consulting (Lindsay), booked through Faved. Usage rights not specified. Payment terms: paid out within 30 business days. Live date: November 30, 2026.
+AGREED: Rate: 1300. Deliverables: Paid sponsorship video for Automate AI Consulting (Lindsay), booked through Faved. Usage rights not specified. Payment terms: paid out within 30 business days. Live date: November 30, 2026.
 
 HISTORY:
 2026-11-09 us sent first video cut via link.

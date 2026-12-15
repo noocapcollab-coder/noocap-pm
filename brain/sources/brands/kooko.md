@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Valeri]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: KooKo AI is an AI tool/agent platform. They come to us directly.
+WHO: KooKo AI, an AI platform/agent tool. They come to us directly.
 
-CONTACTS: Sophia writes from creators@kooko.ai for the brand. Harsh koli harshkoli201@gmail.com is copied on threads. We sign as Valeri's Team.
+CONTACTS: Sophia, creators@kooko.ai, from the KOOKO AI Team. Thread CC: harshkoli201@gmail.com.
 
-DEALS: KooKo AI x Valeri: 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post for [amount] base rate plus [amount] bonus if the video reaches 80K views within 7 days of publishing. Stage is Brief Received. Dates: brief received Nov 26 2026, 8000 credits issued Dec 10 2026.
+DEALS: KooKo AI x Valeri, 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post, [amount]USD base rate (plus [amount]USD bonus if the campaign video reaches 80K views within 7 days of publishing), Script Sent stage, agreed on 2026-11-26.
 
-HOW THEY WORK: Standard agreement template cannot be amended; email terms are binding. Deliverables must be published within 2 weeks of deal lock-in. Posting requirements include adding KOOKO UTM link in bio for 7 days, featuring a unique discount code, using hashtags #KOOKOAI #KOOKOAgent, and granting a 30-day ad authorization. Account registration email provided is noocaptools@gmail.com. Brief links: For AI Creators https://drive.google.com/file/d/1gl2mwrseVjhxObmEEZjbcW0GZ3YS0rj6/view?usp=sharing and For Professionals https://drive.google.com/file/d/1qsiUUzBITUtSHFm85Adryz0FOZONoVn8/view?usp=sharing.
+HOW THEY WORK: Their standard agreement template cannot be amended, but agreed terms in email exchange are binding and prevail (no signature needed on the contract, just a written reply confirming agreement). Valeri registered a KOOKO account using noocaptools@gmail.com and received 8,000 credits. Deliverables must be published within 2 weeks of deal lock-in. Posting requirements include adding the KOOKO UTM link in bio for 7 days, featuring a unique discount code, using hashtags #KOOKOAI and #KOOKOAgent, and granting a 30-day ad authorization. Video content should show a specific problem solved using a built-in or custom Skill on KOOKO (avoiding typical AI use cases like organizing files or writing scripts), driving viewers to click the link in bio and sign up.
 
-WATCH OUT: Agreement is a standard template that cannot be amended, but email confirmations are binding. Creator liability is limited to proven breach, negligence, or willful misconduct with a reasonable cap, and 30-day ad authorization applies instead of the 60 days in the template.
+WATCH OUT: The brand's standard contract initially had differing terms (60-day ad authorization, missing fee/bonus terms, broad indemnification with no liability cap). Per brand confirmation, email terms override the standard agreement: 30-day ad authorization applies, compensation is [amount]base plus [amount]bonus at 80K views in 7 days, and creator liability is limited to proven breach, negligence, or willful misconduct with a reasonable cap.
 
-OPEN NOW: KooKo AI x Valeri deal: we owe the first draft of the script within 5 days of the brand's Dec 10 email.
+OPEN NOW: Waiting on brand to review and approve the script draft sent on 2026-12-15. Brand owes the next move.
 
-## Deal with [[Valeri]] (Brief Received, opened 2026-11-26)
-Last brand reply 2026-12-08, our last reply 2026-12-10.
+## Deal with [[Valeri]] (Script Sent, opened 2026-11-26)
+Last brand reply 2026-12-08, our last reply 2026-12-15.
 AGREED: [amount]USD base rate (plus [amount]USD bonus if campaign video reaches 80K views within 7 days of publishing). Deliverables: 1 Instagram Reel, 1 TikTok, 1 YouTube Short, and 1 Facebook post. Usage rights: 30-day ad authorization, 7 days KOOKO UTM link in bio, unique discount code, and hashtags #KOOKOAI #KOOKOAgent. Liability is limited to proven breach, negligence, or willful misconduct, with a reasonable cap. Payment terms: initiated within 7 days after all deliverables are published. Timeline: all deliverables published within 2 weeks of lock-in.
 
 HISTORY:
@@ -29,10 +29,11 @@ HISTORY:
 2026-12-10 us provided Valeri's account registration email.
 2026-12-10 brand confirmed issuing 8000 credits and sent script deadline and campaign brief.
 2026-12-10 us confirmed receipt of the updated brief.
+2026-12-15 us sent the script draft for review.
 
 BILLING: not yet
 
-OPEN NOW: We owe: first draft of the script within 5 days of brand's Dec 10 email.
+OPEN NOW: Waiting on brand: to review and approve the script draft.
 
 ## Inbound leads
 - Deliverables: 1 TikTok video, also posted on Instagram; link in bio for 7 days; 30 days Spark Code and Meta Partnership Ads access; 30 days usage rights for organic and paid social · Contact Name: Divna · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: TikTok, Instagram · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-08 · Thread Subject: Paid Christmas partnership: KOOKO x thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: divna@houseofmarketers.co.uk

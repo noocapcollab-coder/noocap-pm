@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-14, our last reply 2026-12-14.
+Last brand reply 2026-12-14, our last reply 2026-12-15.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video.
 
 HISTORY:
@@ -14,10 +14,11 @@ HISTORY:
 2026-12-11 us confirmed production for the third video and stated the first draft will be shared within 3 to 4 working days.
 2026-12-14 us followed up on the [amount]invoice payment status.
 2026-12-14 brand reiterated the request for our bank address for their finance team.
+2026-12-15 us provided the bank address and transfer details for the [amount]invoice.
 
-BILLING: Brand has given billing details (GrowMaxValue Inc). Invoice status: sent via Stripe for [amount]unpaid.
+BILLING: Brand has given billing details (GrowMaxValue Inc). Invoice status: [amount]invoice sent, unpaid.
 
-OPEN NOW: We owe: our bank address for the invoice payment.
+OPEN NOW: Waiting on brand: confirmation and processing of the bank transfer payment.
 
 ## Links
 - [[CapCut]]

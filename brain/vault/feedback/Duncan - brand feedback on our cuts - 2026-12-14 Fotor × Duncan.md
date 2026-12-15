@@ -3,62 +3,19 @@ type: feedback
 ---
 Brand: [[Fotor]]. Creator: [[Duncan]]. Editor: PRATEEK. Revisions: 3.
 Hi Duncan's Team,
-
-Thanks for sharing the updated cut! We'll review it.
-
-In the meantime, could you also prepare and share the *cover image and
-final posting caption* so we can get everything ready for publication?
-
-*1. Cover Image*
-
-   -
-
-   Please include the text *“Motion Graphics”* and the official *Fotor
-   Agent logo*.
-   -
-
-   Feel free to be creative with the overall design!
-
-*2. Posting Caption & Hashtags*
-
-Please make sure to include these hashtags:
-
-   -
-
-   #FotorAgent
-   -
-
-   Either #MotionGraphics or #MotionDesign (your choice)
-
-For the remaining 1–2 hashtags, please choose based on your account's niche
-and video content. Here are some suggestions:
-
-   -
-
-   #ContentCreator
-   -
-
-   #VideoEditing
-   -
-
-   #ContentCreation
-   -
-
-   #AIVideo
-   -
-
-   #VideoProduction
-
-We're preparing to move forward with publication, so please send over the
-cover image and caption as soon as possible.
-
-Thanks again!
-
-Best,
-Zoey
-
-On Mon, Dec 14, 2026 at 11:17 AM noocap collab <noocapcollab@gmail.com>
-wrote:
+We've now prepared everything for publishing:
+-
+*Final Video:* Please publish the updated video we've prepared for you using the link below. The motion graphics in the middle phone case showcase weren't very noticeable, so we've enhanced that section for you. Watch the revised video. <https://drive.google.com/file/d/134HPmS3IA38wiNPbO0U4CVRlrUscJD9e/view?usp=sharing> -
+*Publishing Platforms: Please publish the video on TikTok, Instagram, and YouTube.* -
+*Cover:* The cover image is attached to this email.
+-
+*Caption:* Please use the following caption:
+AI can now create professional motion graphics for your videos — without spending hours in After Effects or paying for an expensive production team 🧠 It's called Fotor Agent, and it's making professional video production more accessible to creators and businesses. Here's what you can do with it:
+• Automatically generate professional motion graphics based on your script — animated charts, dynamic text, data visualizations, and product graphics.
+• Turn ordinary videos into polished, engaging content that makes information easier to understand.
+• No After Effects skills or complicated manual editing required. Just describe what you need, and Fotor Agent builds and arranges the motion graphics for you.
+• Fully editable results, so you can fine-tune text, numbers, colors, and individual elements.
+• A much more affordable alternative to traditional motion graphics production — no expensive software expertise or produc
 
 ## Links
 - [[Duncan]]

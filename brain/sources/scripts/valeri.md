@@ -2,6 +2,22 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-15 WAN 2.2: FREE AI FILM STUDIO DIRECTED BY CLAUDE
+Type: PERSONAL. Creator: [[Valeri]].
+OnScreen Hook:
+Higgsfield vs China's open-source model 👀
+    Hook 1:
+China killed Higgsfield with an open-source video model that plugs straight into Claude.
+    Hook 2:
+Stop paying Higgsfield for credits, because China open-sourced the model you're paying for.
+    Body:
+    And it's at almost 19k stars on GitHub.
+It's the same model family Higgsfield sells you credits for, except this one runs on your own machine, and the smaller version fits on an 8GB graphics card.
+    To plug it into Claude, you install ComfyUI with the model, then add the ComfyUI MCP plugin inside Claude Code with two commands.
+    And now Claude literally becomes the director, so you describe the video and it plans every scene and stitches the clips into one final cut. Boom.
+    CTA:
+DM me WAN and I'll send you the setup. Let's go.
+
 ## 2026-12-08 30 Best Claude Plugins (1)
 Type: TRIALS, REPOST. Creator: [[Valeri]].
 Hook A :
@@ -52,48 +68,3 @@ DM me DESIGN and I'll send you the stack. Let's go.
 ### Posted (Dec 12, Hook A)
     TikTok: https://www.tiktok.com/@valeridoesai/video/7718195291823803681
 YouTube: https://www.youtube.com/watch?v=GHri3xc-Lqg
-
-## 2026-12-08 OBSEDIAN WITH CLAUDE
-Type: PERSONAL. Creator: [[Valeri]].
-On Screen Hook:
-    Stop re-explaining yourself to AI
-    Hook 1:
-    Stop re-explaining yourself to every new AI model, because Obsidian just fixed it.
-    Hook 2:
-    Obsidian just dropped one memory that Claude, ChatGPT and every other AI share.
-    Body:
-    So they just dropped connectors for every agent, which means all your AIs can finally read from the same notes.
-First, download Obsidian and make a vault on your machine.
-Second, inside the vault spin up three folders called raw, wiki and output.
-Third, ask the AI you use most to dump everything it knows about you into raw.
-Then have Claude Code turn raw into a linked wiki using Karpathy's LLM wiki prompt.
-Lastly, install the Obsidian connector in Claude and ChatGPT, so both of them answer from the same notes and every new model already knows you. Boom.
-    CTA:
-DM me OBSIDIAN and I'll ship the whole setup. Let's go.
-
-### Posted (Dec 12, Hook A)
-    TikTok: https://www.tiktok.com/@valeridoesai/video/7718195389387607329
-YouTube: https://www.youtube.com/watch?v=W3LAHlO09A4
-
-## 2026-12-07 GOOGLE BEATS CLAUDE
-Type: PERSONAL. Creator: [[Valeri]].
-On Screen Hook:
-Google just beat Claude 👀
-    Hook 1:
-Google just overtook Claude, and most people are about to make an expensive mistake.
-    Hook 2:
-Google just took the crown from Claude for the first time this year.
-    Body:
-So Google just dropped Neon, and for every dollar going into either Google or Claude, 51% now goes to Google.
-    One month ago it was 20.
-    Neon scores higher than Opus 5.5 on intelligence, and it's faster.
-    Obviously most people are going to rip out Claude and plug in Gemini. 
-    But you build a second brain that sits outside the model. You own the context. You route the thinking to whichever model is winning that week.
-    Boom. A new release never means starting over.
-    CTA:
-DM me BRAIN and I'll send the setup. Let's go.
-    FOR LEAD MAGNET USE OBSIDIEN HOOK
-
-### Posted (Dec 7, 2026, 5:09 PM IST, Hook B, cover yes)
-    https://www.tiktok.com/@valeridoesai/video/7716525357104500007
-https://www.youtube.com/watch?v=xXpnuDnvV30

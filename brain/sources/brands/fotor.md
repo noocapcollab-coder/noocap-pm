@@ -3,28 +3,20 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Fotor is an online photo editing and design platform promoting Fotor Agent. They come to us directly.
+WHO: Fotor is an AI photo and video editing tool featuring Fotor Agent, coming to us directly.
 
-CONTACTS:
-Zoey Rachel, zoey@fotor.me, Fotor team, signs as Zoey, copy zoey@fotor.me
-Marina Xu, marina@fotor.me, Fotor team, signs as Marina or Fotor | Everimaging Co., Ltd.
+CONTACTS: Zoey Rachel, zoey@fotor.me, Fotor brand team, signs as Zoey. Marina Xu, marina@fotor.me, Fotor brand team, signs as Marina. Chris Cordero, collab@chriscordero.net, creator team, must be copied on Chris threads.
 
-DEALS:
-Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Submitted | Publishing deadline December 15, 2026
-Fotor x Chris | 1 dedicated video for Fotor posted on Instagram and TikTok | [amount]USD | Submitted | Publishing deadline December 17, 2026
+DEALS: Fotor x Duncan, 1 dedicated video published on Instagram Reels, TikTok, and Facebook, rate [amount]USD, stage Approved, publishing deadline extended to December 15, 2026. Fotor x Chris, 1 dedicated video posted on Instagram and TikTok, rate [amount]USD, stage Submitted, publishing deadline December 17, 2026.
 
-HOW THEY WORK:
-They provide access links and codes (Fotor video access link: https://www.fotor.com/video/, code: F-OlzhZMA). They offer multiple video concepts to choose from, such as All-in-One and Talking Head. Drafts and revisions are reviewed through Frame.io, Google Docs, or direct email links. For cover images, they require the text Motion Graphics and the official Fotor Agent logo. Captions require specific mandatory hashtags (#FotorAgent plus #MotionGraphics or #MotionDesign, plus 1 to 2 niche hashtags).
+HOW THEY WORK: Drafts are reviewed via Frame.io or Google Docs. Publishing captions require specific hashtags like #FotorAgent, #MotionGraphics or #MotionDesign, and tracking links such as fotor.me/Dun for Duncan.
 
-WATCH OUT:
-Nothing is currently recorded under watch out.
+WATCH OUT: None stated.
 
-OPEN NOW:
-For Fotor x Duncan, we owe: send the cover image and final posting caption. Fotor owes: final approval of the video cut.
-For Fotor x Chris, we owe: revised video cut with requested clip replacements and added motion graphics, plus the cover image and caption. Fotor owes: review of the upcoming revision.
+OPEN NOW: For Duncan, we owe publishing the final video using the brand provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube for December 16 to 17. For Chris, we owe the revised video cut incorporating the latest feedback, and the brand owes review of that revised cut.
 
-## Deal with [[Duncan]] (Submitted, opened 2026-11-18)
-Last brand reply 2026-12-14, our last reply 2026-12-14.
+## Deal with [[Duncan]] (Approved, opened 2026-11-18)
+Last brand reply 2026-12-15, our last reply 2026-12-14.
 AGREED: rate: [amount]; deliverables: 1 dedicated video published on Instagram Reels, TikTok, and Facebook; usage rights: not specified; payment terms: full [amount]on a PayPal invoice after the video goes live (to contract email with company title and video link), paid within 3 working days of the invoice; agreed dates: campaign publishing deadline extended to December 15.
 
 HISTORY:
@@ -36,18 +28,18 @@ HISTORY:
 2026-12-11 us: Sent the latest revised cut of the video for brand review.
 2026-12-11 brand: Sent feedback that points 3 and 4 need further updates.
 2026-12-14 us: Sent the revised cut addressing points 3 and 4 for brand review.
-2026-12-14 brand: Acknowledged receipt of the updated cut for review and requested the cover image and final posting caption.
+2026-12-14 brand: Acknowledged receipt of updated cut and requested cover image and caption.
+2026-12-15 brand: Sent final video file, cover image, caption, and publishing instructions.
 
 BILLING: not yet
 
-OPEN NOW: We owe: send the cover image and final posting caption.
+OPEN NOW: We owe: publish the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube for December 16 to 17.
 
 ## Deal with [[Chris]] (Submitted, opened 2026-11-13)
-Last brand reply 2026-12-14, our last reply 2026-12-14.
+Last brand reply 2026-12-15, our last reply 2026-12-14.
 AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram & TikTok. Publication deadline is December 17, 2026. Usage rights and payment terms are not specified in the deal fields or emails.
 
 HISTORY:
-2026-11-17 us sent signed contract.
 2026-11-20 us sent draft script using the Talking Head concept.
 2026-11-24 brand sent revised script and asset links.
 2026-11-25 us sent edited video draft for review.
@@ -56,12 +48,12 @@ HISTORY:
 2026-12-05 brand sent Google Doc feedback on the video review.
 2026-12-05 us sent revised video cut incorporating Google Doc feedback.
 2026-12-09 brand sent new feedback via Google Doc.
-2026-12-14 us sent revised video cut (round 5).
-2026-12-14 brand sent new video revisions, requested cover image and caption, and noted December 17 publication deadline.
+2026-12-14 us sent revised video cut (round 5), thumbnail, and captions.
+2026-12-15 brand acknowledged receipt of cover and caption and stated they look forward to receiving the revised video.
 
 BILLING: not yet
 
-OPEN NOW: We owe: revised video cut with requested clip replacements and added motion graphics, plus the cover image and caption.
+OPEN NOW: Waiting on brand: review of the revised video cut.
 
 ## Inbound leads
 - Deliverables: Short-form video · Contact Name: Marina · Next Step: Review feedback doc from Marina and apply revisions if needed · Platforms: Instagram, TikTok · Last Our Email: 2026-12-14 · Deal: 1 linked · Last Brand Email: 2026-12-14 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: marina@fotor.me

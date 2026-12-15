@@ -3,32 +3,26 @@
 Brand. Works with creators: [[Lindsay]], [[Brad]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO
-Teamily / Teamily AI is a multi-agent AI collaboration platform for building and managing AI agents in a shared workspace with real-time multi-user collaboration and workflow automation. They reach out and manage campaigns through the agency Widely.
+WHO: Teamily AI is a multi-agent AI collaboration platform for managing AI agents in shared workspaces. They work with us through the agency Widely.
 
-CONTACTS
-Evan, evan@withwidely.com / evan@getwidely.com, Influencer Marketing Manager at Widely, signs as Evan.
-Alyssa Salazar, alyssa.salazar@videoplusinc.ai / alyssa@withwidely.com, agency representative / accounting contact, signs as Alyssa.
-Additional thread contacts to copy or involve: collab@automateaiconsulting.com, partnerships@ninjaaitools.com, noocapcollab@gmail.com.
+CONTACTS: 
+Evan (evan@withwidely.com): Influencer Marketing Manager at Widely. 
+Alyssa Salazar (alyssa@withwidely.com): Influencer Marketing Manager at Widely.
+All threads must copy noocapcollab@gmail.com.
 
-DEALS
-Teamily x Lindsay | Rate: [amount]| Deliverables: 45 to 60 second YouTube integration | Stage: Negotiating | Dates: video published in the last week of December 2026.
-Teamily AI x Brad | Rate: unknown | Deliverables: Instagram Reel | Stage: Submitted | Dates: contract sent October 2026, first draft submitted December 11, 2026.
+DEALS:
+Lindsay: 45 to 60 second YouTube integration; rate [amount]; stage Negotiating; deadline Dec 31, 2026.
+Brad: Instagram Reel; stage Submitted; campaign requires specific holiday and student offer details in caption.
 
-HOW THEY WORK
-For script approval, send the script PDF for review; the brand returns detailed feedback points (such as correcting brand name spelling to Teamily, using real business examples, and ensuring correct product trigger sequences).
-For video review, drafts are shared via links (such as Frame.io) and submitted to the brand team for approval.
-For tool access, the brand's standard policy is that creators subscribe to a Teamily AI Premium subscription using their own account first, and the brand reimburses the subscription cost together with the invoice payment afterward.
-Captions must include required disclosures and specific benefits as requested during review.
+HOW THEY WORK: 
+Script approval is required before production. Brand provides detailed feedback on technical accuracy and demo requirements. For demo access, creators must subscribe to Teamily AI Premium using their own account; the cost is reimbursed by the brand alongside the final invoice payment. Instagram captions must include specific hashtags (#Teamily), tag @Teamily, and feature mandatory holiday/student offer details. Creators must use a personal invitation link found in the Credits Center (Invite, Copy Link) for DMs.
 
-WATCH OUT
-Do not agree to bundle community promotion without adjusting the rate; community posts are quoted at an extra fee (such as [amount]) or declined if the brand counters below the agreed integration price.
-Ensure brand name spelling is verified as Teamily in all disclosures and scripts.
-Confirm real entities and permission if using named businesses or individuals in demos.
+WATCH OUT: 
+Do not suggest community promotion without clearing the [amount]extra fee, as the brand expects it to be bundled at a lower rate. Do not use generic terms like "a small business"; the brand requires naming specific real businesses and problems. Ensure all agent updates in demos reflect real triggers (client edits/comments) rather than automatic simulation.
 
-OPEN NOW
-Teamily x Lindsay: Creator declined the [amount]counteroffer and stuck to the [amount]integration-only rate; pending brand response on the contract.
-Teamily AI x Brad: We owe sending the updated caption with the requested benefits added.
+OPEN NOW:
+Brad: We owe the revised caption including the 60% holiday offer, the [amount]student offer, and the personal invitation link.
+Lindsay: Negotiating stage; we declined the [amount]counteroffer for the integration plus community post and are awaiting the brand's response to proceed at the original [amount]rate for the integration alone.
 
 ## Deal with [[Lindsay]] (Negotiating, opened 2026-11-05)
 Last brand reply 2026-12-01, our last reply 2026-11-30.
@@ -54,7 +48,7 @@ BILLING: not yet
 
 OPEN NOW: Creator declined the [amount]counteroffer and stuck to the [amount]
 ## Deal with [[Brad]] (Submitted, opened 2026-10-20)
-Last brand reply 2026-12-14, our last reply 2026-12-11.
+Last brand reply 2026-12-15, our last reply 2026-12-15.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Only what both sides have confirmed.
 
 HISTORY:
@@ -66,12 +60,12 @@ HISTORY:
 2026-11-26 brand: approved script and provided final production requirements.
 2026-12-03 us: replied that the video is in production and the first draft will be shared within 3 to 4 working days.
 2026-12-11 us: sent first draft of the video for review.
-2026-12-11 brand: acknowledged receipt of the video draft and submitted it for review.
-2026-12-14 brand: requested to add a description of some benefits users gain by joining the group in the caption.
+2026-12-14 brand: requested to add a description of benefits to the caption.
+2026-12-15 us: sent updated caption; brand requested additional offer details and invitation link.
 
 BILLING: not yet
 
-OPEN NOW: We owe: send the updated caption with the requested benefits added.
+OPEN NOW: We owe: revised caption including the 60% holiday offer, the [amount]student offer, and the personal invitation link.
 
 ## Inbound leads
 - Deliverables: 1 dedicated short-form video cross-posted to Instagram Reels, TikTok and YouTube Shorts, with 90 days of paid ads usage rights and 30 days of link-in-bio placement · Contact Name: Glow · Next Step: Replied 2026-12-07, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-07 · Last Brand Email: 2026-12-07 · Thread Subject: Paid Collaboration with Teamily: Humans and AI Agents Working Together · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: stella@theglowpartners.com

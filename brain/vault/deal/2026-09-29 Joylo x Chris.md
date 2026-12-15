@@ -3,7 +3,7 @@ type: deal
 ---
 Stage: Script Sent
 Last brand reply 2026-09-30, our last reply 2026-11-26.
-AGREED: Rate of [amount]. Deliverables: one short-form reel, cross-posted. Usage rights not confirmed. Payment terms not confirmed. Delivery dates not confirmed.
+AGREED: Rate of 1400. Deliverables: one short-form reel, cross-posted. Usage rights not confirmed. Payment terms not confirmed. Delivery dates not confirmed.
 
 HISTORY:
 2026-09-30 us / agreed to rate and received brief.

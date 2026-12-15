@@ -1,5 +1,5 @@
 # Valeri - what performs
-Content OS, videos posted since 2026-08-16: 198 posts across platforms, average 9,509 views. Creator: [[Valeri]].
+Content OS, videos posted since 2026-08-17: 199 posts across platforms, average 9,475 views. Creator: [[Valeri]].
 ## 2026-10-25 Claude Can Build Interactive 3D Business Dashboards
 YouTube Short: 231,112 views, 2,390 likes, 57 comments, 0 shares, 0 saves.
 ## 2026-10-23 What if you could find potential web design clients and show them a we
@@ -49,4 +49,4 @@ Instagram Short: 13,220 views, 200 likes, 188 comments, 0 shares, 0 saves.
 ## 2026-08-27 Learn how to build and sell AI voice agents without having to be techn
 Instagram Short: 11,853 views, 74 likes, 24 comments, 0 shares, 0 saves.
 ## 2026-11-22 7 FREE GitHub Repos That Make Claude Code INSANE 🤯
-YouTube Short: 11,587 views, 326 likes, 7 comments, 0 shares, 0 saves.
+YouTube Short: 11,602 views, 326 likes, 7 comments, 0 shares, 0 saves.

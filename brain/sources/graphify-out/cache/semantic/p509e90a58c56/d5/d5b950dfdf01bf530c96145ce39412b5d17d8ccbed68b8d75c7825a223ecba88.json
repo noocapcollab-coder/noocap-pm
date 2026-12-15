@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_transclipper", "label": "TransClipper", "file_type": "document", "source_file": "brands/transclipper.md"}], "edges": [{"source": "brands_transclipper", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/transclipper.md"}], "hyperedges": []}

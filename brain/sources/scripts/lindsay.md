@@ -2,43 +2,6 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
-## 2026-12-14 EVERY AI AGENT A FIRM NEEDS
-Type: PERSONAL. Creator: [[Lindsay]].
-https://www.instagram.com/p/Dfzlb-WmfWv/ - FOR BOTH THE HOOKS HAVE SOME SORT OF SETUP LIKE THIS IN SPLIT SCREEN
-    On-screen:
-Every architecture firm needs these
-    [HOOK 1]
-An architecture firm pays a studio manager, a bookkeeper and a project coordinator. Seven AI agents on one page do their work.
-    [HOOK 2]
-Every architecture firm needs these seven AI agents installed right now.
-    [BODY]
-    Inquiries. It answers every new project the same day, asks about site and budget, books the first meeting. Proposals. It drafts the fee letter from your templates and follows up a week later. Briefs. It turns kickoff notes into a written brief and sends it to the client to sign. Permits. It tracks every council filing, chases the planner, logs every request. Consultants. It emails engineers and surveyors, chases their reports. Invoicing. It bills each stage the day it signs off. And every morning, one dashboard shows what's due, what's stuck, and which projects are waiting on you.
-    [CTA]
-Comment "MAP" below and I'll send you the whole board. 
-
-    - Keyword: MAP
-    - Guide: https://noocap.notion.site/Architecture-Firm-AI-Agents-Starter-Guide-434508e99dda818b9bb1f9b80ea44eaf
-    Instagram / Facebook caption:
-    Most of the admin that eats an architecture studio's week can run on seven AI agents, from same-day replies to new inquiries through to permit tracking and stage invoicing, with one morning dashboard sitting on top. Keep a human check on anything that goes to a client or the council, and start with inquiries because that's where you'll feel it first. Comment "MAP" and I'll send you the whole board.
-    Follow me so the DM can reach you.
-    #architecture #aiagents #aiautomation #smallbusiness #architects
-    TikTok caption:
-    Seven AI agents can take the admin 
-
-## 2026-12-09 10K AI WEBSITE
-Type: PERSONAL. Creator: [[Lindsay]].
-[ON-SCREEN HOOK] - NOT TO BE SPOKEN
-    How my [amount] AI website books clients
-    [BODY — cold open]
-    At eleven p.m., a driver uploads a photo of the dent in her bumper to a body shop's website, and an estimate agent gives her a repair range and asks which day she can drop the car off. Ninety seconds later, a booking agent texts her and locks in a slot for Thursday morning. The night before, a reminder agent sends her two repairs just like hers along with a quick clip of the paint booth, so she pulls in already sold. By the time she hands over the keys, a parts agent has ordered the bumper and a scheduling agent has a technician ready to start. After pickup, a review agent asks how it went, and once that review lands, a content agent turns the before-and-after into a post that an SEO agent pushes into Google and ChatGPT, so the next driver with a dented bumper finds this shop first.
-    Here's the thing — agencies charge ten grand for a website, and this one actually runs the business after the click.
-    [CTA]
-    Comment "BUILD" below and I'll send you the whole stack.
-
-### Posted (Dec 12, Hook A)
-    TikTok: https://www.tiktok.com/@lindsaygonzales_ai/video/7718196399963245837
-YouTube: https://www.youtube.com/watch?v=wWEiBG1aXFg
-
 ## 2026-12-09 30 BEST CLAUDE PLUGINS
 Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK 1]
@@ -62,6 +25,18 @@ Comment "PLUGINS" below and I'll send you the GitHub link to all thirty.
     - Guide: https://noocap.notion.site/Claude-30-Plugins-Starter-Guide-42f508e99dda819c804febdd22d5e8e1
     Instagram / Facebook caption:
     Most people use Claude at a fraction of what it can do, and these thirty free GitHub repos are what fill that gap. They're sorted into seven rows by the job they help with, so you only add the row that matches the work you're doing right now. Comment "PLUGINS" and I'll s
+
+## 2026-12-15 THIS CLAUDE SKILL CAN CREATE UNLIMITED REELS
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK 1]
+This Claude skill makes unlimited animated reels, and you don't need a single video credit.
+    [HOOK 2]
+Claude can now make unlimited animated reels for you.
+    [BODY]
+    You give Claude one idea, and the skill writes the whole reel in code, so you never burn a credit or wait on a render queue. It handles any style you throw at it, from a bedtime story for kids to a koi pond where the water actually moves. Claude writes every word and builds every animation, right down to the sound effects. And the only thing you pay for is the Claude subscription you already have, and every animation in this video came straight out of that skill.
+    [CTA]
+Comment "UNLIMITED" below and i’ll send you the skill.
+    CAPTION CHECK (Claude, Dec 12): the script doesn't name the skill, so I couldn't verify it. The copy says "no video credits" rather than "unlimited", because every reel still uses Claude plan usage, and the guide points to HyperFrames as a verified free start with the exact skill link in the DM. Please confirm the skill name for the DM.
 
 ## 2026-12-12 [amount] WEBSITE FOR [amount]Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK 1]
@@ -109,6 +84,24 @@ Follow me so the DM can reach you.
 #claudecode #webdesign #gsap #animation #aitools
     TikTok caption:
     A few free libraries plug
+
+## 2026-12-15 TOP 5 AI CERTIFICATES
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN HOOK]
+Five AI certs, easiest to hardest
+    [HOOK 1]
+Five AI certifications that take you from zero code to building real agents, and the last one you can't even sign up for on your own.
+    [HOOK 2]
+Five AI certifications in order from easiest to hardest, and you finish with proof you can actually build with AI.
+    [BODY]
+    Number one is Google Cloud's Generative AI Leader — ninety minutes, ninety-nine dollars, and no technical background needed. Number two is AWS AI Practitioner, another ninety minutes for a hundred dollars, and it's still all concepts with no code. Number three is NVIDIA's Generative AI LLMs Associate, a one-hour exam where you start getting into how large language models actually work. Number four is Microsoft's Azure AI Apps and Agents Developer, and this is where it gets hands-on, because you're building and deploying agents in Python. Number five is Anthropic's Claude Certified Architect Foundations — the toughest of the five, a two-hour exam that proves you can design full agent systems with Claude. Here's the thing — you can't book that last one alone, because your company has to be in Anthropic's Claude Partner Network. Stack them in this order and you go from knowing the vocabulary to building the agents companies are actually hiring for.
+    [CTA]
+Comment "CERT" below and I'll send you the full prep guide for each.
+
+    - Keyword: CERT
+    - Guide: https://noocap.notion.site/AI-Certifications-Starter-Guide-434508e99dda81dfbb61f2b1ba9142b6
+    Instagram / Facebook caption:
+    These five AI certifications take you from zero code to building real agents, starting with Google's no-code exam and finishing with Anthropic's Claude Architect exam. The catch with the last one is that you can only book it through a company in Anthropic'
 
 ## 2026-12-12 CLAUDE - LONG FORMS
 Type: PERSONAL. Creator: [[Lindsay]].

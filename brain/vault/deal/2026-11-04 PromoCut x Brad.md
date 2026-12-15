@@ -1,12 +1,12 @@
 ---
 type: deal
 ---
-Stage: Approved
-Last brand reply 2026-12-14, our last reply 2026-12-12.
+Stage: Posted
+Last brand reply 2026-12-15, our last reply 2026-12-12.
 AGREED: [amount]rate; 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts.
 HISTORY:
 2026-11-13 us submitted video draft for review
-2026-11-19 us asked brand to grant Pro Plan access to noocaptools@gmail.com, and brand confirmed adding it to the upgrade list
+2026-11-19 us asked brand to grant Pro Plan access, and brand confirmed
 2026-11-21 us submitted revised video draft for review
 2026-11-30 us sent separate links for the first and second versions of the video
 2026-12-08 brand sent client feedback requesting further edits with more prominent product demonstrations

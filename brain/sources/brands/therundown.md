@@ -3,4 +3,4 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Next Step: Wait for The Rundown to reply regarding payment status. · Last Our Email: 2026-12-12 · Thread Subject: Lindsay <> The Rundown · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: lindsay@automateaiconsulting.com
+- Contact Name: Johannah · Next Step: New brand: management to reply with pricing · Last Our Email: 2026-12-12 · Last Brand Email: 2026-12-15 · Thread Subject: Lindsay <> The Rundown · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: johannah@therundown.ai

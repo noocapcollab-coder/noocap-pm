@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-12-09, our last reply 2026-12-14.
+Last brand reply 2026-12-14, our last reply 2026-12-14.
 AGREED: [amount]. 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only. Delivery via Creator.co. Payment terms and specific dates not yet confirmed.
 
 HISTORY:
@@ -15,10 +15,11 @@ HISTORY:
 2026-12-08 us sent the issue screenshot to the brand
 2026-12-09 brand stated they will reach out to their internal team regarding the issue and get back with an update
 2026-12-14 us followed up on the internal team update regarding the registration issue
+2026-12-14 brand resent the bypass link to Chris and asked us to check his inbox and spam folder
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: awaiting an update from the brand after they check with their internal team regarding the registration issue.
+OPEN NOW: We owe: checking if Chris received the resent bypass link and can successfully opt in.
 Stage: Lost
 Last brand reply 2026-10-28, our last reply none.
 AGREED: [amount]for one video on one platform (Reels, TikTok, Shorts, or YouTube) featuring Bluehost AI product, delivered via Creator.co. Usage rights, payment terms, and delivery date not known yet.

@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Atoms is a platform for building websites and applications using AI. They come to us directly.
+WHO: Atoms is a platform for building AI-powered business tools. They come to us directly.
 
-CONTACTS: May (Xiaohua Su), may@atoms.dev, brand representative. CC: collab@automateaiconsulting.com. Sign as Lindsay's Team.
+CONTACTS: Xiaohua Su (may@atoms.dev), point of contact for collaboration coordination.
 
-DEALS: Atoms x Lindsay | 1 dedicated YouTube video (English) with late November / early December 2026 sponsorship slot | [amount]USD | In Production | Agreed dates: late November / early December 2026.
+DEALS: Atoms x Lindsay, [amount], 1 dedicated YouTube video (English) with sponsorship slot, Approved, Dec 2026.
 
-HOW THEY WORK: We communicate via email replying to noocapcollab@gmail.com and may@atoms.dev. Process: account email setup for Atoms MAX 200 plan, build demo website for review, script approval, filming with real screen recordings of the build, first draft review, revised draft. The Atoms account email used is lindsay@automateaiconsulting.com.
+HOW THEY WORK: They require a demo website build for review prior to filming. Scripts must be shared via email thread for approval. They prefer screen recordings over screenshots for technical build segments. They may request specific promo clips or CTA mentions (e.g., Christmas Countdown) to be integrated into the voiceover. They track YouTube performance to determine interest in future collaborations (e.g., Skool). 
 
-WATCH OUT: Their contract legal template states no payout, but May confirmed the [amount]fee applies and should be verified before signing. Do not use screenshots for the Atoms build section; they require actual screen recordings. Keep Skool mentions brief on dedicated videos.
+WATCH OUT: Avoid result-first openings as they have not performed well on this channel. Do not use screenshots for complex build segments; use high-quality screen recordings. Ensure Atoms is the primary focus of the sponsorship and that their tracking links are the first featured link in the description.
 
-OPEN NOW: We owe the revised video draft incorporating the four requested edits.
+OPEN NOW: We owe: get the video posted with the requested thumbnail and description updates, share the live link, and wait for billing details from the brand.
 
 
 ## Links

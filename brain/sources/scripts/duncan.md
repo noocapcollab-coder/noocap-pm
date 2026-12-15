@@ -2,6 +2,20 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-15 CREATOROS TURNS CLAUDE INTO YOUR CREATIVE DIRECTOR
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+This free plugin turns Claude into your entire creative director, with 11 departments running your content while you sleep.
+    Hook 2:
+You can now turn Claude into a full creative director with one free plugin, and it comes with 11 departments that run your whole content operation.
+    Body:
+So here's the deal. Think of this as a whole creative shop running inside Claude, where the editing team handles your cuts and color, design builds your carousels and story frames, and archives digs through your camera roll to pull B-roll for a vlog. Social writes your captions and trial reel variants and lines up your posting, and production batches out videos in your signature style. But the part that blows me away is the research arm, because you drop in any viral video and it breaks down exactly how it was edited, then rebuilds that look on your own footage. Pretty freaking cool. And if you want the exact editing and claude setup I used to grow my page, it's inside my Skool community with 13,000+ people building and selling with Claude.
+    CTA:
+Comment OS and I'll send you the link to this repo plus the link to my Skool community.
+    Creator OS: https://github.com/CamiloRincon96/creator-os
+    CAPTION CHECK (Claude, Dec 14): I could confirm Creator OS's departments but not the count of 11 or "running your content while you sleep", so the copy names the departments without a number. The script's "13,000+ people" in the Skool community conflicts with another card's "over 5,000 members", so it's left out. Please check the hook and voiceover.
+    AUTOPOST HELD (Dec 15, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says Hook A and the voiceover claim "11 departments", "while you sleep" and "13,000+ people" in the Skool community, none of whi
+
 ## 2026-12-14 Antropic Fellows Program
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -14,6 +28,19 @@ So here's the deal. It is called the Anthropic Fellows Program. The whole thing 
 Comment FELLOW and I'll send you the application link.
     CAPTION CHECK (Claude, Dec 11): the script says [amount]a week and "built for complete beginners, no technical résumé". Anthropic's posting lists about [amount]a week in the US and asks for fluent Python and a technical background, so all copy uses [amount]and says you don't need a PhD. Please fix the on-screen hook and voiceover.
     AUTOPOST HELD (Dec 14, 5:30 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the hook and voiceover still claim [amount]a week and "complete beginners", so the video needs fixing (or Harsh's OK) before it goes out.
+
+## 2026-12-15 TIKTOK - CLAUDE KILLED SOCAIL MEDIA (1)
+Type: PERSONAL. Creator: [[Duncan]].
+ON SCREEN HOOK:
+Claude now scrolls social media for you
+    Hook 1:
+You can now hand Claude any website and get back thousands of ready-to-pitch leads with the first message already drafted.
+    Hook 2:
+Someone just dropped a Claude skill that scrolls social media for you and finds people already looking for what you sell, plus their exact objections.
+    Body:
+So here's the deal. You drop your site into Claude, hit /lead-finder, and it figures out who you actually sell to. Then it reads thousands of profiles across all the major platforms and pulls each person's pain points, their goals, their doubts, all in the exact language they use online. From there it builds a profile, finds a verified email, and drafts the first message back in that same language. The scraper grabs the profiles, a builder cleans them into leads, the finder pulls their work email, and a sender ships the outreach when you give the word. Pretty freaking cool.
+    CTA:
+Comment CUSTOMER and I'll send you the skill plus access to Claude Code Club.
 
 ## 2026-12-12 USE CLAUDE TO POST 100 TRIAL REELS - SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
@@ -176,36 +203,3 @@ Comment BIRD and I'll send you the repo link.
 
 ### Posted to TikTok (07 Dec 2026, 8:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7716570220885773581
-
-## 2026-12-04 3 REPOS TO ANIMATE VIDEOS W CLAUDE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Three free Claude repos just quietly dropped that can animate an entire video for you, and most creators have no idea they exist.
-    Hook 2:
-Stop paying a motion designer. Three new Claude repos now do the whole animation for you, start to finish.
-    Hook 3:
-Three free Claude repos just quietly dropped that can animate an entire video for you, and most creators have no idea they exist.
-    Body:
-    So here's the deal. The first one is Bang Motion, which gives your opener animated text and a moving camera so every clip feels cinematic. The second is Vox Explainer, and it turns any topic into a full Vox-style explainer with voiceover and graphics using just one API key. The third is Claude Drawing Skill, which animates everything right inside your code so you're not burning image credits, and you just install all three from GitHub.
-    And if you'd rather skip setup completely, SelfScale is a paid app where you describe your brand once and it creates and publishes the content as soon as you approve it.
-    CTA:
-Comment SCALE and I'll send you the links to all three.
-    CAPTION CHECK (Claude, Dec 2): I softened "animate an entire video for you" to "each handle a different part of animating your videos", because none of the three repos animates your own footage on its own. I also noted that vox-explainer needs a paid API key for its voice and asset steps.
-
-### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7715175181324520717
-
-## 2026-12-03 BUILD VIDEO INTO 3D NOW WITH CLAUDE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Someone just dropped a free repo that rebuilds any flat 2D video as full 3D, running on your own laptop with no cloud at all.
-    Hook 2:
-Stop paying for 3D movie tickets. A new Claude Code plugin converts any flat video you have into full 3D right on your machine.
-    Body:
-So here's the deal. You install the plugin inside Claude Code, drop in any clip, paste one prompt, and it maps how far away everything is in every shot. Then it rebuilds the whole thing as two separate views, one for your left eye and one for your right. It also splits every element on screen into its own layer, so people in the foreground, objects in the middle, and the background all move apart like real depth. The best part is the whole thing runs on your own laptop. Mac, Windows, Linux, pick one. Nothing ever touches the cloud. Pretty freaking cool.
-    CTA:
-Comment FLAT and I'll send you the repo so you can watch your old clips in 3D.
-    CAPTION CHECK (Claude, Dec 2): make-it-3d (thesarthakkumar) is confirmed, but I softened "nothing ever touches the cloud" to "the conversion runs on your own laptop", because Claude Code itself still runs in the cloud, and I skipped the separate-layers line since the repo only documents depth-based stereo. I also added that viewers need 3D glasses, a VR headset or a 3D TV.
-
-### Posted to TikTok (4 Dec 2026, 1:50 AM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7715175162869484814

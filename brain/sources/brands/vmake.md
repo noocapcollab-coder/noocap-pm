@@ -3,20 +3,27 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Vmake AI is an AI video editing product. They come to us through their agency, SSG (SSG MCN).
+WHO: Vmake AI is an AI-powered video editing tool and app. They come to us through an agency named SSG (SSGCN / Automate AI Consulting).
 
-CONTACTS: Ana (ana@ssgmcn.com) handles contracts and initial coordination for SSG; Bruce (bruce@ssg.work) handles campaign briefs and content details. We sign off as Lindsay's Team from noocapcollab@gmail.com. Thread CC must include collab@automateaiconsulting.com and ana@ssgmcn.com.
+CONTACTS:
+Ana, ana@ssgmcn.com, agency representative / SSG, signs, copy on emails.
+Bruce, bruce@ssg.work, agency representative / SSG, signs, copy on emails.
+Collab team, collab@automateaiconsulting.com, agency / CC.
 
-DEALS: Lindsay x Vmake AI | 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission) | Script Sent stage | Original target date was 2026-12-10 (pending).
+DEALS:
+Vmake AI x Lindsay: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission), rate not specified, stage Script Sent, target publication date December 10, 2026 (pending).
 
-HOW THEY WORK: They send briefs and contract templates via email. Scripts are submitted as PDFs for review in the email thread. They requested the creator UID number to add credits. 
+HOW THEY WORK:
+The brand provides a campaign brief and promo code guidelines. Scripts are submitted as PDFs for review and approval. Creator UID numbers are required for app credit allocation.
 
-WATCH OUT: None stated.
+WATCH OUT:
+None specified.
 
-OPEN NOW: We owe a revised script for Lindsay's Vmake AI deal.
+OPEN NOW:
+Waiting on brand: Script approval for the revised script sent on December 15, 2026.
 
 ## Deal with [[Lindsay]] (Script Sent, opened 2026-11-13)
-Last brand reply 2026-12-14, our last reply 2026-12-14.
+Last brand reply 2026-12-14, our last reply 2026-12-15.
 AGREED: Rate: Not yet specified. Deliverables: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission). Usage rights: Standard. Payment terms: 100% of the Fee within 15 business days following publication, via USD ACH. Dates: Original target 2026-12-10 (pending).
 
 HISTORY:
@@ -28,12 +35,13 @@ HISTORY:
 2026-12-14 us: Sent UID number.
 2026-12-14 brand: Reviewed script and asked if it is only 4 seconds.
 2026-12-14 us: Confirmed notes received and stated revised script will be sent in 2 to 3 working days.
+2026-12-15 us: Sent revised script PDF for approval.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Revised script.
+Waiting on brand: Script approval.
 
 ## Inbound leads
 - Deliverables: 1 dedicated short-form video · Contact Name: Drizzle · Next Step: New brand: management to reply with pricing · Platforms: Instagram · Last Our Email: 2026-12-10 · Last Brand Email: 2026-12-11 · Thread Subject: Paid Collaboration Opportunity with Vmake · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: drizzle.l@growmaxvalue.com
