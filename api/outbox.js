@@ -13,7 +13,7 @@ import { hookAllowed } from '../lib/hook.js';
 
 // The PM's own hook secret (held by n8n, never the dashboard password) may do the few things Harsh asks Claude to do
 // for him: send an approved draft and raise-and-send an invoice (Harsh, Nov 28: "that's your job not mine")
-const HOOK_ACTIONS = ['send', 'script-changes', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf', 'invoice-drop-manual-bank', 'client-calls-now', 'founder-todos-now', 'payment-thanks', 'video-changes', 'ack-reply', 'wa-drop-contract'];
+const HOOK_ACTIONS = ['send', 'script-changes', 'invoice-raise-send', 'deal-links', 'invoice-void', 'stripe-invoice', 'stripe-payments', 'stripe-identity', 'stripe-open', 'invoice-paid-outside', 'revenue-paid-before', 'invoice-platform-pdf', 'invoice-drop-manual-bank', 'client-calls-now', 'founder-todos-now', 'payment-thanks', 'video-changes', 'ack-reply', 'wa-drop-contract', 'reel-intake'];
 
 export default async function handler(req, res) {
   const peek = req.method === 'POST' ? (typeof req.body === 'string' ? (() => { try { return JSON.parse(req.body || '{}'); } catch { return {}; } })() : req.body || {}) : {};
@@ -122,6 +122,11 @@ export default async function handler(req, res) {
     if (action === 'stripe-payments') {
       const I = await import('../lib/invoicing.js');
       return res.status(200).json({ payments: await I.creatorPayments(String(body.creator || '')) });
+    }
+    // Pratham's reference reel from Instagram (noocap-dm src/intake.ts → n8n "Reel intake"): a card at 3- Transcript
+    if (action === 'reel-intake') {
+      const R = await import('../lib/reelintake.js');
+      return res.status(200).json(await R.reelIntake(body));
     }
     if (action === 'deal-links') {
       const I = await import('../lib/invoicing.js');
