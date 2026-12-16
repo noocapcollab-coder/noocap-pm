@@ -209,7 +209,14 @@ async function handleOne(m) {
       const sentAsk = await sendText(st.person.number, ask);
       st.messages.push({ role: 'assistant', content: ask, meta: 'contract-ask', file: f, creator: contractAskCreator(st, f), wid: sentId(sentAsk), at: new Date().toISOString() });
     }
-    else if (infoAskFor(st, replyTo, text) && (text || file)) await answerInfoAsk(st, infoAskFor(st, replyTo, text), text, file);
+    else if (infoAskFor(st, replyTo, text) && (text || file)) {
+      const ask = infoAskFor(st, replyTo, text);
+      // Harsh, Dec 17: "a WhatsApp message only answers the question it replies to" came back 5 times, each time with a
+      // new kind of unrelated message (a link, "Okay", "Hi", a question). Whatever it is, a message that neither swipes
+      // onto the ask nor names the brand is checked with him first instead of being guessed at.
+      if (answerIsSure(ask, replyTo, text, file)) await answerInfoAsk(st, ask, text, file);
+      else await confirmAnswer(st, ask, text, file);
+    }
     else if (!file && !quoted && !replyTo && onlyCreator(text) && !['contract-ask', 'edit-ask', 'info-ask'].includes([...st.messages].reverse().find((x) => x.role === 'assistant')?.meta)) await onReelCreator(st, onlyCreator(text));
     // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
     else if (!file && !quoted && isBareLink(text)) await onBareLink(st, text)
@@ -234,6 +241,15 @@ async function onButton(st, id) {
     const [code, draftId] = String(arg || '').split('|');
     const REASONS = { info: 'it had wrong or invented information (facts, dates, amounts, links that are not in the conversation)', person: 'it went to the wrong person or the wrong thread', none: 'the email was not needed (already answered, nothing to say, or not ours to send)' };
     await learnFromReject(st, { rejected: draftId, resolved: null }, REASONS[code] || code);
+    return;
+  }
+  if (action === 'ansyes' || action === 'ansno') {
+    const p = [...st.messages].reverse().find((x) => x.meta === 'answer-confirm' && String(Date.parse(x.askAt)) === arg && !x.resolved);
+    const ask = p && st.messages.find((x) => x.meta === 'info-ask' && x.at === p.askAt);
+    if (!p || !ask) { await say(st, 'That question was already handled.'); return; }
+    p.resolved = action;
+    if (action === 'ansyes') await answerInfoAsk(st, ask, p.text, p.file);
+    else await say(st, `OK, I didn't use it. ${ask.infoAsk?.brand || 'The brand'} still needs the ${ask.infoAsk?.need || 'answer'}: swipe-reply to my question with it when you have it.`);
     return;
   }
   if (action === 'catchup') { const { catchUpList } = await import('../lib/whatsapp.js'); await catchUpList(st, new Date(Number(arg) || Date.now() - 864e5).toISOString()); return; }
@@ -1030,4 +1046,19 @@ async function onReelCreator(st, creator) {
   const lines = await addReels(creator, waiting, st.person.name);
   await say(st, lines.join('\n'));
   st.messages[st.messages.length - 1].meta = 'reel-done';
+}
+
+// ---------- is this message the answer to the open brand question? (Harsh, Dec 17) ----------
+// Sure only when he swipe-replies, names the brand, or it's a bare ack (which answerInfoAsk already turns down). Pure.
+export function answerIsSure(ask, replyTo, text = '', file = null) {
+  if (replyTo) return true;
+  if (!file && isBareAck(text)) return true;
+  const b = brandKey(ask?.infoAsk?.brand || '');
+  return b.length >= 3 && brandKey(text).includes(b);
+}
+async function confirmAnswer(st, ask, text, file) {
+  const a = ask.infoAsk || {};
+  const what = file ? `the file *${file.filename || 'you sent'}*` : `"${String(text).slice(0, 300)}"`;
+  const sent = await sendButtons(st.person.number, `Is ${what} your answer to *${a.brand || 'the brand'}*'s question (${String(a.need || '').slice(0, 120)})? If yes, I'll draft the email from it.`, [{ id: `ansyes:${Date.parse(ask.at)}`, title: '✅ Yes, use it' }, { id: `ansno:${Date.parse(ask.at)}`, title: '✖️ No' }]);
+  st.messages.push({ role: 'assistant', content: `Asked if that answers ${a.brand || 'the brand'}'s question`, meta: 'answer-confirm', askAt: ask.at, text, file, wid: sentId(sent), at: new Date().toISOString() });
 }

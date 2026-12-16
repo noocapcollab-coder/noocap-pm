@@ -631,7 +631,7 @@ test('a brand asking for something only we have (ad codes) gets a WhatsApp quest
   const ob = fs.readFileSync(new URL('../lib/outbox.js', import.meta.url), 'utf8');
   assert.doesNotMatch(ob, /say we will send it over/);
   const wa = fs.readFileSync(new URL('../api/whatsapp.js', import.meta.url), 'utf8');
-  assert.match(wa, /answerInfoAsk\(st, infoAskFor\(st, replyTo, text\), text, file\)/);
+  assert.match(wa, /answerInfoAsk\(st, ask, text, file\)/); // Dec 17: an unswiped answer that does not name the brand is confirmed first (answerIsSure)
   const W = await import('../lib/whatsapp.js');
   assert.equal(typeof W.askForInfo, 'function');
 });
