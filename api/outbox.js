@@ -76,7 +76,8 @@ export default async function handler(req, res) {
     }
     if (action === 'stripe-invoice') {
       const I = await import('../lib/invoicing.js');
-      return res.status(200).json(await I.raiseInvoiceNow(body.deal, body.amount, body.note ? { forWhat: String(body.note).slice(0, 300) } : undefined));
+      // fields: lines the brand's finance team asked to see on the invoice ([{name, value}], at most 4)
+      return res.status(200).json(await I.raiseInvoiceNow(body.deal, body.amount, { ...(body.note ? { forWhat: String(body.note).slice(0, 300) } : {}), fields: I.cleanExtraFields(body.fields) }));
     }
     // A wrong invoice cancelled in the creator's Stripe so a revised one can go (Harsh asks; nothing is emailed)
     if (action === 'invoice-void') {
