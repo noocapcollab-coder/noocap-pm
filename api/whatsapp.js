@@ -6,6 +6,7 @@ import {
   draftCard, draftButtons, windowOpen, sentId, catchUp, flushPending,
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
+import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES } from '../lib/reelwa.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -189,6 +190,8 @@ async function handleOne(m) {
     else if (quoted && file) { await attachFileToDraft(quoted.draft, file); await say(st, `📎 Attached *${file.filename}* to that email. It goes with it when you tap Send.`); if (text && !/^\(sent a file: /.test(text)) await applyEdit(st, quoted.draft, text.replace(/\n?\(sent a file: [^)]*\)$/, '').trim()); }
     else if (replyTo?.meta === 'reject-why' && text) await learnFromReject(st, replyTo, text);
     else if (quoted && text) await applyEdit(st, quoted.draft, text);
+    // Reference reels for a creator's board (Dec 16): an Instagram reel link, or the creator's name on its own
+    else if (!file && !quoted && reelLinks(text).length) await onReels(st, text);
     // A swipe-reply to "which brand is this signed contract for?" answers that question first: it was read as the answer
     // to an older Luma AI question and became a draft waiting in Approvals instead of the signed contract going out
     // (Harsh, Nov 21: "there's no need of approval")
@@ -207,6 +210,7 @@ async function handleOne(m) {
       st.messages.push({ role: 'assistant', content: ask, meta: 'contract-ask', file: f, creator: contractAskCreator(st, f), wid: sentId(sentAsk), at: new Date().toISOString() });
     }
     else if (infoAskFor(st, replyTo, text) && (text || file)) await answerInfoAsk(st, infoAskFor(st, replyTo, text), text, file);
+    else if (!file && !quoted && !replyTo && onlyCreator(text) && !['contract-ask', 'edit-ask', 'info-ask'].includes([...st.messages].reverse().find((x) => x.role === 'assistant')?.meta)) await onReelCreator(st, onlyCreator(text));
     // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
     else if (!file && !quoted && isBareLink(text)) await onBareLink(st, text)
     else if (text && !quoted && [...st.messages].reverse().find((x) => x.role === 'assistant')?.meta !== 'edit-ask' && await maybeNewDeal(st, text, forwarded)) { /* handled */ }
@@ -997,4 +1001,33 @@ async function onBareLink(st, text) {
   await say(st, contract
     ? `📄 Got ${what}. It looks like a contract to sign. I haven't emailed anyone. Tell me what to do with it, e.g. "file this contract for Emergent × Chris" (I never sign it myself).`
     : `🔗 Got ${what}. I haven't emailed anyone because it doesn't say which deal it's for. Tell me what to do with it, e.g. "send this to Atoms × Lindsay".`);
+}
+
+// ---------- reel intake (lib/reelwa.js) ----------
+async function onReels(st, text) {
+  const links = reelLinks(text);
+  const named = creatorIn(text.replace(/https?:\S+/g, ' '));
+  const creator = named || stickyCreator(st.messages);
+  if (!creator) {
+    const ask = `🎬 Got ${links.length === 1 ? 'the reel' : `${links.length} reels`}. Which creator ${links.length === 1 ? 'is it' : 'are they'} for? Reply with the name (${NAMES.join(', ')}).`;
+    await sendText(st.person.number, ask);
+    st.messages.push({ role: 'assistant', content: ask, meta: 'reel-ask', reels: links, at: new Date().toISOString() });
+    return;
+  }
+  if (named) st.messages.push({ role: 'assistant', content: `(reels now go to ${named})`, meta: 'reel-creator', creator: named, at: new Date().toISOString() });
+  const lines = await addReels(creator, links, st.person.name);
+  await say(st, lines.join('\n'));
+  st.messages[st.messages.length - 1].meta = 'reel-done';
+}
+
+async function onReelCreator(st, creator) {
+  const waiting = waitingReels(st.messages);
+  st.messages.push({ role: 'assistant', content: `(reels now go to ${creator})`, meta: 'reel-creator', creator, at: new Date().toISOString() });
+  if (!waiting.length) {
+    await say(st, `👍 Reels you send now go to ${creator}'s board (for the next 6 hours, or until you name someone else).`);
+    return;
+  }
+  const lines = await addReels(creator, waiting, st.person.name);
+  await say(st, lines.join('\n'));
+  st.messages[st.messages.length - 1].meta = 'reel-done';
 }
