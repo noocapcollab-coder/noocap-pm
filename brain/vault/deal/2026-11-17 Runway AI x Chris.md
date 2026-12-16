@@ -15,10 +15,11 @@ HISTORY:
 2026-12-07 brand: Stated concept with client and confirmed no exclusivity.
 2026-12-14 brand: Approved script, requested draft video submission by 2026-12-17, and targeted 2026-12-20 go-live.
 2026-12-14 us: Requested Runway AI account access for noocaptools@gmail.com to record the demo.
+2026-12-16 us: Notified brand that previous payment was recovered, and asked for confirmation on two videos and the second script.
 
 BILLING: not yet
 
-OPEN NOW: What is pending after the latest message, and say plainly who owes the next move: Waiting on brand: to provide Runway AI account access for noocaptools@gmail.com.
+OPEN NOW: Waiting on brand: to provide Runway AI account access for noocaptools@gmail.com and clarify the video/script count.
 
 ## Links
 - [[Chris]]

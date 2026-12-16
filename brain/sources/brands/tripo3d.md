@@ -3,19 +3,24 @@
 Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Tripo 3D is a brand making sponsored short videos, working through the agency Jeevmedia (and Superlinear for some creators).
+WHO: Tripo 3D is a 3D modeling AI platform. They work with us through an agency called JEEVMEDIA.
 
-CONTACTS: Rajeshwari Sardar is an Influencer Marketing Associate at Jeevmedia writing from rajeshwari@jeevmedia.net, copies collab@automateaiconsulting.com, and signs as Rajeshwari Sardar. Zeelot writes from Zeelot@superlinear.cc.
+CONTACTS: 
+Rajeshwari Sardar: rajeshwari@jeevmedia.net, Influencer Marketing Associate at JEEVMEDIA. Always copy collab@automateaiconsulting.com.
+Zeelot: Zeelot@superlinear.cc, Agent.
 
 DEALS:
-Tripo 3D x Valeri: 2 videos, [amount]total ([amount]per video), 30-day ad authorization and usage rights, cancelled by brand on 2026-12-01, stage Price Agreed.
-Tripo 3D x Lindsay: 1 IG Reel, DM Automation, 90 days boosting, usage rights, re-editing and secondary creation rights, [amount]USD, stage Invoiced, published on or around 2026-11-27.
+Lindsay: 1 IG Reel, DM Automation, 90-day boosting, usage and re-editing rights, [amount]USD, Invoiced, Video published 2026-11-27.
+Valeri: 2 videos, 30-day ad authorization, [amount]USD, Cancelled, 2026-12-01.
 
-HOW THEY WORK: Scripts or video drafts are sent for review and feedback. Feedback for Lindsay required adding an invite code at the end as on-screen subtitles. Approved drafts receive a UTM link from the brand. Creators post the video and provide the ad code upon request. Invoices are submitted by filling out a brand invoice form in PDF format alongside a Stripe invoice. Lindsay's Tripo account email is noocaptools@gmail.com.
+HOW THEY WORK:
+Briefs are provided via Feishu links. Script drafts are reviewed via Frame.io. They require specific UTM links for campaigns. For posting, they require an ad code provided after the video goes live. Billing is handled via an invoice form provided by Rajeshwari, which must be returned in PDF format along with a generated Stripe invoice.
 
-WATCH OUT: Valeri's separate Tripo thread with Superlinear was previously attached to Lindsay's deal by mistake.
+WATCH OUT:
+Do not confuse the Valeri thread with the Lindsay thread. Valeri's deal was cancelled by the brand. Ensure that the invoice form provided by Rajeshwari is the one used for billing.
 
-OPEN NOW: Waiting on the brand to process the pending payment for Lindsay's invoice.
+OPEN NOW:
+Lindsay: Waiting for JEEVMEDIA to complete payment, which was promised to be finalized by the end of the week (of 2026-12-16).
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-16)
 Last brand reply 2026-12-01, our last reply 2026-12-08.
@@ -38,11 +43,10 @@ BILLING: not yet
 OPEN NOW: Nothing is pending.
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-09-29)
-Last brand reply 2026-12-05, our last reply 2026-12-14.
+Last brand reply 2026-12-16, our last reply 2026-12-16.
 AGREED: Rate [amount]. Deliverables: 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights. Payment terms: 100% after video published, payment within 1-7 days. Dates: Video published on or around 2026-11-27.
+
 HISTORY:
-2026-11-26 brand approved draft and provided UTM link.
-2026-11-26 us confirmed posting date.
 2026-11-27 brand requested ad code.
 2026-11-30 brand followed up on ad code.
 2026-12-01 brand followed up on ad code.
@@ -51,8 +55,11 @@ HISTORY:
 2026-12-02 us sent filled invoice form and Stripe invoice.
 2026-12-05 brand confirmed payment will be processed soon.
 2026-12-14 us followed up on pending invoice.
+2026-12-16 brand apologized for delay and stated payment will be completed within this week.
+
 BILLING: Brand has given billing details via invoice form. Stripe invoice sent, not yet paid.
-OPEN NOW: Waiting on brand: to process payment.
+
+OPEN NOW: Waiting on brand: to complete payment this week.
 
 ## Inbound leads
 - Deliverables: 1 short-form video (20-60s) on Instagram and/or TikTok with 3 months ad rights, link in bio/description · Contact Name: Grace · Next Step: Replied 2026-11-18, waiting on the brand · Platforms: Instagram, TikTok · Last Our Email: 2026-11-18 · Last Brand Email: 2026-11-18 · Thread Subject: Paid Collaboration Opportunity – Tripo 3D (thechriscordero) · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: grace@creator.aquamindagency.com

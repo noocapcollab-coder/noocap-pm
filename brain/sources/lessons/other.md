@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## No heartbeat step starts work it can't finish before the 250 s hard stop
+When: A heartbeat step (Invoices, billing asks, pay links, wiki) is reached late in a tick
+Do: Check the clock between units of work, stop starting new units past the hard-late point (215 s) and leave the rest for the next tick; set report.now before each step so a hard stop names it
+Never: Never let a step run 'overtime' with no ceiling, and never leave a step unnamed so a Partial run says 'after Deal emails' with no clue
+Seen 1 time(s). Source: System check.
+## Every heartbeat step that loops over slow work checks the clock inside the loop
+When: Adding or changing a heartbeat step that loops over pages, deals or model calls
+Do: Pass the heartbeat's late() into the step and stop before the next item once it is true, so the next tick picks up the rest; record the step's real duration
+Never: Check the clock only once before a loop of model calls or Notion writes and let it run into the 250 s hard stop
+Seen 1 time(s). Source: System check.
 ## The test bank judges an old email against how the deal stood then, never today's wiki status
 When: The test bank replays a saved brand email from an earlier point in a deal that has since moved on
 Do: Give the writer the brand wiki without its DEALS and OPEN NOW sections (stableWiki), keeping who the brand is, how they work and WATCH OUT

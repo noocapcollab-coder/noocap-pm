@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A second deal for a brand handled on WhatsApp is a WhatsApp deal too
+When: A new deal or video deal is opened for a brand whose other deal says it is handled on WhatsApp
+Do: Set Channel to WhatsApp on the new deal as well, so it needs no email thread and gets WhatsApp alerts
+Never: Leave Channel empty on it, which makes it look like an email deal missing its Thread ID and Message ID
+Seen 1 time(s). Source: System check.
 ## A platform's newsletter from the deal contact's address is not the brand writing on the deal
 When: A creator's inbox gets a bulk or marketing email (year in review, newsletter, product news, with an unsubscribe line) from the same address as a live deal's Brand Email, such as a sponsorship platform (Faved, creator.co) that also sends the deal's notices
 Do: Treat it as not about the deal unless its subject names the deal's brand or deal: leave Last Brand Reply, Next Action and Needs Check alone, add nothing to the deal's history and ask Harsh nothing

@@ -13,6 +13,8 @@ So here's the deal. You drop your site into Claude, hit /lead-finder, and it fig
     CTA:
 Comment CUSTOMER and I'll send you the skill plus access to Claude Code Club.
 
+    TikTok and YouTube not posted: the Edited Video folder has no TikTok or YouTube export, only "Hook1 cta1", "hook 1 cta 2", "Hook2 cta 1" and "Hook2 cta2", and there are no HOOK-A/HOOK-B folders, so the right file for Hook B can't be picked safely. Add Hook B TikTok and YouTube .mp4s, then reset TikTok Status and YouTube Status to "To post".
+
 ## Links
 - [[Duncan]]
 - [[Duncan - posted scripts]]

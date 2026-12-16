@@ -18,6 +18,10 @@ It's the same model family Higgsfield sells you credits for, except this one run
     CTA:
 DM me WAN and I'll send you the setup. Let's go.
 
+### Posted (Dec 15, 2026, 11:33 PM IST, Hook A, cover yes)
+    TikTok: https://www.tiktok.com/@valeridoesai/video/7719592829198109985
+YouTube: https://www.youtube.com/watch?v=dFg8BqZpW0U
+
 ## 2026-12-08 30 Best Claude Plugins (1)
 Type: TRIALS, REPOST. Creator: [[Valeri]].
 Hook A :

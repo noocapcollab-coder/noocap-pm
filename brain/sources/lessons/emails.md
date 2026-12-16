@@ -2,11 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Chase a cut or script awaiting approval even while the brand says it is with their team
+When: A follow-up on a video or script we sent for approval, after the brand said they are sharing it with their team or client
+Do: Send the gentle check-in every 3 days until they approve, ask for changes or give the go-ahead to post
+Never: Hold the chase because the brand said it is with their team; a held chase was retired and redrafted daily and never went out
+Seen 1 time(s). Source: Harsh correction.
 ## A fixed acknowledgement that would repeat our earlier email word for word is reworded around what the brand just sent
 When: A fixed reply (script_changes_ack, video_changes_ack and the like) is about to go into a thread where the same wording already went out
 Do: Keep the template's promise and timing, but open by naming what the brand just did in this email (comments on the review page, an activated account, new notes) so Gmail shows a fresh email, and answer any other line they wrote with facts on file
 Never: Never hold a brand's new notes for Harsh only because the fixed reply matches an older email, and never send the exact same text twice in one thread
-Seen 1 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## Never write that we are working on something nobody on our side confirmed
 When: A brand asks for something extra before filming or payment (a demo, mockups, how to pay us)
 Do: Give the thing if it is on file; otherwise leave the sentence out and let the ask reach Harsh. 'How do we pay you?' is Harsh's answer, never a request for the brand's billing details
@@ -18,10 +23,10 @@ Do: Write the reply carrying the full caption: start from the CAPTION in the app
 Never: Never answer a caption ask with a promise to send it later, and never say the card has no caption without reading the approved script
 Seen 1 time(s). Source: System check.
 ## A brand that only confirms it got something and waits for our next delivery is owed no email
-When: The brand's latest email only says it received what we sent and looks forward to the next thing ("we've received the cover and caption, we look forward to the revised video"), while that next thing is with our editor
+When: The brand's latest email only says it received what we sent and will come back to us, or only says where things go next ("we've received the updated version and will get back to you within one day", "please share the amended video through the platform, not this thread")
 Do: Send nothing; the revised cut goes when the editor finishes, and the deal's Next Action stays on the editor
 Never: Never answer it with the changes acknowledgement again, above all one that repeats an earlier email word for word
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## The tool-access email goes to the person who approved the script
 When: A brand approves our script and the PM writes the 'thanks for approving, please give access on noocaptools@gmail.com' email, above all in a thread shared with another deal (an older invoice, a payments contact)
 Do: Address it To the brand person whose email approved the script and greet that same person; the deal's other brand addresses go on Cc
@@ -138,10 +143,10 @@ Do: Send the fixed reply brief_pending_ack from Reply Templates (no date promise
 Never: Leave the brand's message unanswered
 Seen 1 time(s). Source: Harsh correction.
 ## A reply never promises to update, correct or prepare a document or code only Harsh can give
-When: A brand asks for a corrected invoice or contract, a W-9, an ad code or a OneLink
+When: A brand asks for a corrected invoice or contract, a W-9, an ad code, a OneLink, or a link from the creator's own account (a personal invite link)
 Do: Hold the draft and ask Harsh on WhatsApp for the document or code, then draft from his answer
 Never: Write 'we will update the contract and invoice', 'we will also send over the ad code', 'we will check the automation and send the OneLink', 'we are working on the W-9 and the invoice' or 'our team is reviewing the contract and invoice so we can update them'
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## A follow-up never concedes a disputed term on our behalf
 When: Chasing a brand on a deal where the brand and our side disagree about scope, rate or deliverables
 Do: Chase only the open item in plain words (feedback on the cut sent on a date) and leave the dispute to Harsh
@@ -223,10 +228,10 @@ Do: Send the stage's fixed acknowledgement once; after that, a status update, em
 Never: Send the same 'we'll wait for the feedback' email twice in a thread, or draft a 'we are standing by' reply
 Seen 1 time(s). Source: System check.
 ## A reply never says something is already set up or done unless someone on our side said so
-When: A brand asks us to confirm a setup step (comment-DM automation, access, upload, the release file) before posting
+When: A brand asks us to confirm a setup step (comment-DM automation, access, upload, the release file) before posting, or asks for changes to a post that is already live (title, pinned comment, tag)
 Do: Answer with what will be done, or hold the draft for Harsh to confirm the fact; facts come only from the thread, the card or Harsh's words
-Never: Write 'we have the DM automation set up', 'access is working' or 'it's uploaded' when nobody on our side said so
-Seen 2 time(s). Source: System check.
+Never: Write 'we have the DM automation set up', 'access is working', 'it's uploaded', or 'we've made those changes / the title now reads / we've added a pinned comment / we've tagged you' when nobody on our side said so
+Seen 3 time(s). Source: System check.
 ## An agreement the brand accepts by an email reply is never answered with 'we'll sign it'
 When: A brand attaches an agreement or rules and says a written reply such as "Agree with the Influencer Cooperation Rules" is enough and no signature is needed
 Do: File the agreement, send Harsh the file saying no signature is needed and that agreeing is his reply, and leave the written 'Agree' reply plus any account email to him

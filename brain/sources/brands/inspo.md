@@ -3,20 +3,30 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: AI Inspo is an AI product/beta app (promoted via https://www.ai-inspo.com/). They come to us directly.
+WHO
+AI Inspo is an AI-powered product and video creation tool (beta version at pre.ai-inspo.com, official website at www.ai-inspo.com). They come to us directly.
 
-CONTACTS: Jessie, business@vivavideotech.com, AI Inspo Team, signs as Jessie, must be copied with collab@buildroom.ai and noocapcollab@gmail.com.
+CONTACTS
+Jessie, business@vivavideotech.com, AI Inspo Team, signs as Jessie, must be copied.
+Collab Oration, collab@buildroom.ai, agency/internal team, must be copied.
 
-DEALS: Duncan | One Instagram reel (collab post with AI Inspo official account) plus DM, cross post on Facebook and TikTok | [amount]| Script Approved | Dates: none agreed.
+DEALS
+Duncan, one Instagram reel collab post with AI Inspo official account plus DM, cross post on Facebook and TikTok, [amount]Script Approved, stage: paused awaiting platform fixes, dates: none agreed.
 
-HOW THEY WORK: Brand provides a Google Drive folder containing collaboration terms, contract instructions, and payment info. We must provide our full legal name, contract email, PayPal name, and PayPal email. We must register on their product website and provide our account ID to receive testing credits. Script is sent via email for review; revisions are made per their feedback. Once script is approved, we wait for their confirmation on platform readiness before filming. First draft is delivered via email for review, followed by adjustments and final version approval. Payment is made once all prerequisites are fulfilled after publishing.
+HOW THEY WORK
+Product sign-up requires registering on their website and providing an account ID starting with 4 so they can add testing credits.
+Script preparation is done based on their production guide and materials.
+Script approval is required before filming.
+Videos must feature viral UGC recreation, a low-cost UGC creation hook, and show removing subtitles from original reference videos.
 
-WATCH OUT: Brand pointed out confusion when identical script files were sent previously without visible changes. Brand asked us never to start video production before they confirm platform issues are fixed and give the go-ahead.
+WATCH OUT
+Do not start video production until the brand explicitly confirms that platform issues are fixed and gives the go-ahead.
 
-OPEN NOW: Waiting on brand to notify us when platform issues are fixed and video production can begin.
+OPEN NOW
+Waiting on the brand to notify us when platform issues are fixed and video production can begin.
 
 ## Deal with [[Duncan]] (Script Approved, opened 2026-11-06)
-Last brand reply 2026-11-25, our last reply 2026-11-26.
+Last brand reply 2026-11-25, our last reply 2026-12-16.
 AGREED: Rate: [amount]. Deliverables: One Instagram reel (collab post with AI Inspo official account) plus DM, cross post on Facebook and TikTok. Payment terms: once payment after publishing the video. Usage rights: not specified. Dates: none agreed.
 HISTORY:
 2026-11-12 brand shared collaboration terms and requested payment and legal info.
@@ -27,7 +37,7 @@ HISTORY:
 2026-11-23 brand sent feedback requesting three revisions.
 2026-11-23 us sent newly revised script after multiple attempts.
 2026-11-25 brand approved the script, asked to postpone video production due to platform issues, and requested we wait for their confirmation before filming.
-2026-11-25 us replied thanking for script approval and stating we are moving into production with first draft in 3 to 4 working days.
-2026-11-26 us apologized for the mix-up, confirmed we are happy to postpone, and agreed to hold off on filming until brand confirms the platform is ready.
+2026-11-26 us confirmed we are happy to postpone and agreed to hold off on filming until brand confirms the platform is ready.
+2026-12-16 us checked in on platform fixes and confirmed we can start filming whenever the platform is ready.
 BILLING: not yet.
 OPEN NOW: Waiting on brand: to notify us when platform issues are fixed and video production can begin.

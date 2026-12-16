@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_ssemble", "label": "Ssemble", "file_type": "document", "source_file": "brands/ssemble.md", "_origin": "semantic"}], "edges": [{"source": "brands_ssemble", "target": "creators_chris", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/ssemble.md", "_origin": "semantic"}], "hyperedges": []}

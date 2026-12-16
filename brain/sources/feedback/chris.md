@@ -2,6 +2,13 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-16 Fotor × Chris
+Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 7.
+The peach clip doesn't use the footage I provided. Please use the section from 11s to 14s instead.
+https://drive.google.com/file/d/1dGt0xBG-scvaElOZUK5FfRhEiwyvWRlv/view?usp=sharing
+(11s-14s)
+[screenshot 1]
+
 ## 2026-12-08 SpeakOn AI × Chris (2)
 Brand: [[SpeakOn AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
 Hi Chris,
@@ -16,24 +23,6 @@ Best,
 Cassie
 获取 Outlook for iOS<https://aka.ms/o0ukef>
 ________________________________
-
-## 2026-12-14 Fotor × Chris
-Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 5.
-Hi! All the clips at the beginning of the video need to be replaced. Please check the attached file, where I've edited a sample version for your reference.
-*Please note that the last two clips in the screenshot below need to switch positions*. Also, please use the corresponding clips from the link below.
-https://drive.google.com/file/d/1BQUbVaY_l1YMkW93dkqJsGrd5StPHA7v/view?usp=sharing
-https://drive.google.com/file/d/1Ef1Bp7VTA2se_XHF2rDsSmqOpT5VSOEF/view?usp=sharing
-https://drive.google.com/file/d/1dGt0xBG-scvaElOZUK5FfRhEiwyvWRlv/view?usp=sharing
-https://drive.google.com/file/d/1e-lnvprU8Ar9dg-z3rqfNJp-msAp2OzJ/view?usp=sharing
-https://drive.google.com/file/d/1ppRR4ut3VBRZr__Bymcx8IR3jR27gXsk/view?usp=sharing
-https://drive.google.com/file/d/1jRlmW3jJ3IfytGTDs7U3uSnS-lo0z34I/view?usp=sharing
-https://drive.google.com/file/d/1jRlmW3jJ3IfytGTDs7U3uSnS-lo0z34I/view?usp=sharing
-[screenshot 1]
-There's one more issue with the video: the AI avatar clip below currently has no motion graphics (MG) effects at all. Please replace this section with a version that includes clear and noticeable MG elements.
-[screenshot 2]
-Could you send me the cover image and caption together so we can review them at the same time? Also, please make sure the cover includes both the motion graphics and the Fotor Agent logo. Just a friendly reminder that December 17 is the final publication deadline. If the video isn't ready to go live by then, we'll have to postpone the publication until January.
-Hashtags:
-
 
 ## 2026-12-07 Dreamina × Chris
 Brand: [[Dreamina]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.

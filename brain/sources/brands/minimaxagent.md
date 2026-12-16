@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Deliverables: 1 dedicated video with UTM in description, no script · Contact Name: Fiorelli · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-11-19 · Thread Text: From: Fiorelli Clausell <clausellfiorelli@gmail.com>
-Date: 2026-11-19
+Date: 2026-11-19T10:54:26.000Z
 
 Hi,
 

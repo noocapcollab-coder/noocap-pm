@@ -19,11 +19,12 @@ HISTORY:
 2026-12-06 us shared live link, invoice, and sent ad code.
 2026-12-09 brand stated net 15 payment SLA and re-sent billing details.
 2026-12-12 brand sent a Ramp tax invite, us asked for a resend or direct link, and brand resent the invite.
-2026-12-15 us confirmed receipt of payment.
+2026-12-15 us confirmed receipt of payment, and brand requested the Reel insights screenshot.
 
 BILLING: Brand provided billing details (DevTools Global LLC, invoice@devtoolsacademy.com, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States). Invoice status: paid in full through Stripe ([amount]of the [amount]fee), no balance is due.
 
-OPEN NOW: Nothing is pending.
+OPEN NOW: Brand requested the Reel insights screenshot.
+We owe:
 
 ## Links
 - [[Chris]]

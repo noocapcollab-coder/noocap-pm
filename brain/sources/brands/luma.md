@@ -3,32 +3,35 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: Luma AI provides AI video generation tools. They come to us directly and through agencies, specifically NJ Agency and Faved.
+WHO
+Luma AI is an artificial intelligence platform for 3D modeling and video generation. We work with them through an agency called NJ Agency (Upendra Singh) for the core creator deals, and via the Faved platform for the deal with Duncan.
 
-CONTACTS: Upendra Singh, upendra@njagency.co, Campaign Head at NJ Agency; Faved, creators@faved.com, sponsorship platform.
+CONTACTS
+Upendra Singh (Campaign Head, NJ Agency): upendra@njagency.co. All agency emails for Chris, Lindsay, and Brad should include him.
+Faved: creators@faved.com. All emails for Duncan.
 
-DEALS:
-Luma AI x Chris | Deliverables and rate not known yet | Submitted | Channel Email
-Luma AI x Lindsay | 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation | Submitted | Channel Email
-Luma AI x Lindsay | [amount]| 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + 30 days ad usage + Luma-approved CTA and DM automation | Invoiced | Channel Email
-Luma AI x Chris | [amount]base | Reel + Story repost, optional [amount]for 30-day ad usage rights | Invoiced | Channel Email
-Luma AI x Duncan | Deliverables: draft script | Signed | Channel Email
-Luma AI x Brad | One video (script approved) | Posted | Channel WhatsApp
+DEALS
+Chris: December campaign, Reel + Story repost, [amount]base + optional [amount]for 30-day ad usage (exercisable within 6 months), stage Invoiced.
+Lindsay: December campaign, 1 Reel + 1 Story + CTA/DM automation, [amount]stage Invoiced.
+Lindsay: Previous campaign, 1 Reel + 1 Story, [amount]stage Invoiced.
+Duncan: Draft script, 60-day ad rights (IG/TikTok), stage Signed.
+Brad: One video, stage Posted.
 
-HOW THEY WORK: Briefs are shared via email or WhatsApp. Scripts require brand approval before production starts. Drafts are reviewed via Frame.io links (e.g., f.io/hSZaqt32, f.io/idZOixLh). Luma accounts with available credits can be used for demos, or credits can be added to our tools account (noocaptools@gmail.com) upon request. Final publishing includes tracking links and publishing instructions provided by the agency. Billing details are provided by NJ Agency for invoicing.
+HOW THEY WORK
+NJ Agency: They send a campaign brief and agreements. We must return the signed agreement before they provide the updated brief for script creation. We submit scripts for approval first. Once approved, we film and provide drafts via Frame.io. They manage Luma AI account access and credits (requested via noocaptools@gmail.com). Invoices are sent after content is live; they use Net 30 payment terms and process internally before releasing funds.
+Faved: They operate via an automated platform. Communication regarding contracts and terms must be handled through their site.
 
-WATCH OUT: Ad usage rights may be optional rather than confirmed deliverables, such as the 30-day ad rights for Luma which they can choose to exercise within a 6-month window for an additional fee ([amount]for Chris). For Duncan, usage rights exclude YouTube ad rights and partnership/ad codes, while allowing 60-day rights for Instagram, TikTok, and other paid/dark ads. Replies by email to Faved are not seen by the brand and must be answered on the Faved platform directly.
+WATCH OUT
+Always clarify ad usage rights. NJ Agency uses optional ad rights (30 days) that can be triggered within 6 months for an additional fee ([amount]for Chris). Do not sign agreements without confirming these usage clauses. For Duncan, exclude YouTube paid ad rights and ad codes in all contracts. Do not guess payment dates; they take roughly 30 days plus processing time.
 
-OPEN NOW:
-Luma AI x Chris (Submitted): Waiting on brand to review and approve the submitted video.
-Luma AI x Lindsay (Submitted): Waiting on brand to review the submitted video.
-Luma AI x Lindsay (Invoiced): We owe review and signature of the December campaign agreement. Waiting on brand for payment of invoice INV-005 ([amount]).
-Luma AI x Chris (Invoiced): Waiting on brand to share the updated December campaign brief and confirm alignment on ad rights terms.
-Luma AI x Duncan (Signed): We owe signing the contract, confirming acceptance of usage rights terms (60-day for Instagram/TikTok/other paid ads and dark ads; YouTube crossposting allowed but no YouTube paid ad rights or ad codes), and submitting the draft script.
-Luma AI x Brad (Posted): Brad to film the video per the approved script. We owe nothing right now pending Brad's filming.
+OPEN NOW
+Chris: Waiting on Upendra to share the updated December campaign brief and confirm final alignment on ad rights terms.
+Lindsay: Waiting on Upendra to review and approve the submitted video (Frame.io: https://f.io/idZOixLh).
+Lindsay (Previous): Waiting on payment for INV-005 ([amount]).
+Duncan: We owe the signed contract, confirmation of usage rights (excluding YouTube ad rights/codes), and the draft script.
 
 ## Deal with [[Chris]] (Submitted, opened 2026-12-05)
-Last brand reply 2026-12-12, our last reply 2026-12-12.
+Last brand reply 2026-12-12, our last reply 2026-12-16.
 AGREED:
 Rate: not known yet
 Deliverables: not known yet
@@ -46,6 +49,7 @@ HISTORY:
 2026-12-09 us: Acknowledged script approval and stated the first draft will be sent within 3 to 4 working days
 2026-12-12 us: Sent the cut of video 2 for review
 2026-12-12 brand: Acknowledged receipt of the video and stated they will share it with their team for review and approval
+2026-12-16 us: Followed up on the video review
 
 BILLING:
 Billing details: on file
@@ -156,4 +160,4 @@ Brad to film the video per the approved script. We owe: nothing right now pendin
 <parameter name="other_questions">null · Contact Name: Upendra · Next Step: Sign and return contract; await payment processing (Net 30 terms) · Deal: 1 linked · Last Brand Email: 2026-12-04 · Thread Subject: Potential Partnership with Luma AI · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: upendra@njagency.co
 - Deliverables: 1 Instagram Reel, 1 Instagram Story, Luma-approved CTA and DM automation, 30-day ad usage rights · Contact Name: Upendra · Next Step: Wait for payment processing (Net 30 from brand, then agency releases payment) · Platforms: Instagram · Deal: 1 linked · Last Brand Email: 2026-12-02 · Thread Subject: Potential Partnership with Luma AI · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: upendra@njagency.co
 - Deliverables: 1 Instagram Reel (45–90s) + 1 Instagram Story + comment-to-DM automation · Contact Name: Upendra · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram · Last Our Email: 2026-11-19 · Last Brand Email: 2026-12-11 · Thread Subject: Potential Partnership with Luma AI · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: upendra@njagency.co
-- Deliverables: Reel + Story repost · Contact Name: Upendra · Next Step: Review and sign the agreement; confirm creative workflow choice from the partnership brief and send back · Platforms: Instagram · Last Our Email: 2026-12-12 · Deal: 1 linked · Last Brand Email: 2026-12-10 · Thread Subject: Potential Partnership with Luma AI · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: upendra@njagency.co
+- Deliverables: Reel + Story repost · Contact Name: Upendra · Next Step: Review and sign the agreement; confirm creative workflow choice from the partnership brief and send back · Platforms: Instagram · Last Our Email: 2026-12-16 · Deal: 1 linked · Last Brand Email: 2026-12-10 · Thread Subject: Potential Partnership with Luma AI · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: upendra@njagency.co

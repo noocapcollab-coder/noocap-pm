@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-12-12, our last reply 2026-12-12.
+Last brand reply 2026-12-12, our last reply 2026-12-16.
 AGREED:
 Rate: not known yet
 Deliverables: not known yet
@@ -20,6 +20,7 @@ HISTORY:
 2026-12-09 us: Acknowledged script approval and stated the first draft will be sent within 3 to 4 working days
 2026-12-12 us: Sent the cut of video 2 for review
 2026-12-12 brand: Acknowledged receipt of the video and stated they will share it with their team for review and approval
+2026-12-16 us: Followed up on the video review
 
 BILLING:
 Billing details: on file

@@ -4,7 +4,7 @@ Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
 - Contact Name: Natany · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-12-08 · Thread Text: From: "Natany" <creators@desktronic.com>
-Date: 2026-12-08
+Date: 2026-12-08T15:01:01.000Z
 
 Hi ,
 

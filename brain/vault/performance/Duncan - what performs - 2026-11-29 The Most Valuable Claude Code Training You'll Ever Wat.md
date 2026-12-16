@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-YouTube Long: 152,678 views, 2,110 likes, 98 comments, 0 shares, 0 saves.
+YouTube Long: 153,360 views, 2,119 likes, 98 comments, 0 shares, 0 saves.
 
 ## Links
 - [[Duncan - what performs]]

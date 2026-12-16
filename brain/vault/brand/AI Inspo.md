@@ -5,17 +5,27 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: AI Inspo is an AI product/beta app (promoted via https://www.ai-inspo.com/). They come to us directly.
+WHO
+AI Inspo is an AI-powered product and video creation tool (beta version at pre.ai-inspo.com, official website at www.ai-inspo.com). They come to us directly.
 
-CONTACTS: Jessie, business@vivavideotech.com, AI Inspo Team, signs as Jessie, must be copied with collab@buildroom.ai and noocapcollab@gmail.com.
+CONTACTS
+Jessie, business@vivavideotech.com, AI Inspo Team, signs as Jessie, must be copied.
+Collab Oration, collab@buildroom.ai, agency/internal team, must be copied.
 
-DEALS: Duncan | One Instagram reel (collab post with AI Inspo official account) plus DM, cross post on Facebook and TikTok | [amount]| Script Approved | Dates: none agreed.
+DEALS
+Duncan, one Instagram reel collab post with AI Inspo official account plus DM, cross post on Facebook and TikTok, [amount]Script Approved, stage: paused awaiting platform fixes, dates: none agreed.
 
-HOW THEY WORK: Brand provides a Google Drive folder containing collaboration terms, contract instructions, and payment info. We must provide our full legal name, contract email, PayPal name, and PayPal email. We must register on their product website and provide our account ID to receive testing credits. Script is sent via email for review; revisions are made per their feedback. Once script is approved, we wait for their confirmation on platform readiness before filming. First draft is delivered via email for review, followed by adjustments and final version approval. Payment is made once all prerequisites are fulfilled after publishing.
+HOW THEY WORK
+Product sign-up requires registering on their website and providing an account ID starting with 4 so they can add testing credits.
+Script preparation is done based on their production guide and materials.
+Script approval is required before filming.
+Videos must feature viral UGC recreation, a low-cost UGC creation hook, and show removing subtitles from original reference videos.
 
-WATCH OUT: Brand pointed out confusion when identical script files were sent previously without visible changes. Brand asked us never to start video production before they confirm platform issues are fixed and give the go-ahead.
+WATCH OUT
+Do not start video production until the brand explicitly confirms that platform issues are fixed and gives the go-ahead.
 
-OPEN NOW: Waiting on brand to notify us when platform issues are fixed and video production can begin.
+OPEN NOW
+Waiting on the brand to notify us when platform issues are fixed and video production can begin.
 
 
 ## Links

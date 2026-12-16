@@ -5,17 +5,18 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: PromoCut is an app offering video editing and translation features. They work through an agency named Quil Media.
+WHO: PromoCut, an app providing video editing and translation features, coming to us through their agency Quil Media.
 
-CONTACTS: Nicole Rodrigues, nicole@quilmedia.com, Quil Media agency. Hamza Tariq, hamza@quilmedia.com, Quil Media agency. Copied on threads: partnerships@ninjaaitools.com. Signed by Brad's Team.
+CONTACTS: Nicole Rodrigues (nicole@quilmedia.com) and Hamza Tariq (hamza@quilmedia.com), both from Quil Media, acting as the brand's agency. We sign as Brad's Team.
 
-DEALS: PromoCut x Brad: 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts, [amount]stage Posted, agreed November 2026, posting requested by December 15, 2026.
+DEALS:
+Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | [amount]USD | Posted | Brief received Nov 4, 2026; video approved Dec 14, 2026.
 
-HOW THEY WORK: Scripts require client approval through the agency before production. Drafts are reviewed via File.io links sent in the email thread. Tool access is provided via promo codes for the Pro Plan redeemed through Apple or web links, using the account email noocaptools@gmail.com. Posting requirements include using the assigned tracking link (https://dg887.app.link/ninjaaitools-nov) in the caption or bio, tagging @withpromocut, including campaign hashtags, and reposting to Facebook, TikTok, and YouTube Shorts. Once published, we must send the live post URL and ad codes. Invoices and tax forms (W-9 or W-8BEN) are submitted upon posting.
+HOW THEY WORK: Scripts are reviewed and approved via email. Video drafts are shared via Frame.io links. Product demos require showing actual editing and translation workflows inside the PromoCut app rather than excessive B-roll, illustrated by reference videos provided by the brand. The brand provides promo codes or account access (e.g., via noocaptools@gmail.com) for the Pro Plan. Before publishing, we must use the assigned tracking link (https://dg887.app.link/ninjaaitools-nov) in the caption/bio, tag @withpromocut, and include campaign hashtags. Upon posting, we must send the live post URL, ad codes, an invoice for [amount]and a completed tax form (W-9 or W-8BEN).
 
-WATCH OUT: Do not rely too heavily on B-roll; the client explicitly requires prominent product demonstrations, including screen recordings showing the actual editing and translation workflows inside the app.
+WATCH OUT: None stated.
 
-OPEN NOW: We owe publishing the video, sending the live post URL, ad codes, invoice, and tax form.
+OPEN NOW: We owe: Post the video with tracking link https://dg887.app.link/ninjaaitools-nov, tag @withpromocut, then send live post URL, ad codes, invoice, and tax form.
 
 ## Decisions from Harsh
 - 2026-11-13: Brand asked: Clarify whether the redemption link works for filming the demo on noocaptools@gmail.com or if direct account access is needed; confirm receipt and status; proceed to filming if access is sufficient · Harsh answered: Brad x promo cut changes

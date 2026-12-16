@@ -4,7 +4,7 @@ Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
 - Deliverables: 1 Instagram Reel (paid per view model) · Next Step: New brand: management to reply with pricing · Platforms: Instagram · Last Brand Email: 2026-12-14 · Thread Text: From: ManyMotions <partner@manymotions.com>
-Date: 2026-12-14
+Date: 2026-12-14T18:01:16.000Z
 
 Bumping this once.
 

@@ -2,6 +2,32 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-16 11 FREE CLAUDE SKILLS TO GROW ON YOUTUBE
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Claude can now build and run your YouTube channel for you, with these free skills that handle everything from scripting to your posting schedule.
+    Hook 2:
+Claude can now find the videos going viral in your niche and write your next one in your voice, and that's just one of 11 free YouTube skills.
+    Body:
+So here's the deal. This drops 11 specialist YouTube skills straight into Claude, so it runs your scripts through 21 hook formulas and scans your raw footage to tell you what to cut. It also takes care of the busywork around every video, from title and thumbnail ideas to comment replies and your posting schedule. But what's really cool is the virality skill, because it scouts what's blowing up in your lane, breaks down why it worked and turns that pattern into new video ideas written like you. Pretty freaking cool. And if you want the exact claude setup I used for content to grow my page, it's inside my Skool community with 13,000+ people building and selling with Claude, and the link's in my bio.
+    CTA:
+Comment YOUTUBE and I'll send you all 11 skills.
+    YouTube skills: https://github.com/Jakeschincariol/youtube-agent-skill
+    CAPTION CHECK (Claude, Dec 14): I couldn't confirm "21 hook formulas", so the copy says it scores your hooks. The script says the Skool community has "13,000+ people", but Duncan's Squarespace card says "over 5,000 members" in Claude Code Club, so the copy leaves the number out. Please confirm which figure is right before the video posts.
+    AUTOPOST HELD (Dec 16, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims "21 hook formulas" and "13,000+ people" in the Skool community, which couldn't be confirmed. Set TikTok/YouTube Status back to "To post" once the video is confirmed 
+
+## 2026-12-16 3 FREE TOOLS FIX CLAUDE'S SOUND EFFECTS
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Claude's motion graphics are insane right now, but the sound effects it drops in are still terrible. Three free tools fix that.
+    Hook 2:
+Everybody raves about Claude's motion graphics and nobody talks about this. The sound effects it adds sound like a stock library from 2009, and here's how to fix it with three free tools.
+    Body:
+So here's the deal. Claude can't hear, so Earshot listens for it, with 900+ built-in sounds and the option to code a new one from scratch when the one you need isn't in there. sfxwright turns your shot list into a sound list and drops every sound right where it hits on picture. The Openverse API has millions of openly licensed files, but the sound effects you actually want are the 592,000 sitting in Freesound, so tell Claude to search Freesound only and filter for CC0 so you don't owe anyone a credit. And if you want the exact editing system I used to grow my page past 40,000 followers and millions of views, it's inside my Skool community with 13,000+ people building and selling with Claude.
+    CTA:
+Comment SOUND and I'll send you all three links plus access to my community.
+    CAPTION CHECK (Claude, Dec 14): Earshot's 900+ sounds checks out (922 designs). I couldn't confirm "592,000 sound effects in Freesound", "40,000 followers" or "13,000+ people" in the community (another card says over 5,000), so the copy leaves all three numbers out. Please check the voiceover.
+
 ## 2026-12-15 CREATOROS TURNS CLAUDE INTO YOUR CREATIVE DIRECTOR
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -41,6 +67,8 @@ Someone just dropped a Claude skill that scrolls social media for you and finds 
 So here's the deal. You drop your site into Claude, hit /lead-finder, and it figures out who you actually sell to. Then it reads thousands of profiles across all the major platforms and pulls each person's pain points, their goals, their doubts, all in the exact language they use online. From there it builds a profile, finds a verified email, and drafts the first message back in that same language. The scraper grabs the profiles, a builder cleans them into leads, the finder pulls their work email, and a sender ships the outreach when you give the word. Pretty freaking cool.
     CTA:
 Comment CUSTOMER and I'll send you the skill plus access to Claude Code Club.
+
+    TikTok and YouTube not posted: the Edited Video folder has no TikTok or YouTube export, only "Hook1 cta1", "hook 1 cta 2", "Hook2 cta 1" and "Hook2 cta2", and there are no HOOK-A/HOOK-B folders, so the right file for Hook B can't be picked safely. Add Hook B TikTok and YouTube .mp4s, then reset TikTok Status and YouTube Status to "To post".
 
 ## 2026-12-12 USE CLAUDE TO POST 100 TRIAL REELS - SELFSCALE
 Type: PERSONAL. Creator: [[Duncan]].
@@ -162,44 +190,3 @@ So here's the deal. It is called an AI game studio, 42,000 stars already, and in
 Comment STUDIO and I'll send you the repo link.
     CAPTION CHECK (Claude, Dec 11): the script says 42,000 stars, but recent counts were around 37,000 to 39,000, so the copy says "tens of thousands". I also softened "type build me an open-world superhero game and 49 agents handle the rest", since you still steer it and the art has to be made separately. Please check the voiceover.
     AUTO-POST HELD (Dec 13, 02:05 IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags a factual problem in the voiceover (42,000 stars vs about 37,000–39,000). Set TikTok/YouTube Status back to "To post" once the video is confirmed or fixed.
-
-## 2026-12-07 CONNECT CLAUDE TO SELFSCALE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Claude can now study your reels, study your competitors, and queue up new ones in your voice without you lifting a finger.
-    Hook 2:
-There's a custom Claude connector that forces Instagram to actually show your reels to the right people, who would buy from you.
-    Body:
-So here's the deal. Head into Claude, Connectors, Custom Connector, and paste in the install link. Hook up your Instagram, TikTok, and YouTube, then ask Claude to find the viral ideas in your niche. From there Claude pulls your analytics side by side with your competitors, figures out what your actual audience wants to see, and turns that into a content calendar. Then tell it to write new reels that actually sound like you, and it drafts the whole batch and ships them straight to Instagram. Pretty freaking cool.
-    CTA:
-Comment AUTO and I'll send you the setup.
-    https://selfscale.app/
-    CAPTION CHECK (Claude, Dec 4): I softened the script's claim that this "forces Instagram to show your reels to the right people" because it can't be verified, and dropped "without you lifting a finger" since every post needs approval. The MCP connector sits on SelfScale's paid plan. If Duncan owns or has a stake in SelfScale, add a disclosure line to the caption before posting.
-
-### Posted to TikTok (Dec 5 2026, 7:04 PM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7715812476293565710
-
-## 2026-12-04 OBSEDIAN WITH CLAUDE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Obsidian just rolled out connectors for every agent, which means you can hand Claude and ChatGPT one shared brain that you actually own.
-    Hook 2:
-You should not be starting over every time a new AI model drops. This free Obsidian setup gives every model you touch the exact same memory.
-    Body:
-So all you need is Obsidian, which is totally free, and a vault, which is basically just a folder on your computer split into raw, wiki and output. Have the AI you use most dump everything it knows about you into raw, then let Claude Code turn that into a linked wiki with Karpathy's LLM wiki prompt. Install the official Obsidian connector on Claude and ChatGPT and both of them pull from the same notes.
-    CTA:
-Comment VAULT and I'll send you the full setup.
-
-## 2026-12-07 SELLBIRD - REPO
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Someone just open sourced a Claude Code agent that finds your next customer for you, and it already has 7,000 stars on GitHub.
-    Hook 2:
-This free Claude Code repo hands you prospects that are actively giving off buying signals, and all it runs on is the subscription you already pay for.
-    Body:
-So here's the deal. You hand it your website and the kind of clients you want, and it builds out your perfect-fit buyer and scores every lead it finds. Say you build websites, then something like a booking gap or a fresh hiring post gets flagged as a reason to reach out, with the angle already written for you. It pulls the owner's verified email, writes a note under 75 words and only sends it from your inbox once you approve it, then handles the replies and follow-ups in the background. The repo is called Sellbird, and it runs on the Claude Code plan you already pay for, which is pretty freaking cool.
-    CTA:
-Comment BIRD and I'll send you the repo link.
-
-### Posted to TikTok (07 Dec 2026, 8:04 PM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7716570220885773581

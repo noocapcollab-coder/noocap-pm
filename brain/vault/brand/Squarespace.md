@@ -5,18 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: Squarespace promotes Forma, a product developed by Squarespace, coming to us through their agency Marigold Influence.
+WHO: Squarespace (Forma, a product developed by Squarespace), coming through agency Marigold Influence.
 
-CONTACTS: Gabbie Bradford writes to us as Gabbie Bradford <gabbie@marigoldinfluence.com>, role or agency Marigold Influence, who signs Gabbie / Gabbie Bradford, copy jordana@marigoldinfluence.com, creators@marigoldinfluence.com, collab@buildroom.ai. Jordana Morfin writes as Jordana Morfin <jordana@marigoldinfluence.com>, role or agency Marigold Influence (Director of Account & Project Management | Marigold).
+CONTACTS: Gabbie Bradford (gabbie@marigoldinfluence.com) and Jordana Morfin (jordana@marigoldinfluence.com), Marigold Influence; creators@marigoldinfluence.com, collab@buildroom.ai. Signatures from Duncan's Team. CC creators@marigoldinfluence.com and collab@buildroom.ai.
 
-DEALS:
-Squarespace x Duncan | 1 dedicated YouTube Short (45-60 seconds) cross-posted to Instagram, TikTok, and Facebook for [amount]; 6 months of paid and organic usage rights, paid YouTube ads run from Squarespace's own channel only; stage Submitted; first draft due 12/11, private upload due 12/15 (both adjusted by brand).
+DEALS: Duncan | 1 dedicated YouTube Short (45-60 seconds) for [amount]cross-posted to Instagram, TikTok, and Facebook, with 6 months of paid and organic usage rights (paid YouTube ads run from Squarespace's own channel only) | Submitted | First draft sent 12/15, private upload and go-live dates adjusted by brand.
 
-HOW THEY WORK: Format is a dedicated YouTube Short (45-60 seconds) cross-posted to Instagram, TikTok, and Facebook, with paid YouTube ads running strictly from Squarespace's own channel, not the creator's channel. Script approval is required; brand approved Concept 1 (Agents) and left notes as comments in the concept doc. Drafts are reviewed via links shared in the email thread (first cut sent via Frame.io link https://f.io/7syP3wF4). Forma access is required for testing and building on camera; email addresses used include noocaptools@gmail.com and noocapcollab@gmail.com (access via tryforma.com/new). Posting rules: first time the creator mentions Forma, they must say "Forma, a product developed by Squarespace," then just "Forma" after that (if the first mention is in the hook, keep the hook to just "Forma" and use the full line the next time); do not show the full phone or computer, any logos, or say "iPhone"; show clear close-ups of features used and add text overlays as headlines if needed; spoken CTA is "Try Forma now" in creator's own words. Caption must be sent along with the video, leaving a spot for the tracked Forma link sent by the brand.
+HOW THEY WORK: Brief format: 3 concepts provided, brand chooses one (Concept 1 Agents approved). Script approval required before filming. Reviews: first cut sent via Frame.io (https://f.io/7syP3wF4). Captions: sent along with video, leaving space for the tracked Forma link provided by the brand. Portals: Forma tool access via tryforma.com/new using email noocapcollab@gmail.com (previously noocaptools@gmail.com). Posting rules: hold off on private upload until brand confirms and shares instructions; goes public on Tue 1/19 across YouTube, Instagram, TikTok, and Facebook. Spoken CTA: Try Forma now, in creator's own words. Naming rule: first mention must say Forma, a product developed by Squarespace, then just Forma after; if first mention is in the hook, keep hook to just Forma and use full line next time. Do not show full phone or computer, any logos, or say iPhone. Show clear close-ups of features and add text overlays as headlines. Use fictional or approved member names, wins, and builds.
 
-WATCH OUT: None stated.
+WATCH OUT: None listed.
 
-OPEN NOW: Waiting on brand to review the video.
+OPEN NOW: Waiting on brand to review the video and provide feedback. Duncan's team owes the next move if revisions are requested.
 
 ## Decisions from Harsh
 - 2026-12-14: Brand asked: Duncan to confirm whether he can log in after the access reset; if still blocked, send screenshot to the brand · Harsh answered: Do you know everything about what’s going on in the agency ?

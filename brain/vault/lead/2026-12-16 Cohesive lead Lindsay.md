@@ -1,0 +1,16 @@
+---
+type: lead
+---
+Contact Name: Serena
+Next Step: New brand: management to reply with pricing
+Platforms: Instagram
+Last Brand Email: 2026-12-16
+Thread Subject: Cohesive x @lindsay.ai
+Status: New offer
+Creator: Lindsay
+Type: Gifted
+Brand Email: serena@cohesive.ai
+
+## Links
+- [[Cohesive]]
+- [[Lindsay]]

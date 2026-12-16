@@ -5,18 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Renoise, an AI app and desktop video-editing tool (featuring Cutting Room workflows). They come through an agency named Noxinfluencer.
+WHO: Renoise AI App and desktop video editing workflows, represented by Helen through NoxInfluencer agency, coming to us directly.
 
-CONTACTS: Helen, renoise@net.noxinfluencer.com, Renoise AI Team. We sign as Chris Cordero / Chris's team. Always CC collab@chriscordero.net and noocapcollab@gmail.com (must reply all).
+CONTACTS: Helen, renoise@net.noxinfluencer.com, agency contact for Renoise AI, signs as Helen Renoise AI Team, must be copied on all emails. Chris Cordero, collab@chriscordero.net, creator. NOOCAP team, noocapcollab@gmail.com, must be CC'd on all emails.
 
-DEALS:
-Chris | Initial pilot Instagram Reel promoting Renoise AI app and desktop video-editing workflows | [amount]| Script Sent | Last week of December 2026
+DEALS: Chris | one Instagram Reel | [amount]| Script Approved | Go-live December 28, 2026.
 
-HOW THEY WORK: We write the script and send it for brand review; drafts are reviewed via comments on a review page (review.renoise.ai) and via email attachments. They provide campaign briefs via Notion (field-warbler-6c0.notion.site). Tool access: account email registered is noocaptools@gmail.com, where they activate subscription credits.
+HOW THEY WORK: Brief shared via Notion; script drafts reviewed via review link or email thread; creator must include line "I dragged it into Renoise AI Cutting Room on my laptop" when filming; product access activated via email noocaptools@gmail.com with a 30-day Standard subscription.
 
-WATCH OUT: Always reply all to keep noocapcollab@gmail.com in the loop.
+WATCH OUT: Brand sometimes misses CCing the NOOCAP team email, requiring polite reminders to reply all.
 
-OPEN NOW: Waiting on brand (Helen) for final approval on the revised script sent on December 15.
+OPEN NOW: Chris needs to film and edit the video for the December 28 go-live. Nothing owed to the brand by email.
 
 
 ## Links

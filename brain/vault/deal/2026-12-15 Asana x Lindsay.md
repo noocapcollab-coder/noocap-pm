@@ -2,15 +2,18 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-15, our last reply none.
-AGREED: rate not stated in thread (stage is Posted), deliverables not stated in thread, usage rights include featuring excerpts of Asana content in campaign case study and sizzle reel for Webby Awards submission and related award showcases and publicity, payment terms not stated, agreed dates not stated.
+Last brand reply 2026-12-16, our last reply 2026-12-15.
+AGREED: past Asana campaign (original agreement). Usage rights include featuring excerpts of Asana content in the campaign case study and sizzle reel for the Webby Awards submission and related award showcases and publicity. No new rate or deliverables.
 
 HISTORY:
-2026-12-15 brand: emailed asking for approval to feature excerpts of Asana content in campaign case study and sizzle reel for Webby Awards submission, award showcases, and publicity per original agreement.
+2026-12-15 brand: asked approval to feature excerpts of Lindsay's Asana content in the Webby Awards case study and sizzle reel.
+2026-12-15 us: granted approval and asked to review the excerpts once cut.
+2026-12-16 brand: sent the excerpt reel https://www.youtube.com/shorts/pYbOBo4re54 for review, asking for feedback by Dec 17.
+2026-12-16 us: reviewed the reel and replied with OK and approval.
 
-BILLING: company not yet, invoice email not yet, address not yet, invoice status not yet.
+BILLING: none, this is a usage request on a finished campaign. Nothing to invoice.
 
-OPEN NOW: Waiting on brand: nothing requested from us in latest email regarding next move, or rather, brand is waiting on our approval for usage (We owe: confirmation of approval for usage).
+OPEN NOW: Nothing is pending.
 
 ## Links
 - [[Asana]]

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-12-10, our last reply 2026-12-13.
+Last brand reply 2026-12-10, our last reply 2026-12-16.
 AGREED: rate [amount]; deliverables: one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code; usage rights: not specified; payment terms: full payment within 15 days after the Reel goes live; agreed dates: none confirmed.
 
 HISTORY:
@@ -10,6 +10,7 @@ HISTORY:
 2026-12-09 us: Took over collaboration and asked brand to share brief and contract.
 2026-12-10 brand: Reaffirmed rate and Ad code, stated brand requires a 30-day UTM bio link instead of DM automation, and asked if we can accommodate this.
 2026-12-13 us: Offered a 7-day bio link placement with UTM tracking via DM automation and asked if this works for the brand.
+2026-12-16 us: Followed up to check if the 7-day bio link placement works for the brand.
 
 BILLING:
 Billing details: not yet.

@@ -110,6 +110,7 @@ Last brand reply 2026-10-15, our last reply 2026-10-15.
 
 
 ## Inbound leads
+- Contact Name: Emma · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-12-16 · Thread Subject: Collaboration Opportunity- Higgsfield · Status: New offer · Creator: Lindsay · Type: Unclear · Brand Email: emmacl@creators-heekentertainmenthub.com
 - Deliverables: 1 Instagram Reel · Contact Name: Siddhi · Next Step: None (deal declined by brand) · Platforms: Instagram · Last Our Email: 2026-11-20 · Last Brand Email: 2026-11-21 · Thread Subject: Collaboration Inquiry Higgsfield · Status: Lost · Creator: Chris · Type: Paid offer · Brand Email: siddhi@jeevmedia.net
 - Deliverables: Dedicated YouTube video (or short integration) · Contact Name: Emma · Next Step: No further action needed (thread closed by agency). · Platforms: YouTube, Instagram · Last Our Email: 2026-11-25 · Last Brand Email: 2026-11-25 · Thread Subject: Collaboration Opportunity- Higgsfield · Status: Lost · Creator: Lindsay · Type: Unclear · Brand Email: clarkecl@jointeamheekentertainment.com
 - Deliverables: 1 Instagram Reel and DM automation per campaign · Contact Name: Higgsfield · Next Step: Contact AIFY MEDIA directly for campaign details and rate discussion · Platforms: Instagram · Last Our Email: 2026-10-21 · Deal: 1 linked · Last Brand Email: 2026-10-22 · Thread Subject: @lindsay.ai X Higgsfield.AI · Status: Locked · Creator: Lindsay · Type: Unclear · Brand Email: higgsfield.ai@jeevmedia.net

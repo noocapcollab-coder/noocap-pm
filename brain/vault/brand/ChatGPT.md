@@ -5,17 +5,18 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: ChatGPT/OpenAI campaigns for creators, handled through the agency Viral Nation Inc.
+WHO: ChatGPT is the client, managed by the agency Viral Nation.
 
-CONTACTS: Delton Alves dalves@viralnation.com Invoicing Specialist, Banks Burkart bburkart@viralnation.com, Michael Valore mvalore@viralnation.com, Daphne Liang dliang@viralnation.com, Ashay Desai adesai@viralnation.com Account Manager, Jessica McGhee jmcghee@viralnation.com, collab@buildroom.ai. We sign as Duncan's Team / NoCap Team, copy noocapcollab@gmail.com.
+CONTACTS: Delton Alves (dalves@viralnation.com) is the Invoicing Specialist. Michael Valore (mvalore@viralnation.com), D. Liang (dliang@viralnation.com), Ashay Desai (adesai@viralnation.com), J. McGhee (jmcghee@viralnation.com), and Banks Burkart (bburkart@viralnation.com) are also on the account team. Copy all on relevant threads. Collab@buildroom.ai is the designated address for payments.
 
-DEALS: ChatGPT x Duncan | Switch to ChatGPT | Deliverables not specified | Rate [amount] | Stage Invoiced | Invoiced 2026-11-05.
+DEALS: 
+Duncan Rogoff x Switch to ChatGPT: 1 video, [amount]USD, Invoiced, posted status pending.
 
-HOW THEY WORK: Payments are processed through their Trolley service. Requires filling out their Vendor Form for the correct corporate entity (The Build Room Inc.) and specifying the email address to receive the Trolley invitation (noocapcollab@gmail.com).
+HOW THEY WORK: Payments are processed through a third party service called Trolley. All vendors must complete a specific Google Vendor Form for The Build Room Inc. to trigger the Trolley invitation email. Invoices should be sent to the brand point of contact.
 
-WATCH OUT: AP requires the Vendor Form to be submitted under the corporate entity name (The Build Room Inc.) rather than the creator's personal name for payments to be processed.
+WATCH OUT: Do not submit invoices or vendor forms under the creator's individual name; ensure all documentation is under The Build Room Inc. to avoid processing delays. Always confirm that the Vendor Form has been submitted specifically for the agency entity.
 
-OPEN NOW: Waiting on us: confirm the Vendor Form was resubmitted under The Build Room Inc. and instruct Delton which email address (noocapcollab@gmail.com) should receive the Trolley invitation. Then follow up with Delton for payment of invoice INV-004 ([amount]USD).
+OPEN NOW: We owe the brand the rendering of CTAs, posting of the video, and the provision of the live link to the brand.
 
 
 ## Links

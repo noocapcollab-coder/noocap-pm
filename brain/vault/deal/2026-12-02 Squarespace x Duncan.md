@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-12-15, our last reply 2026-12-15.
+Last brand reply 2026-12-16, our last reply 2026-12-16.
 AGREED: [amount]for 1 dedicated YouTube Short (45-60 seconds) cross-posted to Instagram, TikTok, and Facebook. 6 months of paid and organic usage rights; paid YouTube ads run from Squarespace's own channel only. Payment terms: not specified. First draft due 12/11 (adjusted by brand), private upload due 12/15 (adjusted by brand).
 
 HISTORY:
@@ -17,10 +17,12 @@ HISTORY:
 2026-12-14 brand: Replied that they followed up with Squarespace regarding access and invite codes and will email us once available.
 2026-12-15 brand: Notified us that Squarespace reset access, sent new invites, and requested confirmation if Duncan can log in.
 2026-12-15 us: Sent the first cut video link for review.
+2026-12-16 brand: Confirmed receipt of the first cut, noted client review is pending, and requested the planned caption.
+2026-12-16 us: Sent the planned caption for the video.
 
 BILLING: Company: not yet. Invoice email: not yet. Address: not yet. Invoice status: not yet.
 
-OPEN NOW: Waiting on brand: to review the video.
+OPEN NOW: Waiting on brand: to review the video
 
 ## Links
 - [[Duncan]]

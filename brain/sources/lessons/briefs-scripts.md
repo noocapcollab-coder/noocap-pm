@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A script approval that only asks for one line to be said differently when filming is an approval
+When: A brand answers our script with 'thanks for updating the script, when you record could you say X instead of Y, everything else looks great' and does not ask for another version back
+Do: Move the deal to Script Approved and the card to 6- To Film, put the brand's line on the card's script, set the POST DATE they confirmed, and send no reply unless they asked something
+Never: Leave it as script changes or a generic 'Waiting on us', send it to the script writer again, or ask the brand to approve the script a second time
+Seen 1 time(s). Source: System check.
 ## A brand re-sending a brief we already scripted is pointed to the script we sent
 When: The brand sends a brief (often the same file again) and asks for the script, but our script for that brief has already gone out in the thread
 Do: Check the thread for a script we already sent. If it was built on the same brief, reply that the script went on that date in this thread and ask them to approve it or send changes. Only a brief that really changes the content goes to the writer as a brief change.

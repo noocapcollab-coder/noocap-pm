@@ -73,3 +73,9 @@ Active. Every 15 minutes checks the PM on Vercel is answering and its heartbeat 
 
 ## NOOCAP — Reel intake (DM → Notion card)
 Active. Called by Hooked (@harshhh__ai) when Pratham shares a reference reel for a creator: makes the card on that creator's Notion board (title, REF, transcript, 3- Transcript, PERSONAL) and returns its link.
+
+## Reel intake (Instagram → creator board)
+Active. Pratham's reference reels DMed to @harshhh__ai are transcribed by the DM app, which calls this; it asks the PM to make the card at 3- Transcript on the creator's board. Only the reel-intake action can pass.
+
+## Posted videos to #manychat
+Active. The PM's board sync calls this when a card moves to 12- Posted, and the Discord bot posts the Notion link, creator, time, keyword and lead magnet in #manychat.

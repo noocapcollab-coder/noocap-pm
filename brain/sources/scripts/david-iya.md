@@ -2,6 +2,13 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-16 7 FREE REPO YOU NEED
+Type: PERSONAL. Creator: [[David Iya]].
+So there are five free GitHub repos blowing up right now that make it really hard for anyone to see what's on your devices, and the first one is already sitting at like 29,000 stars.
+    First is Signal, which is probably my favorite because it encrypts your messages end to end, so there's typically almost nothing to hand over even if someone asks. Then there's MVT, where you can scan your own phone to check whether spyware like Pegasus has gotten onto it.
+    Then there's VeraCrypt and GrapheneOS, where the first one locks down entire drives on your computer and the other is a hardened version of Android for Pixel phones. And the last one is OnionShare, which sends files over Tor so no company's server ever holds them.
+    Comment "PRIVATE" and I'll send you all five links.
+
 ## 2026-12-09 STEAL MY [amount]/M CONTENT SYSTEM
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1 (cold open):
@@ -33,6 +40,53 @@ Hook 1:
     And the best one is Open Generative AI, which gives you about 200 image and video models in one studio, so you pay per generation instead of a Higgsfield subscription.
     CTA:
     So comment "7" and I'll send you all seven links.
+
+## 2026-12-14 CLAUDE SKILL KILLED GAME STUDIO
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+Claude just killed game design 🎮
+    Hook 1:
+This GitHub repo lets Claude build an entire game for you, and it does it with 49 AI agents that each have their own job.
+    Hook 2:
+Claude Code just killed game design, because there's a GitHub repo with like 42,000 stars that builds an entire game for you.
+    Body:
+So you describe the game you want, something like a city racing game, and a lead agent plans the whole project before handing pieces out to the rest. The art agents typically build it up in layers, starting with the streets and working up to the vehicles and finally your driver, and then the tester agents go looking for bugs before you ever press play, which makes sense because that's usually where solo builds fall apart. I'd probably treat what comes out as a first draft of a game for now, but for a free repo it gets you pretty far.
+    CTA:
+So comment "AGENTS" and I'll get you the repo link plus how I'd set it up.
+
+## 2026-12-14 Antropic Fellows Program
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Anthropic will pay you like [amount]a week to get trained by their own researchers for four months.
+    Hook 2:
+Anthropic runs a four-month program where its own researchers mentor you on real projects and pay you close to [amount] a week while you do it.
+    Body:
+So you don't need a research background for this, although a technical one probably helps, and you're working on real projects with mentors from their team plus around [amount]a month in compute, so it's typically closer to a job than a class. It's open in the US, UK and Canada, remote or from their London and Berkeley offices, and it's called the Anthropic Fellows Program, but I'd check the current terms on their page before you plan around it.
+    CTA:
+So comment "FELLOWS" and I'll get you the application link.
+
+## 2026-12-15 MAKE THE FILM - REPO
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+There's a free Claude Code skill that makes a whole short film from a single sentence, and it doesn't call any AI video model at all.
+    Hook 2:
+You can type one sentence into Claude Code and get back a finished short film with its own soundtrack, and there isn't a video model anywhere in the process.
+    Body:
+So you paste the GitHub link into Claude Code, have it install the skill, and then describe whatever you want to see. From there the agent codes up the visuals itself and generates the soundtrack and effects in code too, so the sound lines up with the picture frame for frame. I think the interesting part is that the skill just teaches Claude how a filmmaker would work through a shot, so the look comes from whatever you describe. It typically shows you a smaller preview before rendering the full 1080p version, you'll need FFmpeg installed, and it's called Make the Film.
+    CTA:
+So comment "FILM" and I'll get you the repo plus the install steps.
+
+## 2026-12-16 6 MONTHS OF FREE CLAUDE
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+Could you get six months of a paid Claude plan without paying for it, because there's an offer going around and it takes under a minute to see if you qualify.
+    Hook 2:
+Animated reels are quietly pulling millions of views, and Anthropic is handing out six months of Claude that you can apply for in about 30 seconds and use to make them.
+    Body:
+So the first part is the Claude for Open Source program, where you apply with your GitHub profile and, if you've contributed to open-source projects, you can get six months of Claude Ultra, which is worth around [amount]. 
+    Then you can use Claude to make faceless channels and animated reels like this, and some of these are pulling millions of views and brand deals. Just connect Selfscale and it makes the whole video for you, so if you sell anything it typically creates content that helps you close more sales.
+    CTA:
+So comment "SETUP" and I'll get you the offer page plus the connector link.
 
 ## 2026-12-08 10/10 CLAUDE SKILL
 Type: PERSONAL. Creator: [[David Iya]].
@@ -97,90 +151,3 @@ So comment "GEMINI" and I'll get you the prompts plus the setup.
 
 ### TikTok post failed (Dec 7, 2026, 7:10 PM IST, Hook B)
     Zernio refused the post because David's TikTok account (davidiya.co) is disconnected and its access token is no longer valid. Reconnect the account in Zernio, then set TikTok Status back to "To post". The Hook B TikTok file, COVER.jpg and the updated caption are all ready.
-
-## 2026-12-05 SELLBIRD - REPO
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Someone built a cloud code agent whose entire job is finding your next customer.
-    Hook 2:
-There's a repo with like 7,000 stars that goes out and finds businesses who probably need you right now, and it drafts the email but waits for you to approve it.
-    Body:
-So you point it at your website and tell it the kinds of businesses and places you want, and it figures out your ideal customer before scoring prospects and it looks for reasons to reach out, like a business that's hiring or running ads. Then it tracks down the owner and drafts a short personal note from your inbox, which only goes out once you've signed off on it. Follow-ups typically run every 15 minutes while your computer's on, and I think the nice part is there's no extra model bill. It's called Sellbird, and it has like 7,000 stars.
-    CTA:
-So comment "CLIENTS" and I'll get you that repo along with the prompt that sets it up.
-
-### TikTok post failed (Dec 6, 2026, 3:07 PM IST, Hook B)
-    Zernio refused the post because David's TikTok account (@davidiya.co) is disconnected and its access token is no longer valid (ACCOUNT_DISCONNECTED). Video (Hook B/TikTok H2.mp4), COVER.jpg and caption were all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will send it.
-
-## 2026-12-03 RUN LOCAL AI MODELS: COLIBRI
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-You don't need API credits for DeepSeek or Kimi K3 anymore, because this repo runs them on your own PC, some on like 8 gigs of RAM
-    Hook 2:
-You can now run DeepSeek, GLM, Qwen and even Kimi K3 on your own PC, and some of them only need like 8 gigs of RAM.
-    Body:
-So it really comes down to two things, and number one is that models like DeepSeek and Qwen are made up of a bunch of smaller experts, but typically only a handful of them fire for each word. And then number two is that this repo, which is called Kolibri, keeps the always-on part in your RAM and parks the rest on your SSD, so it only loads an expert when it's needed. The answers come out the same and it just gets a bit slower, which is how Qwen's coding model gets by on like 8 gigs.
-    CTA:
-So comment "LOCAL" and I'll get you the repo and a quick list of which model to try for how much memory you've got.
-
-## 2026-12-02 BUILD VIDEO INTO 3D NOW WITH CLAUDE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-What the hell is happening? You can now turn your videos into real 3D with a Claude Code plugin
-    Hook 2:
-3D animators are sweating right now because someone just dropped a repo that turns any 2D video into 3D using Claude Code.
-    Body:
-So you add the plugin to Claude Code, hand it the clip along with one prompt, and from there it's really doing two jobs, and number one is that it estimates the depth of each frame and then renders a separate view for each eye, which is what actually gives you the 3D effect. And then number two is that it pulls the people and objects in the shot apart into their own layers, so the foreground and background typically separate the way they would in a real 3D scene. It all runs locally, so there's no cloud account involved.
-    CTA:
-So comment "2D" and I'll get you the repo plus the prompt you paste in with it.
-
-### Posted to TikTok (2 Dec 2026, 7:06 PM IST, Hook A, cover yes)
-    https://www.tiktok.com/@davidiya.co/video/7714699985756949774
-
-## 2026-12-02 100 SALES AGENT WITH 1 PROMPT
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Someone just dropped a Claude skill where you type one slash command and Claude builds you like 100 agents that talk to each other and go find you customers.
-    Hook 2:
-There's a new Claude Code skill where you hand it your website and it spins up a whole team of agents that keep passing work to each other until you've got real customers to talk to.
-    Body:
-So you just give it your website and the first thing it does is work out who you should actually be selling to. Then it breaks off into these little teams, where one team goes out finding leads and hands them over to another team that tracks down their emails, and those get passed along again to agents that write the messages and send them out. The skill's called ultrasales, and the part I like most is that you get to pick how big each team is, so you could ask for something like 100 agents and it typically gets through thousands of contacts in one go, which means the only thing left on your end is replying to the people who actually write back.
-    CTA:
-So comment "PIPELINE" and I'll get you the skill plus a starter prompt for setting the team sizes.
-
-### TikTok post failed (Dec 3, 12:05 AM IST, Hook A)
-    Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid. Nothing went out. TikTok Hook 1.mp4 and COVER.jpg are ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will post it.
-
-## 2026-12-01 4 FREE PLUGINS TO CUT TOKEN USUAGE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Anthropic probably hates these four plugins, because they make Claude's [amount]plan stretch like it's the [amount]one.
-    Hook 2:
-Claude is probably spending a big chunk of your tokens reading terminal output you never even look at, and one of these four plugins cuts that by something like 90 percent.
-    Body:
-So number one is RTK, which cleans up your terminal output before Claude reads it, and going by their own numbers that saves something like 90 percent on the commands you run all day. Number two is UI UX Pro Max, which hands Claude a library of design styles so it stops burning tokens guessing at a look for every page. Then Ponytail pushes Claude toward the shortest code that still works, and Graphify maps your project as a knowledge graph so Claude can search it instead of opening every file again.
-    CTA:
-So comment "TOKENS" and I'll get you all four links so you can set them up tonight.
-    - RTK: https://github.com/rtk-ai/rtk
-    - UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
-    - Ponytail: https://github.com/DietrichGebert/ponytail
-    - Graphify: https://github.com/Graphify-Labs/graphify
-
-### Posted to TikTok (1 Dec 2026, 7:07 PM IST, Hook A, cover yes)
-    https://www.tiktok.com/@davidiya.co/video/7714329200953412878
-
-## 2026-12-01 STICK ANIMATION WITH CLAUDE SKILL
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Somebody just open sourced a Claude skill that turns one sentence into stick figure animations like this.
-    Hook 2:
-You don't need to pay for a video model to get animations like this, because Claude can now make stick figure animations for you from one sentence.
-    Body:
-So you grab the install command from the GitHub repo and paste it into Claude Code, and then you just describe what you want, like someone pushing a cart up a hill, and before it builds anything Claude suggests a couple of different ways to show it. Then it goes back through every frame to check nothing is overlapping or getting cut off at the edges, which is typically the part that takes the longest by hand. The skill's called Stick Scene, and it's open source under MIT from Kamran Ahmed, who also built roadmap.sh, so you can set it up in a couple of minutes.
-    CTA:
-So comment "SCENE" and I'll get you the repo and a few scene ideas to start with.
-    Repo: https://github.com/nilbuild/stick-scene 
-(install with npx skills add nilbuild/stick-scene)
-
-### TikTok post failed (3 Dec 2026, 3:10 PM IST, Hook B)
-    Zernio returned ACCOUNT_DISCONNECTED: David's TikTok (davidiya.co) access token is no longer valid, so nothing was posted. Reconnect the account in Zernio, then set TikTok Status back to "To post" to retry. Video (TikTok Hook 2.mp4) and COVER.jpg both validated fine.

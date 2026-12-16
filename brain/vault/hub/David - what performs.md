@@ -2,7 +2,7 @@
 type: hub
 ---
 # David - what performs
-Content OS, videos posted since 2026-08-17: 239 posts across platforms, average 4,979 views. Creator: [[David]].
+Content OS, videos posted since 2026-08-18: 239 posts across platforms, average 4,979 views. Creator: [[David]].
 
 ## Links
 - [[David]]

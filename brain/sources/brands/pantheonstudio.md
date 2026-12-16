@@ -4,7 +4,7 @@ Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
 - Next Step: New brand: management to reply with pricing · Platforms: Instagram · Last Our Email: 2026-12-14 · Last Brand Email: 2026-12-14 · Thread Text: From: "Nazlıcan Çabuk" <nazlican@pantheonstudio.co>
-Date: 2026-12-14
+Date: 2026-12-14T18:28:56.000Z
 
 Hi Chris,
 

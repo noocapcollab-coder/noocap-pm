@@ -3,35 +3,12 @@
 Brand. Works with creators: [[Chris]], [[Valeri]].
 
 ## Brand wiki (from every email with them)
-WHO: Panda Security, coming through agency Lua Group (Numucorp Spain S.L.).
-
-CONTACTS:
-Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group.
-Francisca Vitória, francisca.vitoria@luagroup.com, Lua Group.
-Lucia Fernandez, lucia.fernandez@luagroup.com, Lua Group.
-No Reply Lua Group, no-reply+noreply@luagroup.com.
-Community Team, community@luagroup.com, copy for campaigns and general matters.
-Finance Team, finance@luagroup.com, for billing or payment inquiries.
-Business Team, business@luagroup.com.
-Collab Chris, collab@chriscordero.net.
-Collab Valeri, collab@valchy.ai.
-Our contact email to include in threads: noocapcollab@gmail.com.
-
-DEALS:
-Panda Security x Chris | deliverables not specified, rate not specified | stage Posted | dates: script approved and video submitted by 2026-11-21.
-Panda Security x Valeri | one horizontal video, one vertical video, and one cover photo, rate [amount]USD | stage Price Agreed | dates: profile declined 2026-12-10.
-
-HOW THEY WORK:
-Content and videos must be submitted for review through the Panda Security app, not via email threads.
-Feedback is communicated through the chat on the Panda Security platform.
-Billing inquiries go to finance@luagroup.com.
-
-WATCH OUT:
-Do not share amended videos or drafts through the email thread; the brand strictly requires sharing through the Panda Security platform.
-Do not leave emails unresponded for long periods, as the brand follows up if there is no response in 10 days.
-
-OPEN NOW:
-Panda Security x Chris: We owe the revised video cut shared through the platform.
+WHO: Panda Security campaign managed through agency Lua Group.
+CONTACTS: Camila Molares, camila.molares@luagroup.com, Senior Request Manager at Lua Group; Francisca Vitória, francisca.vitoria@luagroup.com, Lua Group; Lucia Fernandez, lucia.fernandez@luagroup.com, Lua Group; Finance, finance@luagroup.com, Lua Group billing; Community, community@luagroup.com, Lua Group campaigns.
+DEALS: Panda Security x Chris, agreed deliverables and rate not documented in email chain, Posted, November to December 2026. Panda Security x Valeri, one horizontal video, one vertical video, and one cover photo for [amount]USD (UGC, not posted on our pages), Price Agreed, October to December 2026.
+HOW THEY WORK: Coordinate directly through the Panda Security app and platform chat for script approval, video submissions, and client feedback. Inquiries for billing or payments go to finance@luagroup.com, and campaign inquiries go to community@luagroup.com.
+WATCH OUT: Do not share amended videos or drafts through email threads; all video revisions and amended cuts must be shared exclusively through the Panda Security platform chat.
+OPEN NOW: Panda Security x Chris: Waiting on the client's feedback in the Panda Security platform chat. Nothing to email; any revised cut goes through the platform. Panda Security x Valeri: Nothing is pending as the client declined the profile.
 
 ## Deal with [[Chris]] (Posted, opened 2026-11-05)
 Last brand reply 2026-12-15, our last reply 2026-12-15.
@@ -43,13 +20,13 @@ HISTORY:
 2026-12-08: us followed up on the video submission for client review and feedback.
 2026-12-11: us followed up again on video feedback from the client.
 2026-12-15: us followed up on video feedback and copied community@luagroup.com.
-2026-12-15: brand stated they followed up with the client and feedback will be communicated via the platform chat.
-2026-12-15: us stated the revised cut will be provided in 1 to 2 working days in this thread.
-2026-12-15: brand asked for the amended video to be shared through the platform instead of the email thread.
+2026-12-15: brand said they followed up with the client and any feedback will come through the chat on the platform.
+2026-12-15: us wrongly sent the changes acknowledgement (no notes had been given).
+2026-12-15: brand asked that any amended video be shared through the platform, not this email thread.
 
 BILLING: not yet
 
-OPEN NOW: We owe: the revised video cut shared through the platform.
+OPEN NOW: Waiting on the client's feedback in the Panda Security platform chat. Nothing to email; any revised cut goes through the platform.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-01)
 Last brand reply 2026-12-10, our last reply 2026-12-10.
