@@ -34,10 +34,21 @@ test('reel WhatsApp: makes a card per reel and says what happened', async () => 
     const made = [];
     const lines = await addReels('Lindsay', ['https://www.instagram.com/reel/A/', 'https://www.instagram.com/reel/B/'], 'Pratham', {
       read: async (l) => (l.endsWith('A/') ? { caption: 'cap', transcript: 'words' } : { caption: null, transcript: null, why: "the reel isn't among @x's recent posts" }),
-      make: async (x) => { made.push(x); return x.link.endsWith('A/') ? { ok: true, title: 'FIVE REPOS' } : { ok: true, duplicate: true, title: 'OLD ONE' }; },
+      make: async (x) => { made.push(x); return x.link.endsWith('A/') ? { ok: true, title: 'FIVE REPOS', slot: '2026-12-18', kind: 'reel' } : { ok: true, duplicate: true, title: 'OLD ONE' }; },
     });
     assert.deepEqual(made.map((m) => m.creator), ['Lindsay', 'Lindsay']);
     assert.deepEqual({ caption: made[0].caption, transcript: made[0].transcript, from: made[0].from }, { caption: 'cap', transcript: 'words', from: 'Pratham' });
-    assert.equal(lines[0], '✅ Added to Lindsay\'s board: "FIVE REPOS" with the transcript');
+    assert.equal(lines[0], '✅ Filled Lindsay\'s NA reel slot for Fri 18 Dec: "FIVE REPOS" with the transcript');
     assert.equal(lines[1], '↩️ Already on Lindsay\'s board: "OLD ONE"');
   });
+
+import { kindOf, isPlaceholder, pickSlot } from '../lib/reelintake.js';
+test('reel intake: a reel fills the next NA slot of its kind (Harsh, Dec 16)', () => {
+  assert.equal(kindOf('https://www.instagram.com/p/DgAbc/'), 'carousel');
+  assert.equal(kindOf('https://www.instagram.com/reel/DgAbc/'), 'reel');
+  assert.ok(isPlaceholder(' NA ') && isPlaceholder('n/a') && !isPlaceholder('NANO BANANA'));
+  const slots = [{ id: 'past', date: '2026-12-15' }, { id: 'sat', date: '2026-12-19' }, { id: 'fri', date: '2026-12-18' }, { id: 'none', date: null }];
+  assert.equal(pickSlot(slots, '2026-12-16').id, 'fri');
+  assert.equal(pickSlot([{ id: 'past', date: '2026-12-15' }, { id: 'none', date: null }], '2026-12-16').id, 'none');
+  assert.equal(pickSlot([{ id: 'past', date: '2026-12-15' }], '2026-12-16'), null);
+});
