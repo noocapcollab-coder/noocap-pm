@@ -4909,3 +4909,19 @@ test('publishPackage keeps the approval when the brand sends everything to publi
   assert.equal(publishPackage('Please change the caption and the cover before we approve the final video.'), false);
   assert.equal(publishPackage('Could you also prepare and share the cover image and final posting caption so we can get everything ready for publication?'), false);
 });
+
+// AI Inspo x Duncan, Dec 17 (afternoon system check): "by December\n29." read as a numbered list of notes, so a promise of
+// later feedback went to the writer and the brand got "thanks for the new round of notes"; reader 2's brand_reply was
+// logged as "Second read agrees".
+import { pointsToFeedback as pointsToFeedbackDec17, teamPingDowngrade as teamPingDowngradeDec17 } from '../lib/verify.js';
+test('a wrapped date and a promise of later feedback are not notes (AI Inspo x Duncan, Dec 17)', () => {
+  const jessie = `Hi ，\n\nOur team is currently expecting to complete all product updates by December\n29. We've received your script, thank you for sending it over!\n\nOnce the latest updates are completed, I'll review everything with our team\nand get back to you as soon as possible with any necessary revisions or\nfeedback.\n\nBest regards,\nJessie`;
+  assert.equal(pointsToFeedbackDec17(jessie), false);
+  assert.equal(pointsToFeedbackDec17('Hi, here are our notes:\n1. Change the hook\n2. Remove the subtitles'), true);
+  assert.equal(pointsToFeedbackDec17('Please check the feedback here: https://docs.google.com/document/d/abc'), true);
+});
+test('reader 2 saying brand_reply to script notes is a disagreement even with agree set (AI Inspo x Duncan, Dec 17)', () => {
+  assert.equal(teamPingDowngradeDec17({ event: 'script_changes' }, { agree: true, rightEvent: 'brand_reply', reason: 'no new changes requested' }), true);
+  assert.equal(teamPingDowngradeDec17({ event: 'script_changes' }, { agree: true, rightEvent: 'script_changes' }), false);
+  assert.equal(teamPingDowngradeDec17({ event: 'video_feedback', video_approved: true }, { agree: true, rightEvent: 'brand_reply', reason: 'the brand approved the video' }), false);
+});
