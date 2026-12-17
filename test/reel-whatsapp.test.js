@@ -105,3 +105,18 @@ test('addReels says nothing for a reel another run filled minutes ago', async ()
   });
   assert.match(old[0], /Already on Suleiman's board/);
 });
+
+test('takenLinks is per creator, and a finished claim is no longer in flight', async () => {
+  const { takenLinks } = await import('../lib/reelwa.js');
+  const now = Date.parse('2026-12-17T13:40:00Z');
+  const M = 'https://www.instagram.com/reel/MOTION/';
+  const msgs = [
+    { meta: 'reel-claim', claim: 'a', links: [M], creator: 'David', at: '2026-12-17T13:30:00Z' },
+    { meta: 'reel-done', links: [M], creator: 'David', at: '2026-12-17T13:31:00Z' },
+  ];
+  assert.ok(takenLinks(msgs, now, 'David').has(M));
+  assert.ok(!takenLinks(msgs, now, 'Suleiman').has(M), 'the same reel can still go to another creator');
+  assert.ok(!takenLinks(msgs, now, 'David', { claimsOnly: true }).has(M), 'done, so not in flight');
+  const inflight = [{ meta: 'reel-claim', claim: 'b', links: [M], creator: 'David', at: '2026-12-17T13:39:00Z' }];
+  assert.ok(takenLinks(inflight, now, 'David', { claimsOnly: true }).has(M));
+});

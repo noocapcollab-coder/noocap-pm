@@ -191,7 +191,7 @@ async function handleOne(m) {
     else if (replyTo?.meta === 'reject-why' && text) await learnFromReject(st, replyTo, text);
     else if (quoted && text) await applyEdit(st, quoted.draft, text);
     // Reference reels for a creator's board (Dec 16): an Instagram reel link, or the creator's name on its own
-    else if (!file && !quoted && reelLinks(text).length) await onReels(st, text);
+    else if (!file && !quoted && reelLinks(text).length) await onReels(st, text, label);
     // A swipe-reply to "which brand is this signed contract for?" answers that question first: it was read as the answer
     // to an older Luma AI question and became a draft waiting in Approvals instead of the signed contract going out
     // (Harsh, Nov 21: "there's no need of approval")
@@ -1020,33 +1020,48 @@ async function onBareLink(st, text) {
 }
 
 // ---------- reel intake (lib/reelwa.js) ----------
-async function onReels(st, text) {
-  // Shares sent within 20 seconds of each other come in as one burst that repeats the earlier ones, which were already
-  // handled (Harsh, Dec 17: every reply opened with "Already on Lindsay's board" for the reel before). Only new links count.
-  // Links another run has already done or claimed don't count (takenLinks, claimOwner in lib/reelwa.js)
-  const fresh = await loadState(st.person, { fresh: true }).catch(() => st);
-  const taken = takenLinks([...st.messages, ...fresh.messages]);
-  let links = reelLinks(text).filter((l) => !taken.has(l));
-  if (!links.length) return;
-  const claim = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
-  st.messages.push({ role: 'assistant', content: `(reel claim ${claim})`, meta: 'reel-claim', claim, links, at: new Date().toISOString() });
-  await saveState(st);
-  await pause(2500);
-  const after = await loadState(st.person, { fresh: true }).catch(() => st);
-  links = links.filter((l) => claimOwner(after.messages, l) === claim);
-  if (!links.length) return;
+async function onReels(st, text, own = text) {
   const named = creatorIn(text.replace(/https?:\S+/g, ' '));
   const creator = named || stickyCreator(st.messages);
+  // Links another run has already done or claimed for this creator don't count (takenLinks, claimOwner in lib/reelwa.js).
+  // Per creator: the same reel can go to two boards (Harsh, Dec 17: the "MOTION" reel, added to David's board, was sent
+  // again for Suleiman and silently dropped).
+  const fresh = await loadState(st.person, { fresh: true }).catch(() => st);
+  const all = [...st.messages, ...fresh.messages];
+  const taken = takenLinks(all, Date.now(), creator);
+  const sent = reelLinks(text);
+  let links = sent.filter((l) => !taken.has(l));
+  // A link in his newest message that was already added: say so, don't go quiet. Links repeated from earlier messages
+  // of the same burst stay quiet (those runs answer for them).
+  const again = reelLinks(own).filter((l) => taken.has(l) && !takenLinks(all, Date.now(), creator, { claimsOnly: true }).has(l));
+  if (!links.length) {
+    if (again.length && creator) await say(st, again.map((l) => `↩️ Already added to ${creator}'s board earlier today: ${l}`).join('\n'));
+    return;
+  }
   if (!creator) {
     const ask = `🎬 Got ${links.length === 1 ? 'the reel' : `${links.length} reels`}. Which creator ${links.length === 1 ? 'is it' : 'are they'} for? Reply with the name (${NAMES.join(', ')}).`;
     await sendText(st.person.number, ask);
     st.messages.push({ role: 'assistant', content: ask, meta: 'reel-ask', reels: links, at: new Date().toISOString() });
     return;
   }
+  links = await claimReels(st, links, creator);
+  if (!links.length) return;
   if (named) st.messages.push({ role: 'assistant', content: `(reels now go to ${named})`, meta: 'reel-creator', creator: named, at: new Date().toISOString() });
   const lines = await addReels(creator, links, st.person.name);
-  if (lines.length) { await say(st, lines.join('\n')); Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links }); }
-  else st.messages.push({ role: 'assistant', content: `(reels already handled: ${links.length})`, meta: 'reel-done', links, at: new Date().toISOString() });
+  if (again.length) lines.push(...again.map((l) => `↩️ Already added to ${creator}'s board earlier today: ${l}`));
+  if (lines.length) { await say(st, lines.join('\n')); Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links, creator }); }
+  else st.messages.push({ role: 'assistant', content: `(reels already handled: ${links.length})`, meta: 'reel-done', links, creator, at: new Date().toISOString() });
+}
+
+// Claims the links in the chat, waits for other runs to claim theirs, and keeps the links this run claimed first
+async function claimReels(st, links, creator) {
+  const claim = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  st.messages.push({ role: 'assistant', content: `(reel claim ${claim})`, meta: 'reel-claim', claim, links, creator, at: new Date().toISOString() });
+  await saveState(st);
+  await pause(2500);
+  const after = await loadState(st.person, { fresh: true }).catch(() => st);
+  // No claim on record at all means two saves crossed and ours was the one overwritten while nobody else claimed it
+  return links.filter((l) => { const o = claimOwner(after.messages, l, Date.now(), creator); return o === claim || o === null; });
 }
 
 async function onReelCreator(st, creator) {
@@ -1056,9 +1071,12 @@ async function onReelCreator(st, creator) {
     await say(st, `👍 Reels you send now go to ${creator}'s board (for the next 6 hours, or until you name someone else).`);
     return;
   }
-  const lines = await addReels(creator, waiting, st.person.name);
+  const mine = await claimReels(st, waiting, creator);
+  if (!mine.length) return;
+  const lines = await addReels(creator, mine, st.person.name);
+  if (!lines.length) return;
   await say(st, lines.join('\n'));
-  Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links: waiting });
+  Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links: mine, creator });
 }
 
 // ---------- is this message the answer to the open brand question? (Harsh, Dec 17) ----------
