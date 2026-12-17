@@ -33,3 +33,13 @@ test('createDraft rewords changes acks before the send guard sees them', () => {
   assert.ok(i > 0 && i < src.indexOf('async function sendGuard'));
   assert.match(src, /\/\\\[template:\(\?:script\|video\)_changes_ack\\\]\//);
 });
+
+// System check Dec 17 morning: Squarespace x Duncan's notes arrived Dec 16 20:00 UTC (3 pm in New York); the deal
+// history stamps it 2026-12-17 (IST), so the auto-sent ack told Gabbie "the notes you sent on December 17".
+test('the reworded ack names the day the brand sent the notes on its own clock, not the IST history date', () => {
+  const t = transcript.replace('📨 2026-12-16 · brand', '📨 2026-12-17 · brand');
+  assert.match(freshAckBody(ack, t, '2026-12-16T20:00:26.000Z'), /notes you sent on December 16\./);
+  assert.match(freshAckBody(ack, t), /notes you sent on December 17\./, 'without the email time the history date stays');
+  const src = readFileSync(new URL('../lib/outbox.js', import.meta.url), 'utf8');
+  assert.match(src, /freshAckBody\(plainBody, [^\n]*\\\[from:/);
+});
