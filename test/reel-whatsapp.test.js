@@ -52,3 +52,14 @@ test('reel intake: a reel fills the next NA slot of its kind (Harsh, Dec 16)', (
   assert.equal(pickSlot([{ id: 'past', date: '2026-12-15' }, { id: 'none', date: null }], '2026-12-16').id, 'none');
   assert.equal(pickSlot([{ id: 'past', date: '2026-12-15' }], '2026-12-16'), null);
 });
+
+import { freeDay } from '../lib/reelintake.js';
+test('reel intake: with no NA slot left, a new card goes on the first free day of next week (Harsh, Dec 17)', () => {
+  // Thu Dec 17: next week starts Sun Dec 20
+  assert.equal(freeDay({}, '2026-12-17'), '2026-12-20');
+  assert.equal(freeDay({ '2026-12-20': 1, '2026-12-21': 1 }, '2026-12-17'), '2026-12-22');
+  const fullWeek = Object.fromEntries(['20', '21', '22', '23', '24', '25', '26'].map((d) => [`2026-12-${d}`, 1]));
+  assert.equal(freeDay(fullWeek, '2026-12-17'), '2026-12-27');
+  // on a Sunday, next week is the following Sunday
+  assert.equal(freeDay({}, '2026-12-20'), '2026-12-27');
+});
