@@ -50,6 +50,9 @@
     },
     "api/creator.js": {
       "maxDuration": 60
+    },
+    "api/outliers.js": {
+      "maxDuration": 30
     }
   },
   "crons": [
