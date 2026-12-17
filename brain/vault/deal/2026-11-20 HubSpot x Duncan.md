@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Submitted
-Last brand reply 2026-12-14, our last reply 2026-12-14.
+Stage: Approved
+Last brand reply 2026-12-17, our last reply 2026-12-17.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames
@@ -23,12 +23,13 @@ HISTORY:
 2026-12-04 brand: Requested to use the upcoming webinar link as the CTA
 2026-12-04 us: Sent the first draft video for brand review
 2026-12-14 brand: Stated video is spot on and client is reviewing internally with an update expected after their meeting tomorrow
+2026-12-17 brand: Provided update that content is fine, but client internal review is pushing the campaign back and they are waiting on a go-live decision
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Client review and final sign-off on the first draft video.
+Waiting on brand: Decision on when the content will go live.
 
 ## Links
 - [[Duncan]]

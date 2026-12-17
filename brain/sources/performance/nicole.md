@@ -1,5 +1,5 @@
 # Nicole - what performs
-Content OS, videos posted since 2026-08-18: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
+Content OS, videos posted since 2026-08-19: 49 posts across platforms, average 430 views. Creator: [[Nicole]].
 ## Hook types by average views
 - Result first: 130 average over 2 posts (30% of this creator's average)
 - Stop doing this: 24 average over 4 posts (6% of this creator's average)

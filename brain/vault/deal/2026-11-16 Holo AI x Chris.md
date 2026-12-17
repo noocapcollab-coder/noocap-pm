@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-11-25, our last reply 2026-12-14.
+Last brand reply 2026-11-25, our last reply 2026-12-17.
 AGREED:
 Rate: [amount]Deliverables: 1x Instagram Reel
 Usage rights: 30 days of Partnership Ads
@@ -20,6 +20,7 @@ HISTORY:
 2026-11-26 us: acknowledged feedback wait
 2026-12-11 us: followed up on script status
 2026-12-14 us: followed up again on script status
+2026-12-17 us: followed up again on script status
 
 BILLING:
 Company: CORD Creations

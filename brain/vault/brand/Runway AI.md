@@ -5,19 +5,19 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Runway AI is an artificial intelligence video generation tool, coming to us through the agency House of Marketers.
+WHO: Runway AI, sponsored short videos creator campaigns, coming through agency House of Marketers.
 
-CONTACTS: Natalie Brown (natalie.brown@houseofmarketers.co.uk) is our main contact at House of Marketers; Pavinder and the Payments Team (payments@houseofmarketers.com) handle billing; Ed Robotham (agreements@houseofmarketers.legal / ed@houseofmarketers.com) handles agreements. We copy collab@chriscordero.net.
+CONTACTS: Natalie Brown, natalie.brown@houseofmarketers.co.uk, agency contact; Pavinder, payments@houseofmarketers.com, payments team; Ed Robotham, ed@houseofmarketers.com, agency signer; Chris Cordero, collab@chriscordero.net, creator; noocapcollab@gmail.com, our collaboration email; noocaptools@gmail.com, tool access email.
 
 DEALS:
-Chris | November rerun: 2 short form videos cross-posted to TikTok, Instagram Reels, YouTube Shorts and Facebook Reels, [amount], In Production, draft review by 2026-12-17, go-live by 2026-12-20.
-Chris | October campaign: Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, [amount], Invoiced, due 2026-11-13 (unpaid due to bank recall).
+Chris | SOW2 / EOY | 2 short form videos | [amount]USD | Invoiced / Draft Review | Draft submitted Dec 17, go-live target Dec 20.
+Chris | November rerun | 2 short videos across platforms, 90 days paid usage | [amount]USD | Signed / Price Agreed | Agreement signed Nov 20.
 
-HOW THEY WORK: Briefs and scripts use a specific template. Promo code is CHRIS50 and Runway MAX plus credits code is F58D85A00D0D2836. Content requirements: mention Runway early in your own voice without scripted reads or AI voiceovers; say Runway, never Runway ML or Runway AI; show Runway on screen with prompts and final outputs, uploading a reference image of the product or logo when prompting; follow a Hook to Problem to Solution to CTA structure ending with Comment keyword and I will DM you the code; use current logo from runway.com/brand-guidelines; show Runway helping people work faster or do more, never replacing anyone's job. There is no exclusivity on the campaign.
+HOW THEY WORK: Brief and script template provided via Google Docs. Promo code CHRIS50, fresh Runway MAX plus credits code F58D85A00D0D2836. Requirements: mention Runway early in own voice, never say Runway ML or AI, show Runway on screen with prompts and final outputs, upload reference image of product or logo when prompting, follow Hook, Problem, Solution, CTA structure ending with Comment keyword and I will DM you the code, use current logo from runway.com/brand-guidelines, show Runway helping people work faster or do more never replacing jobs. Drafts reviewed via Frame.io.
 
-WATCH OUT: Bank details were entered incorrectly on our side for the October payment, requiring a Wise recall and beneficiary name mismatch return of funds.
+WATCH OUT: Bank details error on initial transfer led to payment recall.
 
-OPEN NOW: Waiting on brand: to provide Runway AI account access for noocaptools@gmail.com, clarify the video/script count, respond regarding invoice INV-007, and confirm payment recall status.
+OPEN NOW: Waiting on brand: to review the first draft video, provide Runway AI account access for noocaptools@gmail.com, clarify video and script count, update on invoice INV-007 payment, and confirm payment recall status for INV-001.
 
 
 ## Links

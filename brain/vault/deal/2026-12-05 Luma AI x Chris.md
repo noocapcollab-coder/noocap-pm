@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Submitted
-Last brand reply 2026-12-12, our last reply 2026-12-16.
+Stage: Approved
+Last brand reply 2026-12-17, our last reply 2026-12-17.
 AGREED:
 Rate: not known yet
 Deliverables: not known yet
@@ -21,13 +21,14 @@ HISTORY:
 2026-12-12 us: Sent the cut of video 2 for review
 2026-12-12 brand: Acknowledged receipt of the video and stated they will share it with their team for review and approval
 2026-12-16 us: Followed up on the video review
+2026-12-17 brand: Approved the video, provided tracking link, publishing instructions, and requested live links and screenshots after publishing
 
 BILLING:
 Billing details: on file
 Invoice status: not yet
 
 OPEN NOW:
-Waiting on brand: Review and approve the video
+We owe: Render CTAs and post the video
 
 ## Links
 - [[Chris]]

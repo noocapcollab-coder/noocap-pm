@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_jumpspeak_brand", "label": "Jumpspeak", "file_type": "concept", "source_file": "brands/jumpspeak.md", "_origin": "semantic"}], "edges": [{"source": "brands_jumpspeak_brand", "target": "chris", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/jumpspeak.md", "_origin": "semantic"}], "hyperedges": []}

@@ -5,28 +5,23 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Higgsfield / Higgsfield.AI offers AI video generation and related tech. They come to us directly through their IM team, and also work through separate agencies such as AIFY MEDIA.
+WHO: Higgsfield/Higgsfield.AI is an AI video platform. They come to us directly and also operate through an agency called AIFY MEDIA.
 
-CONTACTS: Higgsfield IM Team writes from higgsfield.ai@jeevmedia.net. Thread CC includes collab@automateaiconsulting.com.
+CONTACTS: Higgsfield IM Team, higgsfield.ai@jeevmedia.net, brand. collab@automateaiconsulting.com, copied. Chris, thechriscordero, creator. Lindsay, creator.
 
 DEALS:
-Higgsfield x Lindsay | 1 Instagram Reel and DM automation | [amount]USD | Posted | Dates not confirmed
-Higgsfield x Lindsay | 1 Instagram Reel + Link in bio for 7 days | [amount]USD | Paid | Paid 2026-10-15
-Higgsfield x Lindsay | Deliverables and rate not known yet | Posted | Channel WhatsApp | Dates not known yet
-Higgsfield x Lindsay | 1 video | Deliverables: 1 video, rate not known yet | Posted | Channel WhatsApp | Dates not known yet
-Higgsfield x Chris | Short drama greenscreen video | Rate not known yet | Posted | Channel WhatsApp | Dates not known yet
-Higgsfield x Chris | Deliverables and rate not known yet | Posted | Channel WhatsApp | Dates not known yet
+Higgsfield x Lindsay | Deliverables: 1 video | Stage: Posted
+Higgsfield x Lindsay | Deliverables: 1 video | Stage: Posted
+Higgsfield x Chris | Deliverables: Short drama greenscreen video | Stage: Posted
+Higgsfield x Chris | Stage: Posted
+Higgsfield.AI x Lindsay | Rate: [amount] | Deliverables: 1 Instagram Reel and DM automation | Stage: Posted
+Higgsfield x Lindsay | Rate: [amount] | Deliverables: 1 Instagram Reel + Link in bio for 7 days | Stage: Paid | Paid: 2026-10-15
 
-HOW THEY WORK: Campaigns may require portal submission, link uploads, or direct messaging automation. Submitting incorrectly through a portal can make a campaign ineligible for payment. Some campaigns are handled directly with Higgsfield while others are managed through separate agencies like AIFY MEDIA. Brand shared an invoice template.
+HOW THEY WORK: Briefs are received via email or WhatsApp. Campaigns may require portal submission or live link uploads. A fixed rate of [amount]USD per campaign was agreed for Lindsay. Brand provided an invoice template.
 
-WATCH OUT: Campaigns can be rendered ineligible for payment if submitted incorrectly through their portal instead of following the correct process. AIFY MEDIA is a separate agency from Higgsfield, and Higgsfield will not provide introductions to them if we have prior contact.
+WATCH OUT: Campaigns may be ineligible for payment if submitted through portals incorrectly. Higgsfield and AIFY MEDIA are separate agencies; Higgsfield will not provide introductions to AIFY MEDIA, so we must reach out to AIFY MEDIA directly if needed.
 
-OPEN NOW:
-Higgsfield x Lindsay: We owe Rudraksh finishing the script as per deal notes.
-Higgsfield x Lindsay: We owe a script draft from Rudraksh.
-Higgsfield x Chris: We owe Rudraksh writing the script.
-Higgsfield x Chris: We owe Rudraksh writing the script.
-Higgsfield.AI x Lindsay: Waiting on brand introduction to AIFY MEDIA for the ChatGPT and Wan 3.0 campaign, though brand declined and we plan to reach out directly.
+OPEN NOW: We owe script drafts from Rudraksh for Lindsay and Chris. Waiting on brand regarding AIFY MEDIA introduction for the ChatGPT and Wan 3.0 campaign, though brand declined; we plan to reach out directly.
 
 
 ## Links

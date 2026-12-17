@@ -5,26 +5,26 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Teamily AI is a multi-agent AI collaboration platform for managing AI agents in shared workspaces. They work with us through the agency Widely.
+WHO: Teamily AI is a multi-agent AI collaboration platform for managing AI agents in a shared workspace. They work with us through their agency, Widely.
 
-CONTACTS: 
-Evan (evan@withwidely.com): Influencer Marketing Manager at Widely. 
-Alyssa Salazar (alyssa@withwidely.com): Influencer Marketing Manager at Widely.
-All threads must copy noocapcollab@gmail.com.
+CONTACTS: Evan Guang (evan@withwidely.com, evan@getwidely.com) Influencer Marketing Manager, Widely. Alyssa Salazar (alyssa@withwidely.com, alyssa@getwidely.com) Widely. All emails should be signed by the creator's team and addressed to both.
 
 DEALS:
-Lindsay: 45 to 60 second YouTube integration; rate [amount]; stage Negotiating; deadline Dec 31, 2026.
-Brad: Instagram Reel; stage Submitted; campaign requires specific holiday and student offer details in caption.
+Brad: Instagram Reel, stage Submitted, wait for brand review on updated caption and invite link.
+Lindsay: 45 to 60 second YouTube integration, [amount]stage Negotiating, agreed for late December 2026.
 
 HOW THEY WORK: 
-Script approval is required before production. Brand provides detailed feedback on technical accuracy and demo requirements. For demo access, creators must subscribe to Teamily AI Premium using their own account; the cost is reimbursed by the brand alongside the final invoice payment. Instagram captions must include specific hashtags (#Teamily), tag @Teamily, and feature mandatory holiday/student offer details. Creators must use a personal invitation link found in the Credits Center (Invite, Copy Link) for DMs.
+Briefs are provided by the agency. Scripts require deep feedback rounds focusing on specific product features and demonstrating real-world usage. 
+For demos, the brand does not provide company accounts; creators must purchase their own subscription, which is reimbursed with the final invoice payment. 
+Drafts are sent via Frame.io or email attachments. 
+Captions must strictly follow brand templates, including specific mandatory offer language (Holiday and Student discounts), specific hashtags (#Teamily), and brand tags (@Teamily). 
+When sharing invite links in DMs, use the specific personal link generated in the Teamily Credits Center.
 
-WATCH OUT: 
-Do not suggest community promotion without clearing the [amount]extra fee, as the brand expects it to be bundled at a lower rate. Do not use generic terms like "a small business"; the brand requires naming specific real businesses and problems. Ensure all agent updates in demos reflect real triggers (client edits/comments) rather than automatic simulation.
+WATCH OUT: The brand is highly specific about script accuracy regarding how their AI agents function; avoid suggesting features are fully automatic if they require user triggers. Never promise community promotion without clearing the [amount]additional fee.
 
 OPEN NOW:
-Brad: We owe the revised caption including the 60% holiday offer, the [amount]student offer, and the personal invitation link.
-Lindsay: Negotiating stage; we declined the [amount]counteroffer for the integration plus community post and are awaiting the brand's response to proceed at the original [amount]rate for the integration alone.
+Brad: Awaiting brand approval of the updated caption and personal invitation link sent on Dec 17.
+Lindsay: Deal is in negotiation stage; creator has declined community promotion and reiterated the [amount]rate for the integration alone. Awaiting brand confirmation to proceed with the contract.
 
 
 ## Links

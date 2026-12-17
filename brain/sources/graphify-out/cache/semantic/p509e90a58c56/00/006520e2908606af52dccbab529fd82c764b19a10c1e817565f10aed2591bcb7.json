@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_outlevo_brand", "label": "Outlevo", "file_type": "concept", "source_file": "brands/outlevo.md"}], "edges": [{"source": "brands_outlevo_brand", "target": "lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/outlevo.md"}], "hyperedges": []}

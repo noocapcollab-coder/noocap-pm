@@ -5,27 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO
-AI Inspo is an AI-powered product and video creation tool (beta version at pre.ai-inspo.com, official website at www.ai-inspo.com). They come to us directly.
+WHO: AI Inspo, an AI video creation tool. They come to us directly.
 
-CONTACTS
-Jessie, business@vivavideotech.com, AI Inspo Team, signs as Jessie, must be copied.
-Collab Oration, collab@buildroom.ai, agency/internal team, must be copied.
+CONTACTS: Jessie from the AI Inspo Team, writes via business@vivavideotech.com, signs as Jessie. We must copy collab@buildroom.ai and reply to all.
 
-DEALS
-Duncan, one Instagram reel collab post with AI Inspo official account plus DM, cross post on Facebook and TikTok, [amount]Script Approved, stage: paused awaiting platform fixes, dates: none agreed.
+DEALS: Duncan | One Instagram reel (collab post with AI Inspo official account) plus DM, cross post on Facebook and TikTok | [amount]USD | Stage: Script Approved | Dates: Product updates expected by December 29, 2026.
 
-HOW THEY WORK
-Product sign-up requires registering on their website and providing an account ID starting with 4 so they can add testing credits.
-Script preparation is done based on their production guide and materials.
-Script approval is required before filming.
-Videos must feature viral UGC recreation, a low-cost UGC creation hook, and show removing subtitles from original reference videos.
+HOW THEY WORK: They require registration on their website (https://www.ai-inspo.com/) with an account ID starting with 4 so they can add testing credits. We write scripts based on their production guide, send them for review, make revisions if needed, and wait for their confirmation before filming due to platform updates. Payment info and full legal name are collected for contract signing.
 
-WATCH OUT
-Do not start video production until the brand explicitly confirms that platform issues are fixed and gives the go-ahead.
+WATCH OUT: Do not start video production until they confirm the platform updates are finished and give the green light.
 
-OPEN NOW
-Waiting on the brand to notify us when platform issues are fixed and video production can begin.
+OPEN NOW: Waiting on brand to complete product updates by December 29 and confirm when production can proceed.
 
 
 ## Links

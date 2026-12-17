@@ -3,30 +3,30 @@
 Brand. Works with creators: [[Duncan]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: HubSpot, a CRM platform. They come to us through their agency, Red Thread.
+WHO: HubSpot, software product for inbound marketing, sales, and customer service, coming to us through agency Redthread (Redthread.co).
 
 CONTACTS:
-Joe Stratton, joe@redthread.co, agency (Red Thread)
-Piers Moore, piers@redthread.co, agency (Red Thread)
-Copy on all emails: collab@buildroom.ai
+Piers Moore, piers@redthread.co, Redthread, signs, must be copied.
+Joe Stratton, joe@redthread.co, Redthread, must be copied.
 
 DEALS:
-HubSpot x Duncan: one dedicated sponsored video plus two Instagram Story frames, [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames), Submitted, agreement reached Nov 2026.
+HubSpot x Duncan: one dedicated sponsored video plus two Instagram Story frames, [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames), stage Approved, dates not known yet.
 
 HOW THEY WORK:
-Send contracts and scripts via email thread.
-Product access email: noocaptools@gmail.com
-First draft review via Frame.io link.
-CTA: upcoming webinar link (https://offers.hubspot.com/startups/chatgpt-pipeline).
+Draft contract sent via Google Docs link with option for 2x story frames.
+Script review done via email thread.
+First draft sent via Frame.io link (https://f.io/Ggo1nUg6).
+CTA uses a specific webinar link provided by the brand (https://offers.hubspot.com/startups/chatgpt-pipeline).
+Product access provided via noocaptools@gmail.com.
 
 WATCH OUT:
-None noted yet.
+None listed.
 
 OPEN NOW:
-Waiting on brand: Client review and final sign-off on the first draft video (Joe stated video is spot on, waiting for internal meeting update).
+Waiting on brand (Piers Moore / Joe Stratton): Decision on when the content will go live due to client internal review pushing the campaign back.
 
-## Deal with [[Duncan]] (Submitted, opened 2026-11-20)
-Last brand reply 2026-12-14, our last reply 2026-12-14.
+## Deal with [[Duncan]] (Approved, opened 2026-11-20)
+Last brand reply 2026-12-17, our last reply 2026-12-17.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames
@@ -47,12 +47,13 @@ HISTORY:
 2026-12-04 brand: Requested to use the upcoming webinar link as the CTA
 2026-12-04 us: Sent the first draft video for brand review
 2026-12-14 brand: Stated video is spot on and client is reviewing internally with an update expected after their meeting tomorrow
+2026-12-17 brand: Provided update that content is fine, but client internal review is pushing the campaign back and they are waiting on a go-live decision
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Client review and final sign-off on the first draft video.
+Waiting on brand: Decision on when the content will go live.
 
 ## Inbound leads
 - Deliverables: 1x 60s YouTube Integration video · Contact Name: Yoswar · Next Step: Replied 2026-10-26, waiting on the brand · Platforms: YouTube · Last Our Email: 2026-10-26 · Last Brand Email: 2026-10-25 · Thread Subject: HubSpot x Chris Cordero - PAID Campaign · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: contacto@raykon.store

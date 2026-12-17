@@ -4,7 +4,7 @@ Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
 - Contact Name: Nick · Next Step: None (not a brand deal lead) · Platforms: Instagram · Last Brand Email: 2026-12-07 · Thread Text: From: "Nick" <nick@dashpad.ai>
-Date: 2026-12-07T18:00:00.000Z
+Date: 2026-12-07
 
 Hi Chris,
 

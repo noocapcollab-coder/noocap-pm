@@ -18,7 +18,6 @@ Dreamina x Chris | 1 video posted on Instagram (Unlimited Seedance campaign) | [
 Dreamina x Chris | Pre-made videos, 7-day one link, 60-day ad code | [amount] | Paid | Published Oct 2026, paid Nov 28, 2026.
 
 HOW THEY WORK:
-For Katlas Media campaigns, review the brief (such as the Unlimited Seedance brief; ask the Ops Manager for the brief link and its access). Filming can proceed without a script if specified; send draft cuts via Frame.io for review before publishing.
 Required elements for the Unlimited Seedance campaign include displaying the campaign logo in the top-right corner for about 5 seconds at the beginning and end, adding specific voiceover and subtitle lines when requested, using the provided tracking link, and including exact hashtags: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner.
 Invoices must be raised through Stripe and must include mandatory compliance details when required by their finance team, such as Bill To company name and address, publishing date, publishing account, publishing link, and full payee information.
 

@@ -4,7 +4,7 @@ type: lead
 Deliverables: 1 short-form video
 Next Step: No action needed; deal declined by brand due to budget.
 Platforms: Instagram, TikTok
-Last Our Email: 2026-12-16
+Last Our Email: 2026-12-17
 Last Brand Email: 2026-12-16
 Thread Subject: sponsored video
 Status: Lost

@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A date in an email to a brand is the brand's own date, not the IST date
+When: An email to a brand names the day they sent something or a day something happens, and the brand is in the US or Europe
+Do: Write the day as it was for the brand (their email's own date, or New York time when unsure)
+Never: Never copy the IST date from the deal history into a brand email: a US evening email is already 'tomorrow' in IST
+Seen 1 time(s). Source: System check.
 ## Chase a cut or script awaiting approval even while the brand says it is with their team
 When: A follow-up on a video or script we sent for approval, after the brand said they are sharing it with their team or client
 Do: Send the gentle check-in every 3 days until they approve, ask for changes or give the go-ahead to post
@@ -33,10 +38,10 @@ Do: Address it To the brand person whose email approved the script and greet tha
 Never: Never send it To the deal's billing or payments address while greeting someone else, and never leave the approver off the email
 Seen 1 time(s). Source: System check.
 ## A brand saying it will come back to us needs no reply
-When: The brand's newest email only tells us an update is coming ("they have a meeting tomorrow so I will have an update for you then", "if the client decides to move forward I'll get back to you") and asks nothing, sends nothing and gives no notes
+When: The brand's newest email only tells us an update, its review, its feedback or the payment is coming ("they have a meeting tomorrow so I will have an update for you then", "once our updates are done by December 29 I'll review everything and get back to you with any revisions", "the payment will be completed within this week") and asks nothing, sends nothing and gives no notes
 Do: Write nothing. Note what they said in Deal Memory, set Next Action to waiting on the brand until the time they named, and chase only once that time has passed
-Never: Never draft a reply that only thanks them and says we're ready or we'll wait, and never send it to Harsh as a Needs-you reply
-Seen 1 time(s). Source: System check.
+Never: Never draft a reply that only thanks them and says we're ready or we'll wait, never send it to Harsh as a Needs-you reply, and never read a promise of future feedback as script or cut notes: no writer or editor ping, no card at 4.8 or 8, no 'passed your notes' ack
+Seen 3 time(s). Source: System check.
 ## An automated no-reply address is never the To
 When: The newest message in a deal's thread is an automated notice from a no-reply address ("this address cannot receive messages, write to community@...")
 Do: Send the next email To the deal's real brand contact and copy the address the notice names; take the no-reply address out of the deal's Thread CC

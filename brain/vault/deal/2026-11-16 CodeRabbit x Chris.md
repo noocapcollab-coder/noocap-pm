@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Paid
-Last brand reply 2026-12-15, our last reply 2026-12-15.
+Last brand reply 2026-12-17, our last reply 2026-12-17.
 AGREED: [amount]; 1 short-form video (Instagram Reel/TikTok) with 2 months of ad rights, paid partnership label and partnership ad code; net 15 payment terms.
 
 HISTORY:
@@ -20,11 +20,12 @@ HISTORY:
 2026-12-09 brand stated net 15 payment SLA and re-sent billing details.
 2026-12-12 brand sent a Ramp tax invite, us asked for a resend or direct link, and brand resent the invite.
 2026-12-15 us confirmed receipt of payment, and brand requested the Reel insights screenshot.
+2026-12-17 us acknowledged the insights request and brand followed up for the screenshot.
 
 BILLING: Brand provided billing details (DevTools Global LLC, invoice@devtoolsacademy.com, 8990 Kirby Dr, 2nd Floor, Houston, Texas 77054, United States). Invoice status: paid in full through Stripe ([amount]of the [amount]fee), no balance is due.
 
 OPEN NOW: Brand requested the Reel insights screenshot.
-We owe:
+We owe: Share the Reel's insights screenshot
 
 ## Links
 - [[Chris]]

@@ -3,7 +3,7 @@ type: brand
 ---
 # Polsia
 
-Brand. Works with creators: [[Emtech]], [[Chris]].
+Brand. Works with creators: [[Emtech]].
 ## Brand wiki (from every email with them)
 WHO: Polsia is an AI co-founder platform that automates business operations including market research, code shipping, and growth experiments. They contact us directly through their founder Jeddi Mees.
 
@@ -19,5 +19,4 @@ OPEN NOW: Nothing pending. Deal complete and paid in full.
 
 
 ## Links
-- [[Chris]]
 - [[Emtech]]

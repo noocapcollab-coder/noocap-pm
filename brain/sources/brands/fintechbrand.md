@@ -4,7 +4,7 @@ Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
 - Contact Name: Jack · Next Step: New brand: management to reply with pricing · Last Brand Email: 2026-12-02 · Thread Text: From: "Jack Pilcher" <jack@makerrmediahub.com>
-Date: 2026-12-02T17:04:09.000Z
+Date: 2026-12-02
 
 Hey Chris,
 Just bumping this. Even a rough range for Q1 would help us put the plan together.

@@ -8,7 +8,7 @@ Platforms: TikTok
 Last Our Email: 2026-12-03
 Deal: 1 linked
 Last Brand Email: 2026-12-16
-Thread Text: From: may@atoms.dev
+Thread Text: From: xiaohua su <may@atoms.dev>
 
 ## Links
 - [[Atoms]]

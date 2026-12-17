@@ -13,10 +13,10 @@ Do: Treat it as not about the deal unless its subject names the deal's brand or 
 Never: Match a newsletter to a deal by sender address alone, or set 'Waiting on us: <brand> wrote ...' from a marketing email
 Seen 3 time(s). Source: System check.
 ## A reaction with no words asks nothing
-When: A brand answers with only an emoji or reaction (a heart, a handshake, a thumbs up), in any inbox
+When: A brand answers with only an emoji or reaction (a heart, a handshake, a thumbs up, or Gmail's own 'X reacted via Gmail' notice), in any inbox
 Do: Record it in the deal history and leave the deal's Next Action and stage as they were
 Never: Never set 'Waiting on us', flag the deal for Harsh or draft a reply because of a reaction alone
-Seen 1 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Several deals of the same brand on one thread: work goes to the newest working deal, money to the deal that is owed
 When: One Gmail thread carries a finished or paid deal and a newer deal of the same brand (a repeat campaign, a whitelisting inquiry)
 Do: Put change notes, cuts, briefs and questions on the newest deal still in the work; put payment proof and payment talk on the deal that is Posted or Invoiced; never let the brand name alone pick whichever deal comes first

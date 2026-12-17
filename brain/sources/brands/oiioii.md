@@ -40,7 +40,7 @@ OPEN NOW: Waiting on brand: OiiOii's approval, then Vera sends the contract and 
 ## Inbound leads
 - Deliverables: 1 dedicated video + 30-day link in bio + 30-day ads code + usage rights · Next Step: Replied 2026-12-16, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-12-16 · Last Brand Email: 2026-12-16 · Thread Subject: Paid Instagram Collaboration with Oiioii · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: kerianoxinfluence@net.noxinfluencer.com
 - Deliverables: 1 dedicated YouTube video with 30-day paid ad usage · Next Step: No further action needed; deal declined by brand. · Platforms: YouTube · Last Our Email: 2026-12-04 · Last Brand Email: 2026-12-07 · Thread Text: From: winnie <winnie@connect.hicreator.ai>
-Date: 2026-12-07T10:10:17.000Z
+Date: 2026-12-07
 
 Hello,
 

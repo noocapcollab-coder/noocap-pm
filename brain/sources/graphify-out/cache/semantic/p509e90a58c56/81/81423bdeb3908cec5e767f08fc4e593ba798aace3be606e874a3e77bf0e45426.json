@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_czur_brand", "label": "CZUR", "file_type": "concept", "source_file": "brands/czur.md"}], "edges": [{"source": "brands_czur_brand", "target": "lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/czur.md"}], "hyperedges": []}

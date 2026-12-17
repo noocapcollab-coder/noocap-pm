@@ -15,10 +15,11 @@ HISTORY:
 2026-12-09 us followed up on invoice INV-004, and brand replied stating AP needs vendor form for The Build Room Inc.
 2026-12-12 us replied that Vendor Form for The Build Room Inc. was resubmitted and email noocapcollab@gmail.com confirmed.
 2026-12-16 brand confirmed everything is approved for payment in this week's run.
+2026-12-16 us (sent in error by the PM) thanked Delton for approving the video.
 
-BILLING: On file. Invoice status: INV-004 for [amount]is approved for payment in this week's run.
+BILLING: On file. Invoice status: INV-004 for [amount]is approved for payment in this week's run, not paid yet.
 
-OPEN NOW: We owe: Render CTAs and post the video, then provide the live link to the brand.
+OPEN NOW: Waiting on brand: the payment in this week's run. Nothing owed to the brand by email.
 
 ## Links
 - [[ChatGPT]]

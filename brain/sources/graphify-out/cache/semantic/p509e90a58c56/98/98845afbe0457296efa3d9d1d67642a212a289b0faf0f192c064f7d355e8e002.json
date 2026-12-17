@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_owled_brand", "label": "OWLED", "file_type": "concept", "source_file": "brands/owled.md"}], "edges": [{"source": "brands_owled_brand", "target": "chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/owled.md"}], "hyperedges": []}

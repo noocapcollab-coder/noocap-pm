@@ -1,6 +1,6 @@
 # Polsia
 
-Brand. Works with creators: [[Emtech]], [[Chris]].
+Brand. Works with creators: [[Emtech]].
 
 ## Brand wiki (from every email with them)
 WHO: Polsia is an AI co-founder platform that automates business operations including market research, code shipping, and growth experiments. They contact us directly through their founder Jeddi Mees.
@@ -35,6 +35,3 @@ Polsia Inc., 691 Mill Street, Apt 804, Los Angeles, CA 90021. First invoice [amo
 
 OPEN NOW:
 Nothing pending. Deal complete.
-
-## Inbound leads
-- Deliverables: 1 Instagram Reel · Next Step: Wait for brand to confirm if the expedited terms and pricing ([amount]+ [amount]for rush delivery) work for them · Platforms: Instagram · Last Our Email: 2026-10-06 · Follow-ups: 3 · Last Brand Email: 2026-09-26 · Thread Subject: Collaboration Opportunity – Polsia x thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: clarkecl@creators-heekentertainmentapp.com

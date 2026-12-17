@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-YouTube Short: 21,233 views, 696 likes, 81 comments, 0 shares, 0 saves.
+YouTube Short: 21,350 views, 698 likes, 80 comments, 0 shares, 0 saves.
 
 ## Links
 - [[Valeri - what performs]]

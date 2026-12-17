@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-12-12, our last reply 2026-12-14.
+Last brand reply 2026-12-17, our last reply 2026-12-17.
 AGREED: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Rate, usage rights, payment terms, and agreed dates are not specified in the deal fields.
 
 HISTORY:
@@ -16,10 +16,12 @@ HISTORY:
 2026-12-11 brand: Asked to confirm if we wanted Luma AI credits added to that account.
 2026-12-13 us: Confirmed we want Luma AI credits added to noocaptools@gmail.com.
 2026-12-14 us: Sent the video cut for review.
+2026-12-17 brand: Approved the video, provided the tracking link, and outlined publishing steps.
+2026-12-17 us: Acknowledged video approval and stated we will post it and share live links.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the submitted video.
+OPEN NOW: We owe: publish the content and share the live links, automation screenshot, bio link confirmation, and Partnership Ad Code.
 
 ## Links
 - [[Lindsay]]

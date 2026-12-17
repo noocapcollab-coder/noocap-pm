@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-15, our last reply 2026-12-14.
+Last brand reply 2026-12-17, our last reply 2026-12-14.
 AGREED: rate: [amount]; deliverables: 1 dedicated video published on Instagram Reels, TikTok, and Facebook; usage rights: not specified; payment terms: full [amount]on a PayPal invoice after the video goes live (to contract email with company title and video link), paid within 3 working days of the invoice; agreed dates: campaign publishing deadline extended to December 15.
 
 HISTORY:
@@ -16,10 +16,11 @@ HISTORY:
 2026-12-14 us: Sent the revised cut addressing points 3 and 4 for brand review.
 2026-12-14 brand: Acknowledged receipt of updated cut and requested cover image and caption.
 2026-12-15 brand: Sent final video file, cover image, caption, and publishing instructions.
+2026-12-17 brand: Sent a reminder to publish the video for December 16 to 17.
 
 BILLING: not yet
 
-OPEN NOW: We owe: publish the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube for December 16 to 17.
+OPEN NOW: We owe: publish the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube.
 
 ## Links
 - [[Duncan]]

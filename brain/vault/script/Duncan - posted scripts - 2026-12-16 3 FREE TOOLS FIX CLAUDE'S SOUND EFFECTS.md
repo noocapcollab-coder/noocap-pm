@@ -11,6 +11,7 @@ So here's the deal. Claude can't hear, so Earshot listens for it, with 900+ buil
     CTA:
 Comment SOUND and I'll send you all three links plus access to my community.
     CAPTION CHECK (Claude, Dec 14): Earshot's 900+ sounds checks out (922 designs). I couldn't confirm "592,000 sound effects in Freesound", "40,000 followers" or "13,000+ people" in the community (another card says over 5,000), so the copy leaves all three numbers out. Please check the voiceover.
+    AUTO-POST HELD (Dec 16, 11:40 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags unverified numbers in the voiceover (592,000 Freesound sounds, 40,000 followers, 13,000+ community members). Once Harsh clears it, reset TikTok Status and YouTube Status to "To post".
 
 ## Links
 - [[Duncan]]

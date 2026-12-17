@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A reel shared on WhatsApp is added once, by one run, into a slot no other reel is using
+When: Pratham shares several reels a few seconds apart, so overlapping bursts reach the PM in parallel runs
+Do: Claim the links in the chat before downloading; only the run whose claim is first handles a link. Take an NA slot by writing the title and link first, read it back, and move to the next slot if another reel is on it. Stay quiet about a reel another run filled minutes ago
+Never: Never answer 'Already on the board' for a reel the PM itself added a moment ago, never let two runs write into one NA card, and never let one reel take two slots
+Seen 1 time(s). Source: Harsh correction.
 ## A line from the brief's video guide is direction for the script, not a question for Harsh
 When: A brief or brief update holds a content guide with sample lines, hooks or questions the viewer asks ("Pose the exact question viewers ask themselves: How do I actually [ACHIEVE GOAL]?")
 Do: Pass the whole guide to the script writer with the brief, and ask Harsh only about questions the brand puts to us (a date, an account email, a decision)

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_clawnest_brand", "label": "ClawNest", "file_type": "concept", "source_file": "brands/clawnest.md"}], "edges": [{"source": "brands_clawnest_brand", "target": "lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/clawnest.md"}], "hyperedges": []}

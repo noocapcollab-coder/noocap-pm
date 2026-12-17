@@ -3,24 +3,35 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: CapCut promotion agency campaigns. Brands come to us through agencies GrowMaxValue and GlobeInflu.
+WHO
+CapCut is a video editing app and plugin. We work with them directly for Lindsay and Chris, and through agencies for others: GrowMaxValue Inc (or GrowMaxVlue Inc) handles Lindsay and Chris, Mediacube Worldwide Ltd handles Duncan, and GlobeInflu handles Brad.
 
-CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, agency GrowMaxValue; Mia Brown, mia.brown@growmaxvalue.com, agency GrowMaxValue; Alisa, alisa@globeinflu.com, agency GlobeInflu; Victoria Ev, victoria@mediacube.io, agency Mediacube. CC collab@automateaiconsulting.com, collab@chriscordero.net, collab@buildroom.ai, alilar@mediacube.io. Sign as Lindsay's Team, Chris's Team, Duncan's Team, or Brad's Team.
+CONTACTS
+Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency for Lindsay. Signs as Sophie or Lindsay's Team. CC: collab@automateaiconsulting.com.
+Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency for Chris. Signs as Mia Brown | BD GrowMaxValue Agency.
+Victoria Ev, victoria@mediacube.io, Mediacube for Duncan. CC: collab@buildroom.ai, alilar@mediacube.io. Signs as Victoria or Victoria Ev.
+Alisa, alisa@globeinflu.com, GlobeInflu agency for Brad. Signs as Alisa / Business Development Manager.
 
-DEALS:
-CapCut x Lindsay: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, [amount]total. Invoiced.
-CapCut x Chris: 3 short-form videos, [amount]total. Invoiced.
-CapCut x Duncan: 1 short-form video with 3-month ad code, [amount]total. Invoiced.
-CapCut x Brad: CapCut x ChatGPT workflow videos, 3 videos, [amount]per video ([amount]total). Submitted.
+DEALS
+CapCut x Lindsay: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, [amount]total. Stage: Invoiced ([amount]invoice sent for two published videos). Script approval before filming, up to 2 revisions, published within 3 days of approval, 60-day ad code authorization per video.
+CapCut x Chris: 3 short-form videos, [amount]total. Stage: Invoiced ([amount]invoice sent/paid for two videos; third video in script/revision stage).
+CapCut x Duncan: 1 short-form video with 3-month ad code, [amount]([amount]paid, [amount]invoiced). Stage: Invoiced. Published October 30, 2026.
+CapCut x Brad: 3 short-form CapCut x ChatGPT workflow videos, [amount]per video ([amount]total). Stage: Submitted (revised video cut round 2 submitted December 15, 2026).
 
-HOW THEY WORK: Script approval needed before filming. Up to 2 revisions. Drafts reviewed via Frame.io. Videos published within 3 days of approval. Ad code authorization per video. Always use official CapCut and GPT logos, avoid outdated versions like the old green GPT logo. Use blue or white for subtitles, avoid yellow.
+HOW THEY WORK
+Deliverables require strict script approval before filming. Revisions are reviewed via Frame.io or email links. Specific branding rules apply: use official CapCut and GPT logos (avoid outdated ones like the old green GPT logo), avoid showing ChatGPT too early in hooks to prevent viewers thinking ChatGPT made the edits, show actual real-life footage or screen recordings of workflows rather than plain AI clips or animations, include full installation and operation paths, and follow subtitle color rules (e.g., use blue or white, avoid yellow). For titles and thumbnails, exact requirements must be met (e.g., must include Zeely AI review in title/thumbnail for Duncan, specific CapCut partnership disclosure in title for Chris). Invoices must include full company info and payment details in text format (no QR codes or links).
 
-WATCH OUT: Do not use animations as substitutes for real tutorial demonstrations. Do not start directly with ChatGPT in the hook. Do not use phrasing like now you can use CapCut inside ChatGPT to edit your video. Invoices must include both parties company info and payment details in text format.
+WATCH OUT
+Never use QR codes or links on invoices for Mediacube as their finance team rejects them. Never start hooks directly with ChatGPT to avoid shifting focus away from CapCut. Never use yellow subtitles when blue or white is specified. Never use old logos. Do not mix up agency contacts or campaigns across creators.
 
-OPEN NOW: Waiting on brand response regarding screen recordings or raw footage for Lindsay third video revision. Rudraksh revising Chris script based on brand latest feedback. Awaiting 1,000 final payment or proof of payment for Duncan Invoice INV-003. Waiting on brand review of Brad revised video cut.
+OPEN NOW
+Lindsay: We owe a response to Sophie's VPN suggestion and membership offer for the third video revisions.
+Chris: Rudraksh is revising the script based on the brand's latest feedback.
+Duncan: Waiting on Mediacube to provide payment confirmation or transfer receipt for the final [amount].
+Brad: Waiting on the brand to review the revised video cut (round 2).
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-11-11)
-Last brand reply 2026-12-16, our last reply 2026-12-16.
+Last brand reply 2026-12-17, our last reply 2026-12-16.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video.
 
 HISTORY:
@@ -32,10 +43,11 @@ HISTORY:
 2026-12-16 us sent the first draft of the third video for brand review.
 2026-12-16 brand sent revision notes for the third video draft.
 2026-12-16 us asked the brand to share screen recordings or raw footage due to app availability.
+2026-12-17 brand suggested using a VPN for CapCut access and offered to cover membership costs if needed.
 
 BILLING: Brand has given billing details (GrowMaxValue Inc). Invoice status: [amount]invoice sent, unpaid via bank transfer.
 
-OPEN NOW: Waiting on brand: response regarding screen recordings or raw footage for the third video revision.
+OPEN NOW: We owe: response to the brand's VPN suggestion and membership offer for the third video revisions.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-05)
 Last brand reply 2026-12-15, our last reply 2026-12-15.

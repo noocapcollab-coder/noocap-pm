@@ -16,6 +16,19 @@ Comment YOUTUBE and I'll send you all 11 skills.
     CAPTION CHECK (Claude, Dec 14): I couldn't confirm "21 hook formulas", so the copy says it scores your hooks. The script says the Skool community has "13,000+ people", but Duncan's Squarespace card says "over 5,000 members" in Claude Code Club, so the copy leaves the number out. Please confirm which figure is right before the video posts.
     AUTOPOST HELD (Dec 16, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims "21 hook formulas" and "13,000+ people" in the Skool community, which couldn't be confirmed. Set TikTok/YouTube Status back to "To post" once the video is confirmed 
 
+## 2026-12-17 STOP EDITING VIDEOS IN CLAUDE: 3 FREE EDITORS
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Stop editing videos in Claude. Seriously. Every tiny fix forces a full restart, and there are three free editors that solve this.
+    Hook 2:
+Editing videos in Claude is literally the worst way to do it, and these three free editors fix the biggest problem nobody talks about.
+    Body:
+So here's the deal. When Claude edits your video in one pass, you can't see anything until the final export, and one small change means starting over, so the fix is giving Claude a better place to work. OpenFilm lets you watch the video come together as Claude builds it, so you can grab any clip and drag it where it belongs. HyperFrames from HeyGen, with 77,000 stars, is a free studio for Claude's motion graphics, and every tweak you make by hand saves straight into the project. And OpenChatCut puts Claude on a real timeline, adding captions and cutting pauses while you keep the final say. Pretty freaking cool.And if you just connect SelfScale to Claude, it picks ideas, writes the content, edits your videos and publishes them once you approve, then learns from how every post did, so it basically does all the heavy lifting for you.
+    CTA:
+Comment SCALE and I'll send you all three plus how to hook them into Claude.
+    CAPTION CHECK (Claude, Dec 14): the script says HyperFrames has 77,000 stars, but earlier counts on other cards were nearly 90,000, so the copy leaves the number out. I couldn't pin down a single "OpenFilm" repo (several share the name), so the guide says the exact link comes in the DM. Please confirm the OpenFilm link.
+    AUTOPOST HELD (Dec 17, 5:40 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims HyperFrames has 77,000 stars, which conflicts with the nearly 90,000 on other cards, and the OpenFilm link is still unc
+
 ## 2026-12-16 3 FREE TOOLS FIX CLAUDE'S SOUND EFFECTS
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -27,6 +40,7 @@ So here's the deal. Claude can't hear, so Earshot listens for it, with 900+ buil
     CTA:
 Comment SOUND and I'll send you all three links plus access to my community.
     CAPTION CHECK (Claude, Dec 14): Earshot's 900+ sounds checks out (922 designs). I couldn't confirm "592,000 sound effects in Freesound", "40,000 followers" or "13,000+ people" in the community (another card says over 5,000), so the copy leaves all three numbers out. Please check the voiceover.
+    AUTO-POST HELD (Dec 16, 11:40 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags unverified numbers in the voiceover (592,000 Freesound sounds, 40,000 followers, 13,000+ community members). Once Harsh clears it, reset TikTok Status and YouTube Status to "To post".
 
 ## 2026-12-15 CREATOROS TURNS CLAUDE INTO YOUR CREATIVE DIRECTOR
 Type: PERSONAL. Creator: [[Duncan]].
@@ -174,19 +188,4 @@ Comment AGENCY and I'll send you the repo link.
     TikTok: sent via Zernio (post id 6b1c4223c6918bc527d98c18). Zernio shows it published but hasn't returned the TikTok link yet, so TikTok Status is left as is and the next run will check this post instead of posting again.
 YouTube: not posted because the HOOK-A folder only has TIK-TOK.mp4 and INSTAGRAM.mp4, with no YouTube .mp4. YouTube Status set to Failed. Add the YouTube file and reset YouTube Status if it should go out.
 
-### Posted (12 
-
-## 2026-12-12 CLAUDE SKILL KILLED GAME STUDIO
-Type: PERSONAL. Creator: [[Duncan]].
-On Screen Text:
-Your own game studio inside Claude
-    Hook 1:
-A new GitHub repo drops you a full 49-person game studio for free, a project boss, artists, QA testers, every one of them running inside Claude.
-    Hook 2:
-You can now build entire video games with Claude, and this free GitHub repo gives you a 49-agent game studio to do it.
-    Body:
-So here's the deal. It is called an AI game studio, 42,000 stars already, and inside the repo are 49 specialist agents that each hold down one real job. One acts as your project boss and maps the whole build. Artists then lay out the world piece by piece, roads first, then cars, then your main character. A full team of QA testers inside the repo plays the build and hunts every bug before you ever load it up. You literally type something in, like build me a superhero action game set in a full open world, and 49 agents handle the rest. Pretty freaking cool.
-    CTA:
-Comment STUDIO and I'll send you the repo link.
-    CAPTION CHECK (Claude, Dec 11): the script says 42,000 stars, but recent counts were around 37,000 to 39,000, so the copy says "tens of thousands". I also softened "type build me an open-world superhero game and 49 agents handle the rest", since you still steer it and the art has to be made separately. Please check the voiceover.
-    AUTO-POST HELD (Dec 13, 02:05 IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags a factual problem in the voiceover (42,000 stars vs about 37,000–39,000). Set TikTok/YouTube Status back to "To post" once the video is confirmed or fixed.
+### Posted (12

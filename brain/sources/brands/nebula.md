@@ -4,7 +4,7 @@ Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
 - Deliverables: 30–60 second video demonstrating Nebula AI harness product · Contact Name: Agent · Next Step: New brand: management to reply with pricing · Platforms: YouTube Shorts · Last Brand Email: 2026-12-03 · Thread Text: From: "Agent Labs via Nebula" <agent-labs@nebula.me>
-Date: 2026-12-03T22:40:24.000Z
+Date: 2026-12-03
 
 Hey, I'm Safi. I'm recruiting creators for Nebula (nebula.gg) ahead of launch.
 

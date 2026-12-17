@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-16, our last reply 2026-12-16.
+Last brand reply 2026-12-17, our last reply 2026-12-16.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video.
 
 HISTORY:
@@ -14,10 +14,11 @@ HISTORY:
 2026-12-16 us sent the first draft of the third video for brand review.
 2026-12-16 brand sent revision notes for the third video draft.
 2026-12-16 us asked the brand to share screen recordings or raw footage due to app availability.
+2026-12-17 brand suggested using a VPN for CapCut access and offered to cover membership costs if needed.
 
 BILLING: Brand has given billing details (GrowMaxValue Inc). Invoice status: [amount]invoice sent, unpaid via bank transfer.
 
-OPEN NOW: Waiting on brand: response regarding screen recordings or raw footage for the third video revision.
+OPEN NOW: We owe: response to the brand's VPN suggestion and membership offer for the third video revisions.
 
 ## Links
 - [[CapCut]]

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_lichtdim24_brand", "label": "LICHTDIM24", "file_type": "concept", "source_file": "brands/lichtdim24.md"}], "edges": [{"source": "brands_lichtdim24_brand", "target": "lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/lichtdim24.md"}], "hyperedges": []}

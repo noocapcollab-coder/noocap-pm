@@ -2,6 +2,13 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-17 VIRAL VIDEOS WITH CLAUDE
+Type: PERSONAL. Creator: [[David Iya]].
+ONSCREEN TEXT: [ SIMILAR TO THE REFERENCE VIDEO]
+10 ANIMATION STYLES
+WITH ONE PROMPT IN CLAUDE
+    Stained glass, paper cutout, neon synthwave, blueprint, watercolor storybook, low-poly 3D, ukiyo-e wave, chalkboard sketch, Game Boy green, and vaporwave.
+
 ## 2026-12-16 7 FREE REPO YOU NEED
 Type: PERSONAL. Creator: [[David Iya]].
 So there are five free GitHub repos blowing up right now that make it really hard for anyone to see what's on your devices, and the first one is already sitting at like 29,000 stars.
@@ -137,17 +144,3 @@ So comment "RING" and I'll get you the install line plus the prompts I'd start w
 
 ### TikTok post failed (7 Dec 2026, 17:10 IST, Hook A)
     Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid (ACCOUNT_DISCONNECTED). Nothing went out. The video (Hook A/Tiktok.mp4), COVER.jpg and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will publish it.
-
-## 2026-12-07 CLAUDE X GEMINI
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Claude still can't create images or watch a video by itself, but you can hook it up to Gemini so it hands both of those jobs off.
-    Hook 2:
-Forget paying for Higgsfield, because if you connect Claude to Gemini it can make your images and your voiceovers for you.
-    Body:
-So you connect Claude Code to Gemini through its API, and it fills two gaps for you. Number one is images, where Claude passes your idea to Nano Banana and you get a few versions back in whatever style you describe. And then number two is audio, because Gemini can turn your script into a voiceover file, so Claude stays the main brain. And then the bonus is connecting SelfScale too, because it finds ideas that are already taking off in your niche and writes the scripts in your voice, which is probably the easiest way to turn your content into clients.
-    CTA:
-So comment "GEMINI" and I'll get you the prompts plus the setup.
-
-### TikTok post failed (Dec 7, 2026, 7:10 PM IST, Hook B)
-    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected and its access token is no longer valid. Reconnect the account in Zernio, then set TikTok Status back to "To post". The Hook B TikTok file, COVER.jpg and the updated caption are all ready.

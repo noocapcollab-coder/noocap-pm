@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_shopify_shopify", "label": "Shopify", "file_type": "concept", "source_file": "brands/shopify.md"}], "edges": [{"source": "brands_shopify_shopify", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/shopify.md"}], "hyperedges": []}

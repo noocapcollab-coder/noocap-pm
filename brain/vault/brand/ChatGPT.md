@@ -5,18 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: ChatGPT is the client, managed by the agency Viral Nation.
+WHO: ChatGPT, sponsored short videos for creators handled through agency Viral Nation Inc. (Address: 2680 Skymark Ave, Unit 400, Mississauga, ON L4W 5L6).
 
-CONTACTS: Delton Alves (dalves@viralnation.com) is the Invoicing Specialist. Michael Valore (mvalore@viralnation.com), D. Liang (dliang@viralnation.com), Ashay Desai (adesai@viralnation.com), J. McGhee (jmcghee@viralnation.com), and Banks Burkart (bburkart@viralnation.com) are also on the account team. Copy all on relevant threads. Collab@buildroom.ai is the designated address for payments.
+CONTACTS: Delton Alves dalves@viralnation.com Invoicing Specialist, Michael Valore mvalore@viralnation.com, David Liang dliang@viralnation.com, Ashay Desai adesai@viralnation.com Account Manager, Joseph McGhee jmcghee@viralnation.com, Banks Burkart bburkart@viralnation.com. CC collab@buildroom.ai. Sign as Duncan's Team / NoCap Team.
 
-DEALS: 
-Duncan Rogoff x Switch to ChatGPT: 1 video, [amount]USD, Invoiced, posted status pending.
+DEALS: ChatGPT x Duncan: one video, [amount], Invoiced, deal active around late 2026.
 
-HOW THEY WORK: Payments are processed through a third party service called Trolley. All vendors must complete a specific Google Vendor Form for The Build Room Inc. to trigger the Trolley invitation email. Invoices should be sent to the brand point of contact.
+HOW THEY WORK: Payments and vendor onboarding are processed through Trolley service using a Google Vendor Form. Vendor forms must be submitted under the corporate entity name (The Build Room Inc., not individual creators). Setup/invitation emails go to noocapcollab@gmail.com.
 
-WATCH OUT: Do not submit invoices or vendor forms under the creator's individual name; ensure all documentation is under The Build Room Inc. to avoid processing delays. Always confirm that the Vendor Form has been submitted specifically for the agency entity.
+WATCH OUT: Do not submit vendor forms under individual creator names; they require the corporate entity name (The Build Room Inc.). Do not confuse payment runs or video approvals.
 
-OPEN NOW: We owe the brand the rendering of CTAs, posting of the video, and the provision of the live link to the brand.
+OPEN NOW: Waiting on the brand to release the payment in this week's payment run. Nothing is owed to the brand by email.
 
 
 ## Links

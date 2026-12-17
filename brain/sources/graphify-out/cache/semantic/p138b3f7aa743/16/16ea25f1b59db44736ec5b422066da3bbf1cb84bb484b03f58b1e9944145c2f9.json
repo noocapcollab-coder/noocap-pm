@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_ces_brand", "label": "CES 2027", "file_type": "concept", "source_file": "brands/ces.md", "_origin": "semantic"}], "edges": [{"source": "brands_ces_brand", "target": "chris", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/ces.md", "_origin": "semantic"}], "hyperedges": []}
