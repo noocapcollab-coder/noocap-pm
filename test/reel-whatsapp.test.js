@@ -63,3 +63,14 @@ test('reel intake: with no NA slot left, a new card goes on the first free day o
   // on a Sunday, next week is the following Sunday
   assert.equal(freeDay({}, '2026-12-20'), '2026-12-27');
 });
+
+import { shortcodeOf } from '../lib/reelintake.js';
+test('reel intake: a /p/ link is filed by what the post really is, and the same post is one card (Harsh, Dec 17)', async () => {
+  assert.equal(shortcodeOf('https://www.instagram.com/p/DgswaiZB3As/?igsh=x'), 'DgswaiZB3As');
+  assert.equal(shortcodeOf('https://www.instagram.com/reel/DgswaiZB3As/'), 'DgswaiZB3As');
+  const made = [];
+  const make = async (x) => { made.push(x); return { ok: true, title: 'T', kind: x.kind || 'carousel', newDay: '2026-12-20' }; };
+  await addReels('Lindsay', ['https://www.instagram.com/p/VID/'], 'Pratham', { read: async () => ({ media: 'video', transcript: 'words' }), make });
+  await addReels('Lindsay', ['https://www.instagram.com/p/CAR/'], 'Pratham', { read: async () => ({ media: 'carousel', transcript: null }), make });
+  assert.deepEqual(made.map((m) => m.kind), ['reel', 'carousel']);
+});
