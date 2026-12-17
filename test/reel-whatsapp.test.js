@@ -55,13 +55,18 @@ test('reel intake: a reel fills the next NA slot of its kind (Harsh, Dec 16)', (
 
 import { freeDay } from '../lib/reelintake.js';
 test('reel intake: with no NA slot left, a new card goes on the first free day of next week (Harsh, Dec 17)', () => {
-  // Thu Dec 17: next week starts Sun Dec 20
-  assert.equal(freeDay({}, '2026-12-17'), '2026-12-20');
-  assert.equal(freeDay({ '2026-12-20': 1, '2026-12-21': 1 }, '2026-12-17'), '2026-12-22');
-  const fullWeek = Object.fromEntries(['20', '21', '22', '23', '24', '25', '26'].map((d) => [`2026-12-${d}`, 1]));
-  assert.equal(freeDay(fullWeek, '2026-12-17'), '2026-12-27');
-  // on a Sunday, next week is the following Sunday
-  assert.equal(freeDay({}, '2026-12-20'), '2026-12-27');
+  // Thu Dec 17: next week starts Sun Dec 20, but Sundays are skipped (Harsh, Dec 18), so Mon Dec 21 is first
+  assert.equal(freeDay({}, '2026-12-17'), '2026-12-21');
+  assert.equal(freeDay({ '2026-12-21': 1 }, '2026-12-17'), '2026-12-22');
+  const fullWeek = Object.fromEntries(['21', '22', '23', '24', '25', '26'].map((d) => [`2026-12-${d}`, 1]));
+  assert.equal(freeDay(fullWeek, '2026-12-17'), '2026-12-28', 'a full Mon-Sat moves to the next Monday, never Sun Dec 27');
+  // on a Sunday, next week starts the following Sunday, so its Monday
+  assert.equal(freeDay({}, '2026-12-20'), '2026-12-28');
+  // every day full for 4 weeks: the least busy Monday-Saturday, never a Sunday
+  const all = {}; for (let i = 0; i < 28; i++) all[new Date(Date.parse('2026-12-20') + i * 864e5).toISOString().slice(0, 10)] = 2;
+  all['2026-12-23'] = 1;
+  assert.equal(freeDay(all, '2026-12-17'), '2026-12-23');
+  for (let i = 0; i < 28; i++) assert.notEqual(new Date(`${freeDay({}, `2026-12-${String(10 + (i % 18)).padStart(2, '0')}`)}T00:00:00Z`).getUTCDay(), 0);
 });
 
 import { shortcodeOf } from '../lib/reelintake.js';
