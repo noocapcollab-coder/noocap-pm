@@ -4925,3 +4925,17 @@ test('reader 2 saying brand_reply to script notes is a disagreement even with ag
   assert.equal(teamPingDowngradeDec17({ event: 'script_changes' }, { agree: true, rightEvent: 'script_changes' }), false);
   assert.equal(teamPingDowngradeDec17({ event: 'video_feedback', video_approved: true }, { agree: true, rightEvent: 'brand_reply', reason: 'the brand approved the video' }), false);
 });
+
+test('Upfluence Pay deals get no billing ask, and never one to a notification sender (Upfluence x Duncan, Dec 17)', async () => {
+  const { paidThroughPlatform, needsBillingAsk, sendBillingAsk, AUTOMATED_SENDER } = await import('../lib/invoicing.js');
+  assert.equal(paidThroughPlatform('AGREED: Rate: $4,000.00. Payment terms: via Upfluence Pay once all deliverables are in.'), 'Upfluence Pay');
+  assert.equal(paidThroughPlatform('No invoice is needed: payment goes through Upfluence Pay.'), 'Upfluence Pay');
+  assert.equal(paidThroughPlatform('Polar pays through Gusto'), null);
+  assert.equal(needsBillingAsk({ stage: 'Posted', memory: 'AGREED: Rate: $4,000. Payment terms: via Upfluence Pay once all deliverables are in.' }), false);
+  assert.equal(AUTOMATED_SENDER.test('publishr@upfluence.co'), true);
+  assert.equal(AUTOMATED_SENDER.test('collabs@upfluence.com'), false);
+  const r = await sendBillingAsk({ threadId: 't', brandEmail: 'collabs@upfluence.com', memory: 'Payment terms: via Upfluence Pay' });
+  assert.equal(r.sent, false); assert.match(r.why, /Upfluence/);
+  const r2 = await sendBillingAsk({ threadId: 't', brandEmail: 'publishr@upfluence.co', memory: '' });
+  assert.equal(r2.sent, false); assert.match(r2.why, /automated/);
+});
