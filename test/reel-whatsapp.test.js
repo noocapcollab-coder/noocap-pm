@@ -120,3 +120,14 @@ test('takenLinks is per creator, and a finished claim is no longer in flight', a
   const inflight = [{ meta: 'reel-claim', claim: 'b', links: [M], creator: 'David', at: '2026-12-17T13:39:00Z' }];
   assert.ok(takenLinks(inflight, now, 'David', { claimsOnly: true }).has(M));
 });
+
+test('typeFilterFor uses only options the board has (David and Suleiman have no CAROUSEL)', async () => {
+  const { typeFilterFor } = await import('../lib/reelintake.js');
+  const david = ['Type', { type: 'multi_select', multi_select: { options: [{ name: 'PERSONAL' }, { name: 'SPONSOR' }, { name: 'TRIALS' }, { name: 'REPOST' }] } }];
+  assert.deepEqual(typeFilterFor(david, 'reel'), [{ property: 'Type', multi_select: { contains: 'PERSONAL' } }, { property: 'Type', multi_select: { does_not_contain: 'REPOST' } }]);
+  assert.equal(typeFilterFor(david, 'carousel'), null);
+  const lindsay = ['Type', { type: 'multi_select', multi_select: { options: [{ name: 'PERSONAL' }, { name: 'CAROUSEL' }, { name: 'REPOST' }] } }];
+  assert.equal(typeFilterFor(lindsay, 'reel').length, 3);
+  const chris = ['TYPE', { type: 'select', select: { options: [{ name: 'PERSONAL' }] } }];
+  assert.deepEqual(typeFilterFor(chris, 'reel'), [{ property: 'TYPE', select: { equals: 'PERSONAL' } }]);
+});
