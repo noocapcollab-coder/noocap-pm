@@ -6,7 +6,7 @@ import {
   draftCard, draftButtons, windowOpen, sentId, catchUp, flushPending,
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
-import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES } from '../lib/reelwa.js';
+import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -1023,8 +1023,17 @@ async function onBareLink(st, text) {
 async function onReels(st, text) {
   // Shares sent within 20 seconds of each other come in as one burst that repeats the earlier ones, which were already
   // handled (Harsh, Dec 17: every reply opened with "Already on Lindsay's board" for the reel before). Only new links count.
-  const done = new Set(st.messages.filter((x) => x.meta === 'reel-done' && Date.now() - Date.parse(x.at || 0) < 6 * 36e5).flatMap((x) => x.links || []));
-  const links = reelLinks(text).filter((l) => !done.has(l));
+  // Links another run has already done or claimed don't count (takenLinks, claimOwner in lib/reelwa.js)
+  const fresh = await loadState(st.person, { fresh: true }).catch(() => st);
+  const taken = takenLinks([...st.messages, ...fresh.messages]);
+  let links = reelLinks(text).filter((l) => !taken.has(l));
+  if (!links.length) return;
+  const claim = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  st.messages.push({ role: 'assistant', content: `(reel claim ${claim})`, meta: 'reel-claim', claim, links, at: new Date().toISOString() });
+  await saveState(st);
+  await pause(2500);
+  const after = await loadState(st.person, { fresh: true }).catch(() => st);
+  links = links.filter((l) => claimOwner(after.messages, l) === claim);
   if (!links.length) return;
   const named = creatorIn(text.replace(/https?:\S+/g, ' '));
   const creator = named || stickyCreator(st.messages);
@@ -1036,8 +1045,8 @@ async function onReels(st, text) {
   }
   if (named) st.messages.push({ role: 'assistant', content: `(reels now go to ${named})`, meta: 'reel-creator', creator: named, at: new Date().toISOString() });
   const lines = await addReels(creator, links, st.person.name);
-  await say(st, lines.join('\n'));
-  Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links });
+  if (lines.length) { await say(st, lines.join('\n')); Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links }); }
+  else st.messages.push({ role: 'assistant', content: `(reels already handled: ${links.length})`, meta: 'reel-done', links, at: new Date().toISOString() });
 }
 
 async function onReelCreator(st, creator) {

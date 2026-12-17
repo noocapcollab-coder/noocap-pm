@@ -74,3 +74,34 @@ test('reel intake: a /p/ link is filed by what the post really is, and the same 
   await addReels('Lindsay', ['https://www.instagram.com/p/CAR/'], 'Pratham', { read: async () => ({ media: 'carousel', transcript: null }), make });
   assert.deepEqual(made.map((m) => m.kind), ['reel', 'carousel']);
 });
+
+// Harsh, Dec 17: overlapping bursts sent the same Suleiman reel through two runs ("Filled" then "Already on" for it)
+test('claims: only the first run to claim a link handles it, and claimed links count as taken', async () => {
+  const { takenLinks, claimOwner } = await import('../lib/reelwa.js');
+  const now = Date.parse('2026-12-17T13:35:00Z');
+  const L = 'https://www.instagram.com/reel/DhBgnd7ubKM/';
+  const msgs = [
+    { meta: 'reel-claim', claim: 'b', links: [L], at: '2026-12-17T13:34:10Z' },
+    { meta: 'reel-claim', claim: 'a', links: [L, 'https://www.instagram.com/reel/X/'], at: '2026-12-17T13:34:09Z' },
+    { meta: 'reel-claim', claim: 'old', links: ['https://www.instagram.com/reel/Y/'], at: '2026-12-17T13:00:00Z' },
+  ];
+  assert.equal(claimOwner(msgs, L, now), 'a');
+  assert.equal(claimOwner(msgs, 'https://www.instagram.com/reel/X/', now), 'a');
+  const t = takenLinks(msgs, now);
+  assert.ok(t.has(L));
+  assert.ok(!t.has('https://www.instagram.com/reel/Y/'), 'a claim older than 15 minutes has lapsed');
+});
+
+test('addReels says nothing for a reel another run filled minutes ago', async () => {
+  const { addReels } = await import('../lib/reelwa.js');
+  const lines = await addReels('Suleiman', ['https://www.instagram.com/reel/Dg_E7vMSAIe/'], 'Pratham', {
+    read: async () => ({ media: 'video', transcript: 'x' }),
+    make: async () => ({ ok: true, duplicate: true, recent: true, title: 'DEVELOPER CLONES OPENAI SKYDIVE' }),
+  });
+  assert.deepEqual(lines, []);
+  const old = await addReels('Suleiman', ['https://www.instagram.com/reel/Dg_E7vMSAIe/'], 'Pratham', {
+    read: async () => ({ media: 'video', transcript: 'x' }),
+    make: async () => ({ ok: true, duplicate: true, recent: false, title: 'T' }),
+  });
+  assert.match(old[0], /Already on Suleiman's board/);
+});
