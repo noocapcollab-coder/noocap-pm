@@ -1,4 +1,4 @@
-# NOOCAP second brain (rebuilt 15 Dec 2026)
+# NOOCAP second brain (rebuilt 17 Dec 2026)
 
 The agency's knowledge in one place, rebuilt every night. **No money is stored in it** (amounts are replaced with [amount]); live stages, rates and payments stay in the PM's tools and the revenue dashboard.
 
@@ -8,8 +8,8 @@ The agency's knowledge in one place, rebuilt every night. **No money is stored i
 - PM on WhatsApp / HQ chat: the `search_brain` tool answers "how do we…", brand history, creator styles, SOPs, rules and lessons
 
 ## What is in it
-Size on 15 Dec 2026: 757 pages on the team page, 2,547 Obsidian notes in vault/, and a graph of 977 nodes and 977 edges in 180 communities.
-- brands/: one page per brand (685): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
+Size on 17 Dec 2026: 781 pages on the team page, 2,606 Obsidian notes in vault/, and a graph of 901 nodes and 1,004 edges in 75 communities.
+- brands/: one page per brand (709): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
 - creators/: each creator and the brands they worked with
 - editing/: house style, graphics, and Chris, Lindsay, Nicole, Valeri style files and playbooks (motion-studio)
 - rules/ and lessons/: PM memory (what Harsh and Pratham taught it) and the PM's lessons from mistakes
@@ -36,7 +36,7 @@ Size on 15 Dec 2026: 757 pages on the team page, 2,547 Obsidian notes in vault/,
 - **Flova Brand Variations** — brands_flova [INFERRED 0.90]
 - **Fotor Brand Variations** — brands_fotor, brands_fotoragent [INFERRED 0.90]
 
-## Communities (snapshot from 13 Nov; the 15 Dec graph has 180, see graphify-out/GRAPH_REPORT.md)
+## Communities (snapshot from 13 Nov; the 17 Dec graph has 75, see graphify-out/GRAPH_REPORT.md)
 
 ### Community 0 - "Chris brand deals"
 Cohesion: 0.01
