@@ -1021,7 +1021,11 @@ async function onBareLink(st, text) {
 
 // ---------- reel intake (lib/reelwa.js) ----------
 async function onReels(st, text) {
-  const links = reelLinks(text);
+  // Shares sent within 20 seconds of each other come in as one burst that repeats the earlier ones, which were already
+  // handled (Harsh, Dec 17: every reply opened with "Already on Lindsay's board" for the reel before). Only new links count.
+  const done = new Set(st.messages.filter((x) => x.meta === 'reel-done' && Date.now() - Date.parse(x.at || 0) < 6 * 36e5).flatMap((x) => x.links || []));
+  const links = reelLinks(text).filter((l) => !done.has(l));
+  if (!links.length) return;
   const named = creatorIn(text.replace(/https?:\S+/g, ' '));
   const creator = named || stickyCreator(st.messages);
   if (!creator) {
@@ -1033,7 +1037,7 @@ async function onReels(st, text) {
   if (named) st.messages.push({ role: 'assistant', content: `(reels now go to ${named})`, meta: 'reel-creator', creator: named, at: new Date().toISOString() });
   const lines = await addReels(creator, links, st.person.name);
   await say(st, lines.join('\n'));
-  st.messages[st.messages.length - 1].meta = 'reel-done';
+  Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links });
 }
 
 async function onReelCreator(st, creator) {
@@ -1045,7 +1049,7 @@ async function onReelCreator(st, creator) {
   }
   const lines = await addReels(creator, waiting, st.person.name);
   await say(st, lines.join('\n'));
-  st.messages[st.messages.length - 1].meta = 'reel-done';
+  Object.assign(st.messages[st.messages.length - 1], { meta: 'reel-done', links: waiting });
 }
 
 // ---------- is this message the answer to the open brand question? (Harsh, Dec 17) ----------
