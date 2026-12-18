@@ -1306,10 +1306,15 @@
   let key = store.get('pmKey') || '';
   // Editors' link (index.html?ek=<key>): only the Trial reels page, nothing else of HQ (Harsh, Dec 15).
   // The key is checked on the server by /api/trials only; every other API still needs the HQ password.
+  // Dec 18: the old ?ek= link wiped the key from the address bar, so copying the address shared the whole HQ, and
+  // reloading in a browser that had the HQ password opened all of HQ. Now the share link is /trials?ek=<key>: that
+  // address always shows only Trial reels (whatever this browser has saved) and the key stays in it, so a copy works.
   const ekParam = new URLSearchParams(location.search).get('ek');
-  if (ekParam) { store.set('trialsKey', ekParam); history.replaceState(null, '', location.pathname + '#trials'); }
-  const editorKey = ekParam || (!key && store.get('trialsKey')) || '';
-  const trialsOnly = !!editorKey;
+  const onTrialsPath = /^\/trials\/?$/.test(location.pathname);
+  if (ekParam && !onTrialsPath) { location.replace('/trials?ek=' + encodeURIComponent(ekParam)); }
+  if (ekParam) store.set('trialsKey', ekParam);
+  const editorKey = ekParam || ((onTrialsPath || !key) && store.get('trialsKey')) || '';
+  const trialsOnly = onTrialsPath || !!editorKey;
   if (trialsOnly) { document.body.classList.add('trials-only'); document.title = 'Trial reels · NOOCAP'; document.querySelectorAll('.brand small, .logo span').forEach((e) => { e.textContent = 'Trial reels'; }); }
   const headers = () => trialsOnly ? { 'content-type': 'application/json', 'x-editor-key': editorKey } : { 'content-type': 'application/json', 'x-pm-key': key };
   const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -1323,7 +1328,7 @@
     boot();
   };
   function needPassword() {
-    if (trialsOnly) { store.del('trialsKey'); $('trErr').textContent = 'This link no longer works. Ask Harsh for the new Trial reels link.'; return; }
+    if (trialsOnly) { store.del('trialsKey'); $('trErr').textContent = editorKey ? 'This link no longer works. Ask Harsh for the new Trial reels link.' : 'Open the Trial reels link Harsh shared with you.'; return; }
     store.del('pmKey'); key = ''; $('gateErr').textContent = 'Password needed.'; $('gate').classList.add('show'); }
 
   // ---------- tabs ----------
@@ -3452,7 +3457,7 @@
 
   // ---------- start ----------
   function boot() {
-    if (trialsOnly) { show('trials'); return; }
+    if (trialsOnly) { show('trials'); if (!editorKey) needPassword(); return; }
     show(location.hash.slice(1) || 'overview');
     loadHQ();
     loadApprovals();

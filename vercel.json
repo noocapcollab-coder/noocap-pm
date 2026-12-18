@@ -88,5 +88,11 @@
       "path": "/api/duewatch",
       "schedule": "17,47 * * * *"
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/trials",
+      "destination": "/index.html"
+    }
   ]
 }
