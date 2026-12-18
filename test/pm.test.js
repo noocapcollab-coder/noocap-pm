@@ -4939,3 +4939,15 @@ test('Upfluence Pay deals get no billing ask, and never one to a notification se
   const r2 = await sendBillingAsk({ threadId: 't', brandEmail: 'publishr@upfluence.co', memory: '' });
   assert.equal(r2.sent, false); assert.match(r2.why, /automated/);
 });
+
+test("\"we're clear to go live, can you post it today\" is a video approval (PromoCut x Brad, Dec 14; test bank Dec 15-18)", async () => {
+  const { applyTextGuards, videoApprovalIn } = await import('../lib/inbox.js');
+  const nicole = "Hi Brad.\n\nThat looks great.\n\nWe're clear to go live. Can you post it today or latest tomorrow?\n\nBefore publishing, please make sure to:\n• Use your unique assigned tracking link in the caption/bio.\n• Tag @withpromocut.\n\nAs soon as you post it, feel free to send over the following files:\n   - Invoice: For the agreed amount of $800.";
+  assert.ok(videoApprovalIn(nicole));
+  assert.ok(videoApprovalIn('Looks good, you are cleared to post.'));
+  assert.ok(videoApprovalIn('The cut is cleared for publishing on Friday.'));
+  assert.ok(!videoApprovalIn("We're not clear to go live yet, legal is still reviewing."));
+  assert.ok(!videoApprovalIn('Once legal signs off you will be clear to go live.'));
+  const x = applyTextGuards({ event: 'brand_reply', from_role: 'brand' }, { text: nicole });
+  assert.equal(x.event, 'video_feedback'); assert.equal(x.video_approved, true);
+});
