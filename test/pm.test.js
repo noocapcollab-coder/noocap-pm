@@ -4951,3 +4951,14 @@ test("\"we're clear to go live, can you post it today\" is a video approval (Pro
   const x = applyTextGuards({ event: 'brand_reply', from_role: 'brand' }, { text: nicole });
   assert.equal(x.event, 'video_feedback'); assert.equal(x.video_approved, true);
 });
+
+// System check Dec 18 night (Fotor x Chris): "go ahead and publish it today" must date the card that day, not keep Jan 2
+test('publishDayFrom reads the publish day from a brand approval', async () => {
+  const { publishDayFrom } = await import('../lib/inbox.js');
+  const marina = "Here's the edited version. You can go ahead and publish it today when you think traffic is likely to be better!";
+  assert.equal(publishDayFrom(marina, '2026-12-18T15:45:23.000Z'), '2026-12-18');
+  assert.equal(publishDayFrom('Approved! Please post it tomorrow morning.', '2026-12-18T09:00:00Z'), '2026-12-19');
+  assert.equal(publishDayFrom("Please don't post it today, we will confirm the date.", '2026-12-18T09:00:00Z'), null);
+  assert.equal(publishDayFrom('Looks great, approved.', '2026-12-18T09:00:00Z'), null);
+  assert.equal(publishDayFrom('Publish it today', ''), null);
+});
