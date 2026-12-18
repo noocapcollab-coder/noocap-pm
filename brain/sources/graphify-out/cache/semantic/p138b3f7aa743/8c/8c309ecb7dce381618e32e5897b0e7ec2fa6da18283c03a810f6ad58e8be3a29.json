@@ -1,0 +1,1 @@
+{"nodes": [{"id": "zoice", "label": "Zoice.com", "file_type": "document", "source_file": "brands/zoice.md", "_origin": "semantic"}], "edges": [{"source": "zoice", "target": "chris", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/zoice.md", "_origin": "semantic"}], "hyperedges": []}

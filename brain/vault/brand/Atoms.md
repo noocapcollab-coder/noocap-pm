@@ -5,18 +5,27 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Atoms is an AI website building platform. They come to us directly.
+WHO: Atoms, an AI building tool and platform. They come to us directly.
 
-CONTACTS: Xiaohua Su (May), may@atoms.dev, brand contact. CC: collab@automateaiconsulting.com.
+CONTACTS:
+May (xiaohua su / may@atoms.dev), brand contact.
+CC: collab@automateaiconsulting.com.
 
 DEALS:
-Atoms x Lindsay | 1 dedicated YouTube video (English), sponsorship slot in late November | Stage: Posted | Rate: [amount] | Agreed dates: late November / early December 2026.
+Atoms x Lindsay | 1 dedicated YouTube video (English), sponsorship slot in late November / early December 2026 | Rate: [amount] | Stage: Posted | Dates: agreed late October 2026, published December 2026.
 
-HOW THEY WORK: Coordinate by email. Script goes through reviews for feedback (such as keeping CTAs, showing deep research influence, adding workspace mentions, showing quote page and dashboard on phone, and keeping screen recordings instead of screenshots for the build). Before filming, they require a website demo or design mockups (built using the Atoms MAX 200 plan assigned to lindsay@automateaiconsulting.com). Videos must include the Atoms logo in the thumbnail, the Atoms link as the first line in the YouTube description, and any requested promotional clips (such as the Christmas Countdown clip and voiceover). First draft is reviewed, edits are provided, updated cut is approved, then the video is published. Billing details given: Auremere Holdings, Inc, 8 The Green, Suite B, Dover, Kent County, DE 19901, United States, email may@atoms.dev.
+HOW THEY WORK:
+Communicate via email on the active collaboration thread, replying to all.
+The process involves signing their contract, sending build ideas or website demos/mockups for approval before filming, reviewing scripts via PDF, and reviewing video drafts via Google Drive.
+They require real screen recordings of the product build rather than static screenshots, and specific integrations like Stripe payment flows and AI advisors demonstrated in action.
+For promotional slots, they provide specific promo clips and exact wording/links for the YouTube description (including campaign updates like the Christmas Countdown House), requiring Atoms to be the primary link at the very top.
+Billing details: Auremere Holdings, Inc, 8 The Green, Suite B, Dover, Kent County, DE 19901, United States, email may@atoms.dev.
 
-WATCH OUT: Their legal contract template contains a no payout clause, but May explicitly confirmed that they do not require zero payout and the agreed [amount]fee applies.
+WATCH OUT:
+Nothing noted.
 
-OPEN NOW: We owe: get the video posted today, share the live YouTube link with May, and send the invoice to may@atoms.dev using the Auremere Holdings billing details.
+OPEN NOW:
+We owe: update the YouTube description text as requested by the brand on December 18, share the live YouTube link on the Atoms video card, and send the invoice to may@atoms.dev with the billing details for Auremere Holdings, Inc. The brand owes nothing right now; we owe the next move.
 
 
 ## Links

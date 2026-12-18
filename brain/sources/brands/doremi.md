@@ -3,4 +3,4 @@
 Brand. Works with creators: [[Chris]].
 
 ## Inbound leads
-- Next Step: Replied 2026-12-17, waiting on the brand · Platforms: YouTube, Instagram, TikTok · Last Our Email: 2026-12-17 · Last Brand Email: 2026-12-17 · Thread Subject: Following Up on Our Doremi AI Invitation · Status: Waiting on brand · Creator: Chris · Type: Affiliate · Brand Email: brandcollaborations@kolconnecthub.com
+- Deliverables: 7-Minute Dedicated Video, 3-Minute YouTube Integration, or 30–60 Second Short · Next Step: Replied 2026-12-18, waiting on the brand · Platforms: YouTube, YouTube Shorts · Last Our Email: 2026-12-18 · Last Brand Email: 2026-12-18 · Thread Subject: Create Your Next Music Project with Doremi AI · Status: Waiting on brand · Creator: Chris · Type: Affiliate · Brand Email: brandcollaborations@kolconnecthub.com

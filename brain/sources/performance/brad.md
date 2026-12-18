@@ -1,5 +1,5 @@
 # Brad - what performs
-Content OS, videos posted since 2026-08-19: 24 posts across platforms, average 2,602 views. Creator: [[Brad]].
+Content OS, videos posted since 2026-08-20: 25 posts across platforms, average 2,544 views. Creator: [[Brad]].
 ## 2026-11-01 👇 Comment “WEBSITES” below and I'll DM you all the links!
 Instagram Short: 34,912 views, 873 likes, 743 comments, 0 shares, 0 saves.
 ## 2026-11-10 👇 Comment "WEBSITES" and I'll send the links to your DMs
@@ -9,7 +9,7 @@ Instagram Short: 2,704 views, 27 likes, 3 comments, 0 shares, 0 saves. Brand: [[
 ## 2026-10-30 #ad | Paid partnership with Walala
 Instagram Short: 2,342 views, 27 likes, 32 comments, 0 shares, 0 saves. Brand: [[Walala.ai]].
 ## 2026-12-12 4 incredible free websites 😮
-YouTube Short: 2,332 views, 67 likes, 3 comments, 0 shares, 0 saves.
+YouTube Short: 2,335 views, 67 likes, 3 comments, 0 shares, 0 saves.
 ## 2026-11-06 #ad | Paid partnership with @heygen_official
 Instagram Short: 1,827 views, 12 likes, 3 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Check my pinned comment for all the links!
@@ -22,6 +22,8 @@ Facebook Short: 1,502 views, 7 likes, 1 comments, 0 shares, 0 saves.
 Instagram Short: 1,281 views, 12 likes, 4 comments, 0 shares, 0 saves. Brand: [[Buzzy AI]].
 ## 2026-11-13 👇 Check my pinned comment for the link
 Facebook Short: 1,226 views, 6 likes, 2 comments, 0 shares, 0 saves.
+## 2026-12-17 🚀 Unlock An Entirely New Creative Workflow With Claude + Gemini
+YouTube Short: 1,075 views, 15 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-29 🤯 10 CRAZY Websites You Probably Haven’t Seen Yet!
 YouTube Short: 691 views, 8 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Go here for all the links!
@@ -32,10 +34,10 @@ YouTube Short: 283 views, 1 likes, 1 comments, 0 shares, 0 saves.
 YouTube Short: 273 views, 4 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-28 🔗 Try Luma Workflows through the link in my bio!
 TikTok Short: 267 views, 5 likes, 0 comments, 2 shares, 4 saves. Brand: [[Luma AI]].
+## 2026-12-17 🚨 Turn 40 Random Clips Into a Pro Video in 30 Seconds
+YouTube Short: 245 views, 3 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-20 These 10 CRAZY AI tools are seriously next-level! 🤯🤖
 YouTube Short: 205 views, 4 likes, 0 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
-## 2026-12-17 🚨 Turn 40 Random Clips Into a Pro Video in 30 Seconds
-YouTube Short: 166 views, 3 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-12-07 🤯 10 CRAZY AI Tools That Feel Like They’re From the Future!
 YouTube Short: 160 views, 2 likes, 0 comments, 0 shares, 0 saves. Brand: [[AI tool (agents/workflow platform)]].
 ## 2026-11-19 Turn One Product Into CRAZY Black Friday Videos 🚀

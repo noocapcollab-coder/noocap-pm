@@ -2,6 +2,29 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-18 MCP IS DEAD (1)
+Type: REPOST. Creator: [[Lindsay]].
+[HOOK 1]
+Cloudflare's replacement handles the same workload on roughly one thousand tokens — down from 1.17 million.
+    [HOOK 2]
+Anthropic is quietly replacing MCP inside Claude, and the new version uses less than a thousandth of the tokens.
+    [BODY]
+Here's the problem. With MCP, every tool call pings the model, waits, pings again, and the tool manifest keeps piling onto your context window. Cloudflare slammed into this at 2,500 endpoints — a single workflow was burning through 1.17 million tokens. Enter CodeMode. Your tools become a TypeScript library, Claude writes a single script that strings them together, and it all executes inside a sandbox. Same job, two calls, about a thousand tokens. Anthropic already shipped this inside Claude as programmatic tool calling. Block Goose is heading the same way. 
+    [CTA]
+Comment "LINK" below and I'll DM you the full Cloudflare write-up.
+
+    - Keyword: LINK
+    - Guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
+    Instagram / Facebook caption:
+    MCP keeps piling every tool onto Claude's context, and Cloudflare hit a wall at 2,500 endpoints where one workflow burned through 1.17 million tokens. Code Mode lets Claude write one small script that runs in a sandbox instead, so the same job takes about a thousand tokens. Comment "LINK" and I'll send you the full Cloudflare write-up.
+Follow me so the DM can reach you.
+#claudeai #mcp #cloudflare #aiagents #claudecode
+    TikTok caption:
+    Cloudflare found a way for Claude to work with 2,500 tools on about a thousand tokens instead of 1.17 million, and it's called Code Mode.
+Get the free guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
+#claudeai #mcp #aiagents #cloudflare
+    YouTube Shorts
+
 ## 2026-12-16 COPY ANYONES EDITNG STYLE (1)
 Type: REPOST. Creator: [[Lindsay]].
 [ON SCREEN HOOK]
@@ -66,28 +89,4 @@ Comment "MAP" below and I'll send you the whole board.
     Follow me so the DM can reach you.
     #architecture #aiagents #aiautomation #smallbusiness #architects
     TikTok caption:
-    Seven AI agents can take the admin 
-
-## 2026-12-09 30 BEST CLAUDE PLUGINS
-Type: PERSONAL. Creator: [[Lindsay]].
-[HOOK 1]
-Forget using Claude at ten percent, because these thirty repos are what unlock the other ninety.
-    [HOOK 2]
-Here are the thirty best Claude plugins on GitHub, sorted by the job they do.
-    [BODY]
-    They're sorted into seven rows by what they actually do for you.
-    The first row is design, where Impeccable and Taste sit right next to UI UX Pro Max.
-    The second row is for big codebases — Graphify, Understand Anything, REA and Claude-Mem, plus Context7 so Claude stops guessing at docs.
-    The third row is tokens, with Caveman and Headroom, and Ponytail rounding it out.
-    The fourth row is your foundation, which is Anthropic's Skills, Matt Pocock's skills, Karpathy's skills and ECC.
-    The fifth row is content, so you get Humanizer, PPT Master, HyperFrames for video and Archify.
-    The sixth row is planning and shipping, which is the biggest one — Superpowers, GSD, the BMAD Method, gstack, SuperClaude and Task Master, then Claude Squad for running agents side by side and Playwright MCP so it can test in a real browser.
-    And the seventh row is research and growth, where Last Thirty Days and Marketing Skills sit alongside Career Ops.
-    Here's the thing — all thirty are free, and you only add the row that matches the work on your plate.
-    [CTA]
-Comment "PLUGINS" below and I'll send you the GitHub link to all thirty.
-
-    - Keyword: PLUGINS
-    - Guide: https://noocap.notion.site/Claude-30-Plugins-Starter-Guide-42f508e99dda819c804febdd22d5e8e1
-    Instagram / Facebook caption:
-    Most people use Claude at a fraction of what it can do, and these thirty free GitHub repos are what fill that gap. They're sorted into seven rows by the job they help with, so you only add the row that matches the work you're doing right now. Comment "PLUGINS" and I'll s
+    Seven AI agents can take the admin

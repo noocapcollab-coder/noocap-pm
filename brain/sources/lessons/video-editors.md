@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## "So we can get it approved" is not an approval
+When: Reading a brand email after a cut was sent, before moving a video to To Post or telling the editor to render CTAs
+Do: Approve only when the brand says the cut IS approved or tells us to post. 'I'll get it reviewed and get back to you with feedback' means waiting on the brand. File thread emails on the real deal, never on a deal noted as a DUPLICATE.
+Never: Never treat a video as approved because the word 'approved' appears near 'video'. An approval the brand is asking for, or one that will happen later, is not an approval.
+Seen 1 time(s). Source: Harsh correction.
+## Trial reels link must only ever show Trial reels
+When: Sharing Agency HQ's Trial reels page with editors or anyone outside the core team
+Do: Share only https://noocap-pm.vercel.app/trials?ek=<editor key>. That address always shows the Trial reels page alone, whatever the browser has saved.
+Never: Never share the plain Agency HQ address, or any address that can open HQ's other tabs (editors, revenue, deals), with editors.
+Seen 1 time(s). Source: Harsh correction.
+## A brand's publish approval ends any older posting hold
+When: A deal still carries a Posting Hold from an earlier delay and the brand has since approved the video to publish
+Do: Clear the old hold the moment the brand approves publishing, so the card can go live and the team gets no stop alert. On a deal billed per video, keep the memory's BILLING line per video: the earlier video's payment never covers the next one.
+Never: Send a 'Don't post yet' alert from a hold that a later approval already lifted, or write 'paid in full, no balance due' when only the first of several videos was invoiced.
+Seen 1 time(s). Source: System check.
 ## A brand that sends everything to publish has approved the video
 When: The brand's email gives us what to post and when: its own final video file, the caption to use, the cover image, the platforms and the posting days
 Do: Treat it as the video approval: row to To Post with the brand's instructions in Approval Note, card to 10- To Post with POST DATE inside the brand's window, the brand's caption on the card and the brand's file as the video, and the editor gets the APPROVED alert
@@ -38,10 +53,10 @@ Do: Match the row to the deal whose Linked Video is the row's video card, then p
 Never: Pick the newest deal by brand name alone, which can show or send to another campaign's agency
 Seen 1 time(s). Source: Harsh correction.
 ## A promise of feedback is not feedback
-When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible') with no notes or link in the email
+When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible'), or that a NEW brief is coming later ('quite a few revisions are needed, the brand plans to provide a new brief in late December'), with no notes or link in the email
 Do: Treat it as a brand reply that needs no answer; wait for the real notes, then put the row on Changes and send the fixed changes ack once
 Never: Send 'we've passed your notes to our editor' or put a row on Changes before the notes themselves arrive, and never send that ack a second time the same day
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## An approval with no extra note leaves the Approval Note empty, never "null"
 When: A brand approves a cut and says nothing else (no date, code or version)
 Do: Leave the Approval Note empty, or write what the brand actually said ("approved as is").
@@ -166,7 +181,7 @@ Seen 1 time(s). Source: System check.
 When: A brand writes that the draft or cut is approved ("looks great, approved!", "go ahead and publish"), even while asking for the remaining assets or a final check
 Do: Read it as video_feedback with video_approved: move the EDIT TRACKER row to To Post with Approved At, and stop chasing the brand for feedback on that cut
 Never: Never hold a video approval just because the second reader calls it a plain brand_reply, and never leave the row on With Brand after the brand approved it
-Seen 5 time(s). Source: Harsh correction.
+Seen 6 time(s). Source: Harsh correction.
 ## Notes on an edited cut go to the editor, never the script writer
 When: Harsh forwards or types fixes with timestamps, shots, avatar, music or captions, often with a second line naming the deal ("Brad x promo cut changes")
 Do: Read messages sent together as one; send cut notes to the named deal's EDIT TRACKER row as Changes so the editor is pinged

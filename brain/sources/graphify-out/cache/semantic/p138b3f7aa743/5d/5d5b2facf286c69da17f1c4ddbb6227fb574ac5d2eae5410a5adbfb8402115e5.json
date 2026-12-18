@@ -1,0 +1,1 @@
+{"nodes": [{"id": "bookbeam", "label": "BookBeam", "file_type": "document", "source_file": "brands/bookbeam.md", "_origin": "semantic"}], "edges": [{"source": "bookbeam", "target": "lindsay", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/bookbeam.md", "_origin": "semantic"}], "hyperedges": []}

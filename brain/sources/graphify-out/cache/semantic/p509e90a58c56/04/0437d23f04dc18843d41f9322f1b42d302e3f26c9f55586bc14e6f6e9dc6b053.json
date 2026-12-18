@@ -1,0 +1,1 @@
+{"nodes": [{"id": "aimakemoney_io", "label": "aimakemoney.io", "file_type": "document", "source_file": "brands/aimakemoney.md"}], "edges": [{"source": "aimakemoney_io", "target": "lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/aimakemoney.md"}], "hyperedges": []}

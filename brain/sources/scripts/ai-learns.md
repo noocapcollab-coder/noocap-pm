@@ -2,6 +2,27 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-18 ASK CHATGPT YOUR SECRET
+Creator: [[AI Learns]].
+Hook 1:
+3 ChatGPT prompts that feel illegal to know if you have memory on.
+    Hook 2:
+There's a test going viral right now. Ask chat GPT how many of your secrets it knows. People who try it say it brings up things they never told anyone.
+    Body:
+Before anything, turn memory on in settings, because every prompt pulls from your past chats.
+    First, ask it to map your next five years as you are, then with your worst habit fixed.
+    Second, ask for five things it worked out about you that you never typed, with no sugarcoating.
+    Third, ask which pattern shows up in how you make decisions, and what you keep putting off.
+    CTA:
+Comment secret and I'll send you all three prompts for free.
+
+    Re-edited 18 Dec 2026 in the new tile style (voxel objects, headline on top, captions below), replacing the 25 Nov edit. Same hook as before; the stills sheet and beat map below describe the old edit.
+    Hook used: Hook 1 — it matches the body (three prompts that use memory), while Hook 2 overpromises that ChatGPT brings up things people never told anyone and spells it "chat GPT".
+Length: 24.4 s · transcript check 91/91 words (whisper hears "ChatGPT" as two tokens, which is only a transcription quirk)
+Stills sheet: Drive upload failed (the Drive connector would not take the file from this session), so the sheet is attached here instead.
+    Beat map:
+    Check before posting: The on-screen visuals are all written by the run, so please check that the "248 past chats" counter and the BAD HABIT phone read as playful illustrations rather than claims. ChatGPT is shown only as a text tag on a generic bot, with no logo. The reel is short at 24 s because the script is about 90 words.
+
 ## 2026-11-16 CLAUDE KILLED DAY TRADERS
 Creator: [[AI Learns]].
 Hook 1:
@@ -24,6 +45,28 @@ Length: 30.0 s · transcript check 123/123 words
 Stills sheet: CLAUDE KILLED DAY TRADERS - Milo auto-edit stills.jpg
 Beat map:
     Check before posting: The script has no stage directions, so the run wrote the on-screen text itself. That covers the terminal line "Install the skills from LINK", the search bar "Latest news on any stock?" and the three generic headlines (Earnings beat, New product launch, CEO interview). Please give those a quick read. The "6 HOURS" counter in the hook and the "3,000+" scanned counter are illustrative numbers that nobody says out loud, so swap them if you'd rather not show figures. It's also worth confirming that Claude really can install these four skills straight from a pasted link, since the script promises it. Whisper heard an extra "there are" so
+
+## 2026-12-18 Minimalistic Graphics Claude
+Type: PERSONAL. Creator: [[AI Learns]].
+HOOKS
+    If you type slash Zack D films into Claude it can turn a what-if question into a 3d animated explainer like this
+    BODY
+    second if you type slash map route, so type “home to the gym” and a 3D map draws the route and drops a pin.
+    next type slash graph, so your numbers become a line that draws itself.
+    slash breakdown, which pulls your phone apart in 3D and labels every part.
+    slash minimalistic graphics, for clean line art with one moving dot.
+    and Slash stick figure builds a full cartoon explainer.
+    CTA
+    It’s a free repo called Claude Animation Skills, so comment RENDER and I’ll send you all six with the setup guide.
+    Sources
+    - claude-animation-skills (GitHub)
+
+    Rendered 12 Nov 2026, 13:15 IST by the Milo auto-edit routine
+    Hook used: Hook 1 — the page has only one hook, and it is clear and matches what the body delivers.
+Length: 31.2 s · transcript check 110/110 words heard (the checker flags "Zack D Films" only because whisper spells the name differently, nothing is missing)
+Stills sheet: not uploaded, because the row has no Edited Video Drive folder yet
+Beat map:
+    Check before posting: The on-screen command names (/zack d films, /map route, /graph, /breakdown, /minimalistic graphics, /stick figure) were written by the run from how the script says them, because the run couldn't open the GitHub repo, so please match them to the real skill names in claude-animation-skills. The repo being free and having exactly six skills also comes straight from the script and wasn't verified. "Zack D Films" is a real creator's name; it only appears as text, with no likeness. The script line "Second, if you type slash map route, so type home to the gym" was voiced exactly as written even though it reads a little awkwardly, since the scr
 
 ## 2026-11-14 100 fake customers
 Type: PERSONAL. Creator: [[AI Learns]].
@@ -53,6 +96,29 @@ Type: PERSONAL. Creator: [[AI Learns]].
     - Whisper hears "Claude Code" in the hook as "Claude Coe", and "/effects spotlight" as "slash effect spotlight". Both are in the clean voice track, so the music isn't burying them. Please give 0:03–0:08 a listen and decide whether the "d" in Code is crisp enough.
     - Please verify the facts in the script: that the skill is called Claude Video Effects, that it's free and that it has 51 effects.
     - The reel runs 45 s, which is about 10 s longer than the TV hack one.
+
+## 2026-12-18 Day trader skill
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1: 5 free AI tools that run a day trader’s desk, and the last one replays your trade 10,000 times.
+    Body:
+    The first tracks breaking news on every stock you watch.
+    The second scans thousands of charts for setups.
+    The third reads Congress’s public stock-trade filings the minute they post.
+    The fourth sets your stop-loss and your target before you enter.
+    And the fifth replays the rest of the day 10,000 times from the stock’s own recent price moves.
+    In its own Tesla example, it said close to a coin flip, and it won’t dress that up.
+    One honest catch, most day traders lose money, so nothing trades without your yes, and fake-money paper trading is the default.
+    They’re from the Day Trader skill, eleven free Claude skills you install by pasting one link into Claude.
+    CTA: Comment STOCKS and I’ll send you the link for free.
+    resource:
+- https://github.com/Jakeschincariol/day-trader-skill
+
+    Rendered 12 Nov 2026 07:12 IST by the Milo auto-edit routine
+    Hook used: Hook 1, the only hook on the page. It reads cleanly and matches the body, since the fifth tool really is the one that replays the day 10,000 times.
+Length: 44.3 s · transcript check 149/149 words heard (the checker counts "stop-loss" as one joined word, so it reports a single token difference, but nothing is missing or buried)
+Stills sheet: the row has no Edited Video Drive folder, so the sheet is attached here instead.
+    Beat map:
+    Check before posting: The script is 144 words, so the reel runs a little long at 44 s. The terminal shows the real link from the page (github.com/Jakeschincariol/day-trader-skill), and the 50/50 sign, the 2,400 chart count and the stock tickers (AAA, BBB, CCC) are illustrative visuals the run made up, so it's worth confirming you're happy 
 
 ## 2026-11-11 CLAUDE CODE TV HACK
 Type: PERSONAL. Creator: [[AI Learns]].

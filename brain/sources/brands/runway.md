@@ -3,40 +3,35 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Runway AI, sponsored short videos creator campaigns, coming through agency House of Marketers.
+WHO: Runway AI, a software platform, through their agency House of Marketers.
 
-CONTACTS: Natalie Brown, natalie.brown@houseofmarketers.co.uk, agency contact; Pavinder, payments@houseofmarketers.com, payments team; Ed Robotham, ed@houseofmarketers.com, agency signer; Chris Cordero, collab@chriscordero.net, creator; noocapcollab@gmail.com, our collaboration email; noocaptools@gmail.com, tool access email.
+CONTACTS: Natalie Brown (natalie.brown@houseofmarketers.co.uk), Allina, Pavinder (payments@houseofmarketers.com), Ed Robotham (ed@houseofmarketers.com), and the Payments Team at House of Marketers. We sign as Chris Cordero (collab@chriscordero.net). Copy collab@chriscordero.net.
 
 DEALS:
-Chris | SOW2 / EOY | 2 short form videos | [amount]USD | Invoiced / Draft Review | Draft submitted Dec 17, go-live target Dec 20.
-Chris | November rerun | 2 short videos across platforms, 90 days paid usage | [amount]USD | Signed / Price Agreed | Agreement signed Nov 20.
+Chris Cordero | Chris Cordero IG Collab: Runway - SOW2 / EOY | 921 | [amount]USD | Two short form videos, cross-posted to TikTok, Instagram Reels, YouTube Shorts, and Facebook Reels, 90 days paid usage | Invoiced / Submitted | Draft review due Dec 17, 2026, go-live by Dec 20, 2026.
 
-HOW THEY WORK: Brief and script template provided via Google Docs. Promo code CHRIS50, fresh Runway MAX plus credits code F58D85A00D0D2836. Requirements: mention Runway early in own voice, never say Runway ML or AI, show Runway on screen with prompts and final outputs, upload reference image of product or logo when prompting, follow Hook, Problem, Solution, CTA structure ending with Comment keyword and I will DM you the code, use current logo from runway.com/brand-guidelines, show Runway helping people work faster or do more never replacing jobs. Drafts reviewed via Frame.io.
+HOW THEY WORK: Use script templates provided by the agency. Write concepts first and send them for approval. Production follows approval. Promo code: CHRIS50. Fresh Runway MAX plus credits code: F58D85A00D0D2836. Briefs and asset folders provided via Google Drive link. Requirements: Mention Runway early in creator voice, no scripted reads or AI voiceovers. Say Runway, never Runway ML or Runway AI. Show Runway on screen with prompts and final outputs, uploading a reference image of product or logo when prompting. Follow Hook to Problem to Solution to CTA structure, ending with Comment keyword and I will DM you the code. Use current Runway logo from runway.com/brand-guidelines. Show Runway helping people work faster or do more, never replacing anyone's job. First draft submitted via Frame.io link.
 
-WATCH OUT: Bank details error on initial transfer led to payment recall.
+WATCH OUT: Incorrect bank details can be entered causing misrouted wires through Wise requiring recall and reissue. Make sure to use the correct invoicing entity and details provided by House of Marketers.
 
-OPEN NOW: Waiting on brand: to review the first draft video, provide Runway AI account access for noocaptools@gmail.com, clarify video and script count, update on invoice INV-007 payment, and confirm payment recall status for INV-001.
+OPEN NOW: Waiting on the brand to review the first draft video, provide Runway AI account access for noocaptools@gmail.com, and clarify the video or script count. We owe the written concept for the second video.
 
-## Deal with [[Chris]] (Signed, opened 2026-11-20)
-Last brand reply 2026-11-20, our last reply none.
-AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Only what both sides have confirmed.
-Rate: Per deal fields (none provided yet in text, refer to agreement)
-Deliverables: Per deal fields (none provided yet in text, refer to agreement)
-Usage rights: Per agreement
-Payment terms: Per agreement
-Agreed dates: Per agreement
+## Deal with [[Chris]] (Submitted, opened 2026-11-20)
+Last brand reply 2026-12-18, our last reply none.
+AGREED: Rate: not specified in deal fields. Deliverables: two videos for Runway. Usage rights: per agreement. Payment terms: 100% net 30 after posting upon valid invoice with stats. Agreed dates: none specified.
 
-HISTORY: one line per meaningful event, oldest first, each starting with its date (YYYY-MM-DD) and who acted (us / brand / creator). Keep at most 10 lines; merge or drop trivial ones (thank-yous, scheduling chatter).
+HISTORY:
 2026-11-20 brand: Sent the fully signed Runway x @thechriscordero influencer agreement.
+2026-12-18 brand: Allina took over the campaign, confirmed two videos, acknowledged receipt of the first video draft for review, and requested the written concept for the second video.
 
-BILLING: whether the brand has given billing details (company, invoice email, address) and invoice status. Write "not yet" if unknown.
+BILLING:
 not yet
 
-OPEN NOW: what is pending after the latest message, and say plainly who owes the next move: "We owe:" or "Waiting on brand:". If nothing is pending, say so.
-Nothing is pending.
+OPEN NOW:
+We owe: written concept for the second video.
 
 ## Deal with [[Chris]] (Submitted, opened 2026-11-17)
-Last brand reply 2026-12-14, our last reply 2026-12-17.
+Last brand reply 2026-12-18, our last reply 2026-12-17.
 AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921 (2 short form videos), usage rights not known yet, payment terms not known yet, agreed dates: draft video review by 2026-12-17, go-live by 2026-12-20.
 
 HISTORY:
@@ -84,4 +79,4 @@ BILLING: INRO GROUP LIMITED, VAT GB344380212, CIF 12509530, 10 Arnold Hill Road 
 OPEN NOW: Waiting on brand: response regarding invoice INV-007, payment recall status, and the script shared on November 20.
 
 ## Inbound leads
-- Deliverables: 2 short-form videos across Instagram, TikTok, YouTube Shorts, Facebook with discount code CHRIS50 and Runway link in bio · Contact Name: Payments · Next Step: No action needed. Payment is confirmed in queue for 13/11/26 · Platforms: Instagram, TikTok, YouTube Shorts, Facebook · Last Our Email: 2026-12-17 · Follow-ups: 0 · Deal: 1 linked · Last Brand Email: 2026-12-16 · Thread Subject: @thechriscordero x RUNWAY AI [Collaboration Inquiry] · Status: Locked · Our Counters: 0 · Creator: Chris · Type: Paid offer · Brand Email: payments@houseofmarketers.com
+- Deliverables: 2 short-form videos across Instagram, TikTok, YouTube Shorts, Facebook with discount code CHRIS50 and Runway link in bio · Contact Name: Natalie · Next Step: No action needed. Payment is confirmed in queue for 13/11/26 · Platforms: Instagram, TikTok, YouTube Shorts, Facebook · Last Our Email: 2026-12-17 · Follow-ups: 0 · Deal: 1 linked · Last Brand Email: 2026-12-16 · Thread Subject: @thechriscordero x RUNWAY AI [Collaboration Inquiry] · Status: Locked · Our Counters: 0 · Creator: Chris · Type: Paid offer · Brand Email: natalie.brown@houseofmarketers.co.uk

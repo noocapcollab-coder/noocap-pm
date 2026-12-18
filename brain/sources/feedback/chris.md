@@ -4,13 +4,26 @@ What brands asked us to change after seeing a cut. Read before editing the next 
 
 ## 2026-12-17 Fotor × Chris
 Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 8.
-Hi! There's just one more thing we'd like to adjust in the video. The peach clip at the beginning appears a little too late, and it's only visible for about one second in total.
-Also, our team lead would like you to replace it with this clip, as the effect is much more noticeable:
-https://drive.google.com/file/d/1RM11XHxMmSDV3zeEhV9ESRKFigaca6Ux/view?usp=sharing
-You can use the first 3 seconds of the video.
+Hi! Thank you so much! It looks much better now. However, our team lead would like the opening to be a little slower. Don't worry, we've already made the adjustment for you. We only slowed down the overall pacing of the example clips at the beginning slightly.
+*video link: *
+https://drive.google.com/file/d/1UrdKwZuKNwP1NAViKyrBZ6vEXdPg0Te9/view?usp=sharing
+*biolink: *https://fotor.me/thechriscordero
+Here's the edited version. You can go ahead and publish it today when you think traffic is likely to be better!
+*cover*
 [screenshot 1]
+*Caption:*
+Whether you're explaining an idea, sharing data, or promoting a product, motion graphics make your videos more engaging and easier to follow — with animated charts, visual callouts, and bold headlines. And you can create them without touching After Effects.
+I uploaded a raw clip of me talking against a wall, told Fotor Agent what I wanted, and it built charts, callouts and headlines that follow what I'm saying, and it even cut the dead air.
+What makes it useful:
+• You get a full project with every layer on its own track, so nothing is baked in
+• The text is rendered from code, so it comes out clean instead of garbled
+• You can change a number or a headline right on the canvas without regenerating the whole video
+It works the same way for explainers, product promos and business breakdowns, which used to mean paying an editor a lot more.
+Comment Fotor below and I'll send you the link #FotorAgent #MotionGraphics
+#videoediting#TalkingHeads
+*
 
-## 2026-12-17 Luma AI × Chris #2
+## 2026-12-18 Luma AI × Chris #2
 Brand: [[Luma AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 0.
 Hey Team Chris,
 Good news! Your video has been approved by the Luma team and is now ready to go live.

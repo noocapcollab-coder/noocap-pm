@@ -2,6 +2,45 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-16 Apple Design (1)
+Type: TRIALS, REPOST. Creator: [[Valeri]].
+Hook A :
+    Somebody just dropped a Claude skill that makes your websites look like they cost [amount].
+    Hook B :
+    Somebody dropped a free GitHub repo that teaches Claude to design like Apple.
+    Body:
+    So basically most AI-built sites still look the same, with purple gradients and glowing buttons everywhere.
+    Then someone went through Apple’s WWDC talks and packed 17 design principles into one skill Claude follows every time it builds UI.
+    So you get springy animations and translucent layers with real depth, which honestly feels completely different.
+    But here’s the crazy part — point it at something you already shipped, and it reviews it like an Apple designer.
+    It’s called apple-design by Emil Kowalski, completely free with over 35,000 stars. Boom.
+    CTA: 
+    Comment APPLE and I’ll send you the install. Let’s go.
+    Resource links
+    - Repo: https://github.com/emilkowalski/skills
+    - apple-design SKILL.md: https://github.com/emilkowalski/skills/blob/main/skills/apple-design/SKILL.md
+    - Install: npx skills add https://github.com/emilkowalski/skills --skill apple-design
+    - Skill breakdown (rules + use cases): https://open-design.ai/skills/apple-design/
+
+## 2026-12-17 MCP IS DEAD (1)
+Type: TRIALS, REPOST. Creator: [[Valeri]].
+Hook 1: Cloudflare just shrank 1.17 million tokens of MCP tools down to one thousand. MCP is done.
+    Hook 2:
+Cloudflare quietly killed MCP, and Anthropic is already baking the replacement into Claude.
+    Body:
+So MCP has your agent ping the model on every tool call.
+    Cloudflare burned 1.17 million tokens running one workflow.
+    So they built CodeMode and dropped the same job to a thousand tokens.
+    Your MCP tools turn into a TypeScript API.
+    The model writes a chain script that runs in a sandbox. Boom.
+    Anthropic calls this programmatic tool calling, which it's basically the same idea in Claude.
+    CTA:
+DM me CODE and I'll send the Cloudflare breakdown. Let's go.
+
+### Posted to TikTok + YouTube (Nov 27, 3:56 AM IST, Hook A, with cover)
+    - TikTok: https://www.tiktok.com/@valeridoesai/video/7712610111595875617
+    - YouTube: https://www.youtube.com/shorts/iNHrmnvx79k
+
 ## 2026-12-15 WAN 2.2: FREE AI FILM STUDIO DIRECTED BY CLAUDE
 Type: PERSONAL. Creator: [[Valeri]].
 OnScreen Hook:

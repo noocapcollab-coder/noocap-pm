@@ -2,6 +2,17 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-18 CapCut × Brad
+Brand: [[CapCut]]. Creator: [[Brad]]. Editor: Prabal. Revisions: 2.
+Hi Brad's team,
+Kindly find the feedback from the brand below:
+At 0:22, the footage is still showing the PC version. Please remove this section from the video.
+The brand also expressed dissatisfaction with how the overall video turned out.
+Once this minor change is made, it should be ready to publish. Kindly send us the updated version for one last round of revision asap.
+Alisa / Business Development Manager
+mailto:alisa@globeinflu.com | https://www.globeinflu.com/
+Influencers That Move Global Market
+
 ## 2026-11-28 Teamily AI × Brad
 Brand: [[Teamily]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 0.
 Hi Brad,
@@ -13,10 +24,6 @@ Thank you again for the updated caption! Two more things:
 Could you add both offer lines to the caption and send over the updated version, along with your invitation link?
 Best,
 Alyssa
-
-## 2026-12-14 CapCut × Brad
-Brand: [[CapCut]]. Creator: [[Brad]]. Editor: Prabal. Revisions: 1.
-Please remove the plus sign (+) between the two logos at the beginning of the video. At 0:27, the interface currently looks like the mobile app version. The brand recommends replacing it with the correct interface. The video is also missing a shot showing how to import the plugin. Please add this step to the demonstration. Regarding the subtitles, please avoid using yellow. Kindly switch to blue or white, following the recommended color scheme in the brief. For the ending, please emphasize that viewers can access workflows and creative resources, rather than using a more general CTA.
 
 ## 2026-12-11 PromoCut × Brad
 Brand: [[PromoCut]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 7.

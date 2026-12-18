@@ -2,6 +2,26 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## "We'll review and get back to you with any revisions" is not notes
+When: A brand answers a script or video by saying they will review it later and come back with feedback
+Do: Treat it as waiting on the brand: no reply owed, nothing to the writer or editor. Read only the brand's own words, above any quoted thread in any language (于…写道, schrieb, a écrit, escribió, 작성).
+Never: Never thank a brand for notes they did not send, and never promise a revised script or cut when no changes were asked for.
+Seen 1 time(s). Source: Harsh correction.
+## A brand writing after the video is live approves nothing
+When: The brand thanks us for getting the video live (or says it is live) and asks for a description, caption, pinned comment or link change
+Do: Treat it as a post-publish ask: answer only what they asked, and the change itself is team work on the live post
+Never: Send the 'thanks for approving the video, we'll get it posted' reply, move the row to To Post or the card back to 10
+Seen 1 time(s). Source: System check.
+## Sign off with Thanks alone without appending team names
+When: Drafting a reply email to a brand
+Do: End emails with 'Thanks' on its own line without adding the creator or team name after it unless the template specifically requires a named sign-off
+Never: Never append a team name sign-off like 'Duncan's Team' to replies unless requested by a template
+Seen 1 time(s). Source: Draft edit.
+## A fixed reply is checked for whether it should go at all before it sends on its own
+When: Any fixed reply from Reply Templates (billing ask, approval thanks, reminders) is about to auto-send
+Do: Read the thread, the deal notes and PM LESSONS and hold the email as Needs you if anything says it isn't needed, was already done, or the address is a notifier
+Never: Never let a fixed reply skip every check just because its wording is Harsh's
+Seen 1 time(s). Source: Harsh correction.
 ## A date in an email to a brand is the brand's own date, not the IST date
 When: An email to a brand names the day they sent something or a day something happens, and the brand is in the US or Europe
 Do: Write the day as it was for the brand (their email's own date, or New York time when unsure)

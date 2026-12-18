@@ -83,6 +83,20 @@ So you paste the GitHub link into Claude Code, have it install the skill, and th
     CTA:
 So comment "FILM" and I'll get you the repo plus the install steps.
 
+### TikTok post failed (Dec 18, 5:40 PM IST, Hook A)
+    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected, with TikTok saying the access token is no longer valid. The video (Hook A/Tiktok.mp4) and COVER.jpg were both fine. Reconnect the account in Zernio, then set TikTok Status back to "To post" and the next run will post it.
+
+## 2026-12-18 STANDFORD’S AI AGENT COURSE
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Hook:
+Stanford's AI agents class is on YouTube 🎓
+    Hook 1:
+Stanford put its whole AI agents course on YouTube for free, and out of the 19 lectures you probably only need about five to get the idea.
+    Body:
+So it opens with the basics of how an agent works, and then it gets into memory and getting several agents to work together, with guest lectures from the teams behind Terminal-Bench and SWE-bench, which are two of the tests AI labs typically use to rank their models. But if you're not an engineer, I'd start with the intro and then the tool use lecture, because that's how an agent goes from chatting to doing real work. After that I'd watch the design patterns lecture along with the Andrew Ng fireside chat, and then the safety one before you give any agent access to your email.
+    CTA:
+So comment "COURSE" and I'll get you the playlist link plus my five picks in order.
+
 ## 2026-12-16 6 MONTHS OF FREE CLAUDE
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -109,7 +123,7 @@ So comment "SKILLS" and I'll send you the link for all.
     - Resume matcher – ResumeSkills. https://github.com/Paramchoudhary/ResumeSkills. It's a set of career skills covering resume writing, ATS optimization, interview prep and applications, with around 852 stars. ecosyste
     - Subscription killer – just-fucking-cancel. https://github.com/rohunvora/just-fucking-cancel. You export your card statements, and it goes through the transactions, asks about each recurrin
 
-## 2026-12-08 CLAUDE KILLED ARCHITECT
+## 2026-12-17 CLAUDE KILLED ARCHITECT
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
 If you snap a picture of your floor plan and upload it to Claude, it can probably turn it into a 3D house you can walk through.
@@ -119,28 +133,3 @@ Claude just killed architects because one photo of a floor plan turns into a 3D 
 So first you upload the plan and ask Claude for a 3D version you can click around in, furnished room by room. And then if you connect SketchUp from the Connectors section, Claude rebuilds that same layout as a real file you're able to edit, which I think is great for picturing a space before a renovation, though you'd still want an architect for anything you actually build.
     CTA:
 So comment "FLOORPLAN" and I'll get you the prompts plus the connector setup.
-
-## 2026-12-04 OBSEDIAN WITH CLAUDE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-    Everyone is still re-explaining their business to every new chatbot while Obsidian just gave Claude and ChatGPT one shared memory that you actually own.
-    Hook 2:
-You can now give Claude, ChatGPT, Gemini, DeepSeek and even Grok one shared memory, and it all sits in an Obsidian folder that you own.
-    Body:
-So you download Obsidian, which is free, and create a vault, and you typically split it into a folder for raw notes and another for the wiki the AI writes out of them. Then you ask the AI you lean on most to dump out everything it has on you and drop that into raw, so Claude Code can build a linked wiki from it with the LLM wiki prompt Andrej Karpathy shared. And then you add Obsidian's official connector inside Claude and also inside ChatGPT, so whenever you ask either one about yourself they're pulling from one set of notes, which makes sense when a new model seems to drop every few weeks.
-    CTA:
-So comment "MEMORY" and I'll get you the folder setup plus the wiki prompt.
-
-## 2026-12-07 CLAUDE’S PHONE NUMBER
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Claude just killed the whole Jarvis dashboard trend, because now it can get its own phone number and call you when it needs something.
-    Hook 2:
-    Everyone is building fancy Jarvis dashboards while you can just give Claude its own phone number, and it'll ring you when a task gets stuck.
-    Body:
-So you sign up for a free tool that handles the calling and paste one install line in Claude Code, and within a few seconds you can have Claude phone you and say hello. It'll also make calls for you, like holding for your internet provider or booking a table for tonight, and it can ring you whenever a long task stalls so it checks with you rather than making something up. And if you ask Claude to connect SelfScale, it finds ideas already taking off in your niche and writes scripts in your voice, so most of your content planning happens just by talking to Claude, which I think is pretty cool.
-    CTA:
-So comment "RING" and I'll get you the install line plus the prompts I'd start with.
-
-### TikTok post failed (7 Dec 2026, 17:10 IST, Hook A)
-    Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid (ACCOUNT_DISCONNECTED). Nothing went out. The video (Hook A/Tiktok.mp4), COVER.jpg and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and the next run will publish it.

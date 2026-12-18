@@ -5,24 +5,24 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Vmake AI is an AI-powered video editing tool and app. They come to us through an agency named SSG (SSGCN / Automate AI Consulting).
+WHO: Vmake AI, an AI video editing tool/brand. They come to us through an agency named SSG MCN (or SSG).
 
 CONTACTS:
-Ana, ana@ssgmcn.com, agency representative / SSG, signs, copy on emails.
-Bruce, bruce@ssg.work, agency representative / SSG, signs, copy on emails.
-Collab team, collab@automateaiconsulting.com, agency / CC.
+Ana Lin, email: ana@ssgmcn.com, role: agency (SSG MCN), signs.
+Bruce, email: bruce@ssg.work, role: agency contact for brief and content details.
+Always copy collab@automateaiconsulting.com and sign as Lindsay's Team.
 
 DEALS:
-Vmake AI x Lindsay: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission), rate not specified, stage Script Sent, target publication date December 10, 2026 (pending).
+Vmake AI x Lindsay | 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission) | Rate: Not yet specified | Stage: Script Sent | Target date: Original 2026-12-10, postponed due to holidays.
 
 HOW THEY WORK:
-The brand provides a campaign brief and promo code guidelines. Scripts are submitted as PDFs for review and approval. Creator UID numbers are required for app credit allocation.
+The agency provides a campaign brief and promo code guidelines. Scripts are sent via email as PDFs for brand review and approval. Creator UID numbers are required for app credits.
 
 WATCH OUT:
-None specified.
+Ensure scripts are thoroughly checked for length and content before submitting to avoid questions about short duration.
 
 OPEN NOW:
-Waiting on brand: Script approval for the revised script sent on December 15, 2026.
+Waiting on brand to provide the new brief in late December. NOOCAP owes the next move once the new brief is received.
 
 ## Decisions from Harsh
 - 2026-11-19: Brand asked: Review, sign and return the contract · Harsh answered: Okay

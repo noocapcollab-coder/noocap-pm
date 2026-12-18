@@ -11,6 +11,9 @@ So you paste the GitHub link into Claude Code, have it install the skill, and th
     CTA:
 So comment "FILM" and I'll get you the repo plus the install steps.
 
+### TikTok post failed (Dec 18, 5:40 PM IST, Hook A)
+    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected, with TikTok saying the access token is no longer valid. The video (Hook A/Tiktok.mp4) and COVER.jpg were both fine. Reconnect the account in Zernio, then set TikTok Status back to "To post" and the next run will post it.
+
 ## Links
 - [[David Iya]]
 - [[David Iya - posted scripts]]

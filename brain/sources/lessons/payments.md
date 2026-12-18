@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An unpaid invoice is chased even when the deal has no amount on it
+When: A deal is Invoiced and unpaid but has no Stripe parts and no Final Rate or Invoice Amount (invoice sent outside Stripe)
+Do: Keep chasing on the normal rhythm without naming an amount
+Never: Never stop chasing an unpaid invoice silently because the amount is missing
+Seen 1 time(s). Source: Harsh correction.
+## A duplicate deal never shows as money of its own in Agency HQ
+When: A deal's notes say it is a DUPLICATE of another deal (two deals made from one email thread)
+Do: Leave the duplicate out of Agency HQ money, so only the real deal shows paid or unpaid
+Never: Never show a paid deal as unpaid because a paused copy of it is still sitting at an earlier stage
+Seen 1 time(s). Source: Harsh correction.
+## A brand that pays through its own platform gets no billing ask, and a platform's payment-request email is money to claim
+When: The brand said no invoice is needed because it pays through its platform (Upfluence Pay and the like), or an automated platform email says a payment request is waiting
+Do: Tell Harsh once that the payment is ready to claim on the platform, with the amount and the claim link. Keep the deal on the brand's real contact and thread. Leave Billing reminders off for that deal.
+Never: Send the billing-details ask to a brand that said no invoice is needed, or address any email To an automated sender such as publishr@, notifications@ or no-reply, or move the deal's Brand Email and Thread ID onto that notification.
+Seen 1 time(s). Source: System check.
 ## An invoice or payment approved by accounts payable is never a video approval
 When: A brand's finance or invoicing person writes that the invoice or payment is approved ("everything is approved for payment in this week's run", "your invoice has been approved"), usually on a deal already at Invoiced
 Do: Read it as a brand_reply about money: the deal stays Invoiced, Next Action waits for the payment after the date they gave, and no email is needed unless they asked something. Only an approval of the video, cut or draft itself is a video approval
@@ -246,7 +261,7 @@ Seen 2 time(s). Source: System check.
 When: A brand says 'we've already paid' with nothing attached
 Do: Check Stripe, then earlier proof in the deal that is dated on or after THIS invoice; if neither, ask for the transfer receipt or reference.
 Never: Mark it paid, use proof of an earlier payment (a first half, an old invoice) for a later invoice, or ask again for proof they already sent for this invoice.
-Seen 6 time(s). Source: Rulebook.
+Seen 7 time(s). Source: Rulebook.
 ## Upfront money does not close the deal
 When: A payment arrives before the video is posted
 Do: Record it as an upfront part payment and keep the deal open.

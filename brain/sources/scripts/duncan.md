@@ -2,6 +2,32 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-18 7 FREE CLAUDE CODE SKILLS YOU NEED TO INSTALL
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+These seven Claude Code skills just blew up on GitHub this month, and every one of them is free.
+    Hook 2:
+Seven free Claude Code skills just took over GitHub this month, and almost nobody has installed them yet.
+    Body:
+So here's the deal, all seven plug straight into Claude Code. Hallmark kills the AI slop look, and Anatomy turns any confusing concept into an interactive diagram. Everything Claude Code gives you a full starter pack of skills and agents, while Impeccable flags layout issues across your whole site. Ponytail stops Claude from over-engineering your code, Matte Peacock gives your agent a full engineering playbook, and Cloudflare's security audit skill catches vulnerabilities before anyone else does. Pretty freaking cool.
+    CTA:
+    If you want to build and sell with Claude Code, join my Claude Code Club, where 12,000 people get every template and system I use, with no coding needed. Comment FREE and I'll send you all seven links plus an invite.
+    CAPTION CHECK (Claude, Dec 18): I dropped "blew up on GitHub this month" and left out "12,000 people" in Claude Code Club, since I couldn't confirm it (earlier copy used 5,000). The script's "Matte Peacock" is Matt Pocock, so check the captions on screen. I verified Anatomy, ECC and Cloudflare's security-audit skill, but not the exact repos for Hallmark, Impeccable, Ponytail or Matt Pocock's skills, so the guide says those links come in the DM.
+
+## 2026-12-18 HACKATHON WINNER OPEN SOURCED CLAUDE CODE SETUP WITH 72 AGENTS
+Type: PERSONAL. Creator: [[Duncan]].
+ON SCREEN HOOK:
+Steal Anthropic's winning setup
+    Hook 1:
+300,000 developers just starred the Claude Code setup that won an Anthropic hackathon, and the guy who built it is gave it away for free.
+    Hook 2:
+Most people run Claude Code raw and spend hours debugging what it builds. Meanwhile the setup that won an Anthropic hackathon ships code in minutes, and it's free.
+    Body:
+So here's the deal, before you write a single line of code you type slash plan, and it breaks every feature down for you. Once something's built, slash code review sends in a second agent to catch what you missed, and slash security scan sweeps for exploits before anything goes live. But here's the part that's actually nuts. Type learn and it bottles up what worked into a brand new skill, so your next build picks up where this one left off. The whole thing is called ECC, it was built by Affaan Mustafa, and it comes with 72 agents and over 300 skills for free.
+    CTA:
+Comment ECC and I'll send you the repo link.
+    CAPTION CHECK (Claude, Dec 18): the hook says 300,000 developers starred ECC and the body says 72 agents and over 300 skills. Recent reports put it around 200,000 stars and the latest release lists 67 agents and 281 skills, so the copy says "dozens of agents and hundreds of skills" with no star count. I linked Duncan's existing ECC guide from September; it predates the Scale promo and its Club link points at claudecodeclub.ai rather than join-link. Please check the on-screen hook.
+
 ## 2026-12-16 11 FREE CLAUDE SKILLS TO GROW ON YOUTUBE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -142,50 +168,3 @@ On-screen hook (over the open):
 ### Posted (Dec 12, Hook A)
     TikTok: https://www.tiktok.com/@duncanrogoff/video/7718197086449061134
 YouTube: https://www.youtube.com/watch?v=QWJXp5VjL_A
-
-## 2026-12-11 AI IS BAD AT WRITING CONTENT
-Type: PERSONAL. Creator: [[Duncan]].
-On-screen hook:
-Your Claude still sucks at content?
-    Hook 1:
-Your Claude still sucks at writing content, even after you've fed it every viral hook out there and trained it on all of them.
-    Hook 2:
-I spent the last 500+ hours figuring out why Claude is so bad at content, even after I fed it every viral hook out there and the fix took me about five minutes to set up.
-    Body:
-So here's the deal. When you hand Claude a pile of viral videos, all it really picks up is the template, like a bold claim at the top and a CTA at the end, and it completely misses why those videos worked for that audience in the first place. Most people keep feeding it more hooks thinking that'll fix it, but every new hook just teaches Claude the same template again, and your content ends up sounding like everyone else's. The fix that's worked best for me is to stop giving Claude someone else's formula and let it learn from my own numbers instead. I connected a tool to Claude that reads how every one of my posts performed, so it can see which ones took off and which ones flopped with my audience, and it feeds that straight into the next batch of scripts. What's really cool about this is it also keeps track of my past winners alongside what's trending, and every draft waits for my approval before anything goes out, so I'm still the one calling the shots. In the last 30 days my videos pulled in around 1.5 million views, and more importantly they stopped sounding like AI wrote them, which is pretty freaking cool. It's called SelfScale, and once you connect it to Claude it gets sharper about your audience every time you post.
-    CTA:
-Comment SCALE and I'll send you the skill.
-    CAPTION CHECK (Claude, Dec 10): I couldn't verify the "500+ hours" and "around 1.5 million views in the last 30 days"
-
-## 2026-12-10 Claude for Content - selfscale
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-    A faceless finance channel pulled in close to 6 million views in its first nine days, and you can now build something just like it inside Claude.
-    Hook 2:
-    You can now turn Claude into a faceless cartoon studio that pulls in views and turns them into buyers, and almost nobody is using this strategy yet.
-    Body:
-    So here's the deal: there's a channel called Paper Billions that pulled in close to 6 million views in its first nine days with just five uploads, and it's all finance, which is one of the highest-paying niches on YouTube. Now think about it, if you've got a finance SaaS or anything finance-related to sell, views like that can pay you in ad revenue and bring in buyers for your product at the same time. You can make something similar super easily, because you just pick a trending finance story like a market crash or a big IPO and Claude turns it into a script, and then my Claude skill renders the full cartoon video without you ever showing your face. You don't have to stitch together a bunch of tools for the buyer side either, because all you do is connect Self Scale to Claude so it pulls in your post data and shows you which videos are bringing in buyers, which is pretty freaking cool.
-    CTA:
-    Comment CARTOON and I'll send you the skill plus the Self Scale setup.
-    CAPTION CHECK (Claude, Dec 7): I couldn't confirm "close to 6 million views in its first nine days with five uploads". Public channel data shows Paper Billions at about 7.2 million total views from around ten videos, so the copy says "more than 7 million views from about ten videos". I also added "This isn't financial advice" because it's finance content. Please check the spoken hook.
-
-### Posted (Dec 12, Hook A)
-    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718
-
-## 2026-12-11 FULL AI AGENCY
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-This free GitHub repo is an entire marketing agency that plugs straight into Claude Code. We are talking web designers, ad writers, Reddit community agents, the full roster.
-    Hook 2:
-A new open-source repo already past a hundred thousand GitHub stars just dropped a full stack of specialist agents you plug into Claude Code.
-    Body:
-So here's the deal. Inside this repo is a whole lineup of specialist agents, from front-end developers who actually build your pages to Reddit community agents that know how to work a subreddit, and each one comes with its own personality and its own way of getting the job done. It plugs straight into Claude Code, and it even ships with a desktop app that installs the whole team on your laptop with a click, which is pretty freaking cool. Rather than paying monthly seats for some bloated SaaS tool, you own the whole stack outright. The repo is called The Agency, it's completely open source, and it's sitting at well over 100,000 stars.
-    CTA:
-Comment AGENCY and I'll send you the repo link.
-    CAPTION CHECK (Claude, Dec 10): the repo (msitarzewski/agency-agents) has about 171k stars, so "well past 100,000" holds, but it's been around for months, so I dropped "just dropped" from Hook 2 in all copy. Please check the on-screen text.
-
-### Auto-post note (12 Dec 2026, 00:04 IST, Hook A, cover no)
-    TikTok: sent via Zernio (post id 6b1c4223c6918bc527d98c18). Zernio shows it published but hasn't returned the TikTok link yet, so TikTok Status is left as is and the next run will check this post instead of posting again.
-YouTube: not posted because the HOOK-A folder only has TIK-TOK.mp4 and INSTAGRAM.mp4, with no YouTube .mp4. YouTube Status set to Failed. Add the YouTube file and reset YouTube Status if it should go out.
-
-### Posted (12

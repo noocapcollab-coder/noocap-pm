@@ -1,0 +1,1 @@
+{"nodes": [{"id": "xsense", "label": "X-Sense", "file_type": "document", "source_file": "brands/xsense.md"}], "edges": [{"source": "xsense", "target": "chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/xsense.md"}], "hyperedges": []}

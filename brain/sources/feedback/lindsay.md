@@ -2,7 +2,7 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-17 Luma AI × Lindsay #2
+## 2026-12-18 Luma AI × Lindsay #2
 Brand: [[Luma AI]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 0.
 Hey Team Lindsay,
 Great news! Your video has been approved by the Luma team and is now ready for publishing.

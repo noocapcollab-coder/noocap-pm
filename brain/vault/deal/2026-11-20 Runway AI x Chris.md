@@ -1,23 +1,19 @@
 ---
 type: deal
 ---
-Stage: Signed
-Last brand reply 2026-11-20, our last reply none.
-AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Only what both sides have confirmed.
-Rate: Per deal fields (none provided yet in text, refer to agreement)
-Deliverables: Per deal fields (none provided yet in text, refer to agreement)
-Usage rights: Per agreement
-Payment terms: Per agreement
-Agreed dates: Per agreement
+Stage: Submitted
+Last brand reply 2026-12-18, our last reply none.
+AGREED: Rate: not specified in deal fields. Deliverables: two videos for Runway. Usage rights: per agreement. Payment terms: 100% net 30 after posting upon valid invoice with stats. Agreed dates: none specified.
 
-HISTORY: one line per meaningful event, oldest first, each starting with its date (YYYY-MM-DD) and who acted (us / brand / creator). Keep at most 10 lines; merge or drop trivial ones (thank-yous, scheduling chatter).
+HISTORY:
 2026-11-20 brand: Sent the fully signed Runway x @thechriscordero influencer agreement.
+2026-12-18 brand: Allina took over the campaign, confirmed two videos, acknowledged receipt of the first video draft for review, and requested the written concept for the second video.
 
-BILLING: whether the brand has given billing details (company, invoice email, address) and invoice status. Write "not yet" if unknown.
+BILLING:
 not yet
 
-OPEN NOW: what is pending after the latest message, and say plainly who owes the next move: "We owe:" or "Waiting on brand:". If nothing is pending, say so.
-Nothing is pending.
+OPEN NOW:
+We owe: written concept for the second video.
 
 ## Links
 - [[Chris]]

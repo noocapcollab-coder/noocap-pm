@@ -1,0 +1,1 @@
+{"nodes": [{"id": "syntx", "label": "Syntx AI", "file_type": "document", "source_file": "brands/syntx.md", "_origin": "semantic"}], "edges": [{"source": "syntx", "target": "chris", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/syntx.md", "_origin": "semantic"}], "hyperedges": []}
