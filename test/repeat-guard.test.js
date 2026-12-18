@@ -44,3 +44,13 @@ test('a first cut in a fresh thread is left as written', () => {
   const b = "Hi Nicole,\n\nHere is the cut for your review:\n\nhttps://f.io/abc\n\nBest,\nBrad's Team";
   assert.equal(freshCutBody(b, '', 'https://f.io/abc', 1), b);
 });
+
+// System check Dec 18 night (CapCut x Brad round 3): the email already said the link opens the updated cut, so no second note
+test('freshCutBody adds no same-link note when the email already says the link opens the updated cut', async () => {
+  const { freshCutBody } = await import('../lib/repeatguard.js');
+  const frame = 'https://f.io/JUH0Qxr1';
+  const transcript = `📨 2026-12-15 · us (NOOCAP) · Re: CapCut\nHi Alisa,\n\nHere is the revised cut:\n\n${frame}\n\nBest,\nBrad's Team`;
+  const body = `Hi Alisa,\n\nHere is the revised cut incorporating your latest feedback:\n\n${frame}\n\nThis review link now opens the updated cut (round 3). Please let us know if this works or if you have any further feedback.\n\nBest,\nBrad's Team`;
+  const out = freshCutBody(body, transcript, frame, 3);
+  assert.equal((out.match(/opens the updated cut/g) || []).length, 1);
+});
