@@ -31,3 +31,10 @@ test('an old row left at Assigned stays quiet', () => {
   const old = { ...row, created: '2026-12-01T07:00:00Z', assignedAt: '2026-12-01' };
   assert.ok(Number.isNaN(sinceOf(old, stageOf(old))));
 });
+
+test('started (Started At set) means no start nudge, even if the status still says Assigned', () => {
+  const started = { ...row, startedAt: '2026-12-18T10:00:00Z' };
+  const realNow = Date.now; Date.now = () => assigned + 5 * 36e5;
+  try { assert.ok(Number.isNaN(sinceOf(started, stageOf(started)))); } finally { Date.now = realNow; }
+  assert.equal(startEscalation({ row: started, st: { ...empty, ask: { timestamp: '2026-12-18T09:00:00Z' } }, now: Date.parse('2026-12-18T13:00:00Z') }), false);
+});
