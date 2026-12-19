@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Approved
+Stage: Posted
 Last brand reply 2026-12-17, our last reply 2026-12-17.
 AGREED:
 Rate: not known yet

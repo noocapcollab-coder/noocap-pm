@@ -3,24 +3,29 @@
 Brand. Works with creators: [[Valeri]], [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Tripo 3D is a 3D modeling AI platform. They work with us through an agency called JEEVMEDIA.
+WHO: Tripo 3D is a brand coming to us through their agency, Jeevmedia (and through Zeelot at Superlinear for Valeri's deal).
 
-CONTACTS: 
-Rajeshwari Sardar: rajeshwari@jeevmedia.net, Influencer Marketing Associate at JEEVMEDIA. Always copy collab@automateaiconsulting.com.
-Zeelot: Zeelot@superlinear.cc, Agent.
+CONTACTS:
+Rajeshwari Sardar, rajeshwari@jeevmedia.net, Influencer Marketing Associate at Jeevmedia, signs as Rajeshwari Sardar, copy collab@automateaiconsulting.com
+Zeelot, Zeelot@superlinear.cc, agency contact for Valeri's deal, copy collab@valchy.ai
 
 DEALS:
-Lindsay: 1 IG Reel, DM Automation, 90-day boosting, usage and re-editing rights, [amount]USD, Invoiced, Video published 2026-11-27.
-Valeri: 2 videos, 30-day ad authorization, [amount]USD, Cancelled, 2026-12-01.
+Tripo 3D x Valeri | 2 videos, 30-day ad authorization per video, usage rights | Price Agreed | Rate: [amount] | Dates: Negotiation in Oct-Nov 2026, cancelled Dec 2026
+Tripo 3D x Lindsay | 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights | Paid | Rate: [amount] | Dates: Published around Nov 27, 2026, paid Dec 19, 2026
 
 HOW THEY WORK:
-Briefs are provided via Feishu links. Script drafts are reviewed via Frame.io. They require specific UTM links for campaigns. For posting, they require an ad code provided after the video goes live. Billing is handled via an invoice form provided by Rajeshwari, which must be returned in PDF format along with a generated Stripe invoice.
+Script feedback is sent by the brand (e.g. adding invite codes as on-screen subtitles).
+Revisions are shared via links like Frame.io.
+Lindsay's Tripo account email is noocaptools@gmail.com.
+Tracking links (UTM) and invite codes are provided by the brand for the video caption or subtitles (e.g. invite code 4KI9HH).
+Ad codes are requested by the brand once the video goes live.
+Invoicing requires filling out Jeevmedia's custom invoice form (Google Doc) in PDF format along with a Stripe invoice.
 
 WATCH OUT:
-Do not confuse the Valeri thread with the Lindsay thread. Valeri's deal was cancelled by the brand. Ensure that the invoice form provided by Rajeshwari is the one used for billing.
+Valeri's separate Tripo thread with Zeelot was initially mixed into Lindsay's deal by mistake; ensure deals are kept strictly separated by creator.
 
 OPEN NOW:
-Lindsay: Waiting for JEEVMEDIA to complete payment, which was promised to be finalized by the end of the week (of 2026-12-16).
+Nothing is pending across their deals.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-10-16)
 Last brand reply 2026-12-01, our last reply 2026-12-08.
@@ -42,7 +47,7 @@ BILLING: not yet
 
 OPEN NOW: Nothing is pending.
 
-## Deal with [[Lindsay]] (Invoiced, opened 2026-09-29)
+## Deal with [[Lindsay]] (Paid, opened 2026-09-29)
 Last brand reply 2026-12-16, our last reply 2026-12-16.
 AGREED: Rate [amount]. Deliverables: 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights. Payment terms: 100% after video published, payment within 1-7 days. Dates: Video published on or around 2026-11-27.
 

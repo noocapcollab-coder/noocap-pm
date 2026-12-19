@@ -17,7 +17,7 @@ HISTORY:
 2026-11-02 us: requested introduction to AIFY MEDIA to finalize brief and contract
 2026-11-02 brand: declined to introduce; noted AIFY MEDIA is separate agency and prior relationship exists
 
-BILLING: not yet.
+BILLING: not yet. (System check Dec 19: Rajeshwari's Dec 19 payment receipt in the "Brand Sponsorship Offer" thread is for Tripo 3D × Lindsay INV-006 [amount]not this deal; it was misfiled here and undone.)
 
 OPEN NOW: Waiting on brand: Higgsfield.AI to introduce us to AIFY MEDIA for the ChatGPT & Wan 3.0 campaign (per Next Action field). Brand has clarified they cannot provide introduction; we plan to reach out directly.
 

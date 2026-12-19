@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-10, our last reply 2026-12-14.
+Last brand reply 2026-12-10, our last reply 2026-12-19.
 AGREED: Rate [amount]. Deliverables: 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok. Usage rights, payment terms: not specified. Agreed dates: none specified.
 
 HISTORY:
@@ -17,6 +17,7 @@ HISTORY:
 2026-12-10 brand: provided billing details.
 2026-12-11 us: sent the live Instagram link and Stripe invoice for [amount].
 2026-12-14 us: checked on payment status of the invoice.
+2026-12-19 us: followed up again on the unpaid invoice.
 
 BILLING: Brand has given billing details (Katlas Media Limited, admin@katlasmedia.com, 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780). Invoice status: Stripe invoice sent for [amount]unpaid.
 

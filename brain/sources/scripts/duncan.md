@@ -13,6 +13,7 @@ So here's the deal, all seven plug straight into Claude Code. Hallmark kills the
     CTA:
     If you want to build and sell with Claude Code, join my Claude Code Club, where 12,000 people get every template and system I use, with no coding needed. Comment FREE and I'll send you all seven links plus an invite.
     CAPTION CHECK (Claude, Dec 18): I dropped "blew up on GitHub this month" and left out "12,000 people" in Claude Code Club, since I couldn't confirm it (earlier copy used 5,000). The script's "Matte Peacock" is Matt Pocock, so check the captions on screen. I verified Anatomy, ECC and Cloudflare's security-audit skill, but not the exact repos for Hallmark, Impeccable, Ponytail or Matt Pocock's skills, so the guide says those links come in the DM.
+    AUTO-POST HELD (Dec 18, 11:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK flags unverified claims in the video ("took over GitHub this month", 12,000 Club members) and the "Matte Peacock" on-screen caption. Set TikTok and YouTube Status back to "To post" once the video is confirmed or fixed.
 
 ## 2026-12-18 HACKATHON WINNER OPEN SOURCED CLAUDE CODE SETUP WITH 72 AGENTS
 Type: PERSONAL. Creator: [[Duncan]].
@@ -27,6 +28,7 @@ So here's the deal, before you write a single line of code you type slash plan, 
     CTA:
 Comment ECC and I'll send you the repo link.
     CAPTION CHECK (Claude, Dec 18): the hook says 300,000 developers starred ECC and the body says 72 agents and over 300 skills. Recent reports put it around 200,000 stars and the latest release lists 67 agents and 281 skills, so the copy says "dozens of agents and hundreds of skills" with no star count. I linked Duncan's existing ECC guide from September; it predates the Scale promo and its Club link points at claudecodeclub.ai rather than join-link. Please check the on-screen hook.
+    AUTO-POST HELD (Dec 18, 11:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK says the Hook A video claims 300,000 stars and 72 agents / 300+ skills, which don't match current figures. Set TikTok and YouTube Status back to "To post" once the video is confirmed or fixed.
 
 ## 2026-12-16 11 FREE CLAUDE SKILLS TO GROW ON YOUTUBE
 Type: PERSONAL. Creator: [[Duncan]].
@@ -141,30 +143,3 @@ Hook:
 
 ### Posted to TikTok (Dec 9, 2026, 8:04 PM IST, Hook A, cover no)
     https://www.tiktok.com/@duncanrogoff/video/7717312507362184461
-
-## 2026-12-10 AD - VIRAL VIDEOS WITH CLAUDE
-Type: PERSONAL. Creator: [[Duncan]].
-On-screen hook (over the open):
-    Claude animated all 10 of these
-    Visual open (0–4s): REFERENCE FOR THIS: https://www.instagram.com/p/DfZ_iPdttLt/
-    - Paper Cutout
-    - Stained Glass
-    - Neon Synthwave
-    - Watercolor
-    - Blueprint
-    - Origami
-    - Game Boy
-    - Chalkboard
-    - Low Poly
-    - Glitch VHS
-    Hook (Duncan on camera, right after the cut):
-    Everything you just saw, Claude animated in ten different styles from one single prompt, and I was a motion designer for brands like Apple and PlayStation for over 15 years, so this still feels insane to me.
-    Body:
-    So here's the deal. Each one is a single HTML file Claude writes in code, with no image or video model anywhere in it. [Cut to screen recording of the prompt] You paste in one prompt, and the only line you change is the style, so a paper cutout turns into stained glass or a Game Boy game by swapping one word. [Back to camera] Inside Claude Code Club you get the starter version of my editing skill and my full course on how Claude edits video, so you can turn these into finished reels alongside 12,000+ members building and selling with Claude Code.
-    CTA:
-    Comment CCC and I'll send the prompt right over, plus an invite to Claude Code Club.
-    CAPTION CHECK (Claude, Dec 10): the script says Claude Code Club has "12,000+ members", which I couldn't confirm from a public source, so the copy leaves the number out. Please check the voiceover. The "no image or video model" line describes how the prompt works and is kept.
-
-### Posted (Dec 12, Hook A)
-    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718197086449061134
-YouTube: https://www.youtube.com/watch?v=QWJXp5VjL_A

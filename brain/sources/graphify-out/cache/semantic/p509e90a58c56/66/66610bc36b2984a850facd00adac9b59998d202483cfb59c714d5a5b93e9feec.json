@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_amirpathan_amir_pathan", "label": "Amir Pathan", "file_type": "document", "source_file": "brands/amirpathan.md"}], "edges": [{"source": "brands_amirpathan_amir_pathan", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/amirpathan.md"}], "hyperedges": []}

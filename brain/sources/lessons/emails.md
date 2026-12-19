@@ -11,7 +11,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: The brand thanks us for getting the video live (or says it is live) and asks for a description, caption, pinned comment or link change
 Do: Treat it as a post-publish ask: answer only what they asked, and the change itself is team work on the live post
 Never: Send the 'thanks for approving the video, we'll get it posted' reply, move the row to To Post or the card back to 10
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## Sign off with Thanks alone without appending team names
 When: Drafting a reply email to a brand
 Do: End emails with 'Thanks' on its own line without adding the creator or team name after it unless the template specifically requires a named sign-off
@@ -76,7 +76,7 @@ Seen 3 time(s). Source: Harsh correction.
 When: Any brand email in a thread where we already wrote, above all a revised cut sent with the same review link, or a saved reply already used in that thread
 Do: Say something new: a revised cut names the round and what changed, says the same review link now opens the updated cut, and closes with a line about this round. An email that matches an earlier one of ours word for word (greeting and sign-off aside) waits in Approvals for Harsh
 Never: Never resend a saved reply or reuse the last cut email's closing lines word for word in the same thread: Gmail hides the repeat behind ••• and the brand sees an empty email
-Seen 2 time(s). Source: Harsh correction.
+Seen 3 time(s). Source: Harsh correction.
 ## A deal booked through a platform gets its live links on the platform, never by email
 When: A sponsor video booked through Faved or creator.co goes live, or the platform sends a nudge, and the deal has posted links but no Links Sent Date
 Do: Treat the platform's 'Submitted Live Video' notice as the links delivered; if a link still needs submitting, tell Harsh once to add it on the platform's deal page. A nudge naming another deal id (deal-ceqxmo, '2nd partnership') belongs to that campaign, not the posted one
@@ -170,8 +170,8 @@ Seen 1 time(s). Source: Harsh correction.
 ## A reply never promises to update, correct or prepare a document or code only Harsh can give
 When: A brand asks for a corrected invoice or contract, a W-9, an ad code, a OneLink, or a link from the creator's own account (a personal invite link)
 Do: Hold the draft and ask Harsh on WhatsApp for the document or code, then draft from his answer
-Never: Write 'we will update the contract and invoice', 'we will also send over the ad code', 'we will check the automation and send the OneLink', 'we are working on the W-9 and the invoice' or 'our team is reviewing the contract and invoice so we can update them'
-Seen 4 time(s). Source: System check.
+Never: Write 'we will update the contract and invoice', 'we are updating the contract and invoice details', 'we will also send over the ad code', 'we will check the automation and send the OneLink', 'we are working on the W-9 and the invoice' or 'our team is reviewing the contract and invoice so we can update them'
+Seen 5 time(s). Source: System check.
 ## A follow-up never concedes a disputed term on our behalf
 When: Chasing a brand on a deal where the brand and our side disagree about scope, rate or deliverables
 Do: Chase only the open item in plain words (feedback on the cut sent on a date) and leave the dispute to Harsh
@@ -596,4 +596,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 37 time(s). Source: Rulebook.
+Seen 38 time(s). Source: Rulebook.

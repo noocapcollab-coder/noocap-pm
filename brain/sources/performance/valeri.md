@@ -1,7 +1,7 @@
 # Valeri - what performs
-Content OS, videos posted since 2026-08-20: 184 posts across platforms, average 10,011 views. Creator: [[Valeri]].
+Content OS, videos posted since 2026-08-21: 181 posts across platforms, average 10,160 views. Creator: [[Valeri]].
 ## 2026-10-25 Claude Can Build Interactive 3D Business Dashboards
-YouTube Short: 234,291 views, 2,420 likes, 59 comments, 0 shares, 0 saves.
+YouTube Short: 235,704 views, 2,435 likes, 60 comments, 0 shares, 0 saves.
 ## 2026-10-23 What if you could find potential web design clients and show them a we
 TikTok Short: 158,400 views, 8,742 likes, 951 comments, 1,622 shares, 8,604 saves.
 ## 2026-09-01 Comment AGENT and I'll send you all 4 GitHub repos 👇
@@ -32,10 +32,10 @@ Instagram Short: 27,584 views, 558 likes, 466 comments, 0 shares, 0 saves. Brand
 Instagram Short: 26,305 views, 395 likes, 491 comments, 0 shares, 0 saves.
 ## 2026-10-23 Comment “LEADS” and I’ll DM you the full setup. 👇
 Instagram Short: 23,612 views, 438 likes, 1,392 comments, 0 shares, 0 saves.
+## 2026-10-23 Claude Code Can Find Clients While You Sleep
+YouTube Short: 21,425 views, 699 likes, 80 comments, 0 shares, 0 saves.
 ## 2026-09-30 What if you could combine free AI quotas from multiple providers into 
 TikTok Short: 21,400 views, 988 likes, 14 comments, 241 shares, 1,118 saves.
-## 2026-10-23 Claude Code Can Find Clients While You Sleep
-YouTube Short: 21,350 views, 698 likes, 80 comments, 0 shares, 0 saves.
 ## 2026-11-11 Looking for useful Claude Code plugins, skills, and resources? Here ar
 TikTok Short: 19,100 views, 1,139 likes, 13 comments, 452 shares, 1,619 saves.
 ## 2026-11-12 An open-source alternative to subscription-based AI creative studios?
@@ -47,6 +47,6 @@ Instagram Short: 13,220 views, 200 likes, 188 comments, 0 shares, 0 saves.
 ## 2026-08-27 Learn how to build and sell AI voice agents without having to be techn
 Instagram Short: 11,853 views, 74 likes, 24 comments, 0 shares, 0 saves.
 ## 2026-11-22 7 FREE GitHub Repos That Make Claude Code INSANE 🤯
-YouTube Short: 11,660 views, 327 likes, 7 comments, 0 shares, 0 saves.
+YouTube Short: 11,678 views, 327 likes, 7 comments, 0 shares, 0 saves.
 ## 2026-09-09 Comment “LINKS” and I’ll DM you all 7 GitHub repos.
 Instagram Short: 10,838 views, 148 likes, 53 comments, 0 shares, 0 saves.

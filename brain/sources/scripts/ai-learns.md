@@ -2,6 +2,51 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-19 500+ Opus 5.5 Video Prompts to Recreate Viral AI Videos (1)
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+Someone just dropped 500 viral motion graphic Claude prompts on GitHub for free and almost nobody has seen it.
+    Hook 2:
+500 Claude video prompts that feel illegal to know about, sitting free on GitHub.
+    Body:
+Most people would sell this as a prompt pack, but it's open-source.
+    It's a GitHub repo called Awesome Opus 5.5 Videos, packed with animated explainers and product promos Claude built.
+    Every clip comes with the exact prompt that made it.
+    First, scroll until a style catches your eye and copy its prompt.
+    Then swap the example product for your own brand name and details.
+    Finally, paste it into Claude, and you get that look built around your business.
+    CTA:
+Comment motion and I'll send you all 500 prompts for free.
+
+    Re-edited 18 Dec 2026 in the new tile style, replacing the 25 Nov edit. Same hook as before; the beat map below describes the old edit. The [amount]prompt-pack price tag is an illustration.
+    Hook used: Hook 1, because it's clear and grammatical and matches what the body delivers, while Hook 2's "feel illegal to know about" reads as clickbait the video doesn't pay off.
+Length: 31.3 s · transcript check 109/109 words heard (the checker only flagged "5.5", which whisper writes as "5 .5")
+Stills sheet: stills sheet on Drive
+Beat map:
+    Check before posting: The on-screen prompt in the terminal ("Recreate this motion style for my brand: swap in my product name, colours and details.") was written by the run, so check it. The prompt card in beat 4 shows sample prompt lines the run made up as well. The repo name is shown as "awesome-opus-5.5-videos" and the count as 500, both taken from the script, so it's worth confirming they match the real repo before this goes out.
+
+## 2026-12-19 CLAUDE 2.0 IN 90 SEC
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+Anthropic just released Claude 2.0 and I can guarantee you if you give me 30 seconds, you'll be ahead of 99.9% of the people in AI.
+    Hook 2:
+Forget tabs, because 4 Claude desktop features keep all your work in one window.
+    Body:
+First is nested sessions, so Claude splits one big job and works every piece at once.
+    Second is split view, which opens two chats side by side so you stop flipping between tabs.
+    Third is Docs and Slides inside Claude, which replace Word and PowerPoint right in the same app.
+    Finally, Command plus semicolon opens a side chat for quick questions that never derail the main task.
+    One honest catch, side chats aren't saved, so move anything important back into the main chat.
+    CTA:
+Comment desktop and I'll send you the steps to find all four for free.
+
+    Re-edited 18 Dec 2026 in the new tile style, replacing the 25 Nov edit. Same hook as before; the beat map below describes the old edit.
+    Hook used: Hook 2 — it matches what the body actually delivers (four desktop features). Hook 1 calls this "Claude 2.0", which is an old model name and not what the video covers, and its "ahead of 99.9%" promise isn't backed by the body.
+Length: 29.4 s · transcript check 111/111 words
+Stills sheet: Drive
+Beat map:
+    Check before posting: The page title says "Claude 2.0" but the script is about Claude desktop features, so the title or caption may need a look. Please confirm the facts before posting: that "Command + semicolon" is the real side-chat shortcut (Windows would be Ctrl), that side chats really aren't saved, and that Docs and Slides inside Claude are fair to describe as replacing Word and PowerPoint. "Word" and "PowerPoint" appear only as plain text labels on crates, no logos. The screens are generic app mock-ups with a "C
+
 ## 2026-12-18 ASK CHATGPT YOUR SECRET
 Creator: [[AI Learns]].
 Hook 1:
@@ -45,6 +90,27 @@ Length: 30.0 s · transcript check 123/123 words
 Stills sheet: CLAUDE KILLED DAY TRADERS - Milo auto-edit stills.jpg
 Beat map:
     Check before posting: The script has no stage directions, so the run wrote the on-screen text itself. That covers the terminal line "Install the skills from LINK", the search bar "Latest news on any stock?" and the three generic headlines (Earnings beat, New product launch, CEO interview). Please give those a quick read. The "6 HOURS" counter in the hook and the "3,000+" scanned counter are illustrative numbers that nobody says out loud, so swap them if you'd rather not show figures. It's also worth confirming that Claude really can install these four skills straight from a pasted link, since the script promises it. Whisper heard an extra "there are" so
+
+## 2026-12-19 TOP 5 PLUGINS FOR CLAUDE
+Creator: [[AI Learns]].
+Hook 1:
+3 free Claude Code tools you should install before touching anything else.
+    Hook 2:
+Forget upgrading Claude until you've tried these 3 free tools.
+    Body:
+Every name is on screen, so nothing hides behind the comments.
+    First is Ponytail, which stops Claude writing bloated code, and its benchmark showed about 22% fewer tokens.
+    Second is SkillSpector, NVIDIA's free scanner, which flags shady code in a skill before it ever runs.
+    Third is FreeLLMAPI, which pools free models from dozens of providers and switches when one runs dry.
+    CTA:
+Comment tools and I'll send you all three links for free.
+
+    Re-edited 18 Dec 2026 in the new tile style, replacing the 25 Nov edit. Same hook as before; the stills sheet and beat map below describe the old edit.
+    Hook used: Hook 1 — it's clear and matches the body exactly, while Hook 2's "forget upgrading Claude" promises a comparison the video never makes.
+Length: 28.6 s · transcript check 85/85 words heard (whisper spells the coined names as "Skill Specter" and "Free LLM Appy", which is a spelling quirk, not a missing word)
+Stills sheet: Drive upload failed
+Beat map:
+    Check before posting: The row is titled "TOP 5 PLUGINS" but the script covers three tools, so the reel says three. Please verify the facts the script states: the 22% token figure for Ponytail, SkillSpector being NVIDIA's free scanner, and FreeLLMAPI pooling models from dozens of providers. Tool names are shown as plain text labels with no logos. The stills sheet could not be uploaded to Drive this run.
 
 ## 2026-12-18 Minimalistic Graphics Claude
 Type: PERSONAL. Creator: [[AI Learns]].
@@ -268,34 +334,4 @@ Length: 38.1 s · transcript check 125/125 words (whisper spells Pomelli as "Pom
 Beat map:
 
     Rendered 9 Nov 2026, 14:00 IST by the Milo auto-edit routine (re-run with the video on this page)
-    Hook used: Hook 1. It's clear, it matches the five tools the body goes on 
-
-## 2026-11-13 STOP BUILDING AI AGENTS
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1:
-Forget building ten AI agents, because one assistant and these 3 prompts finish your work.
-    Hook 2:
-Most people sell this AI setup as a course, but here are all 3 prompts.
-    Body:
-A separate agent for every job is why so many people have half-built projects that barely run.
-First, ask ChatGPT or Claude to interview you about your job, then turn the answers into a playbook.
-Second, give it a toolbox, one folder of everything you approved, so it never starts from zero.
-Third, add a finish line, which is a checklist of what done means, so it grades itself first.
-One honest catch: when it slips, you update the playbook instead of arguing in chat.
-    CTA:
-Comment playbook and I'll DM you all three prompts for free.
-    Sources:
-    - AI Engineer – Don’t Build Agents, Build Skills Instead
-
-    Rendered 7 Nov 2026, 10:10 PM IST by the Milo auto-edit routine
-Video: Drive upload failed, the video is attached in Discord (the Drive copy is 3.95 MB and this session's connector only carries about 3.1 MB per upload). The stills sheet is in the Edited Video folder.
-Hook used: Hook 1 — it's clear and matches what the body delivers, while Hook 2's claim that people sell this as a course isn't something the video backs up.
-Length: 34.3 s · transcript check 111/111 words
-Beat map:
-
-    Rendered 10 Nov 2026, 9:54 PM IST by the Milo auto-edit routine
-    Hook used: Hook 1 — it reads cleanly and matches what the body delivers, whereas Hook 2's claim that people sell this setup as a course isn't something the video backs up.
-Length: 30.0 s · transcript check 111/111 words (the checker only split "ChatGPT" into "chat GPT", every word is heard)
-Stills sheet: Drive upload failed in this session, so the sheet is attached here instead.
-    Beat map:
-    Check before posting: This row
+    Hook used: Hook 1. It's clear, it matches the five tools the body goes on

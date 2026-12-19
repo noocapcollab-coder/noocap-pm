@@ -3,34 +3,33 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: ChatGPT, sponsored short videos for creators handled through agency Viral Nation Inc. (Address: 2680 Skymark Ave, Unit 400, Mississauga, ON L4W 5L6).
+WHO: ChatGPT / OpenAI, agency is Viral Nation.
 
-CONTACTS: Delton Alves dalves@viralnation.com Invoicing Specialist, Michael Valore mvalore@viralnation.com, David Liang dliang@viralnation.com, Ashay Desai adesai@viralnation.com Account Manager, Joseph McGhee jmcghee@viralnation.com, Banks Burkart bburkart@viralnation.com. CC collab@buildroom.ai. Sign as Duncan's Team / NoCap Team.
+CONTACTS: Delton Alves dalves@viralnation.com Invoicing Specialist, Michael Valore mvalore@viralnation.com, David Liang dliang@viralnation.com, Ashay Desai adesai@viralnation.com Account Manager, Jason McGhee jmcghee@viralnation.com, Banks Burkart bburkart@viralnation.com, The Build Room Inc. collab@buildroom.ai.
 
-DEALS: ChatGPT x Duncan: one video, [amount], Invoiced, deal active around late 2026.
+DEALS: ChatGPT x Duncan | Switch to ChatGPT campaign | Deliverables not specified, Rate [amount] | Stage Invoiced | Invoice sent 2026-11-05.
 
-HOW THEY WORK: Payments and vendor onboarding are processed through Trolley service using a Google Vendor Form. Vendor forms must be submitted under the corporate entity name (The Build Room Inc., not individual creators). Setup/invitation emails go to noocapcollab@gmail.com.
+HOW THEY WORK: Payments are processed through their Trolley service. Vendor form must be filled out specifically for The Build Room Inc. rather than the individual creator.
 
-WATCH OUT: Do not submit vendor forms under individual creator names; they require the corporate entity name (The Build Room Inc.). Do not confuse payment runs or video approvals.
+WATCH OUT: Do not submit vendor forms under the creator's individual name; they require the corporate entity name (The Build Room Inc.).
 
-OPEN NOW: Waiting on the brand to release the payment in this week's payment run. Nothing is owed to the brand by email.
+OPEN NOW: Waiting on brand: check Stripe or Trolley for the payment after this week's run.
 
 ## Deal with [[Duncan]] (Invoiced, opened 2026-09-29)
-Last brand reply 2026-12-16, our last reply 2026-12-16.
-AGREED: Rate [amount]. Deliverables include one video (to be posted) with specific CTAs. Usage rights not specified. Payment terms net upon invoice submission. No agreed dates.
+Last brand reply 2026-12-16, our last reply 2026-12-19.
+AGREED: Rate [amount]. Deliverables, usage rights, and specific payment terms not specified. No agreed dates.
 
 HISTORY:
-2026-11-24 brand provided Vendor Form link to update Trolley information and email.
-2026-11-27 us informed brand that Trolley information was updated.
-2026-12-01 brand said they will look into it and get back shortly.
-2026-12-02 us requested payment be expedited and closed within the week.
-2026-12-04 us followed up on invoice INV-004, and brand followed up with AP team.
-2026-12-06 us followed up on invoice INV-004 payment status.
-2026-12-09 us followed up on invoice INV-004, and brand replied stating AP needs vendor form for The Build Room Inc.
-2026-12-12 us replied that Vendor Form for The Build Room Inc. was resubmitted and email noocapcollab@gmail.com confirmed.
-2026-12-16 brand confirmed everything is approved for payment in this week's run.
-2026-12-16 us (sent in error by the PM) thanked Delton for approving the video.
+2026-11-24 us asked about payment terms and received the vendor form link from brand.
+2026-11-27 us told brand the Trolley info was updated.
+2026-12-02 us asked to expedite payment.
+2026-12-04 us and brand both followed up on unpaid invoice INV-004.
+2026-12-09 us followed up again, and brand stated AP needed the vendor form for The Build Room Inc.
+2026-12-12 us confirmed the vendor form for The Build Room Inc. was resubmitted and Trolley email verified.
+2026-12-16 brand stated everything is approved for payment in this week's run.
+2026-12-16 us asked about the video by mistake (misread email).
+2026-12-19 us checked in on invoice INV-004 payment status.
 
-BILLING: On file. Invoice status: INV-004 for [amount]is approved for payment in this week's run, not paid yet.
+BILLING: Billing details on file. Invoice status: INV-004 ([amount]) is approved for this week's payment run, not yet paid.
 
-OPEN NOW: Waiting on brand: the payment in this week's run. Nothing owed to the brand by email.
+OPEN NOW: Waiting on brand: check Stripe or Trolley for the payment after this week's run.

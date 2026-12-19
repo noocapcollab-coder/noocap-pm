@@ -2,7 +2,7 @@
 type: hub
 ---
 # Emtech - what performs
-Content OS, videos posted since 2026-08-20: 83 posts across platforms, average 14,212 views. Creator: [[Emtech]].
+Content OS, videos posted since 2026-08-21: 83 posts across platforms, average 14,212 views. Creator: [[Emtech]].
 
 ## Links
 - [[Emtech]]

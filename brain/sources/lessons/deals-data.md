@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An email on a deal's own thread belongs to that deal unless it names another one
+When: An agency (one domain, one creator) runs two brands for us and writes in the thread of one of them without naming a brand, e.g. a payment receipt
+Do: File it on the deal whose Thread ID is this email's thread; take money words to the deal with the open or just-paid invoice on that thread; if the email names the other brand, ask Harsh which deal it is
+Never: Move a deal onto another deal's thread, mark it Paid, or put a receipt on its revenue row because the sender's domain and creator match
+Seen 1 time(s). Source: System check.
+## A brief filed on a deal is written into the deal's conversation and memory
+When: A brand sends the brief (PDF or text) on a deal that already exists
+Do: Record the brand's brief email in the deal's conversation and Deal Memory right away, so every later check sees that the brief came, and set OPEN NOW to what we now owe (the script)
+Never: Never leave the brief only on the video card, and never let Deal Memory keep an old 'We owe' line the brief has answered
+Seen 1 time(s). Source: System check.
 ## A second deal for a brand handled on WhatsApp is a WhatsApp deal too
 When: A new deal or video deal is opened for a brand whose other deal says it is handled on WhatsApp
 Do: Set Channel to WhatsApp on the new deal as well, so it needs no email thread and gets WhatsApp alerts

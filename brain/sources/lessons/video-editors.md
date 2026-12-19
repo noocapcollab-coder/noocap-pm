@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A loop over tracker rows skips rows it has nothing to say about before calling Discord
+When: a heartbeat step reads EDIT TRACKER rows and their Discord threads
+Do: Decide from the row's own fields first (status, dates, freshness) and only open the video thread for rows that can get a message; an old or started row left at Assigned is skipped.
+Never: Fetch a thread for every row in a status, so a deleted thread on a forgotten row errors on every heartbeat.
+Seen 1 time(s). Source: System check.
+## An approval that needs one small fix by a same-day deadline gets no '1 to 2 working days' ack
+When: The brand approves the cut on condition of one small fix (a blur, a word) and wants the upload, schedule or post done today
+Do: Send the fix to the editor at once with the brand's deadline, put every publishing step (date, title rule, caption, link, who to share with, what proof to send back) in the tracker row's Approval Note, and reply to the brand only with what it asked for once it exists
+Never: Never send the video_changes_ack ('revised cut within 1 to 2 working days') or any 'we'll get it to you' email on an approval with a same-day deadline
+Seen 1 time(s). Source: System check.
+## A video assigned but never started must be chased
+When: A video sits at Assigned in EDIT TRACKER with no Start the Edit, especially when it goes live today or tomorrow
+Do: Ask the editor in the video thread after 4 working hours (2 if a personal video goes live today/tomorrow). If still not started 2 working hours later and it's due today/tomorrow, tell Harsh once so he can reassign.
+Never: Never leave a fresh assignment unchased just because the editor hasn't tapped Start yet.
+Seen 1 time(s). Source: Harsh correction.
 ## "So we can get it approved" is not an approval
 When: Reading a brand email after a cut was sent, before moving a video to To Post or telling the editor to render CTAs
 Do: Approve only when the brand says the cut IS approved or tells us to post. 'I'll get it reviewed and get back to you with feedback' means waiting on the brand. File thread emails on the real deal, never on a deal noted as a DUPLICATE.
@@ -21,7 +36,7 @@ Seen 1 time(s). Source: System check.
 When: The brand's email gives us what to post and when: its own final video file, the caption to use, the cover image, the platforms and the posting days
 Do: Treat it as the video approval: row to To Post with the brand's instructions in Approval Note, card to 10- To Post with POST DATE inside the brand's window, the brand's caption on the card and the brand's file as the video, and the editor gets the APPROVED alert
 Never: Never file it as a cover or caption ASK, never leave the row With Brand or the card at 9, and never read the brand's video link as script comments
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## Tag editors by their known Discord ID, not by searching their name
 When: A video is assigned to an editor and the Editor Ping posts 'Assigned to:'
 Do: Use the editor's saved Discord ID (Sumith, Prabal, Vicky, Parvez, Abhishek, Prateek); search the server only for a new editor

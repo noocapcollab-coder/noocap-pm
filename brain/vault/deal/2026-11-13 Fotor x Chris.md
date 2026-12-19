@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Approved
+Stage: Posted
 Last brand reply 2026-12-18, our last reply 2026-12-18.
 AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram and TikTok. Publication deadline is December 17, 2026. Usage rights and payment terms are not specified.
 

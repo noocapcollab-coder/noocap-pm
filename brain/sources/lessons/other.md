@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## The test bank only switches off a new lesson that could have reached the broken case
+When: the test bank gate finds regressions after a new lesson
+Do: Blame only a fresh lesson that lessonsFor would have put in the prompt of a case that broke; leave others on and treat the failure as model noise or a code issue.
+Never: Switch off every lesson created since the last run because unrelated writer or reader cases failed.
+Seen 3 time(s). Source: System check.
 ## No heartbeat step starts work it can't finish before the 250 s hard stop
 When: A heartbeat step (Invoices, billing asks, pay links, wiki) is reached late in a tick
 Do: Check the clock between units of work, stop starting new units past the hard-late point (215 s) and leave the rest for the next tick; set report.now before each step so a hard stop names it

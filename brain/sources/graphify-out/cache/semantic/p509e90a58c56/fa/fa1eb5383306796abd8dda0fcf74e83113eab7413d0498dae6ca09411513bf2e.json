@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_zeropulp_zeropulp", "label": "ZeroPulp", "file_type": "document", "source_file": "brands/zeropulp.md"}], "edges": [{"source": "brands_zeropulp_zeropulp", "target": "creators_duncan_duncan", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/zeropulp.md"}], "hyperedges": []}

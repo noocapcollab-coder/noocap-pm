@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_alphadrama_alphadrama", "label": "AlphaDrama", "file_type": "document", "source_file": "brands/alphadrama.md"}], "edges": [{"source": "brands_alphadrama_alphadrama", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/alphadrama.md"}], "hyperedges": []}

@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Invoiced
+Stage: Paid
 Last brand reply 2026-12-16, our last reply 2026-12-16.
 AGREED: Rate [amount]. Deliverables: 1 IG Reel + DM Automation + 90 days boosting + usage rights + re-editing/secondary creation rights. Payment terms: 100% after video published, payment within 1-7 days. Dates: Video published on or around 2026-11-27.
 

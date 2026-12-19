@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_monty_monty", "label": "Monty", "file_type": "document", "source_file": "brands/monty.md"}], "edges": [{"source": "brands_monty_monty", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/monty.md"}], "hyperedges": []}

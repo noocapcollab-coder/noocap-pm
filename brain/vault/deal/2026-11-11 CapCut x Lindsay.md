@@ -2,23 +2,22 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-17, our last reply 2026-12-16.
-AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video.
+Last brand reply 2026-12-17, our last reply 2026-12-19.
+AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Payment terms: [amount]for the first two videos (invoiced), remaining [amount]upon completion of the third video.
 
 HISTORY:
-2026-12-02 brand sent the third video brief with a December 25 deadline.
-2026-12-07 brand requested a [amount]invoice for two published videos and reiterated requirements.
-2026-12-10 us sent the [amount]invoice and W-9, and shared the script for the third video.
-2026-12-11 brand approved the script and requested bank details for a wire transfer.
-2026-12-15 us provided bank address and transfer details for the [amount]payment.
-2026-12-16 us sent the first draft of the third video for brand review.
-2026-12-16 brand sent revision notes for the third video draft.
-2026-12-16 us asked the brand to share screen recordings or raw footage due to app availability.
-2026-12-17 brand suggested using a VPN for CapCut access and offered to cover membership costs if needed.
+2026-12-07 brand requested [amount]invoice for two published videos.
+2026-12-10 us sent [amount]invoice (INV-012) and W-9.
+2026-12-11 brand approved script for third video; requested bank details for wire transfer.
+2026-12-15 us provided bank details for the [amount]wire transfer.
+2026-12-16 us shared first draft of the third video; brand requested revisions.
+2026-12-16 us requested raw footage from brand; brand suggested VPN use on 2026-12-17.
+2026-12-19 INV-012 for [amount]paid in Lindsay's Stripe.
+2026-12-19 us shared second version of the third video for final review.
 
-BILLING: Brand has given billing details (GrowMaxValue Inc). Invoice status: [amount]invoice sent, unpaid via bank transfer.
+BILLING: Brand details (GrowMaxValue Inc) are on file. INV-012 for [amount](videos 1-2) is PAID (Stripe, Dec 19). The remaining [amount]for video 3 is not invoiced yet; it is due on completion of the third video.
 
-OPEN NOW: We owe: response to the brand's VPN suggestion and membership offer for the third video revisions.
+OPEN NOW: Waiting on brand: review and approval of the revised third video.
 
 ## Links
 - [[CapCut]]

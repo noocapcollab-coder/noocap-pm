@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: ChatGPT, sponsored short videos for creators handled through agency Viral Nation Inc. (Address: 2680 Skymark Ave, Unit 400, Mississauga, ON L4W 5L6).
+WHO: ChatGPT / OpenAI, agency is Viral Nation.
 
-CONTACTS: Delton Alves dalves@viralnation.com Invoicing Specialist, Michael Valore mvalore@viralnation.com, David Liang dliang@viralnation.com, Ashay Desai adesai@viralnation.com Account Manager, Joseph McGhee jmcghee@viralnation.com, Banks Burkart bburkart@viralnation.com. CC collab@buildroom.ai. Sign as Duncan's Team / NoCap Team.
+CONTACTS: Delton Alves dalves@viralnation.com Invoicing Specialist, Michael Valore mvalore@viralnation.com, David Liang dliang@viralnation.com, Ashay Desai adesai@viralnation.com Account Manager, Jason McGhee jmcghee@viralnation.com, Banks Burkart bburkart@viralnation.com, The Build Room Inc. collab@buildroom.ai.
 
-DEALS: ChatGPT x Duncan: one video, [amount], Invoiced, deal active around late 2026.
+DEALS: ChatGPT x Duncan | Switch to ChatGPT campaign | Deliverables not specified, Rate [amount] | Stage Invoiced | Invoice sent 2026-11-05.
 
-HOW THEY WORK: Payments and vendor onboarding are processed through Trolley service using a Google Vendor Form. Vendor forms must be submitted under the corporate entity name (The Build Room Inc., not individual creators). Setup/invitation emails go to noocapcollab@gmail.com.
+HOW THEY WORK: Payments are processed through their Trolley service. Vendor form must be filled out specifically for The Build Room Inc. rather than the individual creator.
 
-WATCH OUT: Do not submit vendor forms under individual creator names; they require the corporate entity name (The Build Room Inc.). Do not confuse payment runs or video approvals.
+WATCH OUT: Do not submit vendor forms under the creator's individual name; they require the corporate entity name (The Build Room Inc.).
 
-OPEN NOW: Waiting on the brand to release the payment in this week's payment run. Nothing is owed to the brand by email.
+OPEN NOW: Waiting on brand: check Stripe or Trolley for the payment after this week's run.
 
 
 ## Links

@@ -2,6 +2,24 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-19 Luma AI × Chris #2
+Type: SPONSOR. Creator: [[Chris]].
+HOOK
+[Open on the finished ad already playing full screen: an unbranded coffee mug in slow light with the camera pushing around it]
+    This entire ad started as one photo of a coffee mug sitting on my kitchen counter. I partnered with Luma to show you exactly how I made it.
+    BODY
+    [Cut to the raw phone photo, then the Luma board]
+    Watch this. I asked the Luma agent to build a Skill that turns any product photo into a cinematic ad, and it set up the whole workflow on the board for me.
+    [Screen recording: upload the photo, press run, the clip renders]
+    Then I dropped in my photo and hit run, and it lit the product and moved the camera around it on its own.
+    [Split screen: a different product goes in and a matching ad comes out]
+    The part that got me is that the Skill saves, so whatever product you drop in next gets the same kind of ad without you writing a single prompt.
+    CTA [Back to the finished ad]
+    Comment "Luma" and I'll share the skill.
+    CAPTION CHECK (Claude, Dec 10): Brand Notes is empty, so I used #ad and "This video is sponsored by Luma" as the disclosure, and left out a link line because there's no tracking link on the card. Please add any tags, handles or links Luma requires before this goes out.
+    📋 Brand feedback on the video 2026-12-17
+    📌 Brand notes 2026-12-17
+
 ## 2026-12-14 8 Github Repos That Killed Paid Subscriptions (Copy Me)
 Type: PERSONAL. Creator: [[Chris]].
 ### Hook
@@ -16,25 +34,3 @@ Type: PERSONAL. Creator: [[Chris]].
 
 #### 1. VoiceStudio, the open-source alternative to ElevenLabs
     Number one is VoiceStudio, the open-source alternative to ElevenLabs. If you've used ElevenLabs, you know it starts at [amount] a month, but the Creator plan most of us actually n
-
-## 2026-12-01 CodeRabbit × Chris
-Type: SPONSOR. Creator: [[Chris]].
-HOOK
-    Everyone’s vibe-coding apps right now. Almost nobody is checking if they can be hacked. Here’s how to check yours in under a minute.
-    On-screen text: “AI-written code: 50% more vulnerabilities”. This figure is from CodeRabbit’s own AI vs Human Code Gen Report, as cited on its security page.
-    BODY
-    Watch this.
-    Open Security, hit Deep Scan, and pick your repo.
-    That’s the whole setup.
-    Then it maps your app and hunts the way an attacker would.
-    The part that got me is it checks every finding and throws out the false alarms, so you only see real risk.
-    Most scanners hand you warnings. This one drafts the fix as a pull request.
-    You review, test, and merge.
-    It’s called CodeRabbit Secure. And you can run your first Deep Scan free.
-    CTA
-    Want to try it? Comment SCAN below, and I’ll send you the link.
-    source:
-    - CodeRabbit Secure: https://www.coderabbit.ai/security
-    - CodeRabbit brand: https://coderabbit.ai/brand
-    📌 Brand notes 2026-11-27
-    📋 Brand feedback on the video 2026-11-30

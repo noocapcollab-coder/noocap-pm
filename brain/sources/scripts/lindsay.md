@@ -2,6 +2,50 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-19 TURN ANY WEBSITE INTO API FOR AGENTS
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN TEXT HOOK]
+Turn any website into an API
+    [HOOK 1]
+Forget paying for APIs. This one repo turns any website into an API for your agents by reverse-engineering its traffic.
+    [HOOK 2]
+Most AI agents waste half their time clicking buttons in a browser. This repo turns any website into an API instead.
+    [BODY]
+    Here's how it works. The repo takes any website LinkedIn, Reddit, whatever and reverse-engineers its network traffic into real API endpoints your agent can call directly. Browser automation is slow and expensive because the agent clicks through the whole interface every time. This flips it. You hand the repo a prompt saying which site you want reverse-engineered, and it builds the endpoints for you. Make sure your agent has browser access turned on first, because that's how the repo captures the traffic. Point it at the LinkedIn or Reddit calls you need, and your automated workflows run at half the time and half the cost. I'm using this to run LinkedIn outreach and Reddit marketing without paying a single API bill.
+    [CTA]
+Comment "API" below and I'll send you the repo. 
+    Reference reel: https://www.instagram.com/reel/DeON0MOB5oi/
+    Caption: This is how I made my agents native browser use so fast and efficient
+
+    This repo can turn any website into an API for your agents by reverse engineering the website's network traffic. You no longer need to pay to use the API for apps like LinkedIn, Reddit, or any other website you can think of. Just give this prompt to your agent and tell it what API you want to reverse engineer. But before you reverse engineer anything, make sure that your agent has browser access enabled. This is best used when you have automated workflows where your agent uses the browser. By turning browser actions into API call
+
+## 2026-12-19 7 CLAUDE SKILLS TURN 1 SENTENCE INTO 3D ANIMATIONS
+Type: PERSONAL. Creator: [[Lindsay]].
+[HOOK 1]
+I just found seven niche Claude skills that turn one sentence into insane 3D animations like these.
+    [HOOK 1]
+Forget using Claude at ten percent, because I found seven niche Claude skills that turn one sentence into insane 3D animations like these.
+    [BODY]
+    Here's what each one does. Anatomy builds any idea as a working machine that explains itself. Teardown makes 3D machines you can pull apart in your browser, and Factory builds miniature assembly lines, from croissant bakeries to gigafactories. Machine Skill turns any machine you name into a photoreal 3D model you can cut open or break. TinyCharts draws hand-drawn charts you can actually play with, and SeeCode makes animated diagrams that export straight to MP4. Anima is my favorite it builds biology figures with a cited source behind every number. All seven run inside Claude Code off a single prompt, so nothing burns a credit.
+    [CTA]
+Comment "ANIMATE" below and I'll send you all seven skills. 
+    Reference reel: https://www.instagram.com/reel/DgswaiZB3As/
+    Caption: Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each.
+
+I found 7 niche Claude skills that turn one sentence into an interactive 3D animation. No Blender, no After Effects, just one prompt in Claude Code.
+
+What each one makes:
+1. Teardown: realistic 3D machines you can take apart mid-air
+2. Anatomy: any product or idea as working blueprint machinery
+3. Factory Skill: mini 3D assembly lines, from croissant bakeries to gigafactories
+4. TinyCharts: cute hand-drawn 2D science animations
+5. SeeCode: clean product breakdowns + flowcharts that export to MP4
+6. Anima: physics + chemistry demos with a real study cited on every point
+Bonus: Machine Skill
+
+#claude #claudeai #ai #aitools #3danimation
+    CAPTION CHECK (
+
 ## 2026-12-18 MCP IS DEAD (1)
 Type: REPOST. Creator: [[Lindsay]].
 [HOOK 1]
@@ -67,26 +111,3 @@ Comment "AI" below and I'll send you all seven.
     - HubSpot: https://claude.com/marketplace/connectors/hubspot
     - Notion: https://claude.com/marketplace/connectors/notion
     CAPTION CHECK (Claude, Dec 14): several of these connectors need paid accounts on the tool's side (Higgsfield, Apify, Ahrefs), so the copy says that. Lindsay's lead magnet database no l
-
-## 2026-12-14 EVERY AI AGENT A FIRM NEEDS
-Type: PERSONAL. Creator: [[Lindsay]].
-https://www.instagram.com/p/Dfzlb-WmfWv/ - FOR BOTH THE HOOKS HAVE SOME SORT OF SETUP LIKE THIS IN SPLIT SCREEN
-    On-screen:
-Every architecture firm needs these
-    [HOOK 1]
-An architecture firm pays a studio manager, a bookkeeper and a project coordinator. Seven AI agents on one page do their work.
-    [HOOK 2]
-Every architecture firm needs these seven AI agents installed right now.
-    [BODY]
-    Inquiries. It answers every new project the same day, asks about site and budget, books the first meeting. Proposals. It drafts the fee letter from your templates and follows up a week later. Briefs. It turns kickoff notes into a written brief and sends it to the client to sign. Permits. It tracks every council filing, chases the planner, logs every request. Consultants. It emails engineers and surveyors, chases their reports. Invoicing. It bills each stage the day it signs off. And every morning, one dashboard shows what's due, what's stuck, and which projects are waiting on you.
-    [CTA]
-Comment "MAP" below and I'll send you the whole board. 
-
-    - Keyword: MAP
-    - Guide: https://noocap.notion.site/Architecture-Firm-AI-Agents-Starter-Guide-434508e99dda818b9bb1f9b80ea44eaf
-    Instagram / Facebook caption:
-    Most of the admin that eats an architecture studio's week can run on seven AI agents, from same-day replies to new inquiries through to permit tracking and stage invoicing, with one morning dashboard sitting on top. Keep a human check on anything that goes to a client or the council, and start with inquiries because that's where you'll feel it first. Comment "MAP" and I'll send you the whole board.
-    Follow me so the DM can reach you.
-    #architecture #aiagents #aiautomation #smallbusiness #architects
-    TikTok caption:
-    Seven AI agents can take the admin

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-16, our last reply 2026-12-16.
+Last brand reply 2026-12-16, our last reply 2026-12-19.
 AGREED: Rate: [amount]. Deliverables: Video production, thumbnail/caption, specific title/comment requirements, and tagging. Usage rights: Not specified. Payment terms: Not specified. Agreed dates: Go-live date 2026-12-08.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: Billing details on file (RiversideFM, Inc.). Invoice status: Invoice sent, [amount]balance remains.
 
-OPEN NOW: We owe: Make the three edits to the live video (title, pinned comment, tag), then confirm completion.
+OPEN NOW: Waiting on brand: Invoice payment processing.
 
 ## Links
 - [[Duncan]]

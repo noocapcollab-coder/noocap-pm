@@ -13,6 +13,7 @@ So here's the deal, before you write a single line of code you type slash plan, 
     CTA:
 Comment ECC and I'll send you the repo link.
     CAPTION CHECK (Claude, Dec 18): the hook says 300,000 developers starred ECC and the body says 72 agents and over 300 skills. Recent reports put it around 200,000 stars and the latest release lists 67 agents and 281 skills, so the copy says "dozens of agents and hundreds of skills" with no star count. I linked Duncan's existing ECC guide from September; it predates the Scale promo and its Club link points at claudecodeclub.ai rather than join-link. Please check the on-screen hook.
+    AUTO-POST HELD (Dec 18, 11:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK says the Hook A video claims 300,000 stars and 72 agents / 300+ skills, which don't match current figures. Set TikTok and YouTube Status back to "To post" once the video is confirmed or fixed.
 
 ## Links
 - [[Duncan]]
