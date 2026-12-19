@@ -130,6 +130,18 @@ export default async function handler(req, res) {
       try { return res.status(200).json({ ok: true, ...(await saveReelNumbers(Array.isArray(b.items) ? b.items : [])) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
     }
+    // The collector's --backfill asks which picks still lack numbers or a thumbnail, then revisits only those accounts.
+    if (b.action === 'picks') {
+      if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
+      try {
+        cache.inboxAt = 0;
+        const { rows } = await readInbox();
+        const code = (u) => (String(u || '').match(/instagram\.com\/(?:[^/]+\/)?(?:reel|reels|p)\/([A-Za-z0-9_-]+)/) || [])[1] || null;
+        const picks = rows.map((r) => ({ code: code(r.link), account: String(r.account || '').replace(/^@/, ''), missing: r.comments == null || !r.thumb }))
+          .filter((r) => r.code && r.account && (b.all || r.missing));
+        return res.status(200).json({ ok: true, picks });
+      } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
+    }
   }
   if (!checkAuth(req)) return res.status(401).json({ error: 'Wrong or missing password' });
   try {
