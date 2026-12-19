@@ -1150,7 +1150,7 @@
   </div>
   <section class="ostats" id="olStats" aria-label="Outlier totals"><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div></section>
   <div id="olBody"><div class="skel"></div><div class="skel"></div></div>
-  <div class="ofoot" style="font-size:12px;color:var(--muted)">The scraper finds the reels and the AI suggests which clients each one fits. You approve or reject them in the Outlier Inbox in Notion, and approved reels are added to that client's dashboard within the hour.</div>
+  <div class="ofoot" style="font-size:12px;color:var(--muted)">The scraper finds the reels and the AI suggests which clients each one fits. You approve or reject them here (it saves to the Outlier Inbox in Notion), and approved reels are added to that client's dashboard within the hour.</div>
   <div class="err" id="olErr" style="font-size:13px"></div>
 </div></section>
 
@@ -1650,7 +1650,8 @@
     const t = ol.totals || {};
     const approved = (ol.clients || []).reduce((s, c) => s + (c.Approved || 0) + (c.Used || 0), 0);
     const decided = (ol.clients || []).reduce((s, c) => s + (c.Approved || 0) + (c.Used || 0) + (c.Rejected || 0), 0);
-    const waiting = (ol.recent || []).filter((r) => r.status === 'New').length;
+    const picks = ol.inbox || ol.recent || [];
+    const waiting = picks.filter((r) => r.status === 'New').length;
     if (ol.inboxUrl) $('olInbox').href = ol.inboxUrl;
     $('olWhen').textContent = `Reels from our watchlist that got 3x their usual views · found Wed and Sat 7 AM · last run ${ol.lastRun ? day(ol.lastRun) : 'not yet'}`;
     const stat = (l, v, s, st = '') => `<div class="ostat"><span class="l">${l}</span><span class="v" style="${st}">${v}</span><span class="s">${s}</span></div>`;
@@ -1661,15 +1662,30 @@
     const clients = (ol.clients || []).map((c) => `<tr><td class="nm">${esc(c.client)}</td><td class="num">${c.picks}</td><td class="num">${c.New || 0}</td><td class="num">${(c.Approved || 0) + (c.Used || 0)}</td><td class="num">${c.Rejected || 0}</td><td class="num">${pct((c.Approved || 0) + (c.Used || 0), (c.Approved || 0) + (c.Used || 0) + (c.Rejected || 0))}</td></tr>`).join('');
     const accounts = (ol.accounts || []).map((a) => `<tr><td class="nm"><a href="https://www.instagram.com/${esc(String(a.account).replace(/^@/, ''))}/" target="_blank" rel="noopener">${esc(a.account)}</a></td><td class="num">${a.picks}</td><td class="num">${a.approved}</td><td class="num">${a.bestScore ? a.bestScore + 'x' : '—'}</td></tr>`).join('');
     const tag = (s) => `<span class="tr-tag" style="${s === 'Approved' || s === 'Used' ? '' : s === 'Rejected' ? 'opacity:.6' : 'background:var(--accent);color:#000'}">${esc(s === 'New' ? 'to review' : s.toLowerCase())}</span>`;
-    const recent = (ol.recent || []).slice(0, 30).map((r) => `<tr><td class="nm">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title || 'Reel')} ↗</a>` : esc(r.title || 'Reel')}<div style="font-size:12px;color:var(--muted);white-space:normal">${esc(r.why || '')}</div></td><td>${esc(r.account)}</td><td>${esc((r.clients || []).join(', '))}</td><td class="num">${k(r.views)}</td><td class="num">${r.score ? r.score + 'x' : '—'}</td><td>${tag(r.status)}</td><td>${esc(day(r.run))}</td></tr>`).join('');
+    const act = (r) => r.id ? (r.status === 'New'
+      ? `<button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="Approved" style="padding:4px 10px">Approve</button> <button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="Rejected" style="padding:4px 10px;opacity:.75">Reject</button>`
+      : `<button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="New" style="padding:4px 10px;opacity:.6" title="Put back to review">Undo</button>`) : '';
+    const ordered = [...picks].sort((a, z) => (a.status === 'New' ? 0 : 1) - (z.status === 'New' ? 0 : 1) || String(z.run || '').localeCompare(String(a.run || '')) || (z.score || 0) - (a.score || 0));
+    const recent = ordered.slice(0, 60).map((r) => `<tr><td class="nm">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title || 'Reel')} ↗</a>` : esc(r.title || 'Reel')}<div style="font-size:12px;color:var(--muted);white-space:normal">${esc(r.why || '')}</div></td><td>${esc(r.account)}</td><td>${esc((r.clients || []).join(', '))}</td><td class="num">${k(r.views)}</td><td class="num">${r.score ? r.score + 'x' : '—'}</td><td>${tag(r.status)}</td><td>${esc(day(r.run))}</td><td style="white-space:nowrap">${act(r)}</td></tr>`).join('');
     const runs = (ol.runs || []).map((r) => `<tr><td>${esc(day(r.started_at))}</td><td class="num">${r.reels_saved ?? '—'}</td><td class="num">${r.picks ?? '—'}</td><td style="color:var(--muted)">${r.processed_at ? esc(r.note || '') : 'still running'}</td></tr>`).join('');
     const card = (h, body, empty) => `<section class="ocard"><h2>${h}</h2>${body ? body : `<div class="empty">${empty}</div>`}</section>`;
     $('olBody').innerHTML = `<div style="display:flex;flex-direction:column;gap:16px">
-      ${card('Latest picks', recent && `<div class="tscroll"><table><tr><th>Reel</th><th>Account</th><th>For</th><th class="num">Views</th><th class="num">Score</th><th>Status</th><th>Found</th></tr>${recent}</table></div>`, 'No picks yet. The first run is on Saturday at 7 AM.')}
+      ${card(waiting ? `To review · ${waiting}` : 'Latest picks', recent && `<div class="tscroll"><table><tr><th>Reel</th><th>Account</th><th>For</th><th class="num">Views</th><th class="num">Score</th><th>Status</th><th>Found</th><th></th></tr>${recent}</table></div>`, 'No picks yet. The first run is on Saturday at 7 AM.')}
       ${card('By client', clients && `<div class="tscroll"><table><tr><th>Client</th><th class="num">Picks</th><th class="num">To review</th><th class="num">Approved</th><th class="num">Rejected</th><th class="num">Approval rate</th></tr>${clients}</table></div>`, 'Each client shows up here after their first pick.')}
       ${card('Best source accounts', accounts && `<div class="tscroll"><table><tr><th>Account</th><th class="num">Picks</th><th class="num">Approved</th><th class="num">Best score</th></tr>${accounts}</table></div>`, 'Shows which watchlist accounts give you the most approved picks.')}
       ${card('Runs', runs && `<div class="tscroll"><table><tr><th>Date</th><th class="num">Reels checked</th><th class="num">Picks</th><th>Note</th></tr>${runs}</table></div>`, 'No runs yet.')}
     </div>`;
+    if (ol.inboxError) $('olErr').textContent = 'Approve buttons are off: ' + ol.inboxError;
+    $('olBody').querySelectorAll('[data-olid]').forEach((b) => b.onclick = () => decideOutlier(b.dataset.olid, b.dataset.st, b));
+  }
+  async function decideOutlier(id, status, btn) {
+    const row = (ol.inbox || []).find((r) => r.id === id); if (!row) return;
+    const was = row.status; row.status = status; renderOutliers();
+    try {
+      const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ id, status }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || 'Could not save');
+    } catch (e) { row.status = was; renderOutliers(); $('olErr').textContent = e.message; }
   }
   function renderTrials() {
     if (!tr) return;
