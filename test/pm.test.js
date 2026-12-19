@@ -4962,3 +4962,18 @@ test('publishDayFrom reads the publish day from a brand approval', async () => {
   assert.equal(publishDayFrom('Looks great, approved.', '2026-12-18T09:00:00Z'), null);
   assert.equal(publishDayFrom('Publish it today', ''), null);
 });
+
+test('a posted card linked to its own uninvoiced deal is not "already invoiced" by an older deal of the same brand (Luma AI x Chris #2, Dec 19)', async () => {
+  const { billedDealFor } = await import('../lib/money.js');
+  const nbk = (x) => String(x || '').toLowerCase().replace(/\b(ai|inc|llc|ltd|app|the|team|io|hq)\b/g, '').replace(/[^a-z0-9]+/g, '');
+  const oldDeal = { brand: 'Luma AI', creator: 'Chris', stage: 'Invoiced', invoiceSent: '2026-11-27', linkedVideo: 'https://app.notion.com/p/Luma-AI-Chris-40f508e99dda81dfa55bc850ca34d344' };
+  const newDeal = { brand: 'Luma AI', creator: 'Chris', stage: 'Posted', invoiceSent: '', linkedVideo: 'https://app.notion.com/p/Luma-AI-Chris-2-42d508e99dda8192a359ce4223d9dcc1' };
+  const card2 = { creator: 'Chris', title: 'Luma AI × Chris #2', url: 'https://app.notion.com/p/Luma-AI-Chris-2-42d508e99dda8192a359ce4223d9dcc1' };
+  assert.equal(billedDealFor([oldDeal, newDeal], card2, nbk('Luma AI'), nbk), null);
+  // the card of the invoiced deal itself still counts as billed
+  const card1 = { creator: 'Chris', title: 'Luma AI × Chris', url: 'https://app.notion.com/p/Luma-AI-Chris-40f508e99dda81dfa55bc850ca34d344' };
+  assert.equal(billedDealFor([oldDeal, newDeal], card1, nbk('Luma AI'), nbk), oldDeal);
+  // no deal links the card: the brand-name match still works (Runway AI x Chris)
+  const runway = { brand: 'Runway AI', creator: 'Chris', stage: 'Invoiced', invoiceSent: '2026-11-10', linkedVideo: '' };
+  assert.equal(billedDealFor([runway], { creator: 'Chris', title: 'Runway AI × Chris', url: 'https://app.notion.com/p/x-41b508e99dda814dbc98cd2aa2c91bf4' }, nbk('Runway AI'), nbk), runway);
+});
