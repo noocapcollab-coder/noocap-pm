@@ -4977,3 +4977,16 @@ test('a posted card linked to its own uninvoiced deal is not "already invoiced" 
   const runway = { brand: 'Runway AI', creator: 'Chris', stage: 'Invoiced', invoiceSent: '2026-11-10', linkedVideo: '' };
   assert.equal(billedDealFor([runway], { creator: 'Chris', title: 'Runway AI × Chris', url: 'https://app.notion.com/p/x-41b508e99dda814dbc98cd2aa2c91bf4' }, nbk('Runway AI'), nbk), runway);
 });
+
+// System check Dec 20 night (Runway AI x Chris): the payments inbox's "This is an automated response." was read as a
+// brand_reply, pinged Harsh and got an invoice_received_ack draft. An auto-responder is skipped like not_relevant.
+import { autoResponderNotSkipped as autoResponderDec20 } from '../lib/inbox.js';
+test('an automated response from a payments inbox is skipped, a real ask about an auto-reply DM is not', () => {
+  const auto = 'Hello,\n\nThank you for contacting the Payments Team at House of Marketers. This is an automated response. We have received your email and will process it in line with our payment terms.\n\nPayments Team';
+  const x = autoResponderDec20({ event: 'brand_reply', needs_reply: true, template: 'invoice_received_ack' }, { text: auto });
+  assert.equal(x.event, 'not_relevant');
+  assert.equal(x.template, null);
+  assert.equal(autoResponderDec20({ event: 'brand_reply' }, { text: 'Automatic reply: I am out of the office until Jan 5.' }).event, 'not_relevant');
+  const real = 'Hi team, could you confirm the auto-reply DM flow is set up on the reel before it goes live? Thanks, Seungjoo';
+  assert.equal(autoResponderDec20({ event: 'brand_reply' }, { text: real }).event, 'brand_reply');
+});
