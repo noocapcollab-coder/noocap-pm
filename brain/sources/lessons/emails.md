@@ -8,10 +8,10 @@ Do: Treat it as waiting on the brand: no reply owed, nothing to the writer or ed
 Never: Never thank a brand for notes they did not send, and never promise a revised script or cut when no changes were asked for.
 Seen 1 time(s). Source: Harsh correction.
 ## A brand writing after the video is live approves nothing
-When: The brand thanks us for getting the video live (or says it is live) and asks for a description, caption, pinned comment or link change
+When: The brand says the video is live (thanks us for getting it live, or 'we noticed X has published the Reel') and asks for a description, caption, tag, Story, bio link, pinned comment, ad code or link change
 Do: Treat it as a post-publish ask: answer only what they asked, and the change itself is team work on the live post
-Never: Send the 'thanks for approving the video, we'll get it posted' reply, move the row to To Post or the card back to 10
-Seen 2 time(s). Source: System check.
+Never: Send the 'thanks for approving the video, we'll get it posted' reply, the 'passed your notes to our editor, revised cut in 1 to 2 working days' ack, move the row to Changes or To Post, or ping the editor with fixes that belong on the live post
+Seen 3 time(s). Source: System check.
 ## Sign off with Thanks alone without appending team names
 When: Drafting a reply email to a brand
 Do: End emails with 'Thanks' on its own line without adding the creator or team name after it unless the template specifically requires a named sign-off
@@ -61,7 +61,7 @@ Seen 1 time(s). Source: System check.
 When: The brand's newest email only tells us an update, its review, its feedback or the payment is coming ("they have a meeting tomorrow so I will have an update for you then", "once our updates are done by December 29 I'll review everything and get back to you with any revisions", "the payment will be completed within this week") and asks nothing, sends nothing and gives no notes
 Do: Write nothing. Note what they said in Deal Memory, set Next Action to waiting on the brand until the time they named, and chase only once that time has passed
 Never: Never draft a reply that only thanks them and says we're ready or we'll wait, never send it to Harsh as a Needs-you reply, and never read a promise of future feedback as script or cut notes: no writer or editor ping, no card at 4.8 or 8, no 'passed your notes' ack
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## An automated no-reply address is never the To
 When: The newest message in a deal's thread is an automated notice from a no-reply address ("this address cannot receive messages, write to community@...")
 Do: Send the next email To the deal's real brand contact and copy the address the notice names; take the no-reply address out of the deal's Thread CC

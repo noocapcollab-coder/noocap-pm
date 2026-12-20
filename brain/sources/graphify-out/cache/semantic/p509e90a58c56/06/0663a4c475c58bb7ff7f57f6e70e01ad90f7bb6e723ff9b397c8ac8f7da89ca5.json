@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_merakybuilder", "label": "Meraky Builder", "file_type": "document", "source_file": "brands/merakybuilder.md"}], "edges": [{"source": "brands_merakybuilder", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/merakybuilder.md"}], "hyperedges": []}

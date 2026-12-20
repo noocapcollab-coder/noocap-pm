@@ -5,18 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: Squarespace Forma (AI agents for websites), coming through agency Marigold Influence.
+WHO: Squarespace Forma (product by Squarespace), coming through agency Marigold Influence.
 
-CONTACTS: Gabbie Bradford (gabbie@marigoldinfluence.com) is the main contact at Marigold Influence; Jordana (jordana@marigoldinfluence.com) and creators@marigoldinfluence.com are CC'd. Kelsey Abell (kelsey.abell@tinuiti.com) is also on review/sharing. We sign agreements and send drafts. We use collab@buildroom.ai, noocapcollab@gmail.com, and noocaptools@gmail.com for access. Duncan signs his own agreements.
+CONTACTS: Gabbie Bradford, gabbie@marigoldinfluence.com, agency Marigold Influence, signs as Gabbie, must copy Jordana Jordana@marigoldinfluence.com, creators creators@marigoldinfluence.com, collab collab@buildroom.ai, Duncan Duncan Rogoff duncanrogoff@gmail.com, Kelsey Abell kelsey.abell@tinuiti.com.
 
-DEALS:
-Duncan | 1 dedicated YouTube Short (45-60 seconds) cross-posted to Instagram, TikTok, and Facebook, for [amount]; 6 months of paid and organic usage rights with paid YouTube ads running exclusively from Squarespace's own channel; Stage: Approved; Dates: private upload and schedule completed by 2026-12-18, go-live scheduled for 2027-01-19 at 10am ET.
+DEALS: Duncan | 1 dedicated YouTube Short (45-60 seconds) cross-posted to Instagram, TikTok, and Facebook, rate [amount]| Approved | Private upload and schedule due 2026-12-18, go-live 2027-01-19 at 10am ET. Usage rights: 6 months paid and organic usage rights; paid YouTube ads run from Squarespace's own channel only.
 
-HOW THEY WORK: We receive briefs via email. For tool access (Forma), we use creator emails like noocapcollab@gmail.com or invite codes. First drafts and captions are sent together for review because Squarespace reviews them simultaneously. Spoken CTA must be "Try Forma now" in creator's own words, and closing CTA must be "Build your own agent in Forma today." Brand provides exact approved captions with tracked links (e.g., https://tryforma.com/?channel=youtube&subchannel=duncanrogoff&source=duncanrogoff&campaign=tinuiti&subcampaign=youtube&utm_medium=youtube&utm_source=duncanrogoff&utm_content=duncanrogoff&utm_campaign=tinuiti&utm_term=youtube). Revisions are reviewed via frame.io links. Once approved, creator must private upload/schedule on YouTube, check the "Includes paid promotion" box, share the private video with gabbie@marigoldinfluence.com and kelsey.abell@tinuiti.com, reply with a schedule screenshot, private video link, and a watermark-free high-res video file for Squarespace's own channels. On launch day at 10am ET, cross-post to IG, TikTok, and Facebook with the same caption and disclosure, then send live links. Keep video private and do not tease or mention Forma until launch.
+HOW THEY WORK: Brief and script approval required. Spoken CTA: Try Forma now, in creator's own words, or Build your own agent in Forma today. First draft and caption sent together for review. Mention Squarespace Forma and show logo at first mention. Use approved final caption verbatim with tracked link. Check Includes paid promotion box. Schedule on YouTube for agreed date and time, share private video with gabbie@marigoldinfluence.com and kelsey.abell@tinuiti.com, keep private until launch, cross-post to IG, TikTok, FB at go-live time, and send live links. Provide final video file in highest resolution without watermarks.
 
-WATCH OUT: Do not mention or show competitors or unauthorized brand references (such as Claude or Claude Code Club) anywhere in the video or screen recordings. Do not upload privately or publish until explicit brand confirmation and upload instructions are given.
+WATCH OUT: No mentions or visuals of Claude or Claude Code allowed in video or on screen. Do not upload privately until brand confirms.
 
-OPEN NOW: Nothing is pending across their deals.
+OPEN NOW: Nothing is pending.
 
 ## Decisions from Harsh
 - 2026-12-14: Brand asked: Duncan to confirm whether he can log in after the access reset; if still blocked, send screenshot to the brand · Harsh answered: Do you know everything about what’s going on in the agency ?

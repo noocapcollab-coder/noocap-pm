@@ -79,3 +79,6 @@ Active. Pratham's reference reels DMed to @harshhh__ai are transcribed by the DM
 
 ## Posted videos to #manychat
 Active. The PM's board sync calls this when a card moves to 12- Posted, and the Discord bot posts the Notion link, creator, time, keyword and lead magnet in #manychat.
+
+## NOOCAP — Editor Auto-Assign (suggest mode)
+Active. Every 10 minutes, Monday to Saturday 9 AM to 8 PM IST, finds ready videos with no editor on every client dashboard and logs who should get each one (leave, daily caps, Creator Routing) to the Assignment Log in Notion. Suggest mode, so the dashboards are left untouched.

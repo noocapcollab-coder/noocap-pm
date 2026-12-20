@@ -3,26 +3,19 @@
 Brand. Works with creators: [[Lindsay]], [[Brad]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Teamily AI is a multi-agent AI collaboration platform for managing AI agents in a shared workspace. They work with us through their agency, Widely.
+WHO: Teamily AI is a multi-agent AI collaboration platform that allows users to build and manage multiple AI agents in one shared workspace, featuring real-time multi-user collaboration and workflow automation. They come to us through the agency Widely.
 
-CONTACTS: Evan Guang (evan@withwidely.com, evan@getwidely.com) Influencer Marketing Manager, Widely. Alyssa Salazar (alyssa@withwidely.com, alyssa@getwidely.com) Widely. All emails should be signed by the creator's team and addressed to both.
+CONTACTS: Evan (evan@withwidely.com, evan.g@videoplusinc.ai) is the Influencer Marketing Manager at Widely. Alyssa Salazar (alyssa.salazar@videoplusinc.ai, alyssa@withwidely.com) handles accounting and operations at Widely. Thread CCs include collab@automateaiconsulting.com and partnerships@ninjaaitools.com.
 
 DEALS:
-Brad: Instagram Reel, stage Submitted, wait for brand review on updated caption and invite link.
-Lindsay: 45 to 60 second YouTube integration, [amount]stage Negotiating, agreed for late December 2026.
+Teamily x Lindsay | Deliverables: 45 to 60 second YouTube integration | Rate: [amount]| Stage: Negotiating | Dates: video published in the last week of December 2026.
+Teamily AI x Brad | Deliverables: Instagram Reel | Rate: unknown | Stage: Submitted | Dates: unknown.
 
-HOW THEY WORK: 
-Briefs are provided by the agency. Scripts require deep feedback rounds focusing on specific product features and demonstrating real-world usage. 
-For demos, the brand does not provide company accounts; creators must purchase their own subscription, which is reimbursed with the final invoice payment. 
-Drafts are sent via Frame.io or email attachments. 
-Captions must strictly follow brand templates, including specific mandatory offer language (Holiday and Student discounts), specific hashtags (#Teamily), and brand tags (@Teamily). 
-When sharing invite links in DMs, use the specific personal link generated in the Teamily Credits Center.
+HOW THEY WORK: Brief is provided by the brand. Scripts are submitted for review and must go through brand approval before filming. Video drafts are reviewed via Frame.io links. Captions must include specific mandatory offers and disclosures (such as holiday and student discounts, partner tags, and hashtags). Personal Teamily invitation links (from Credits Center, Invite, Copy Link) must be provided to send to users who comment on the post. Tool access is not provided for free; creators must subscribe using their own account and the brand reimburses the subscription cost together with the invoice payment afterward.
 
-WATCH OUT: The brand is highly specific about script accuracy regarding how their AI agents function; avoid suggesting features are fully automatic if they require user triggers. Never promise community promotion without clearing the [amount]additional fee.
+WATCH OUT: Do not offer community promotion without quoting the extra fee ([amount]). Ensure mandatory holiday and student offer lines are included in captions.
 
-OPEN NOW:
-Brad: Awaiting brand approval of the updated caption and personal invitation link sent on Dec 17.
-Lindsay: Deal is in negotiation stage; creator has declined community promotion and reiterated the [amount]rate for the integration alone. Awaiting brand confirmation to proceed with the contract.
+OPEN NOW: Teamily AI x Lindsay: Creator declined the [amount]counteroffer and stuck to the [amount]rate for the integration alone; waiting on brand response. Teamily AI x Brad: Waiting on brand to review the updated caption and invite link.
 
 ## Deal with [[Lindsay]] (Negotiating, opened 2026-11-05)
 Last brand reply 2026-12-01, our last reply 2026-11-30.
@@ -48,22 +41,20 @@ BILLING: not yet
 
 OPEN NOW: Creator declined the [amount]counteroffer and stuck to the [amount]
 ## Deal with [[Brad]] (Submitted, opened 2026-10-20)
-Last brand reply 2026-12-17, our last reply 2026-12-17.
+Last brand reply 2026-12-17, our last reply 2026-12-20.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Not specified in emails.
 
 HISTORY:
 2026-10-20 brand: resent DocuSign contract to partnerships@ninjaaitools.com.
 2026-11-09 us: confirmed sending signed contract and requested campaign brief.
-2026-11-14 us: sent script for review.
 2026-11-17 brand: provided script feedback.
 2026-11-23 us: sent revised script for review.
 2026-11-26 brand: approved script and provided final production requirements.
-2026-12-03 us: replied that the video is in production and the first draft will be shared within 3 to 4 working days.
 2026-12-11 us: sent first draft of the video for review.
 2026-12-14 brand: requested to add a description of benefits to the caption.
-2026-12-15 us: sent updated caption; brand requested additional offer details and invitation link.
 2026-12-17 us: sent personal invite link and updated caption with the required offers.
 2026-12-17 brand: acknowledged receipt of updated caption and invitation link, and stated they will review.
+2026-12-20 us: checked in for feedback on the video and caption.
 
 BILLING: not yet
 

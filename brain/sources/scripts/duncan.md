@@ -2,6 +2,18 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-19 OBSEDIAN WITH CLAUDE (1)
+Type: TRIALS. Creator: [[Duncan]].
+Hook 1:
+Obsidian just rolled out connectors for every agent, which means you can hand Claude and ChatGPT one shared brain that you actually own.
+    Hook 2:
+You should not be starting over every time a new AI model drops. This free Obsidian setup gives every model you touch the exact same memory.
+    Body:
+So all you need is Obsidian, which is totally free, and a vault, which is basically just a folder on your computer split into raw, wiki and output. Have the AI you use most dump everything it knows about you into raw, then let Claude Code turn that into a linked wiki with Karpathy's LLM wiki prompt. Install the official Obsidian connector on Claude and ChatGPT and both of them pull from the same notes.
+    CTA:
+Comment VAULT and I'll send you the full setup.
+    CAPTION CHECK (Claude, Dec 18): Hook 1 says Obsidian "just rolled out" its agent connectors, but they were announced on November 25, so the copy dates it to late November without "just". Please check the on-screen hook. This TRIALS card reuses the existing Obsidian guide and its getguides link (duncan/obsidian).
+
 ## 2026-12-18 7 FREE CLAUDE CODE SKILLS YOU NEED TO INSTALL
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -128,18 +140,3 @@ Comment SCALE and I'll send you the exact system I use to crank these out.
 ### Posted (Dec 12, 2026, 6:04 PM IST, Hook A, cover no)
     TikTok: https://www.tiktok.com/@duncanrogoff/video/7718394718547135757
 YouTube: https://www.youtube.com/watch?v=s9O-zjeBpiA
-
-## 2026-12-09 TRUN CLAUDE INTO EXPERT CONTENT MARKETER - SELFSCALE
-Type: PERSONAL. Creator: [[Duncan]].
-Hook:
-    You can now turn Claude into an expert-level storyteller with this one plugin.
-    Hook:
-    You can now turn Claude into an expert-level storyteller that writes content to pull in views and turn them into buyers.
-    Body:
-    So here's the deal: one of my recent videos did over 700,000 views, and instead of guessing why it popped, I dropped it into Claude next to my other videos on the same topic. I ran a skill and it came back with the exact pattern that made that one win, and you'd never spot something like that in your own writing, right? What's really cool about this is it works on any channel, because all you have to do is connect Self Scale in Claude so it pulls in your post data, and Claude finds the patterns behind the videos bringing you buyers so you can just make more of them, which is pretty freaking cool.
-    CTA:
-    Comment AUDIT and I'll send you the skill plus the Self Scale setup.
-    CAPTION CHECK (Claude, Dec 7): the script says one of Duncan's recent videos did over 700,000 views. I couldn't verify which video or the number, so the copy says "one of my recent videos took off" instead. Add the number back if Duncan confirms it.
-
-### Posted to TikTok (Dec 9, 2026, 8:04 PM IST, Hook A, cover no)
-    https://www.tiktok.com/@duncanrogoff/video/7717312507362184461

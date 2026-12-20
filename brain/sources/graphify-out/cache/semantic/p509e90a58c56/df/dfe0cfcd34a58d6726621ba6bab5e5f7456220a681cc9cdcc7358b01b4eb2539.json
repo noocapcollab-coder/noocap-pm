@@ -1,0 +1,1 @@
+{"nodes": [{"id": "performance_emtech_stats", "label": "Emtech Performance Stats", "file_type": "document", "source_file": "performance/emtech.md"}], "edges": [{"source": "performance_emtech_stats", "target": "content_os", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "performance/emtech.md"}], "hyperedges": []}

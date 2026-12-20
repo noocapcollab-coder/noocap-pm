@@ -11,6 +11,9 @@ So it opens with the basics of how an agent works, and then it gets into memory 
     CTA:
 So comment "COURSE" and I'll get you the playlist link plus my five picks in order.
 
+### TikTok post failed (Dec 20, 2026, 5:40 PM IST, Hook A)
+    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected and its access token is no longer valid. The video (TikTok H1.mp4), cover and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and it'll go out on the next run.
+
 ## Links
 - [[David Iya]]
 - [[David Iya - posted scripts]]
