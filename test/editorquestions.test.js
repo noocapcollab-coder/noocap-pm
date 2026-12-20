@@ -29,3 +29,20 @@ test('send and edit are read from the editor after the draft', () => {
   assert.equal(editorReply([{ id: '200', author: { id: '333333333333333333' }, content: 'send' }], '100', ed), null);
   assert.equal(editorReply([{ id: '201', author: { id: ed }, content: 'edit: Is white OK?' }], '100', ed).text, 'Is white OK?');
 });
+
+import { ticked } from '../lib/editorquestions.js';
+test('a green tick from a person counts, the PM\'s own tick alone does not', () => {
+  assert.equal(ticked({ reactions: [{ emoji: { name: '✅' }, count: 1, me: true }] }), false);
+  assert.equal(ticked({ reactions: [{ emoji: { name: '✅' }, count: 2, me: true }] }), true);
+  assert.equal(ticked({ reactions: [{ emoji: { name: '✅' }, count: 1, me: false }] }), true);
+  assert.equal(ticked({ reactions: [{ emoji: { name: '👍' }, count: 3 }] }), false);
+  assert.deepEqual(editorReply([], '100', ed, { reactions: [{ emoji: { name: '✅' }, count: 2, me: true }] }), { type: 'send', id: 'tick-100' });
+});
+
+import { worthAsking } from '../lib/editorquestions.js';
+test('a tick on "done" or a bare link never becomes a brand email', () => {
+  assert.equal(worthAsking('done'), false);
+  assert.equal(worthAsking('done, uploaded all CTAs'), false);
+  assert.equal(worthAsking('https://f.io/abc'), false);
+  assert.equal(worthAsking('Should the CapCut logo be the white version or the colour one?'), true);
+});
