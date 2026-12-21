@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { brandPromisedPayment } from '../lib/heartbeat.js';
+import { pastDuePromise } from '../lib/inbox.js';
+
+test('a past-due promise ("before Christmas") never pauses the chase (Katlas x Chris, Dec 22)', () => {
+  assert.equal(pastDuePromise('2026-12-14', '2026-12-21'), true);
+  assert.equal(pastDuePromise('2026-12-30', '2026-12-21'), false);
+  assert.equal(pastDuePromise('', '2026-12-21'), false);
+});
+
+test('the chase after a payment promise says it has not arrived yet', () => {
+  const d = { invoiceSent: '2026-12-11', lastBrand: '2026-12-21T12:25:00Z', lastOur: '2026-12-19T00:36:00Z' };
+  assert.equal(brandPromisedPayment(d), true);
+  assert.equal(brandPromisedPayment({ ...d, paidDate: '2026-12-23' }), false);
+  assert.equal(brandPromisedPayment({ ...d, lastOur: '2026-12-22T10:00:00Z' }), false);
+});
