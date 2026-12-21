@@ -5019,3 +5019,27 @@ test('WhatsApp ask headline does not pass an old open item off as the newest ema
   assert.equal(needForEmail('the 30-day Ads Code', 'Could you please send me the Ads Code? Also add the bio link.'), 'the 30-day Ads Code');
   assert.equal(needForEmail('', email), '');
 });
+
+// Night check Dec 21: a timing notice and a "new brief in late December" are the brand's clock, not asks (rule 98)
+test('a go-live-moved notice needs no reply; a real date or an ask still does (HubSpot x Duncan, Dec 21)', async () => {
+  const { noReplyNeeded, scheduleNoticeOnly } = await import('../lib/unanswered.js');
+  const joe = 'Hi all,\n\nJust to let you know - the content is largely all fine, the client has asked for everything to go live in January which is a massive pain.\n\nApologies that this is dragging on but they have had a bit of an internal shift there which has impacted timings.\n\nRegards,\n\nJoe';
+  assert.equal(scheduleNoticeOnly(joe), true);
+  assert.equal(noReplyNeeded(joe), true);
+  assert.equal(scheduleNoticeOnly('The client wants it to go live on January 6, please confirm that works.'), false);
+  assert.equal(scheduleNoticeOnly('Content is fine. The client has asked for everything to go live on 6th January.'), false);
+  assert.equal(scheduleNoticeOnly('The campaign is pushed back to January. Could you send the invoice now?'), false);
+  assert.equal(scheduleNoticeOnly('We have decided to postpone and not move forward with this partnership.'), false);
+  assert.equal(noReplyNeeded('Thanks, the video is approved. Please go ahead and post it.'), false);
+});
+test('"a new brief in late December" holds the follow-up until the month ends (Vmake AI x Lindsay, Dec 21)', async () => {
+  const { brandClock, followupWaitsForBrand } = await import('../lib/brandclock.js');
+  const bruce = 'Hi team,\n\nThe brand feels quite a few revisions are needed, so the brand plans to provide a new brief in late December. I\'ll share it as soon as I receive it.\n\nBest,\nBruce';
+  assert.equal(brandClock(bruce, '2026-12-18').until >= '2027-01-01', true);
+  const transcript = `📨 2026-12-15 · us (NOOCAP) · Re: Campaign Offer-Vmake AI\nHi Bruce, the revised script is attached.\n\n📨 2026-12-18 · brand ("Bruce" <bruce@ssg.work>) · Re: Campaign Offer-Vmake AI\n${bruce}`;
+  assert.match(followupWaitsForBrand(transcript, '2026-12-21'), /no chase before/);
+  assert.equal(followupWaitsForBrand(transcript, '2027-01-02'), null);
+  // early / mid month windows
+  assert.equal(brandClock('We will get back to you with feedback in early January.', '2026-12-20').until, '2027-01-11');
+  assert.equal(brandClock('We will get back to you with feedback mid-January.', '2026-12-20').until, '2027-01-21');
+});
