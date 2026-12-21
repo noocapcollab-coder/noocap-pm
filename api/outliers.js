@@ -1,9 +1,11 @@
 // GET  /api/outliers -> outlier picks straight from the OUTLIER INBOX in Notion (HQ's own Notion key), plus the Worker's totals
 // POST /api/outliers { id, status: 'Approved' | 'Rejected' | 'New' } -> sets that pick's Status in Notion
+// POST /api/outliers { id, type } -> corrects its content type; { action: 'categorize' } -> sorts the picks that have none yet
 // Harsh, Dec 19: approve outliers on the HQ board instead of in Notion. Reading Notion here (one query, cached) replaces
 // the Worker's /stats doing many Notion reads on every page view, which hit Notion's rate limit (429) on the live page.
 import { checkAuth } from '../lib/auth.js';
 import { notion, plain } from '../lib/notion.js';
+import { categorize, CONTENT_TYPES } from '../lib/outliertypes.js';
 
 export const config = { maxDuration: 120 };
 
@@ -17,6 +19,7 @@ const INBOX_MS = 60 * 1000, STATS_MS = 10 * 60 * 1000;
 function findProp(props, types, re) {
   return Object.entries(props || {}).find(([n, p]) => types.includes(p.type) && re.test(n)) || null;
 }
+const TYPE_RE = /^content type$/i, ANGLE_RE = /^content angle$/i;
 function rowOf(page) {
   const P = page.properties || {};
   const get = (types, re) => { const f = findProp(P, types, re); return f ? f[1] : null; };
@@ -47,6 +50,8 @@ function rowOf(page) {
     run: plain(found) || page.created_time,
     posted: plain(posted),
     likes: plain(likes), comments: plain(comments), shares: plain(shares),
+    type: plain(get(['select'], TYPE_RE)) || null,
+    angle: plain(get(['rich_text'], ANGLE_RE)) || '',
     thumb: plain(thumb) || page.cover?.external?.url || page.cover?.file?.url || null,
   };
 }
@@ -118,7 +123,36 @@ async function saveReelNumbers(items) {
     if (it.thumb) props[names.Thumbnail] = { url: String(it.thumb).slice(0, 1900) };
     if (Object.keys(props).length) { await notion('PATCH', `/pages/${page.id}`, { properties: props }); updated++; }
   }
-  return { updated, columnsAdded: Object.keys(add) };
+  // The numbers are saved by now, so a failed AI call must not fail the whole update; the board sorts the rest when opened
+  const typed = await sortPicks(pages.map(rowOf), byCode).catch((e) => ({ categorizeError: String(e.message || e).slice(0, 200) }));
+  return { updated, columnsAdded: Object.keys(add), ...typed };
+}
+
+const codeOf = (u) => (String(u || '').match(/instagram\.com\/(?:[^/]+\/)?(?:reel|reels|p)\/([A-Za-z0-9_-]+)/) || [])[1] || null;
+// Fills Content type and Content angle on picks that have none. A type that is already there (or that Harsh changed) stays.
+async function sortPicks(rows, byCode = new Map()) {
+  const todo = rows.filter((r) => !r.type).map((r) => ({ ...r, caption: byCode.get(codeOf(r.link))?.caption }));
+  if (!todo.length) return { categorized: 0 };
+  const have = (await notion('GET', `/data_sources/${INBOX_DS}`)).properties || {};
+  const add = {};
+  if (!Object.keys(have).some((n) => TYPE_RE.test(n))) add['Content type'] = { select: { options: Object.keys(CONTENT_TYPES).map((name) => ({ name })) } };
+  if (!Object.keys(have).some((n) => ANGLE_RE.test(n))) add['Content angle'] = { rich_text: {} };
+  const found = await categorize(todo);
+  if (Object.keys(add).length) await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: add });
+  const typeCol = Object.keys(have).find((n) => TYPE_RE.test(n)) || 'Content type';
+  const angleCol = Object.keys(have).find((n) => ANGLE_RE.test(n)) || 'Content angle';
+  for (const [id, x] of found) {
+    await notion('PATCH', `/pages/${id}`, { properties: { [typeCol]: { select: { name: x.type } }, [angleCol]: { rich_text: [{ text: { content: x.angle } }] } } });
+  }
+  cache.inboxAt = 0;
+  return { categorized: found.size };
+}
+async function setType(id, type) {
+  const page = await notion('GET', `/pages/${id}`);
+  const col = Object.keys(page.properties || {}).find((n) => TYPE_RE.test(n));
+  if (!col) throw new Error('The outlier inbox has no Content type column yet');
+  await notion('PATCH', `/pages/${id}`, { properties: { [col]: { select: { name: type } } } });
+  const row = cache.inbox?.rows.find((r) => r.id === page.id); if (row) row.type = type;
 }
 
 export default async function handler(req, res) {
@@ -136,8 +170,7 @@ export default async function handler(req, res) {
       try {
         cache.inboxAt = 0;
         const { rows } = await readInbox();
-        const code = (u) => (String(u || '').match(/instagram\.com\/(?:[^/]+\/)?(?:reel|reels|p)\/([A-Za-z0-9_-]+)/) || [])[1] || null;
-        const picks = rows.map((r) => ({ code: code(r.link), account: String(r.account || '').replace(/^@/, ''), missing: r.comments == null || !r.thumb }))
+        const picks = rows.map((r) => ({ code: codeOf(r.link), account: String(r.account || '').replace(/^@/, ''), missing: r.comments == null || !r.thumb }))
           .filter((r) => r.code && r.account && (b.all || r.missing));
         return res.status(200).json({ ok: true, picks });
       } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
@@ -147,8 +180,18 @@ export default async function handler(req, res) {
   try {
     if (req.method === 'POST') {
       const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+      if (body.action === 'categorize') {
+        cache.inboxAt = 0;
+        const done = await sortPicks((await readInbox()).rows);
+        return res.status(200).json({ ok: true, ...done, inbox: (await readInbox()).rows });
+      }
       const id = String(body.id || '').replace(/-/g, '');
       if (!/^[0-9a-f]{32}$/i.test(id)) return res.status(400).json({ error: 'Missing or bad outlier id' });
+      if (body.type !== undefined) {
+        if (!Object.hasOwn(CONTENT_TYPES, body.type)) return res.status(400).json({ error: `Type must be one of ${Object.keys(CONTENT_TYPES).join(', ')}` });
+        await setType(id, body.type);
+        return res.status(200).json({ ok: true, id, type: body.type });
+      }
       if (!STATUSES.includes(body.status)) return res.status(400).json({ error: 'Status must be Approved, Rejected or New' });
       await setStatus(id, body.status);
       return res.status(200).json({ ok: true, id, status: body.status });
@@ -162,6 +205,6 @@ export default async function handler(req, res) {
       const noAccess = /404|object_not_found|restricted/i.test(inbox.error);
       return res.status(502).json({ error: noAccess ? "HQ's Notion key can't see the Outlier Inbox yet. In Notion, open the inbox's ••• menu → Connections and add the HQ integration." : inbox.error });
     }
-    return res.status(200).json({ ...(stats || {}), inboxUrl: INBOX_URL, inbox: inbox.rows || null, inboxColumns: inbox.columns || [], inboxError: inbox.error || null });
+    return res.status(200).json({ ...(stats || {}), inboxUrl: INBOX_URL, contentTypes: CONTENT_TYPES, inbox: inbox.rows || null, inboxColumns: inbox.columns || [], inboxError: inbox.error || null });
   } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
 }

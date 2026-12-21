@@ -1629,7 +1629,7 @@
   let trSel = 'all';
 
   // Outliers: picks from the Instagram outlier scraper (GET /api/outliers, data from the Cloudflare Worker)
-  let ol = null, olLoading = false;
+  let ol = null, olLoading = false, olType = 'all', olSorted = false;
   async function loadOutliers() {
     if (olLoading) return; olLoading = true;
     $('olErr').textContent = '';
@@ -1638,7 +1638,7 @@
       if (r.status === 401) { olLoading = false; return needPassword(); }
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || 'Could not load outliers');
-      ol = j; renderOutliers();
+      ol = j; renderOutliers(); sortOutliers();
     } catch (e) { $('olErr').textContent = e.message; if (!ol) { $('olStats').innerHTML = ''; $('olBody').innerHTML = '<div class="empty">Outlier numbers could not load. Hit refresh to try again.</div>'; } }
     olLoading = false;
   }
@@ -1672,22 +1672,50 @@
       const box = 'width:54px;height:96px;border-radius:8px;flex-shrink:0;background:var(--panel3);display:flex;align-items:center;justify-content:center;font:600 18px Space Grotesk,sans-serif;color:var(--muted);overflow:hidden';
       const inner = r.thumb ? `<img src="${esc(r.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer" style="width:100%;height:100%;object-fit:cover" onerror="this.replaceWith(document.createTextNode('${ini}'))">` : ini;
       return r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener" style="${box}" title="Open the reel">${inner}</a>` : `<div style="${box}">${inner}</div>`; };
-    const recent = ordered.slice(0, 60).map((r) => `<tr>
+    const types = Object.keys(ol.contentTypes || {});
+    const typeCount = (n) => picks.filter((r) => r.type === n).length;
+    if (olType !== 'all' && !typeCount(olType)) olType = 'all';
+    const chips = types.length && picks.some((r) => r.type) ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px">${[['all', 'All', picks.length], ...types.map((n) => [n, n, typeCount(n)])]
+      .map(([v, l, n]) => `<button class="obtn" type="button" data-oltype="${esc(v)}" aria-pressed="${v === olType}" title="${esc((ol.contentTypes || {})[v] || 'Every pick')}" style="min-height:34px;padding:0 12px;font-size:13px;${v === olType ? 'background:var(--accent-soft);color:var(--accent);border-color:var(--accent)' : n ? '' : 'opacity:.5'}"${n ? '' : ' disabled'}>${esc(l)}&nbsp;<b>${n}</b></button>`).join('')}</div>` : '';
+    const typeSel = (r) => r.id && r.type ? `<select data-oltypeid="${esc(r.id)}" aria-label="Content type" title="${esc((ol.contentTypes || {})[r.type] || '')}" style="background:var(--panel3);color:var(--text);border:1px solid var(--line2);border-radius:8px;padding:5px 8px;font-size:12px">${[...new Set([...types, r.type])].map((n) => `<option${n === r.type ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>` : '<span style="color:var(--muted)">—</span>';
+    const recent = ordered.filter((r) => olType === 'all' || r.type === olType).slice(0, 60).map((r) => `<tr>
       <td class="nm"><div style="display:flex;gap:12px;align-items:flex-start">${thumb(r)}<div style="min-width:0">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title || 'Reel')} ↗</a>` : esc(r.title || 'Reel')}
         <div style="font-size:12px;margin-top:3px">${r.account ? `<a href="https://www.instagram.com/${esc(handle(r.account))}/" target="_blank" rel="noopener" style="color:var(--text)">@${esc(handle(r.account))}</a>` : ''}${r.clients && r.clients.length ? ` <span style="color:var(--muted)">· for ${esc(r.clients.join(', '))}</span>` : ''}</div>
-        <div style="font-size:12px;color:var(--muted);white-space:normal;margin-top:3px">${esc(r.why || '')}</div></div></div></td>
+        <div style="font-size:12px;color:var(--muted);white-space:normal;margin-top:3px">${esc(r.why || '')}</div>${r.angle ? `<div style="font-size:12px;white-space:normal;margin-top:3px"><b>Use it for:</b> ${esc(r.angle)}</div>` : ''}</div></div></td>
+      <td>${typeSel(r)}</td>
       <td class="num">${k(r.views)}</td><td class="num">${k(r.comments)}</td><td class="num">${k(r.shares)}</td><td class="num">${er(r)}</td>
-      <td class="num">${r.score ? r.score + 'x' : '—'}</td><td style="white-space:nowrap">${esc(day(r.posted)) || '—'}</td><td>${tag(r.status)}</td><td style="white-space:nowrap">${act(r)}</td></tr>`).join('');
+      <td class="num">${r.score ? r.score + 'x' : '—'}</td><td style="white-space:nowrap">${esc(day(r.posted)) || '—'}</td><td style="white-space:nowrap">${tag(r.status)}</td><td style="white-space:nowrap">${act(r)}</td></tr>`).join('');
     const runs = (ol.runs || []).map((r) => `<tr><td>${esc(day(r.started_at))}</td><td class="num">${r.reels_saved ?? '—'}</td><td class="num">${r.picks ?? '—'}</td><td style="color:var(--muted)">${r.processed_at ? esc(r.note || '') : 'still running'}</td></tr>`).join('');
     const card = (h, body, empty) => `<section class="ocard"><h2>${h}</h2>${body ? body : `<div class="empty">${empty}</div>`}</section>`;
     $('olBody').innerHTML = `<div style="display:flex;flex-direction:column;gap:16px">
-      ${card(waiting ? `To review · ${waiting}` : 'Latest picks', recent && `<div class="tscroll"><table><tr><th>Reel</th><th class="num">Views</th><th class="num">Comments</th><th class="num">Shares</th><th class="num" title="(likes + comments + shares) ÷ views">Eng. rate</th><th class="num">Score</th><th>Posted</th><th>Status</th><th></th></tr>${recent}</table></div>`, 'No picks yet. The first run is on Saturday at 7 AM.')}
+      ${card(waiting ? `To review · ${waiting}` : 'Latest picks', recent && `${chips}<div class="tscroll"><table><tr><th>Reel</th><th>Content type</th><th class="num">Views</th><th class="num">Comments</th><th class="num">Shares</th><th class="num" title="(likes + comments + shares) ÷ views">Eng. rate</th><th class="num">Score</th><th>Posted</th><th>Status</th><th></th></tr>${recent}</table></div>`, 'No picks yet. The first run is on Saturday at 7 AM.')}
       ${card('By client', clients && `<div class="tscroll"><table><tr><th>Client</th><th class="num">Picks</th><th class="num">To review</th><th class="num">Approved</th><th class="num">Rejected</th><th class="num">Approval rate</th></tr>${clients}</table></div>`, 'Each client shows up here after their first pick.')}
       ${card('Best source accounts', accounts && `<div class="tscroll"><table><tr><th>Account</th><th class="num">Picks</th><th class="num">Approved</th><th class="num">Best score</th></tr>${accounts}</table></div>`, 'Shows which watchlist accounts give you the most approved picks.')}
       ${card('Runs', runs && `<div class="tscroll"><table><tr><th>Date</th><th class="num">Reels checked</th><th class="num">Picks</th><th>Note</th></tr>${runs}</table></div>`, 'No runs yet.')}
     </div>`;
     if (ol.inboxError) $('olErr').textContent = 'Approve buttons are off: ' + ol.inboxError;
     $('olBody').querySelectorAll('[data-olid]').forEach((b) => b.onclick = () => decideOutlier(b.dataset.olid, b.dataset.st, b));
+    $('olBody').querySelectorAll('[data-oltype]').forEach((b) => b.onclick = () => { olType = b.dataset.oltype; renderOutliers(); });
+    $('olBody').querySelectorAll('[data-oltypeid]').forEach((b) => b.onchange = () => retypeOutlier(b.dataset.oltypeid, b.value));
+  }
+  // Picks the collector didn't sort yet (or whose AI call failed) get their content type the first time the board is opened
+  async function sortOutliers() {
+    if (olSorted || !(ol.inbox || []).some((r) => !r.type)) return; olSorted = true;
+    try {
+      const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ action: 'categorize' }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || 'try again later');
+      ol.inbox = j.inbox; renderOutliers();
+    } catch (e) { $('olErr').textContent = 'Content types could not be added: ' + e.message; }
+  }
+  async function retypeOutlier(id, type) {
+    const row = (ol.inbox || []).find((r) => r.id === id); if (!row) return;
+    const was = row.type; row.type = type; renderOutliers();
+    try {
+      const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ id, type }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || 'Could not save');
+    } catch (e) { row.type = was; renderOutliers(); $('olErr').textContent = e.message; }
   }
   async function decideOutlier(id, status, btn) {
     const row = (ol.inbox || []).find((r) => r.id === id); if (!row) return;
