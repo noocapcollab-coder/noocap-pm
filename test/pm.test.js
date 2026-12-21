@@ -4990,3 +4990,11 @@ test('an automated response from a payments inbox is skipped, a real ask about a
   const real = 'Hi team, could you confirm the auto-reply DM flow is set up on the reel before it goes live? Thanks, Seungjoo';
   assert.equal(autoResponderDec20({ event: 'brand_reply' }, { text: real }).event, 'brand_reply');
 });
+
+test('KooKo AI x Valeri Dec 21: an approval that only asks for the cover and caption is an assets ask, held, never cut changes', async () => {
+  const { assetsRoute } = await import('../lib/assetsreply.js');
+  const sophia = "Hi dear,\n\nWe've reviewed the video and it looks excellent! Please also send me the cover and caption for review\n\nTwo things to note:\n\n  1.\nDON'T show KOOKO in your cover\n  2.\nOur New Year campaign is now live. Please include the following promotion in your caption (feel free to rephrase in your own words):\n\nKOOKO is having their biggest New Year deal — up to 65% off the annual plan, Tap the link in my bio to grab it before it's gone!\n\nBest,\nSophia";
+  assert.equal(assetsRoute({ feedback: 'send the cover and caption', approved_after_changes: true }, sophia), 'hold');
+  assert.equal(assetsRoute({ feedback: 'send the cover and caption' }, sophia), 'reply');
+  assert.equal(assetsRoute({ feedback: 'fix it', approved_after_changes: true }, 'Looks great! Please change the music at 0:12. Also send the caption.'), null);
+});
