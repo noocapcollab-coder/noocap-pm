@@ -2,6 +2,33 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-19 5 FREE GITHUB REPOS TURN CLAUDE INTO MOTION DESIGNER
+Type: PERSONAL. Creator: [[David Iya]].
+Hook 1:
+How many separate tools would it take to get Claude animating like an actual motion designer, because I think right now the answer is five free GitHub repos.
+    Hook 2:
+These five free GitHub repos turn Claude into a professional motion designer.
+    Body:
+First is Motionmaxxing, because it cleans up the timing on every movement, and then there's WhisperX and Nebraska, where the first one lines your captions up with exactly when each word is said and the other finds the beats in your track so the cuts land on the music. Then there's Cinetic, which gets Claude making launch-style videos straight in code, and the last one is Reanimate, where you point it at a video you like and it rebuilds it frame by frame and keeps comparing until it matches. And If you want my whole editing setup, that's all inside the Claude Code Club, where like 12,000 of us are and we've got the exact templates we used to get our socials to millions of views.
+    CTA:
+So comment "MOTION" and I'll send you all five repos plus an invite to the Club.
+
+## 2026-12-21 TURN ANY WEBSITE INTO API FOR AGENTS 50% FASTER
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+TURN ANY WEBSITE INTO AN API
+    Hook 1:
+Everyone is paying for API keys while this free repo turns any website into an API.
+    Hook 2:
+There's a free repo that turns any website into an API for your agents by reverse engineering the website's network traffic
+    Body:
+So the way it works is you give your agent a prompt with the site you want, and it reverse engineers the requests that site is already making, so the next time your agent needs that data it calls those directly instead of driving a browser. You do need browser access turned on for your agent first, because that's how it watches the traffic, and it really makes sense for workflows that run on autopilot with an agent living in the browser all day. 
+    CTA:
+So comment "API" and I'll get you the repo plus the prompt to start with.
+
+### TikTok post failed (21 Dec 2026, 5:37 PM IST, Hook A)
+    Zernio returned ACCOUNT_DISCONNECTED: David's TikTok (davidiya.co) access token is no longer valid, so nothing was posted. The Hook A TIK-TOK.mp4, COVER.jpg and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and it will go out on the next run.
+
 ## 2026-12-17 VIRAL VIDEOS WITH CLAUDE
 Type: PERSONAL. Creator: [[David Iya]].
 ONSCREEN TEXT: [ SIMILAR TO THE REFERENCE VIDEO]
@@ -114,28 +141,3 @@ So the first part is the Claude for Open Source program, where you apply with yo
     Then you can use Claude to make faceless channels and animated reels like this, and some of these are pulling millions of views and brand deals. Just connect Selfscale and it makes the whole video for you, so if you sell anything it typically creates content that helps you close more sales.
     CTA:
 So comment "SETUP" and I'll get you the offer page plus the connector link.
-
-## 2026-12-08 10/10 CLAUDE SKILL
-Type: PERSONAL. Creator: [[David Iya]].
-On Screen Hook:
-10/10 Claude skills that feel like cheating
-    Hook 1:
-10 out of 10 Claude skills, but they  get increasingly more illegal to know.
-    Body:
-The contract loophole finder reads any lease or contract and flags the clauses you can push back on, and the resume matcher rewrites your resume so it gets past job filters. The subscription killer finds every charge you forgot about and drafts the cancellations, and the Reddit buyer hunter finds people who are already asking for what you sell. The refund hunter goes through your inbox and claims money you're owed, and the bill negotiator writes the email that gets your internet bill lowered. The footprint eraser finds where your address has leaked and helps get it taken down, and the price tracker tells you the moment a competitor changes their pricing. The ad spy breaks down why a competitor's best ads work, and the replica skill builds you a simple version of any expensive app you pay for, which I think is kind of wild.
-    CTA:
-So comment "SKILLS" and I'll send you the link for all.
-    - Contract loophole finder – Anthropic's own contract-review skill. https://github.com/anthropics/knowledge-work-plugins (it's in small-business/skills/contract-review). It reads NDAs, MSAs and vendor contracts, flags non-standard terms, explains the risks in plain English and gives back a marked-up redline. vibehackers
-    - Resume matcher – ResumeSkills. https://github.com/Paramchoudhary/ResumeSkills. It's a set of career skills covering resume writing, ATS optimization, interview prep and applications, with around 852 stars. ecosyste
-    - Subscription killer – just-fucking-cancel. https://github.com/rohunvora/just-fucking-cancel. You export your card statements, and it goes through the transactions, asks about each recurrin
-
-## 2026-12-17 CLAUDE KILLED ARCHITECT
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-If you snap a picture of your floor plan and upload it to Claude, it can probably turn it into a 3D house you can walk through.
-    Hook 2:
-Claude just killed architects because one photo of a floor plan turns into a 3D model you're able to edit.
-    Body:
-So first you upload the plan and ask Claude for a 3D version you can click around in, furnished room by room. And then if you connect SketchUp from the Connectors section, Claude rebuilds that same layout as a real file you're able to edit, which I think is great for picturing a space before a renovation, though you'd still want an architect for anything you actually build.
-    CTA:
-So comment "FLOORPLAN" and I'll get you the prompts plus the connector setup.

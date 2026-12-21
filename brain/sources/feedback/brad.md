@@ -2,6 +2,16 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-11-28 Teamily AI × Brad
+Brand: [[Teamily]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 0.
+Hi Brad's Team,
+Good news! Your video has been approved, and everything looks good to go. Please feel free to publish it as soon as possible!
+Once it's live, please share the video link with us.
+Thanks so much!
+Best,
+Evan
+noocap collab 于2026年12月21日周一 00:55写道：
+
 ## 2026-12-18 CapCut × Brad
 Brand: [[CapCut]]. Creator: [[Brad]]. Editor: Prabal. Revisions: 2.
 Hi Brad's team,
@@ -12,18 +22,6 @@ Once this minor change is made, it should be ready to publish. Kindly send us th
 Alisa / Business Development Manager
 mailto:alisa@globeinflu.com | https://www.globeinflu.com/
 Influencers That Move Global Market
-
-## 2026-11-28 Teamily AI × Brad
-Brand: [[Teamily]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 0.
-Hi Brad,
-Thank you again for the updated caption! Two more things:
-1. Every creator in this campaign is required to include both of the offers below in the caption, and the current version doesn't have them yet.
-- Teamily’s Holiday Season offer gives you 60% off a membership.
-- Eligible students can get Teamily Plus for [amount]by verifying their EDU email at Plus checkout.
-2. Could you send us your personal Teamily invitation link? To find it, open the Credits Center, select Invite, then choose Copy Link. That personal link is the one to DM to people who comment TEAM.
-Could you add both offer lines to the caption and send over the updated version, along with your invitation link?
-Best,
-Alyssa
 
 ## 2026-12-11 PromoCut × Brad
 Brand: [[PromoCut]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 7.

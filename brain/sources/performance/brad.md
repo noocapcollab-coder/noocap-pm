@@ -1,5 +1,5 @@
 # Brad - what performs
-Content OS, videos posted since 2026-08-22: 25 posts across platforms, average 2,549 views. Creator: [[Brad]].
+Content OS, videos posted since 2026-08-23: 25 posts across platforms, average 2,549 views. Creator: [[Brad]].
 ## 2026-11-01 👇 Comment “WEBSITES” below and I'll DM you all the links!
 Instagram Short: 34,912 views, 873 likes, 743 comments, 0 shares, 0 saves.
 ## 2026-11-10 👇 Comment "WEBSITES" and I'll send the links to your DMs
@@ -9,7 +9,7 @@ Instagram Short: 2,704 views, 27 likes, 3 comments, 0 shares, 0 saves. Brand: [[
 ## 2026-10-30 #ad | Paid partnership with Walala
 Instagram Short: 2,342 views, 27 likes, 32 comments, 0 shares, 0 saves. Brand: [[Walala.ai]].
 ## 2026-12-12 4 incredible free websites 😮
-YouTube Short: 2,336 views, 67 likes, 3 comments, 0 shares, 0 saves.
+YouTube Short: 2,337 views, 67 likes, 3 comments, 0 shares, 0 saves.
 ## 2026-11-06 #ad | Paid partnership with @heygen_official
 Instagram Short: 1,827 views, 12 likes, 3 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Check my pinned comment for all the links!
@@ -23,13 +23,13 @@ Instagram Short: 1,281 views, 12 likes, 4 comments, 0 shares, 0 saves. Brand: [[
 ## 2026-11-13 👇 Check my pinned comment for the link
 Facebook Short: 1,226 views, 6 likes, 2 comments, 0 shares, 0 saves.
 ## 2026-12-17 🚀 Unlock An Entirely New Creative Workflow With Claude + Gemini
-YouTube Short: 1,143 views, 15 likes, 0 comments, 0 shares, 0 saves.
+YouTube Short: 1,147 views, 15 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-29 🤯 10 CRAZY Websites You Probably Haven’t Seen Yet!
 YouTube Short: 691 views, 8 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Go here for all the links!
 TikTok Short: 360 views, 17 likes, 1 comments, 6 shares, 20 saves.
 ## 2026-12-17 🚨 Turn 40 Random Clips Into a Pro Video in 30 Seconds
-YouTube Short: 293 views, 3 likes, 1 comments, 0 shares, 0 saves.
+YouTube Short: 297 views, 3 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-13 Turn One Photo Into Multiple Video Ads 🤯
 YouTube Short: 283 views, 1 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-01 🤯 10 Crazy AI Websites You Never Heard Of!

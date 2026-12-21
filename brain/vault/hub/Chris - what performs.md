@@ -2,7 +2,7 @@
 type: hub
 ---
 # Chris - what performs
-Content OS, videos posted since 2026-08-22: 85 posts across platforms, average 7,862 views. Creator: [[Chris]].
+Content OS, videos posted since 2026-08-23: 85 posts across platforms, average 7,864 views. Creator: [[Chris]].
 
 ## Links
 - [[Chris]]

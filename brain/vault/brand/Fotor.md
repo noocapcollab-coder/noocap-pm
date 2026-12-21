@@ -5,26 +5,19 @@ type: brand
 
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Fotor is a digital product and photo editing/design software brand featuring Fotor Agent. They come to us directly.
+WHO: Fotor is an AI photo and video editing software brand, specifically promoting Fotor Agent. They come to us directly.
 
-CONTACTS:
-Zoey Rachel, zoey@fotor.me, represents Fotor (signs as Zoey, Fotor Team), copied on Fotor x Duncan.
-Marina Xu, marina@fotor.me, represents Fotor (signs as Marina), copied on Fotor x Chris.
-Our team signs as Duncan's Team or Chris's Team, and uses noocapcollab@gmail.com.
+CONTACTS: Zoey Rachel, zoey@fotor.me, contact for Duncan, signs as Fotor Team, must be copied. Marina Xu, marina@fotor.me, contact for Chris, signs as Fotor, must be copied. Chris's agent email collab@chriscordero.net is CC'd on Chris's thread.
 
 DEALS:
-Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Posted | Publishing deadline extended to December 15, 2026.
-Fotor x Chris | 1 dedicated video for Fotor posted on Instagram and TikTok | [amount]USD | Posted | Publication deadline is December 17, 2026.
+Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Stage: Posted | Dates: campaign publishing deadline extended to December 15.
+Chris | 1 dedicated video for Fotor posted on Instagram & TikTok | [amount]USD | Stage: Posted | Dates: published December 21.
 
-HOW THEY WORK:
-Fotor provides direct brief details, review feedback with specific timestamps and references, and final publishing assets including captions, cover images, biolinks or tracking links, and specific publishing instructions. For Duncan, the brand provided a tracking link (https://fotor.me/Dun) for the Instagram bio, a final video file link, cover image, and caption, requesting publication on TikTok, Instagram, and YouTube. For Chris, the brand provided their own edited version of the video via Google Drive, biolink (https://fotor.me/thechriscordero), cover image, captions, and publishing instructions.
+HOW THEY WORK: Videos go through multiple review rounds via Frame.io links with detailed timestamped feedback and specific reference links for motion graphics and visual cases. Brands provide final edited video files, cover images, captions, hashtags, and specific tracking bio links (e.g., https://fotor.me/Dun, https://fotor.me/thechriscordero). Creators must publish on TikTok, Instagram, and YouTube (or Instagram & TikTok depending on deal), tag the official Fotor account, send an Instagram Collab invitation, and keep the tracking bio link in the bio for 7 days. Fotor also requires 30-day Ads Codes for posted videos. Invoices must strictly follow Fotor's provided templates (PayPal template link or attached bank transfer template).
 
-WATCH OUT:
-(Not specified in the provided text.)
+WATCH OUT: Do not ask for standard billing details to create our own invoice; Fotor requires all invoices to follow their exact company templates (PayPal or bank transfer). Do not ignore specific clip replacement instructions or timing details provided by their team leads.
 
-OPEN NOW:
-Fotor x Duncan: We owe publishing the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube.
-Fotor x Chris: Waiting on the brand: Monday arrival for invoice template details.
+OPEN NOW: Duncan deal: We owe publishing the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube. Chris deal: We owe the 30-day Ads Code, adding the bio link https://fotor.me/thechriscordero to Chris's profile, and generating the [amount]invoice using Fotor's PayPal template.
 
 
 ## Links

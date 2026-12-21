@@ -3,26 +3,19 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Fotor is a digital product and photo editing/design software brand featuring Fotor Agent. They come to us directly.
+WHO: Fotor is an AI photo and video editing software brand, specifically promoting Fotor Agent. They come to us directly.
 
-CONTACTS:
-Zoey Rachel, zoey@fotor.me, represents Fotor (signs as Zoey, Fotor Team), copied on Fotor x Duncan.
-Marina Xu, marina@fotor.me, represents Fotor (signs as Marina), copied on Fotor x Chris.
-Our team signs as Duncan's Team or Chris's Team, and uses noocapcollab@gmail.com.
+CONTACTS: Zoey Rachel, zoey@fotor.me, contact for Duncan, signs as Fotor Team, must be copied. Marina Xu, marina@fotor.me, contact for Chris, signs as Fotor, must be copied. Chris's agent email collab@chriscordero.net is CC'd on Chris's thread.
 
 DEALS:
-Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Posted | Publishing deadline extended to December 15, 2026.
-Fotor x Chris | 1 dedicated video for Fotor posted on Instagram and TikTok | [amount]USD | Posted | Publication deadline is December 17, 2026.
+Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Stage: Posted | Dates: campaign publishing deadline extended to December 15.
+Chris | 1 dedicated video for Fotor posted on Instagram & TikTok | [amount]USD | Stage: Posted | Dates: published December 21.
 
-HOW THEY WORK:
-Fotor provides direct brief details, review feedback with specific timestamps and references, and final publishing assets including captions, cover images, biolinks or tracking links, and specific publishing instructions. For Duncan, the brand provided a tracking link (https://fotor.me/Dun) for the Instagram bio, a final video file link, cover image, and caption, requesting publication on TikTok, Instagram, and YouTube. For Chris, the brand provided their own edited version of the video via Google Drive, biolink (https://fotor.me/thechriscordero), cover image, captions, and publishing instructions.
+HOW THEY WORK: Videos go through multiple review rounds via Frame.io links with detailed timestamped feedback and specific reference links for motion graphics and visual cases. Brands provide final edited video files, cover images, captions, hashtags, and specific tracking bio links (e.g., https://fotor.me/Dun, https://fotor.me/thechriscordero). Creators must publish on TikTok, Instagram, and YouTube (or Instagram & TikTok depending on deal), tag the official Fotor account, send an Instagram Collab invitation, and keep the tracking bio link in the bio for 7 days. Fotor also requires 30-day Ads Codes for posted videos. Invoices must strictly follow Fotor's provided templates (PayPal template link or attached bank transfer template).
 
-WATCH OUT:
-(Not specified in the provided text.)
+WATCH OUT: Do not ask for standard billing details to create our own invoice; Fotor requires all invoices to follow their exact company templates (PayPal or bank transfer). Do not ignore specific clip replacement instructions or timing details provided by their team leads.
 
-OPEN NOW:
-Fotor x Duncan: We owe publishing the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube.
-Fotor x Chris: Waiting on the brand: Monday arrival for invoice template details.
+OPEN NOW: Duncan deal: We owe publishing the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube. Chris deal: We owe the 30-day Ads Code, adding the bio link https://fotor.me/thechriscordero to Chris's profile, and generating the [amount]invoice using Fotor's PayPal template.
 
 ## Deal with [[Duncan]] (Posted, opened 2026-11-18)
 Last brand reply 2026-12-17, our last reply 2026-12-14.
@@ -46,27 +39,29 @@ BILLING: not yet
 OPEN NOW: We owe: publish the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube.
 
 ## Deal with [[Chris]] (Posted, opened 2026-11-13)
-Last brand reply 2026-12-18, our last reply 2026-12-18.
-AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram and TikTok. Publication deadline is December 17, 2026. Usage rights and payment terms are not specified.
+Last brand reply 2026-12-21, our last reply 2026-12-21.
+AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram & TikTok; full payment on a PayPal invoice sent after the video goes live, paid within 3 working days of the invoice. Usage rights are not specified.
 
 HISTORY:
-2026-12-14 us sent revised video cut, thumbnail, and captions.
-2026-12-15 us sent revised video cut (round 6).
-2026-12-16 brand requested specific clip replacements and layout changes, and provided a functional reference link.
+2026-12-16 brand shared correct reference URL and requested clip replacement.
 2026-12-16 us sent revised video cut (round 7).
-2026-12-16 us sent revised video cut (round 8) with the updated peach clip.
-2026-12-17 brand requested to adjust the peach clip timing and replace it with a new clip.
-2026-12-17 us acknowledged the latest feedback and noted the revised cut is with the editor.
-2026-12-18 brand checked in on the status of the revisions.
+2026-12-16 brand requested peach clip change with timestamp.
+2026-12-16 us sent revised video cut (round 8).
+2026-12-17 brand requested peach clip timing adjustment and replacement.
 2026-12-18 us sent revised video cut (round 9).
-2026-12-18 brand provided their own edited version, biolink, cover, and captions, and told us to publish it, then followed up asking about invoice templates.
+2026-12-18 brand provided final edited version, biolink, cover, captions, and approval to publish.
+2026-12-18 us acknowledged approval and asked for billing details.
+2026-12-18 brand asked about invoice templates and promised to send on Monday.
+2026-12-21 brand noted video published, requested Ads Code and bio link, and shared the company invoice templates.
+2026-12-21 us asked for billing details instead of templates and said the ad code and bio link would follow.
+2026-12-21 brand replied that all invoices must follow Fotor's templates (PayPal template link, bank transfer template attached).
 
-BILLING: not yet
+BILLING: not yet. Fotor requires the invoice on its own template (PayPal or bank transfer); Harsh decides which and fills it.
 
-OPEN NOW: Waiting on brand: Monday arrival for invoice template details.
+OPEN NOW: We owe: the 30-day Ads Code, the bio link https://fotor.me/thechriscordero added to Chris's profile, and the [amount]invoice on Fotor's template.
 
 ## Inbound leads
-- Deliverables: Short-form video · Contact Name: Marina · Next Step: Review feedback doc from Marina and apply revisions if needed · Platforms: Instagram, TikTok · Last Our Email: 2026-12-18 · Deal: 1 linked · Last Brand Email: 2026-12-18 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: marina@fotor.me
+- Deliverables: Short-form video · Contact Name: Marina · Next Step: Review feedback doc from Marina and apply revisions if needed · Platforms: Instagram, TikTok · Last Our Email: 2026-12-21 · Deal: 1 linked · Last Brand Email: 2026-12-21 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: marina@fotor.me
 - Deliverables: Short-form or Long-form video on YouTube, Instagram Reels, TikTok, or X · Contact Name: Rubywinfluenceagency · Next Step: Replied 2026-11-27, waiting on the brand · Platforms: YouTube, Instagram, TikTok, X · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-26 · Thread Subject: PAID COLLABORATION INVITATION - FOTOR · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: rubywinfluenceagency@mcn.noxinfluencer.com
 - Deliverables: 1 Instagram Reel + 7 days Link in Bio + Basic ManyChat setup · Contact Name: Marina · Next Step: None, deal declined by brand. · Platforms: Instagram · Last Our Email: 2026-11-17 · Last Brand Email: 2026-11-18 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Lost · Creator: Lindsay · Type: Paid offer · Brand Email: marina@fotor.me
 - Deliverables: One 45-60 second Instagram Reel · Contact Name: Influenca · Next Step: Reply with rate for 1 short-form video and mention availability. · Platforms: Instagram · Last Our Email: 2026-11-20 · Deal: 1 linked · Last Brand Email: 2026-11-19 · Thread Subject: Paid Instagram Collaboration Opportunity | Fotor Agent · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: BloomLogiccollab@sales.jenniefy.com

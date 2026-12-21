@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## An automated response or out-of-office is nobody writing to us
+When: An email in a deal thread is an auto-responder: "This is an automated response", "Automatic reply", "I am out of the office", often from a payments or finance inbox we copy on the thread.
+Do: Skip it like not_relevant: no fixed reply, no Needs-you draft, no "brand reply" ping to Harsh, no Last Brand Reply. The deal keeps waiting on the real contact and its own terms.
+Never: Never answer an auto-responder with invoice_received_ack or any thank-you, and never tell Harsh a brand replied when only a robot did.
+Seen 1 time(s). Source: System check.
 ## "We'll review and get back to you with any revisions" is not notes
 When: A brand answers a script or video by saying they will review it later and come back with feedback
 Do: Treat it as waiting on the brand: no reply owed, nothing to the writer or editor. Read only the brand's own words, above any quoted thread in any language (于…写道, schrieb, a écrit, escribió, 작성).

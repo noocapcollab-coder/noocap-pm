@@ -3,7 +3,7 @@ type: brand
 ---
 # Lovart
 
-Brand. Works with creators: [[Valeri]], [[Chris]].
+Brand. Works with creators: [[Valeri]].
 ## Brand wiki (from every email with them)
 WHO: Lovart is an AI art and design platform, coming to us directly.
 
@@ -19,5 +19,4 @@ OPEN NOW: None, the deal is fully paid and completed.
 
 
 ## Links
-- [[Chris]]
 - [[Valeri]]

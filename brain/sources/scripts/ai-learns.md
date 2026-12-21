@@ -2,6 +2,28 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-21 CLAUDE = PAID ADS MACHINE
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+Forget guessing which ads to run, because one Claude skill studies your whole industry first.
+    Hook 2:
+Someone just built a skill that turns Claude into a paid ads machine, and almost nobody is talking about it yet.
+    Body:
+So here's the deal. 
+    First, give Claude your website link and type slash ads to search Meta's Ad Library.
+    Now every competitor ad in your space shows up in one place, from the wording to the visuals.
+    Next, connect your Meta ad account, so Claude reworks your ads around angles competitors keep paying for.
+    And the best part? It's a single skill, so one install sets up everything you just saw.
+    CTA:
+Comment ads and I'll DM you the link to this skill for free.
+
+    Re-edited 18 Dec 2026 in the new tile style, replacing the 25 Nov edit. Same hook as before; the beat map below describes the old edit. The video still shows the Ad Library search and Meta account connection from the script, so the skill check in Notes still applies.
+    Hook used: Hook 1, because it's clear and matches what the body actually shows, while Hook 2's "almost nobody is talking about it" is a claim the video never backs up.
+Length: 27.1 s · transcript check 99/99 words
+Stills sheet: Drive
+Beat map:
+    Check before posting: The page doesn't name the skill, so the run never checked that it really does everything the script says (searching Meta's Ad Library from a website link, connecting a Meta ad account, reworking the ads). Please confirm it does before this goes out. Meta is shown as plain text labels only, with no logo or real Meta interface, and the ad cards use made-up brand names. The angle tags (Pain point, Offer, Proof) and the -[amount]"wasted" counter are illustrations the run invented, so swap them if Milo wants different ones.
+
 ## 2026-12-19 500+ Opus 5.5 Video Prompts to Recreate Viral AI Videos (1)
 Type: PERSONAL. Creator: [[AI Learns]].
 Hook 1:
@@ -46,6 +68,29 @@ Length: 29.4 s · transcript check 111/111 words
 Stills sheet: Drive
 Beat map:
     Check before posting: The page title says "Claude 2.0" but the script is about Claude desktop features, so the title or caption may need a look. Please confirm the facts before posting: that "Command + semicolon" is the real side-chat shortcut (Windows would be Ctrl), that side chats really aren't saved, and that Docs and Slides inside Claude are fair to describe as replacing Word and PowerPoint. "Word" and "PowerPoint" appear only as plain text labels on crates, no logos. The screens are generic app mock-ups with a "C
+
+## 2026-12-21 HERE’S HOW YOU CAN MAKE THIS
+Creator: [[AI Learns]].
+Hook 1:
+Animators spend days on these what-if science shorts, but OpenArt builds one from a sentence.
+    HOOK:
+PLAY VIRAL VIDEO OF ZACK D FILMS 
+    Body: (THEN CUT TO BODY)
+    These what-if science shorts are everywhere, and you can make one in minutes.
+    First, pick a strange what-if question, like what would happen if the moon drifted twice as close.
+    Then ask ChatGPT for a one-minute narration that answers it with real science, step by step.
+    Next, open OpenArt's One-Click Story, choose the Explainer template, and paste your narration in.
+    Now OpenArt turns it into a one-minute video, with motion and music already matched to your words.
+    Finally, download it and post it as a YouTube Short or a reel.
+    CTA:
+Comment story and I'll send you the full workflow with the narration prompt.
+
+    Re-edited 18 Dec 2026 in the new tile style, replacing the 25 Nov edit. Same hook as before (no Zack D Films clip); the beat map below describes the old edit.
+    Hook used: Hook 1, which is the only hook on the page. It's clear, accurate and matches what the body delivers.
+Length: 34.5 s · transcript check 118/118 words heard (the checker flagged "what-if science" twice only because whisper wrote it as one hyphenated word; nothing is buried)
+Stills sheet: Drive
+Beat map:
+    Check before posting: The script's hook note says to open with a viral Zack D Films clip. The run didn't use anyone else's footage, so the hook is a 3D animator scene instead. If you want the real clip in front, an editor needs to cut it in and clear the rights. The on-screen ChatGPT prompt was written by the run, so check it ("Write a 1-minute narration: what if the Moon drifted twice as close? Use real science, step by step."). The two reply lines on that screen and the 2.4M views counter are
 
 ## 2026-12-18 ASK CHATGPT YOUR SECRET
 Creator: [[AI Learns]].
@@ -275,63 +320,3 @@ After setup, it works offline and plugs into your own apps like ChatGPT would, s
 One honest catch: replies are slow, and you need 16 gigs of RAM plus 400-plus gigs free.
     CTA:
 Comment offline and I'll send you the repo plus the full setup steps for free.
-
-## 2026-11-16 NINE GITHUB REPOS
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1: 
-    Seven free GitHub repos that replace thousands of dollars of software subscriptions.
-    Hook 2: 
-    Seven GitHub repos that feel illegal to know about, and every one is legal to use.
-    Body:
-    First is VoiceStudio, which replaces ElevenLabs and clones voices right on your own computer.
-    Second is OpenWhispr, which replaces Wispr Flow so you can talk instead of type, even offline.
-    Third is AppFlowy, which replaces Notion and even runs local AI models.
-    Fourth is Cap, which replaces Loom for recording your screen and sharing it with a link.
-    Fifth is Chatwoot, which replaces Intercom and puts every customer message in one inbox.
-    Sixth is OpenSEO, which replaces Semrush at a fraction of the price.
-    And seventh is Open Higgsfield, which gives you a Higgsfield-style studio for AI videos.
-    One honest catch, OpenSEO and Open Higgsfield still charge you per use, but there’s no monthly plan.
-    CTA: 
-    Comment repo and I’ll DM you all seven links for free.
-    Sources:
-    - OpenSEO GitHub
-    - OpenSEO pricing breakdown
-    - Open Higgsfield AI GitHub
-    - MoClaw – Open Higgsfield review
-    - OpenWhispr GitHub
-    - VoiceStudio – AlternativeTo
-
-    Rendered 7 Nov 2026, 15:24 IST by the Milo auto-edit routine — delivery blocked, see below
-Video: not in Drive yet. The 6.9 MB file was rendered and passed QA, but the Drive connector in the scheduled session refuses uploads over about 3 MB, so it is waiting in the routine's session as an attachment. Stills sheet: NINE GITHUB REPOS - Milo auto-edit - stills.jpg
-Hook used: Hook 1 — it is clear and matches what the body delivers, while Hook 2's "feel illegal" framing oversells a plain list of tools.
-Length: 42.4 s · transcript check 139/139 words (whisper misses the very first word "Seven"
-
-## 2026-11-12 Google tools
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1 ✅ BEST: 
-    Five free Google AI tools that replace thousands of dollars worth of paid software and agency work.
-    Hook 2: 
-    Forget paying for five different apps, because Google now gives you all five for free.
-    Body:
-    First is Stitch, which turns one prompt into a clean app or website design, so you skip paying a designer.
-    Second is Opal, which turns a plain-English request into a working AI mini app without writing any code.
-    Third is Antigravity, which replaces paid code editors like Cursor, so you describe your app and the AI writes it.
-    Fourth is Mixboard, an AI mood board where you generate images and blend them together until the idea clicks.
-    Fifth is Pomelli, which reads your website and creates on-brand social posts that agencies charge thousands a month for.
-    CTA: Comment GOOGLE and I’ll send you all five links for free.
-    Sources:
-    - Business Today – Opal expands to India
-    - PPC Land – Mixboard 180 countries
-    - The Tech Outlook – Pomelli in India
-    - Jetstream – Pomelli 170+ countries
-    - Preuve – Antigravity review
-    - Digit – Opal in India
-
-    Rendered 7 Nov 2026, 18:55 IST by the Milo auto-edit routine. The video is not in Drive yet: the connector refused the 5.8 MB upload, so it is attached in the routine's session for Ops to upload.
-Stills sheet: Google tools - Milo auto-edit stills.jpg
-Hook used: Hook 1 — it's clear, matches the five tools the body delivers, and was marked best in the script.
-Length: 38.1 s · transcript check 125/125 words (whisper spells Pomelli as "Pomeli", which is only a transcription quirk)
-Beat map:
-
-    Rendered 9 Nov 2026, 14:00 IST by the Milo auto-edit routine (re-run with the video on this page)
-    Hook used: Hook 1. It's clear, it matches the five tools the body goes on

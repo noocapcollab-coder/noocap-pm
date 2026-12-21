@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Submitted
-Last brand reply 2026-12-17, our last reply 2026-12-20.
+Stage: Approved
+Last brand reply 2026-12-21, our last reply 2026-12-21.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Not specified in emails.
 
 HISTORY:
@@ -14,12 +14,11 @@ HISTORY:
 2026-12-11 us: sent first draft of the video for review.
 2026-12-14 brand: requested to add a description of benefits to the caption.
 2026-12-17 us: sent personal invite link and updated caption with the required offers.
-2026-12-17 brand: acknowledged receipt of updated caption and invitation link, and stated they will review.
-2026-12-20 us: checked in for feedback on the video and caption.
+2026-12-21 brand: approved the video and requested to publish and share the link.
 
 BILLING: not yet
 
-OPEN NOW: Waiting on brand: review the updated caption and invite link.
+OPEN NOW: We owe: publish the video and share the live link with the brand.
 
 ## Links
 - [[Brad]]

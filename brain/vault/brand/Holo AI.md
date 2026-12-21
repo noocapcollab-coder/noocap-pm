@@ -5,27 +5,19 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Valeri]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO
-Holo AI is a brand specializing in artificial intelligence solutions. They work with us through an agency called Arch Influencer Agency.
+WHO: Holo AI / Holo is an AI brand. They come to us directly for some deals and through the agency Arch (specifically Arch Influencer Agency) for others.
 
-CONTACTS
-Anita Dundovic, anitadundovic@arch.agency, Campaign Manager at Arch, must be copied.
-Mateo Beljak, mateobeljak@arch.agency, Campaign Manager at Arch, must be copied.
-Milda Zvirblyte, milda@tryholo.ai, works directly for Holo AI.
+CONTACTS: Anita Dundovic (anitadundovic@arch.agency), Senior Campaign Manager at Arch; Mateo Beljak (mateobeljak@arch.agency), Campaign Manager at Arch; Bruna (brunapdragovic@arch.agency, WhatsApp +385 99 854 5330), Arch contact during out-of-office; Milda Zvirblyte (milda@tryholo.ai), brand contact. We sign and send as Chris's Team / Valeri's team via noocapcollab@gmail.com, and must copy collab@chriscordero.net or collab@valchy.ai depending on the creator. Always reply all.
 
-DEALS
-Chris | 1x Instagram Reel + 30 days Partnership Ads for [amount] | Script Sent | December 2026
-Valeri | 1x collaboration + 30 days ad license for [amount] | Paid | October 2026
+DEALS:
+Holo AI x Chris | 1x Instagram Reel + 30 days of Partnership Ads usage rights | [amount] | Script Sent | Dates: none agreed
+Holo x Valeri | collaboration + 30-day ad usage license | [amount] | Paid | Paid: 2026-10-08, Invoice sent: 2026-10-05
 
-HOW THEY WORK
-All communication must include all contacts on the thread using Reply All. For script reviews, Arch Agency acts as the intermediary, collecting feedback from the client and relaying it to us. For the Chris deal, the contract was handled via PandaDoc.
+HOW THEY WORK: For agency deals through Arch, the agency prepares the contract via Pandadoc for our review and signature. Scripts are submitted by email for client review and approval via the agency. For direct deals, invoices are sent directly to the brand contact.
 
-WATCH OUT
-The brand has previously failed to track ad usage license expiry dates, leading to unauthorized usage of content. Always verify active ad status if a suspicion of license expiry arises. They have requested us to always use Reply All to keep their internal teams aligned.
+WATCH OUT: Do not let ad usage licenses run past the agreed 30-day limit without an extension; Milda previously missed tracking an ad license end date, leading to an expired license dispute where Valeri declined to extend ad usage. Ensure no unauthorized ad usage occurs.
 
-OPEN NOW
-Chris: We are waiting for client script feedback from Mateo Beljak.
-Valeri: We are waiting to provide evidence to Milda Zvirblyte regarding where and when the expired ads were spotted, then must finalize the handling of the unauthorized usage period.
+OPEN NOW: Holo AI x Chris: Waiting on the brand (Mateo/client) for script feedback (multiple follow-ups sent since November 19, most recently on December 21). Holo x Valeri: Waiting on us to clarify where the active ads were spotted and to reply regarding Milda's follow-up questions on the license expiration.
 
 ## Decisions from Harsh
 - 2026-11-18: Brand asked: Provide billing details to the brand so they can generate the contract · Harsh answered: holo is signed

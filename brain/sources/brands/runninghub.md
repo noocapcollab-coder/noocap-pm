@@ -1,8 +1,9 @@
-# RunningHub AI
+# RunningHub
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Inbound leads
+- Deliverables: 1 video demonstrating RunningHub's AI video creation features, posted on Instagram Reels and TikTok (or IG Reels + YT Shorts), with 30-day paid ads/ad code authorization (tentative posting mid-January 2027) · Contact Name: Thu · Next Step: Replied 2026-12-21, waiting on the brand · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-12-21 · Last Brand Email: 2026-12-21 · Thread Subject: Paid AI Video Collaboration Opportunity | RunningHub x Katlas Media · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: grace@katlasmedia.com
 - Next Step: Replied 2026-11-30, waiting on the brand · Last Our Email: 2026-11-30 · Last Brand Email: 2026-11-29 · Thread Subject: Paid Collaboration Opportunity with RunningHub AI · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: kim@bloomlogic.com.cn
 - Deliverables: 1 TikTok video (45 seconds – 2 minutes) with referral link in bio and caption, tag @RunningHub and campaign hashtags; 3-month usage rights (editing, Spark Ads, paid ads) · Contact Name: Ons · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: TikTok · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-08 · Thread Subject: Paid Collaboration with RunningHub AI x @thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Wants UGC: true · Brand Email: linh@notjustagency.com
 - Deliverables: A dedicated YouTube video, 3-month usage rights for video repurposing and paid promotion · Next Step: Replied 2026-11-23, waiting on the brand · Platforms: YouTube · Last Our Email: 2026-11-23 · Last Brand Email: 2026-11-23 · Thread Subject: An Opportunity to Collaborate with RunningHub AI · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: bloomlogic_kim@business.indexgravity.com

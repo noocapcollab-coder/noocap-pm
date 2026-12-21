@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: CES 2027, coming to us through the agency NoxInfluencer.
+WHO: CES 2027, coming to us through agency Noxinfluencer.
 
-CONTACTS: Seyi, seyi@mcn.noxinfluencer.com, agency Noxinfluencer. We sign as Chris's Team, copied on thread: noocapcollab@gmail.com.
+CONTACTS: Seyi at seyi@mcn.noxinfluencer.com, agency. We sign as Chris's Team, copy noocapcollab@gmail.com.
 
-DEALS: CES 2027 x Chris: 60-second video, Option 1 (on-site) at [amount]or Option 2 (remote) at [amount]with 30-day paid usage, stage Price Agreed, publish window January 6 to 10, 2027.
+DEALS: Chris | 60-second video, 30-day paid usage, Option 1 on-site for [amount]or Option 2 remote for [amount]| stage Price Agreed | publish window January 6-10, 2027.
 
-HOW THEY WORK: Not yet specified.
+HOW THEY WORK: Once brief and contract are received, we draft the script.
 
 WATCH OUT: None.
 
 OPEN NOW: Waiting on brand: brand to provide the brief and the contract.
 
 ## Deal with [[Chris]] (Price Agreed, opened 2026-12-10)
-Last brand reply none, our last reply 2026-12-17.
+Last brand reply none, our last reply 2026-12-21.
 AGREED:
 Rate: [amount]for Option 1 (on-site) or [amount]for Option 2 (remote).
 Deliverables: 60-second video.
@@ -29,6 +29,7 @@ HISTORY:
 2026-12-10: us requested brief and contract.
 2026-12-14: us followed up on brief and contract.
 2026-12-17: us followed up on brief and contract.
+2026-12-21: us followed up on brief and contract.
 
 BILLING:
 Company, invoice email, and address: not yet.

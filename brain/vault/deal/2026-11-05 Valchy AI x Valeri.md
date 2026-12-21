@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-11-30, our last reply 2026-12-16.
+Last brand reply 2026-11-30, our last reply 2026-12-21.
 AGREED: rate [amount]; deliverables, usage rights, and payment terms not yet stated; no dates specified.
 
 HISTORY:
@@ -15,10 +15,11 @@ HISTORY:
 2026-11-30 brand paused the project due to a product update and will reach out with an update.
 2026-11-30 us acknowledged the pause and confirmed keeping the rate.
 2026-12-16 us followed up to check on the product update status.
+2026-12-21 us followed up to check on the product update status.
 
 BILLING: not yet.
 
-OPEN NOW: Waiting on brand: to reach out with an update when the product update is done.
+OPEN NOW: Waiting on brand: to finish the product update and send the contract and brief.
 
 ## Links
 - [[Valchy AI]]

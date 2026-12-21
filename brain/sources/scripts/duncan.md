@@ -2,6 +2,21 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-21 FREE GITHUB TOOL FIXES VIBE CODING
+Type: PERSONAL. Creator: [[Duncan]].
+On Screen Text Hook:
+GitHub's official fix for vibe coding
+    Hook 1:
+GitHub just dropped a free tool with 150,000 stars that fixes the one thing wrecking everyone's vibe coding.
+    Hook 2:
+Your coding agent keeps building the wrong thing for hours because you skipped this one free GitHub tool.
+    Body:
+Here's the deal. A vague prompt makes your agent spend hours building the wrong thing, and GitHub's Spec Kit fixes that by making it write a real spec first. You run speckit specify to describe what you're building, speckit clarify fills in whatever you left out, and from there speckit plan and speckit tasks lock in the stack and the order before speckit implement builds it. That way you catch a bad idea before it burns hours and tokens, and it plugs straight into Claude Code. Pretty freaking cool.
+    CTA:
+Comment "spec" and I'll send you the install guide.
+    CAPTION CHECK (Claude, Dec 21): I couldn't confirm Spec Kit's star count, so "150,000 stars" is left out, and Spec Kit has been out for about a year (it's at 1.0), so the copy drops "just dropped". Please check the hook and on-screen text.
+    AUTOPOST HELD (Dec 21, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above; once the hook and on-screen text are confirmed, set both statuses back to "To post" and the next run will post it.
+
 ## 2026-12-19 OBSEDIAN WITH CLAUDE (1)
 Type: TRIALS. Creator: [[Duncan]].
 Hook 1:
@@ -96,6 +111,21 @@ Comment OS and I'll send you the link to this repo plus the link to my Skool com
     CAPTION CHECK (Claude, Dec 14): I could confirm Creator OS's departments but not the count of 11 or "running your content while you sleep", so the copy names the departments without a number. The script's "13,000+ people" in the Skool community conflicts with another card's "over 5,000 members", so it's left out. Please check the hook and voiceover.
     AUTOPOST HELD (Dec 15, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says Hook A and the voiceover claim "11 departments", "while you sleep" and "13,000+ people" in the Skool community, none of whi
 
+## 2026-12-21 SAM ALTMAN SAYS AI SINGULARITY IS HERE
+Type: PERSONAL. Creator: [[Duncan]].
+Generated 2026-12-19 by routine
+    Hook 1:
+Sam Altman and Google DeepMind's CEO both just said we're on the edge of the AI singularity, and most people don't even know what that word means.
+    Hook 2:(montage cold open) reference for this hook https://www.instagram.com/reels/Dg-FxKjRcAk/ note this hook 2 is not to be posted on YOUTUBE IT CAN HAVE COPYRIGHT ISSUE
+    HEADER TEXT (stays up the whole montage): The singularity might already be here
+[CLIP: Altman, a16z, sound up] "...we are on the eve of the singularity." TEXT: SINGULARITY
+[CLIP: Hassabis, Google I/O, sound up] "...standing in the foothills of the singularity." TEXT: SINGULARITY
+[B-ROLL: Dario, 60 Minutes, 1–2 sec max, his audio muted, Duncan VO] Every major AI CEO keeps saying the same word...
+[CLIP: Altman, Relentless, sound up] "We are now, like, in the singularity." TEXT: SINGULARITY (storm hit)
+[DUNCAN to camera] ...so what the heck is the AI singularity?
+    Body:
+Here's the thing. Singularity is a word borrowed from physics, where it's the point inside a black hole where the laws break down and nobody can predict what happens next, and in AI it means the moment a machine gets better at upgrading itself than we are. Once that happens it builds a better version of itself, which builds an even better one, and the whole thing takes off faster than anyone can follow. We're already seeing hints of it, because Anthropic says Claude was writing more than 80% of the code going into its own codebase by May, which basically means the AI is helping build the next version of itself, and Anthropic has previewed a model it still hasn't released to the public. That's nuts, and it's why Sam Altman himself is now asking AI labs to agree on limits for how fast AI can improve itself. This is moving faster than anyone e
+
 ## 2026-12-14 Antropic Fellows Program
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -123,20 +153,3 @@ So here's the deal. You drop your site into Claude, hit /lead-finder, and it fig
 Comment CUSTOMER and I'll send you the skill plus access to Claude Code Club.
 
     TikTok and YouTube not posted: the Edited Video folder has no TikTok or YouTube export, only "Hook1 cta1", "hook 1 cta 2", "Hook2 cta 1" and "Hook2 cta2", and there are no HOOK-A/HOOK-B folders, so the right file for Hook B can't be picked safely. Add Hook B TikTok and YouTube .mp4s, then reset TikTok Status and YouTube Status to "To post".
-
-## 2026-12-12 USE CLAUDE TO POST 100 TRIAL REELS - SELFSCALE
-Type: PERSONAL. Creator: [[Duncan]].
-On Screen Hook:
-Claude posts 100 trial reels for you
-    Hook 1:
-You can now hand Claude your app once and have it make and post 100 video ads a month, which puts your product in front of about half a million people.
-    Hook 2:
-You can now turn Claude into a content machine for your app with this one tool, and it'll post 100+ trial reels a month for you.
-    Body:
-So here's the deal. You describe your brand and your app once, and this tool turns that into a steady stream of reels and schedules them across all your accounts. The part most people miss is that it reads how each post performed and feeds that into the next batch, so the videos get sharper the more you post. Now picture 100 reels in a month, and even at just 5,000 views each that's half a million people looking at your product, so all you have to do is turn a small slice of them into customers. It's called SelfScale, you connect it to Claude once and it takes the content side off your plate, which is pretty freaking cool.
-    CTA:
-Comment SCALE and I'll send you the exact system I use to crank these out.
-
-### Posted (Dec 12, 2026, 6:04 PM IST, Hook A, cover no)
-    TikTok: https://www.tiktok.com/@duncanrogoff/video/7718394718547135757
-YouTube: https://www.youtube.com/watch?v=s9O-zjeBpiA

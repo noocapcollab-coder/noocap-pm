@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Approved
-Last brand reply 2026-12-17, our last reply 2026-12-17.
+Last brand reply 2026-12-21, our last reply 2026-12-21.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames
@@ -24,12 +24,13 @@ HISTORY:
 2026-12-04 us: Sent the first draft video for brand review
 2026-12-14 brand: Stated video is spot on and client is reviewing internally with an update expected after their meeting tomorrow
 2026-12-17 brand: Provided update that content is fine, but client internal review is pushing the campaign back and they are waiting on a go-live decision
+2026-12-21 brand: Confirmed content is fine and client has asked for everything to go live in January due to internal shift
 
 BILLING:
 not yet
 
 OPEN NOW:
-Waiting on brand: Decision on when the content will go live.
+Waiting on bran
 
 ## Links
 - [[Duncan]]

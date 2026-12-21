@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Submitted
-Last brand reply 2026-12-18, our last reply 2026-12-18.
+Last brand reply 2026-12-18, our last reply 2026-12-21.
 AGREED: [amount]per video (total [amount]for three videos); 100% payment due within 7 days after video publication, upon receipt of 7-day performance metrics and payment documentation (W-9/W-8, payment details, invoice). Deliverable: CapCut x ChatGPT workflow video.
 
 HISTORY:
@@ -15,11 +15,11 @@ HISTORY:
 2026-12-14 brand: Sent revision feedback on the first video cut.
 2026-12-15 us: Submitted the revised video cut (round 2) for brand review.
 2026-12-18 brand: Sent further feedback and requested one last revised version.
-2026-12-18 us: Confirmed receipt of latest notes and stated revised cut will be sent within 1 to 2 working days.
+2026-12-21 us: Submitted the revised video cut (round 3) for brand review.
 
 BILLING: not yet
 
-OPEN NOW: We owe: revised video cut with the requested change.
+OPEN NOW: Waiting on brand: to review the revised video cut.
 
 ## Links
 - [[Brad]]

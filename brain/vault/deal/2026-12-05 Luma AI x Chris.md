@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-20, our last reply 2026-12-20.
+Last brand reply 2026-12-21, our last reply 2026-12-21.
 AGREED:
 Rate: not specified in emails
 Deliverables: one Reel and one Story, tracking link in bio for 7 days, comment-to-DM automation
@@ -20,14 +20,14 @@ HISTORY:
 2026-12-12 us: Sent the cut of video 2 for review
 2026-12-17 brand: Approved the video, provided tracking link, publishing instructions, and requested live links and screenshots after publishing
 2026-12-20 brand: Notified us that the Reel was published but missing the tag for @lumalabsai and the Story was not published yet
-2026-12-20 us: Acknowledged the missing items and stated we would update the tag, publish the Story, and send the links and screenshots today
+2026-12-21 us: Sent the live Story link and confirmation that everything was updated
 
 BILLING:
 Billing details: on file
 Invoice status: not yet
 
 OPEN NOW:
-We owe: Ask Chris to tag @lumalabsai in the Reel, publish the Story, and share the live Reel and Story links along with the required screenshots.
+Waiting on brand: Review the updated post, Story, and screenshots.
 
 ## Links
 - [[Chris]]
