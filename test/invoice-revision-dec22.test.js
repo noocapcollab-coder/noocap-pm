@@ -16,5 +16,5 @@ test('the PM changes it alone only when it lowers the fee by at most half', () =
   assert.equal(revisionSafe(500, 1500), false);
 });
 test('the reply says it is revised as asked', () => {
-  assert.match(reissueBody({ name: 'Upendra', oldNumbers: ['INV-018'], amount: 1300, company: 'NJ Agency', creator: 'Chris', revisedFrom: 1500 }), /As you asked, the invoice is now revised to \$1,300 instead of \$1,500\.\n\nPlease use the invoice attached here and disregard the earlier one \(INV-018\), which is now cancelled/);
+  assert.match(reissueBody({ name: 'Upendra', oldNumbers: ['INV-018'], amount: 1300, company: 'NJ Agency', creator: 'Chris', revisedFrom: 1500 }), /As you asked, the invoice is now revised to \$1,300 instead of \$1,500, and it replaces the earlier invoice \(INV-018\), which is now cancelled\.\n\nThe revised invoice is attached/);
 });
