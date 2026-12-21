@@ -11,6 +11,6 @@ test('a deal whose Stripe parts are all paid is not chased', () => {
 test('an open Stripe part is chased', () => {
   assert.equal(chaseOwed({ invoiceSent: '2026-11-28', stripeInvoices: 'final | in_1 | sent | 1500' }), true);
 });
-test('the brand saying it paid stops a no-amount chase', () => {
-  assert.equal(chaseOwed({ invoiceSent: '2026-10-11', memory: '2026-12-05 brand: Payment was completed today.' }), false);
+test('the brand saying it paid does not stop the chase until the money lands (Harsh, Dec 22)', () => {
+  assert.equal(chaseOwed({ invoiceSent: '2026-10-11', memory: '2026-12-05 brand: Payment was completed today.' }), true);
 });

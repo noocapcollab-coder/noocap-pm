@@ -15,3 +15,10 @@ test('the chase after a payment promise says it has not arrived yet', () => {
   assert.equal(brandPromisedPayment({ ...d, paidDate: '2026-12-23' }), false);
   assert.equal(brandPromisedPayment({ ...d, lastOur: '2026-12-22T10:00:00Z' }), false);
 });
+
+test('a receipt alone is not money in the bank: only Stripe paid closes it (Harsh, Dec 22)', async () => {
+  const { proofOnlyPayment } = await import('../lib/inbox.js');
+  assert.equal(proofOnlyPayment({ stripePaid: false, upfront: false }), true);
+  assert.equal(proofOnlyPayment({ stripePaid: true, upfront: false }), false);
+  assert.equal(proofOnlyPayment({ stripePaid: false, upfront: true }), false);
+});

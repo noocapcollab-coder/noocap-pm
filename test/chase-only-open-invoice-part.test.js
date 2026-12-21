@@ -10,7 +10,8 @@ test('CapCut x Chris, Dec 10: a payment chase only asks for an open part that we
     stripeInvoices: 'extra | in_1UhPpgAqFhh9uh7P1PRhB11P | sent | 2000<br />final | in_1UhQFbAqFhh9uh7PefHYVlJ4 | draft | 3000',
     memory: 'HISTORY:<br />2026-11-30 us: Sent revised invoice for $2000 covering two published videos.<br />2026-12-05 brand: Completed payment for two videos and shared new brief.<br />2026-12-11 brand: Stated payment is only for the two produced videos and sent further script revisions.',
   };
-  assert.equal(chaseAmount(capcut), 0);
+  // Harsh, Dec 22: a brand saying it paid is not money in the bank, so the open part is still chased
+  assert.equal(chaseAmount(capcut), 2000);
   // without the payment line, only the sent $2,000 part is chased, never the $3,000 draft
   assert.equal(chaseAmount({ ...capcut, memory: '' }), 2000);
   // a draft-only deal has nothing to chase
