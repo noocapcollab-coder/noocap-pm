@@ -5052,3 +5052,10 @@ test('the card POST DATE is never quoted when the brand asked to post sooner (Ko
   assert.equal(brandWantsLiveBy('Approved! Please confirm your publishing date.', '2026-12-14'), '');
   assert.equal(brandWantsLiveBy('Thanks, we will get back to you tomorrow.', '2026-12-14'), '');
 });
+test("a brand's own edits highlighted in its revised script are their version, not writer notes (Runway AI x Chris, Dec 21)", async () => {
+  const { brandRewroteScript } = await import('../lib/inbox.js');
+  const natalie = "Hello team,\n\nThank you so much for sharing the script for your second video!\n\nWe've reviewed the script and made a few minor adjustments, primarily focusing on:\n\n   - Mentioning Runway verbally within the first three seconds.\n   - Showing the actual credits consumed.\n\nI've highlighted all the adjustments in yellow within the revised script for your convenience. We've kept your original wording, storytelling and creative direction as intact as possible. *Please check HERE <https://docs.google.com/document/d/1a3o/edit>*\n\nBest,";
+  assert.equal(brandRewroteScript(natalie), true);
+  // notes that ask US to rewrite stay script changes
+  assert.equal(brandRewroteScript("We've reviewed the script and made a few notes. Please revise the hook and send the revised script."), false);
+});
