@@ -4998,3 +4998,15 @@ test('KooKo AI x Valeri Dec 21: an approval that only asks for the cover and cap
   assert.equal(assetsRoute({ feedback: 'send the cover and caption' }, sophia), 'reply');
   assert.equal(assetsRoute({ feedback: 'fix it', approved_after_changes: true }, 'Looks great! Please change the music at 0:12. Also send the caption.'), null);
 });
+
+// Token review Dec 21: login alerts and editor pitches that still reached the AI are skipped for free, a brand is still read
+import { obviousNoise as obviousNoiseDec21 } from '../lib/leads.js';
+test('noise filter skips login alerts and editing pitches without AI (token review Dec 21)', () => {
+  assert.equal(obviousNoiseDec21({ from: 'security@garna.io', subject: 'Login from a new device', text: 'We noticed a login.' }), 'receipt or account email');
+  for (const subject of ['Short-form editing idea for your AI tool reviews', 'Editing styles for Automate AI Consulting', 'A quick editing thought for Automate AI Consulting', 'Re: Editing help for Automate AI Consulting', 'free thumbnail for Automate AI Consulting?']) {
+    assert.equal(obviousNoiseDec21({ from: 'someone@gmail.com', subject, text: 'Hey, loved your last video. Happy to send a sample.' }), 'service pitch', subject);
+  }
+  // A brand that mentions editing but talks about a sponsorship is still read by the AI
+  assert.equal(obviousNoiseDec21({ from: 'mia@capcut.com', subject: 'Editing idea for your channel', text: 'We would love to sponsor a reel about our editing app. What is your rate?' }), null);
+  assert.equal(obviousNoiseDec21({ from: 'jane@brand.ai', subject: 'Paid collab', text: 'Our campaign budget is $800 for one reel.' }), null);
+});
