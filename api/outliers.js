@@ -5,7 +5,7 @@
 // the Worker's /stats doing many Notion reads on every page view, which hit Notion's rate limit (429) on the live page.
 import { checkAuth } from '../lib/auth.js';
 import { notion, plain } from '../lib/notion.js';
-import { categorize, CONTENT_TYPES } from '../lib/outliertypes.js';
+import { categorize, pickCarousels, CONTENT_TYPES } from '../lib/outliertypes.js';
 
 export const config = { maxDuration: 120 };
 
@@ -19,7 +19,7 @@ const INBOX_MS = 60 * 1000, STATS_MS = 10 * 60 * 1000;
 function findProp(props, types, re) {
   return Object.entries(props || {}).find(([n, p]) => types.includes(p.type) && re.test(n)) || null;
 }
-const TYPE_RE = /^content type$/i, ANGLE_RE = /^content angle$/i;
+const TYPE_RE = /^content type$/i, ANGLE_RE = /^content angle$/i, FORMAT_RE = /^format$/i;
 function rowOf(page) {
   const P = page.properties || {};
   const get = (types, re) => { const f = findProp(P, types, re); return f ? f[1] : null; };
@@ -51,6 +51,7 @@ function rowOf(page) {
     posted: plain(posted),
     likes: plain(likes), comments: plain(comments), shares: plain(shares),
     type: plain(get(['select'], TYPE_RE)) || null,
+    format: plain(get(['select'], FORMAT_RE)) || 'Reel',
     angle: plain(get(['rich_text'], ANGLE_RE)) || '',
     thumb: plain(thumb) || page.cover?.external?.url || page.cover?.file?.url || null,
   };
@@ -147,6 +148,62 @@ async function sortPicks(rows, byCode = new Map()) {
   cache.inboxAt = 0;
   return { categorized: found.size };
 }
+// Adds AI carousels to the inbox as New picks. A carousel that is already there is left alone, so a re-run adds nothing twice.
+async function addCarousels(items) {
+  const known = new Set();
+  let cursor;
+  do {
+    const r = await notion('POST', `/data_sources/${INBOX_DS}/query`, { page_size: 100, ...(cursor ? { start_cursor: cursor } : {}) });
+    for (const p of r.results || []) { const c = codeOf(rowOf(p).link); if (c) known.add(c); }
+    cursor = r.has_more ? r.next_cursor : null;
+  } while (cursor);
+  const fresh = items.filter((i) => i && /^[A-Za-z0-9_-]{5,40}$/.test(String(i.code || '')) && i.caption && !known.has(i.code)).slice(0, 25);
+  if (!fresh.length) return { added: 0, checked: 0 };
+  const picks = await pickCarousels(fresh);
+  if (!picks.length) return { added: 0, checked: fresh.length };
+  let cols = (await notion('GET', `/data_sources/${INBOX_DS}`)).properties || {};
+  const need = {
+    Format: [FORMAT_RE, { select: { options: [{ name: 'Reel' }, { name: 'Carousel' }] } }],
+    'Content type': [TYPE_RE, { select: { options: Object.keys(CONTENT_TYPES).map((name) => ({ name })) } }],
+    'Content angle': [ANGLE_RE, { rich_text: {} }],
+    Likes: [/like/i, { number: {} }], Comments: [/comment/i, { number: {} }], Shares: [/share|send|repost/i, { number: {} }],
+    Posted: [/post/i, { date: {} }], Thumbnail: [/thumb|cover|image|photo/i, { url: {} }],
+  };
+  const add = {};
+  for (const [n, [re, def]] of Object.entries(need)) if (!findProp(cols, Object.keys(def), re)) add[n] = def;
+  if (Object.keys(add).length) {
+    await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: add });
+    cols = { ...cols, ...Object.fromEntries(Object.entries(add).map(([n, d]) => [n, { type: Object.keys(d)[0] }])) };
+  }
+  let added = 0;
+  for (const { item: i, title, why, type, angle } of picks) {
+    const props = {};
+    const put = (types, re, v) => {
+      const f = v == null || v === '' ? null : findProp(cols, types, re);
+      if (!f || props[f[0]]) return;
+      const t = f[1].type;
+      props[f[0]] = t === 'title' || t === 'rich_text' ? { [t]: [{ text: { content: String(v) } }] }
+        : t === 'select' || t === 'status' ? { [t]: { name: String(v) } } : t === 'date' ? { date: { start: v } } : { [t]: v };
+    };
+    put(['title'], /./, title);
+    put(['status', 'select'], /status/i, 'New');
+    put(['url'], findProp(cols, ['url'], /reel|link|post|instagram/i) ? /reel|link|post|instagram/i : /url/i, `https://www.instagram.com/p/${i.code}/`);
+    put(['rich_text', 'select'], /account|creator|user|handle/i, i.username);
+    put(['number'], /score|outlier/i, typeof i.score === 'number' ? i.score : null);
+    put(['rich_text'], /why|reason|note|fit/i, why);
+    put(['date'], /run|found|scraped/i, new Date().toISOString());
+    put(['date'], /post/i, i.posted_at);
+    put(['number'], /like/i, i.likes); put(['number'], /comment/i, i.comments); put(['number'], /share|send|repost/i, i.shares);
+    put(['url'], /thumb|cover|image|photo/i, i.thumb ? String(i.thumb).slice(0, 1900) : null);
+    put(['select'], FORMAT_RE, 'Carousel');
+    put(['select'], TYPE_RE, type);
+    put(['rich_text'], ANGLE_RE, angle);
+    await notion('POST', '/pages', { parent: { type: 'data_source_id', data_source_id: INBOX_DS }, properties: props });
+    added++;
+  }
+  cache.inboxAt = 0;
+  return { added, checked: fresh.length };
+}
 async function setType(id, type) {
   const page = await notion('GET', `/pages/${id}`);
   const col = Object.keys(page.properties || {}).find((n) => TYPE_RE.test(n));
@@ -163,6 +220,11 @@ export default async function handler(req, res) {
       if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
       try { return res.status(200).json({ ok: true, ...(await saveReelNumbers(Array.isArray(b.items) ? b.items : [])) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
+    }
+    if (b.action === 'carousels') {
+      if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
+      try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])) }); }
+      catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 600) }); }
     }
     // The collector's --backfill asks which picks still lack numbers or a thumbnail, then revisits only those accounts.
     if (b.action === 'picks') {
