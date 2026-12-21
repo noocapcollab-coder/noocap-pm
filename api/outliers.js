@@ -5,6 +5,7 @@
 // the Worker's /stats doing many Notion reads on every page view, which hit Notion's rate limit (429) on the live page.
 import { checkAuth } from '../lib/auth.js';
 import { notion, plain } from '../lib/notion.js';
+import { uploadToNotion } from '../lib/briefs.js';
 import { categorize, pickCarousels, CONTENT_TYPES } from '../lib/outliertypes.js';
 
 export const config = { maxDuration: 120 };
@@ -20,6 +21,9 @@ function findProp(props, types, re) {
   return Object.entries(props || {}).find(([n, p]) => types.includes(p.type) && re.test(n)) || null;
 }
 const TYPE_RE = /^content type$/i, ANGLE_RE = /^content angle$/i, FORMAT_RE = /^format$/i;
+// The copy kept in Notion. Its link is only good for an hour, but every inbox read brings a fresh one.
+const IMAGE_COL = 'Image copy';
+const keptImage = (P) => { const f = P[IMAGE_COL]?.files?.[0]; return f ? f.file?.url || f.external?.url || null : null; };
 function rowOf(page) {
   const P = page.properties || {};
   const get = (types, re) => { const f = findProp(P, types, re); return f ? f[1] : null; };
@@ -53,7 +57,7 @@ function rowOf(page) {
     type: plain(get(['select'], TYPE_RE)) || null,
     format: plain(get(['select'], FORMAT_RE)) || 'Reel',
     angle: plain(get(['rich_text'], ANGLE_RE)) || '',
-    thumb: plain(thumb) || page.cover?.external?.url || page.cover?.file?.url || null,
+    thumb: keptImage(P) || plain(thumb) || page.cover?.external?.url || page.cover?.file?.url || null,
   };
 }
 
@@ -204,6 +208,37 @@ async function addCarousels(items) {
   cache.inboxAt = 0;
   return { added, checked: fresh.length };
 }
+// Instagram's image links die after a few days, so keep a copy of each thumbnail in the inbox itself (Harsh, Dec 21).
+// One bad image never stops the rest; whatever doesn't fit in the time left is picked up on the next run.
+async function keepImages(ms = 50000) {
+  const until = Date.now() + ms;
+  const pages = (await notion('POST', `/data_sources/${INBOX_DS}/query`, { page_size: 100, sorts: [{ timestamp: 'created_time', direction: 'descending' }] })).results || [];
+  const todo = pages.map((p) => ({ id: p.id, has: keptImage(p.properties || {}), url: plain((findProp(p.properties, ['url'], /thumb|cover|image|photo/i) || [])[1]) })).filter((x) => !x.has && x.url);
+  if (!todo.length) return { imagesKept: 0 };
+  const have = (await notion('GET', `/data_sources/${INBOX_DS}`)).properties || {};
+  if (!have[IMAGE_COL]) await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: { [IMAGE_COL]: { files: {} } } });
+  let kept = 0, failed = 0;
+  const one = async ({ id, url }) => {
+    const u = new URL(url);
+    if (u.protocol !== 'https:' || !/(^|\.)(cdninstagram\.com|fbcdn\.net)$/.test(u.hostname)) throw new Error('not an Instagram image');
+    const img = await fetch(url, { signal: AbortSignal.timeout(10000) });
+    const type = String(img.headers.get('content-type') || '').split(';')[0];
+    const ext = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp' }[type];
+    if (!img.ok || !ext) throw new Error(`image ${img.status} ${type}`);
+    const upId = await uploadToNotion({ data: Buffer.from(await img.arrayBuffer()).toString('base64'), mimeType: type, filename: `cover.${ext}` });
+    if (!upId) throw new Error('Notion did not take the image');
+    await notion('PATCH', `/pages/${id}`, { properties: { [IMAGE_COL]: { files: [{ type: 'file_upload', file_upload: { id: upId }, name: `cover.${ext}` }] } } });
+  };
+  const queue = [...todo];
+  await Promise.all([1, 2, 3].map(async () => {
+    while (queue.length && Date.now() < until) {
+      try { await one(queue.shift()); kept++; } catch (e) { failed++; console.error('outlier image', String(e.message || e).slice(0, 150)); }
+    }
+  }));
+  cache.inboxAt = 0;
+  return { imagesKept: kept, ...(failed ? { imagesFailed: failed } : {}), ...(queue.length ? { imagesLeft: queue.length } : {}) };
+}
+const keepImagesSafely = () => keepImages().catch((e) => ({ imageError: String(e.message || e).slice(0, 200) }));
 async function setType(id, type) {
   const page = await notion('GET', `/pages/${id}`);
   const col = Object.keys(page.properties || {}).find((n) => TYPE_RE.test(n));
@@ -218,12 +253,12 @@ export default async function handler(req, res) {
     const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
     if (b.action === 'reels') {
       if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
-      try { return res.status(200).json({ ok: true, ...(await saveReelNumbers(Array.isArray(b.items) ? b.items : [])) }); }
+      try { return res.status(200).json({ ok: true, ...(await saveReelNumbers(Array.isArray(b.items) ? b.items : [])), ...(await keepImagesSafely()) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
     }
     if (b.action === 'carousels') {
       if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
-      try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])) }); }
+      try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])), ...(await keepImagesSafely()) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 600) }); }
     }
     // The collector's --backfill asks which picks still lack numbers or a thumbnail, then revisits only those accounts.
