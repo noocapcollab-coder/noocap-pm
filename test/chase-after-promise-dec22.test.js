@@ -22,3 +22,11 @@ test('a receipt alone is not money in the bank: only Stripe paid closes it (Hars
   assert.equal(proofOnlyPayment({ stripePaid: true, upfront: false }), false);
   assert.equal(proofOnlyPayment({ stripePaid: false, upfront: true }), false);
 });
+
+test('the undated publish ack exists and is never offered to the reader (KooKo x Valeri, Dec 22)', async () => {
+  const R = await import('../lib/replytemplates.js');
+  assert.ok(R.TEMPLATE_KEYS.includes('publish_instructions_ack'));
+  const f = R.templateField([{ key: 'publish_instructions_ack', active: true, internal: true }, { key: 'publish_date_confirm', active: true }]);
+  assert.ok(!f.enum.includes('publish_instructions_ack'));
+  assert.ok(f.enum.includes('publish_date_confirm'));
+});
