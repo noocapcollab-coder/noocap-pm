@@ -5010,3 +5010,12 @@ test('noise filter skips login alerts and editing pitches without AI (token revi
   assert.equal(obviousNoiseDec21({ from: 'mia@capcut.com', subject: 'Editing idea for your channel', text: 'We would love to sponsor a reel about our editing app. What is your rate?' }), null);
   assert.equal(obviousNoiseDec21({ from: 'jane@brand.ai', subject: 'Paid collab', text: 'Our campaign budget is $800 for one reel.' }), null);
 });
+
+// Fotor x Chris, Dec 21 afternoon check: an old open item is not the new email's ask
+test('WhatsApp ask headline does not pass an old open item off as the newest email\'s ask', async () => {
+  const { needForEmail } = await import('../lib/whatsapp.js');
+  const email = 'Hi! Our company requires all invoices to follow our templates. This is the PayPal invoice template, and I\'ve also attached the bank transfer invoice template for your reference.';
+  assert.match(needForEmail('Ads Code and bio link update confirmation', email), /^an answer to their latest email \(below\); still open from before: Ads Code/);
+  assert.equal(needForEmail('the 30-day Ads Code', 'Could you please send me the Ads Code? Also add the bio link.'), 'the 30-day Ads Code');
+  assert.equal(needForEmail('', email), '');
+});
