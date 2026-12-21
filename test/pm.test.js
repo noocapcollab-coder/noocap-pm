@@ -5043,3 +5043,12 @@ test('"a new brief in late December" holds the follow-up until the month ends (V
   assert.equal(brandClock('We will get back to you with feedback in early January.', '2026-12-20').until, '2027-01-11');
   assert.equal(brandClock('We will get back to you with feedback mid-January.', '2026-12-20').until, '2027-01-21');
 });
+test('the card POST DATE is never quoted when the brand asked to post sooner (KooKo AI x Valeri, Dec 21)', async () => {
+  const { brandWantsLiveBy } = await import('../lib/replytemplates.js');
+  const sophia = 'Hi dear,\n\nThe video is good to go! We hope you can post the video today or tomorrow.\nBio link: https://kooko.onelink.me/E5uI/ow838xlb';
+  assert.equal(brandWantsLiveBy(sophia, '2026-12-21'), '2026-12-22');
+  assert.equal(brandWantsLiveBy("That looks great. We're clear to go live. Can you post it today or latest tomorrow?", '2026-12-14'), '2026-12-15');
+  assert.equal(brandWantsLiveBy('Please publish it today.', '2026-12-14'), '2026-12-14');
+  assert.equal(brandWantsLiveBy('Approved! Please confirm your publishing date.', '2026-12-14'), '');
+  assert.equal(brandWantsLiveBy('Thanks, we will get back to you tomorrow.', '2026-12-14'), '');
+});
