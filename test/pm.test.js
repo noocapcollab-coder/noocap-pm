@@ -5059,3 +5059,29 @@ test("a brand's own edits highlighted in its revised script are their version, n
   // notes that ask US to rewrite stay script changes
   assert.equal(brandRewroteScript("We've reviewed the script and made a few notes. Please revise the hook and send the revised script."), false);
 });
+
+// Night system check Dec 22 (Fotor x Duncan): the card's Video Link held Fotor's own final file on Google Drive; since
+// 79f847b6 cardLinks counted it as a posted link, so the deal got it as Posted Links and a "now live" email was drafted.
+test('posted links: only social post URLs count, never a Drive/Frame.io file (Fotor x Duncan, Dec 22)', async () => {
+  const { isLivePostUrl } = await import('../lib/invoicing.js');
+  assert.equal(isLivePostUrl('https://drive.google.com/file/d/134HPmS3IA38wiNPbO0U4CVRlrUscJD9e/view?usp=sharing'), false);
+  assert.equal(isLivePostUrl('https://f.io/nXi0d3xx'), false);
+  assert.equal(isLivePostUrl('https://www.instagram.com/reel/DhDDCbJFtgl/'), true);
+  assert.equal(isLivePostUrl('https://www.tiktok.com/@thechriscordero/video/7720398985034222878'), true);
+  assert.equal(isLivePostUrl('https://www.youtube.com/watch?v=-jS--UhpXes'), true);
+});
+
+// Night system check Dec 22 (ZeroPulp x Duncan): Duncan's team looped us into Mark's second thread with the brief; no deal
+// matched by thread, so a duplicate deal and card were opened and Mark got "share the brief and the contract" again.
+test('brief from another thread joins the live deal with the same brand contact (ZeroPulp x Duncan, Dec 22)', async () => {
+  const { liveDealForContact } = await import('../lib/briefs.js');
+  const deals = [
+    { id: 'bd118', brand: 'ZeroPulp', creator: 'Duncan', stage: 'Brief Received', brandEmail: 'mark@zeropulp.ai', threadId: '1a288fc339ac3835' },
+    { id: 'old', brand: 'Fotor', creator: 'Duncan', stage: 'Posted', brandEmail: 'zoey@fotor.me' },
+  ];
+  const got = liveDealForContact(deals, ['Collab Oration <collab@buildroom.ai>', 'Mark <mark@zeropulp.ai>', 'noocapcollab@gmail.com'], 'Duncan');
+  assert.equal(got?.id, 'bd118');
+  assert.equal(liveDealForContact(deals, ['mark@zeropulp.ai'], 'Chris'), null);
+  assert.equal(liveDealForContact(deals, ['zoey@fotor.me'], 'Duncan'), null); // finished deal: a new campaign is its own deal
+  assert.equal(liveDealForContact([{ ...deals[0], paused: true }], ['mark@zeropulp.ai'], 'Duncan'), null);
+});
