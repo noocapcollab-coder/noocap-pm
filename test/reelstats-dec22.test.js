@@ -37,3 +37,14 @@ test('"how many videos did we add today" is caught and answered per client with 
   assert.match(out, /\*Duncan\*: 1 \(1 reel, 0 carousels\)/);
   assert.equal(formatAdded(summarize([], {}), 'today'), '📥 No videos were added from WhatsApp today.');
 });
+
+test('typos and short questions still reach the count (Harsh, Dec 22 WhatsApp)', async () => {
+  const { addedQuestion, kindAsked, formatAdded, summarize } = await import('../lib/reelstats.js');
+  for (const q of ['How many added today?', 'How many carsouels added today?', 'how many carsouels added today for lindsay?', 'what did we add for chris']) assert.equal(addedQuestion(q), true, q);
+  assert.equal(addedQuestion('add Fotor to the sheet please'), false);
+  assert.equal(kindAsked('How many carsouels added today?'), 'carousel');
+  assert.equal(kindAsked('reels added today'), 'reel');
+  assert.equal(kindAsked('how many added today'), '');
+  const s = summarize([{ creator: 'Lindsay', title: 'DEEPSEEK', kind: 'carousel', at: '2026-12-22T16:29:00Z' }, { creator: 'Lindsay', title: 'R', kind: 'reel', at: '2026-12-22T10:00:00Z' }], { from: '2026-12-22', to: '2026-12-22', kind: 'carousel' });
+  assert.equal(formatAdded(s, 'for Lindsay today', 'carousel'), '📥 *Carousels added for Lindsay today: 1*\n\n*Lindsay*: 1\n1) 🖼️ DEEPSEEK');
+});

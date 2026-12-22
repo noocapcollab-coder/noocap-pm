@@ -7,7 +7,7 @@ import {
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
 import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
-import { addedQuestion, rangeFor, formatAdded, reelsAdded } from '../lib/reelstats.js';
+import { addedQuestion, rangeFor, formatAdded, reelsAdded, kindAsked } from '../lib/reelstats.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -121,8 +121,9 @@ async function onAddedQuestion(st, text) {
   const today = new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
   const r = rangeFor(text, today);
   const creator = creatorIn(text);
-  const s = await reelsAdded({ from: r.from, to: r.to, creator: creator || undefined });
-  await say(st, formatAdded(s, `${creator ? `for ${creator} ` : ''}${r.label}`));
+  const kind = kindAsked(text);
+  const s = await reelsAdded({ from: r.from, to: r.to, creator: creator || undefined, kind: kind || undefined });
+  await say(st, formatAdded(s, `${creator ? `for ${creator} ` : ''}${r.label}`, kind));
 }
 const say = async (st, text) => { await sendText(st.person.number, text); st.messages.push({ role: 'assistant', content: text, meta: 'wa', at: new Date().toISOString() }); };
 
@@ -440,7 +441,9 @@ async function onText(st, text, quotedText = '') {
 
   // A question or instruction: the same brain as the dashboard chat, with this chat's recent history
   const history = st.messages
-    .filter((x) => !['morning', 'nudge', 'pending-doc'].includes(x.meta) && x.content)
+    // Internal bookkeeping lines ("(reels now go to Lindsay)", reel claims) are not things anyone said: the chat brain
+    // started copying "(reels now go to Lindsay)" onto its answers (Harsh, Dec 22)
+    .filter((x) => !['morning', 'nudge', 'pending-doc', 'reel-creator', 'reel-claim'].includes(x.meta) && x.content && !/^\((reels now go to|reel claim|reels already handled)/.test(x.content))
     .slice(-14)
     .map((x) => ({ role: x.role, content: x.content }));
   const { ask } = await import('../lib/ask.js');
