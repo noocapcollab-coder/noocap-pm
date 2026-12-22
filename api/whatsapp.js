@@ -7,7 +7,7 @@ import {
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
 import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
-import { addedQuestion, rangeFor, formatAdded, reelsAdded, kindAsked } from '../lib/reelstats.js';
+import { addedQuestion, rangeFor, formatAdded, reelsAdded } from '../lib/reelstats.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -121,9 +121,9 @@ async function onAddedQuestion(st, text) {
   const today = new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
   const r = rangeFor(text, today);
   const creator = creatorIn(text);
-  const kind = kindAsked(text);
-  const s = await reelsAdded({ from: r.from, to: r.to, creator: creator || undefined, kind: kind || undefined });
-  await say(st, formatAdded(s, `${creator ? `for ${creator} ` : ''}${r.label}`, kind));
+  // Both kinds always, each counted and listed on its own, even when only carousels or videos were asked about (Dec 23)
+  const s = await reelsAdded({ from: r.from, to: r.to, creator: creator || undefined });
+  await say(st, formatAdded(s, `${r.label}${creator ? ` for ${creator}` : ''}`));
 }
 const say = async (st, text) => { await sendText(st.person.number, text); st.messages.push({ role: 'assistant', content: text, meta: 'wa', at: new Date().toISOString() }); };
 

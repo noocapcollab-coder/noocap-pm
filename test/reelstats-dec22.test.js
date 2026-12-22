@@ -32,10 +32,10 @@ test('"how many videos did we add today" is caught and answered per client with 
     { creator: 'Duncan', title: 'C', kind: 'reel', at: '2026-12-22T07:00:00Z' },
   ], { from: '2026-12-22', to: '2026-12-22' });
   const out = formatAdded(s, 'today');
-  assert.match(out, /Videos added today: 3\* \(2 reels, 1 carousel\)/);
-  assert.match(out, /\*Lindsay\*: 2 \(1 reel, 1 carousel\)\n1\) 🎬 A\n2\) 🖼️ B/);
-  assert.match(out, /\*Duncan\*: 1 \(1 reel, 0 carousels\)/);
-  assert.equal(formatAdded(summarize([], {}), 'today'), '📥 No videos were added from WhatsApp today.');
+  assert.match(out, /^📥 \*Added today\*\n🎬 Videos: \*2\*\n🖼️ Carousels: \*1\*/);
+  assert.match(out, /\*Lindsay\*: 1 video, 1 carousel\n🎬 Videos \(1\)\n1\) A\n🖼️ Carousels \(1\)\n1\) B/);
+  assert.match(out, /\*Duncan\*: 1 video, 0 carousels\n🎬 Videos \(1\)\n1\) C/);
+  assert.equal(formatAdded(summarize([], {}), 'today'), '📥 Nothing was added from WhatsApp today: 0 videos, 0 carousels.');
 });
 
 test('typos and short questions still reach the count (Harsh, Dec 22 WhatsApp)', async () => {
@@ -46,5 +46,5 @@ test('typos and short questions still reach the count (Harsh, Dec 22 WhatsApp)',
   assert.equal(kindAsked('reels added today'), 'reel');
   assert.equal(kindAsked('how many added today'), '');
   const s = summarize([{ creator: 'Lindsay', title: 'DEEPSEEK', kind: 'carousel', at: '2026-12-22T16:29:00Z' }, { creator: 'Lindsay', title: 'R', kind: 'reel', at: '2026-12-22T10:00:00Z' }], { from: '2026-12-22', to: '2026-12-22', kind: 'carousel' });
-  assert.equal(formatAdded(s, 'for Lindsay today', 'carousel'), '📥 *Carousels added for Lindsay today: 1*\n\n*Lindsay*: 1\n1) 🖼️ DEEPSEEK');
+  assert.equal(formatAdded(s, 'today for Lindsay'), '📥 *Added today for Lindsay*\n🎬 Videos: *0*\n🖼️ Carousels: *1*\n\n*Lindsay*: 0 videos, 1 carousel\n🖼️ Carousels (1)\n1) DEEPSEEK');
 });
