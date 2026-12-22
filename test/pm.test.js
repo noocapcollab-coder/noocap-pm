@@ -5085,3 +5085,13 @@ test('brief from another thread joins the live deal with the same brand contact 
   assert.equal(liveDealForContact(deals, ['zoey@fotor.me'], 'Duncan'), null); // finished deal: a new campaign is its own deal
   assert.equal(liveDealForContact([{ ...deals[0], paused: true }], ['mark@zeropulp.ai'], 'Duncan'), null);
 });
+
+// Night system check Dec 22 (Holo AI x Chris): "the client still hasn't shared feedback" with a signature link settled the
+// reader split as script_changes, so the log said "Second read agrees", the card went to 4.8 and the writer was pinged.
+test('a brand saying feedback has not come yet never settles a reader split as notes (Holo AI x Chris, Dec 22)', async () => {
+  const V = await import('../lib/verify.js');
+  const t = "Hi Chris's Team,\n\nQuick update: the client still hasn't shared their feedback on the script yet. I'm also looping in Bruna, who will be taking over this project from our side.\n\nBest,\nMateo\nhttps://arch.agency";
+  assert.equal(V.pointsToFeedback(t), false);
+  assert.equal(V.feedbackPointerSplit({ event: 'script_changes' }, { agree: false, rightEvent: 'brand_reply' }, 'script', t), null);
+  assert.equal(V.pointsToFeedback('Please check the feedback here: https://docs.google.com/document/d/abc'), true);
+});
