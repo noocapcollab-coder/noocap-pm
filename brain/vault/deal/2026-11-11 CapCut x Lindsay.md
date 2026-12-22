@@ -2,22 +2,23 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-17, our last reply 2026-12-19.
+Last brand reply 2026-12-22, our last reply 2026-12-22.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Payment terms: [amount]for the first two videos (invoiced), remaining [amount]upon completion of the third video.
 
 HISTORY:
-2026-12-07 brand requested [amount]invoice for two published videos.
 2026-12-10 us sent [amount]invoice (INV-012) and W-9.
 2026-12-11 brand approved script for third video; requested bank details for wire transfer.
-2026-12-15 us provided bank details for the [amount]wire transfer.
+2026-12-15 us provided bank details for wire transfer.
 2026-12-16 us shared first draft of the third video; brand requested revisions.
 2026-12-16 us requested raw footage from brand; brand suggested VPN use on 2026-12-17.
 2026-12-19 INV-012 for [amount]paid in Lindsay's Stripe.
-2026-12-19 us shared second version of the third video for final review.
+2026-12-19 us shared second version of the third video for review.
+2026-12-22 brand sent further revision feedback for the third video and requested publication by December 24.
+2026-12-22 us confirmed passing notes to editor and stated the revised cut will be ready in 1 to 2 working days.
 
-BILLING: Brand details (GrowMaxValue Inc) are on file. INV-012 for [amount](videos 1-2) is PAID (Stripe, Dec 19). The remaining [amount]for video 3 is not invoiced yet; it is due on completion of the third video.
+BILLING: Brand details (GrowMaxValue Inc) are on file. INV-012 ([amount]videos 1-2) is paid in full, so no balance is due for that invoice. The remaining [amount]for video 3 will be raised after video 3 is done.
 
-OPEN NOW: Waiting on brand: review and approval of the revised third video.
+OPEN NOW: We owe: the next revision of the third video and publication by December 24.
 
 ## Links
 - [[CapCut]]

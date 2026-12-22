@@ -5,20 +5,24 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Dreamina, an AI tool, working through agency Katlas Media Limited and ViralVibe LLC.
+WHO: Dreamina is an AI video generation tool. We work with them through an agency called Katlas Media (outreach@katlasmedia.com) and another entity called ViralVibe LLC (jenny@viralvibe.llc).
 
-CONTACTS: Jenny Guo, jenny@viralvibe.llc, ViralVibe LLC, signs as Jenny, copy charlotte@viralvibe.llc, camila@viralvibe.llc, emma@viralvibe.llc, collab@chriscordero.net. Kepan, outreach@katlasmedia.com, Katlas Media, signs as Kepan, copy siyu@katlasmedia.com, silvia@katlasmedia.com. Xinyue Wei, admin@katlasmedia.com, Katlas Media.
+CONTACTS: Kepan (outreach@katlasmedia.com) represents Katlas Media; Jenny Guo (jenny@viralvibe.llc) represents ViralVibe LLC. Camila, Charlotte, and Emma (all @viralvibe.llc) are also CCed on ViralVibe threads. Siyu and Silvia (all @katlasmedia.com) are CCed on Katlas threads.
 
 DEALS:
-Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Invoiced | Published Nov 18, 2026
-Chris | 1 video posted on Instagram (Unlimited Seedance campaign) | [amount] | Invoiced | Published Dec 11, 2026
-Chris | pre-made videos, 7-day link, 60-day ad code | [amount] | Paid | Published Oct 2026, Paid Nov 28, 2026
+Dreamina x Chris: [amount], 1 reel plus 7-day bio link and 1-month ad code, Invoiced, Dec 22 2026.
+Dreamina x Chris: [amount], 1 video posted on Instagram (Unlimited Seedance campaign), Invoiced, Dec 11 2026.
 
-HOW THEY WORK: For Katlas Media campaigns, review the brief (Feishu link; the password is kept out of the brain). For the Unlimited Seedance campaign, no script is needed; go straight to filming from the brief, send the cut for review before publishing, include the specified tracking link, and use hashtags #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner. Send live link and Stripe invoice together. Billing details for Katlas Media Limited: 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780, admin@katlasmedia.com. Billing details for ViralVibe LLC: 30 N Gould St Ste R, Sheridan, WY 82801, United States, jenny@viralvibe.llc.
+HOW THEY WORK: 
+Katlas Media: Briefs are provided via Feishu links (passwords required). No script is required; once confirmed, we film based on the brief and submit a draft. Logo adjustments (Dreamina AI / ∞ CREDITS UNLIMITED) must be displayed in the top right for 5 seconds at the start and end without distortion. White borders must be removed from logos. Tracking links and specific hashtags (#Dreamina #DreaminaCanvas #Seedance #DreaminaPartner) are mandatory. 
+ViralVibe LLC: Requires invoices to include the publishing date, account link, and post link. 
 
-WATCH OUT: ViralVibe LLC US entity does not do direct bank transfers, requiring Wise or reissuing invoices with correct compliance details. Missing mandatory compliance items on invoices causes rejection or delay by their finance team.
+WATCH OUT:
+Do not include TikTok content if the brief specifies Instagram only. Invoices may be rejected if they are missing mandatory details such as the specific publishing date, account, and link. ViralVibe LLC has been difficult regarding payment methods, specifically rejecting bank transfers despite previous agreements.
 
-OPEN NOW: We owe reissuing the [amount]invoice to ViralVibe LLC with the required compliance details. We are waiting on Katlas Media for the payment of the [amount]invoice sent on December 11, 2026.
+OPEN NOW:
+Waiting on ViralVibe LLC: To respond regarding PayPal/Wise payment instructions for the [amount]invoice.
+Waiting on Katlas Media: Payment of the [amount]invoice for the Unlimited Seedance campaign.
 
 
 ## Links

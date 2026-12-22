@@ -2,6 +2,12 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-22 GENERATE VIDEOS WITH 1 CHAT USING ARCADS AI
+Type: PERSONAL. Creator: [[Duncan]].
+If you type /ui-depth-reveal, you get this. And if you type /swiss-grid, you get this. And if you type /apple-keynote, you get this. But if you type /podcast-split, you get this. And if you type /news-broadcast, you get this. And if you type /cinematic-trailer, you get this. And if you type /whiteboard-explainer, you get this. But if you type /glitch-hud, you get this. And if you type /retro-vhs, you get this. Everything you just saw was made inside Claude.
+    Comment "CLAUDE" and I'll send you all nine commands.
+    CAPTION CHECK (Claude, Dec 21): the card title mentions Arcads AI, but the script says everything was made inside Claude with nine slash commands, so the copy doesn't mention Arcads. I couldn't find a public pack with these exact nine commands, so the guide explains how custom style commands work and says the exact pack comes in the DM. Please confirm the DM has the right link.
+
 ## 2026-12-21 FREE GITHUB TOOL FIXES VIBE CODING
 Type: PERSONAL. Creator: [[Duncan]].
 On Screen Text Hook:
@@ -57,6 +63,22 @@ Comment ECC and I'll send you the repo link.
     CAPTION CHECK (Claude, Dec 18): the hook says 300,000 developers starred ECC and the body says 72 agents and over 300 skills. Recent reports put it around 200,000 stars and the latest release lists 67 agents and 281 skills, so the copy says "dozens of agents and hundreds of skills" with no star count. I linked Duncan's existing ECC guide from September; it predates the Scale promo and its Club link points at claudecodeclub.ai rather than join-link. Please check the on-screen hook.
     AUTO-POST HELD (Dec 18, 11:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK says the Hook A video claims 300,000 stars and 72 agents / 300+ skills, which don't match current figures. Set TikTok and YouTube Status back to "To post" once the video is confirmed or fixed.
 
+## 2026-12-19 FREE CLAUDE KIT FOR VIRAL MAP ANIMATIONS
+Type: PERSONAL. Creator: [[Duncan]].
+Generated 2026-12-19 by routine
+    Hook 1:
+Someone made a map animation about Alaska inside Claude, and it hit 1.4 million views in two days.
+    Hook 2:
+A guy on X turned Claude into a full Vox-style animation studio, and he just gave the whole kit away for free.
+    Body:
+Here's the deal. You know those Vox explainer videos? Old paper maps, cutout text, numbers that count up one by one. Looks like an entire motion design team spent a week on it. He built one inside Claude in about ten minutes. It was about America buying Alaska in 1867, and it blew up. Then he did something cool. Instead of selling the setup, he packaged the whole thing into a free kit anyone can download. So you can plug it into any story you want. Your city. A historical moment. Your brand. Even your own founder story. That's it.
+    CTA:
+Comment "map" and I'll send you the free kit.
+    Voice reference:
+⚠️ No recent posted scripts loaded — drafted from Voice DNA only.
+    CAPTION CHECK (Claude, Dec 19): the hooks say the Alaska animation hit 1.4 million views in two days and was made in about 10 minutes. I couldn't verify either figure or find the creator's kit, so the copy leaves both numbers out and the guide says the exact kit link comes in the DM (it points to Remotion's official maps skill in the meantime). Please check the hook and put the right kit link in the DM.
+    AUTOPOST HELD (Dec 22, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above about the unverified 1.4 million views and 10 minutes claims in the hook; once the hook is confirmed, set both statuses back to "To post" and the next run will post it.
+
 ## 2026-12-16 11 FREE CLAUDE SKILLS TO GROW ON YOUTUBE
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -70,6 +92,19 @@ Comment YOUTUBE and I'll send you all 11 skills.
     YouTube skills: https://github.com/Jakeschincariol/youtube-agent-skill
     CAPTION CHECK (Claude, Dec 14): I couldn't confirm "21 hook formulas", so the copy says it scores your hooks. The script says the Skool community has "13,000+ people", but Duncan's Squarespace card says "over 5,000 members" in Claude Code Club, so the copy leaves the number out. Please confirm which figure is right before the video posts.
     AUTOPOST HELD (Dec 16, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims "21 hook formulas" and "13,000+ people" in the Skool community, which couldn't be confirmed. Set TikTok/YouTube Status back to "To post" once the video is confirmed 
+
+## 2026-12-22 CLAUDE BUILDS AND RUNS FREE MARKETING PLAN
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Someone built a Claude command that runs your entire marketing for you, and the setup takes 30 seconds.
+    Hook 2:
+There is a hidden slash command in Claude that builds you a marketing plan and then runs it every single week for you.
+    Body:
+Here's the deal. You install this plugin in Claude, type slash marketing and paste in your website, and it builds a full marketing plan around your actual business. Then it pulls your competitors' ads from the public ad libraries, sees what's working for them, and rebuilds your plan around that. And once you connect your ad and social accounts, it checks every week what's bringing in customers and tells you where to move your budget. Pretty freaking cool. And if you want to learn how to build more stuff like this with Claude, you can join Claude Code Club, where you get the exact systems we use for everything from editing videos and building games to selling what you build and landing clients.
+    CTA:
+Drop "MARKETING" in the comments and I'll send you the plugin along with an invite to the club.
+    CAPTION CHECK (Claude, Dec 21): the script doesn't name the plugin, and I couldn't pin down one /marketing plugin that does all of this, so the guide describes the workflow and says the exact plugin link comes in the DM. I also left out "setup takes 30 seconds". Please confirm which plugin the DM sends.
+    AUTOPOST HELD (Dec 22, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above about the unnamed plugin and the "setup takes 30 seconds" line in the hook; once that's confirmed, set both statuses back to "To post" and the next run will post it.
 
 ## 2026-12-17 STOP EDITING VIDEOS IN CLAUDE: 3 FREE EDITORS
 Type: PERSONAL. Creator: [[Duncan]].
@@ -110,46 +145,3 @@ Comment OS and I'll send you the link to this repo plus the link to my Skool com
     Creator OS: https://github.com/CamiloRincon96/creator-os
     CAPTION CHECK (Claude, Dec 14): I could confirm Creator OS's departments but not the count of 11 or "running your content while you sleep", so the copy names the departments without a number. The script's "13,000+ people" in the Skool community conflicts with another card's "over 5,000 members", so it's left out. Please check the hook and voiceover.
     AUTOPOST HELD (Dec 15, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says Hook A and the voiceover claim "11 departments", "while you sleep" and "13,000+ people" in the Skool community, none of whi
-
-## 2026-12-21 SAM ALTMAN SAYS AI SINGULARITY IS HERE
-Type: PERSONAL. Creator: [[Duncan]].
-Generated 2026-12-19 by routine
-    Hook 1:
-Sam Altman and Google DeepMind's CEO both just said we're on the edge of the AI singularity, and most people don't even know what that word means.
-    Hook 2:(montage cold open) reference for this hook https://www.instagram.com/reels/Dg-FxKjRcAk/ note this hook 2 is not to be posted on YOUTUBE IT CAN HAVE COPYRIGHT ISSUE
-    HEADER TEXT (stays up the whole montage): The singularity might already be here
-[CLIP: Altman, a16z, sound up] "...we are on the eve of the singularity." TEXT: SINGULARITY
-[CLIP: Hassabis, Google I/O, sound up] "...standing in the foothills of the singularity." TEXT: SINGULARITY
-[B-ROLL: Dario, 60 Minutes, 1–2 sec max, his audio muted, Duncan VO] Every major AI CEO keeps saying the same word...
-[CLIP: Altman, Relentless, sound up] "We are now, like, in the singularity." TEXT: SINGULARITY (storm hit)
-[DUNCAN to camera] ...so what the heck is the AI singularity?
-    Body:
-Here's the thing. Singularity is a word borrowed from physics, where it's the point inside a black hole where the laws break down and nobody can predict what happens next, and in AI it means the moment a machine gets better at upgrading itself than we are. Once that happens it builds a better version of itself, which builds an even better one, and the whole thing takes off faster than anyone can follow. We're already seeing hints of it, because Anthropic says Claude was writing more than 80% of the code going into its own codebase by May, which basically means the AI is helping build the next version of itself, and Anthropic has previewed a model it still hasn't released to the public. That's nuts, and it's why Sam Altman himself is now asking AI labs to agree on limits for how fast AI can improve itself. This is moving faster than anyone e
-
-## 2026-12-14 Antropic Fellows Program
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Anthropic just opened a program that hands you [amount]every single week to train with the people who built Claude.
-    Hook 2:
-You do not need an AI bootcamp anymore. Anthropic just opened applications for a four-month program that pays you [amount]a week to train with their team.
-    Body:
-So here's the deal. It is called the Anthropic Fellows Program. The whole thing runs for four months, the next cohort kicks off in January 2027, and it is built for complete beginners. No AI background, no technical résumé, nothing. You get paired up with Anthropic's own researchers, ship real projects alongside them, and walk out with everything they know. And here is the part that makes this insane. Last round, over a third of fellows got picked up for full roles at Anthropic the moment the program ended. 
-    CTA:
-Comment FELLOW and I'll send you the application link.
-    CAPTION CHECK (Claude, Dec 11): the script says [amount]a week and "built for complete beginners, no technical résumé". Anthropic's posting lists about [amount]a week in the US and asks for fluent Python and a technical background, so all copy uses [amount]and says you don't need a PhD. Please fix the on-screen hook and voiceover.
-    AUTOPOST HELD (Dec 14, 5:30 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the hook and voiceover still claim [amount]a week and "complete beginners", so the video needs fixing (or Harsh's OK) before it goes out.
-
-## 2026-12-15 TIKTOK - CLAUDE KILLED SOCAIL MEDIA (1)
-Type: PERSONAL. Creator: [[Duncan]].
-ON SCREEN HOOK:
-Claude now scrolls social media for you
-    Hook 1:
-You can now hand Claude any website and get back thousands of ready-to-pitch leads with the first message already drafted.
-    Hook 2:
-Someone just dropped a Claude skill that scrolls social media for you and finds people already looking for what you sell, plus their exact objections.
-    Body:
-So here's the deal. You drop your site into Claude, hit /lead-finder, and it figures out who you actually sell to. Then it reads thousands of profiles across all the major platforms and pulls each person's pain points, their goals, their doubts, all in the exact language they use online. From there it builds a profile, finds a verified email, and drafts the first message back in that same language. The scraper grabs the profiles, a builder cleans them into leads, the finder pulls their work email, and a sender ships the outreach when you give the word. Pretty freaking cool.
-    CTA:
-Comment CUSTOMER and I'll send you the skill plus access to Claude Code Club.
-
-    TikTok and YouTube not posted: the Edited Video folder has no TikTok or YouTube export, only "Hook1 cta1", "hook 1 cta 2", "Hook2 cta 1" and "Hook2 cta2", and there are no HOOK-A/HOOK-B folders, so the right file for Hook B can't be picked safely. Add Hook B TikTok and YouTube .mp4s, then reset TikTok Status and YouTube Status to "To post".

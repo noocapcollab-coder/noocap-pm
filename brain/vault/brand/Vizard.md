@@ -5,22 +5,23 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Vizard, an AI video editing tool, coming to us through AKG Media.
+WHO: Vizard is the product, coming through agency AKG Media.
 
 CONTACTS:
-Georgina Twelftree, georgina@akgmedia.co.uk, Campaign Manager at AKG Media, signs as Georgina Twelftree, copy Antonia (antonia@akgmedia.co.uk), Innes (innes@akgmedia.co.uk), Hamza (hamza@akgmedia.co.uk), Chris Cordero (contact@chriscordero.net), collab (collab@chriscordero.net).
+Georgina Twelftree, georgina@akgmedia.co.uk, Campaign Manager at AKG Media, signs as Georgina Twelftree.
+Antonia, antonia@akgmedia.co.uk, agency.
+Innes, innes@akgmedia.co.uk, agency.
+Hamza, hamza@akgmedia.co.uk, agency.
+Chris Cordero, contact@chriscordero.net or collab@chriscordero.net, creator.
 
 DEALS:
-Chris | Deliverables, rate, currency, usage rights, payment terms and dates not yet confirmed | Negotiating | Dates: 2026-12-11
+Vizard x Chris | Negotiating | deliverables, rate, usage rights, payment terms and dates not yet confirmed.
 
-HOW THEY WORK:
-Billing details: Not yet.
+HOW THEY WORK: Vizard reviewed the creator profile and is interested; scope is being discussed with the client in the new year.
 
-WATCH OUT:
-None noted.
+WATCH OUT: Payment processing errors have occurred causing delays.
 
-OPEN NOW:
-Waiting on brand (Georgina Twelftree) to check the invoice against payment records with finance and take the revised Vizard scope back to the client.
+OPEN NOW: Georgina to discuss the revised Vizard scope with the client in the new year, pending her return on January 4th, 2027.
 
 
 ## Links

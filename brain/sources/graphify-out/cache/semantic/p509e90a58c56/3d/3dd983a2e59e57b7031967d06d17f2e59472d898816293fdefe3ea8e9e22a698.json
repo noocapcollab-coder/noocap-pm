@@ -1,0 +1,1 @@
+{"nodes": [{"id": "creators_brad", "label": "Brad", "file_type": "code", "source_file": "creators/brad.md"}], "edges": [{"source": "creators_brad", "target": "brands_geelark", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "creators/brad.md", "metadata": {"graphify_reference_stub": true}}], "hyperedges": []}

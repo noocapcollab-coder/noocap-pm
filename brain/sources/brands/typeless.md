@@ -3,6 +3,7 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
+- Deliverables: One dedicated video (6–8 minutes) on YouTube · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Brand Email: 2026-12-22 · Thread Subject: Paid YouTube Collaboration Opportunity with Typeless · Status: New offer · Creator: Lindsay · Type: Paid offer · Brand Email: collab@fynmemedia.com
 - Deliverables: YouTube collaboration · Contact Name: Ashley · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-12-05 · Last Brand Email: 2026-12-07 · Thread Text: From: Ashley M. <dev@monetmarketing.com>
 Date: 2026-12-07
 

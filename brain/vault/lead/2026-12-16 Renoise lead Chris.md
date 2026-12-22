@@ -5,7 +5,7 @@ Deliverables: 1 dedicated Instagram Reel (late-December posting window, plus 30 
 Contact Name: Helen
 Next Step: Handed to noocapcollab: waiting for the brief
 Platforms: Instagram
-Last Our Email: 2026-12-16
+Last Our Email: 2026-12-22
 Last Brand Email: 2026-12-16
 Thread Subject: [Renoise] Instagram Content Collaboration Proposal
 Status: Locked

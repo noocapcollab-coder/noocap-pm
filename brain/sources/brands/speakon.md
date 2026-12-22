@@ -3,37 +3,37 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: SpeakOn AI, a product by NOTTA PTE. LTD., coming to us directly.
+WHO: SpeakOn AI is a tech product/brand. They come to us directly.
 
-CONTACTS: Cassie, heduodd@gmail.com, from SpeakOn AI / Notta. Signs as Cassie or Chris's Team (when replying). Copy collab@chriscordero.net.
+CONTACTS: Cassie writes to us at heduodd@gmail.com representing the brand / NOTTA PTE. LTD. Thread CC is collab@chriscordero.net.
 
-DEALS: Chris x SpeakOn AI, two vertical short-form videos (20 to 30s, 9:16, 1080 x 1920) for Instagram Reels with optional TikTok and YouTube Shorts, including split-screen hero shot (0 to 6s) and hands-on agent demonstration (7s+), [amount]per video ([amount]total), Posted, agreed around Oct 28, 2026.
+DEALS: Chris | One vertical short-form video (20 to 30s, 9:16, 1080 by 1920) for Instagram Reels, optional TikTok and YouTube Shorts, split-screen hero shot (0 to 6s), and hands-on agent demonstration (7s+) | Rate [amount] | Stage Posted | Dates: Posted Dec 2026. Note: Deal is part of a 2-video agreement totaling [amount] ([amount]per video).
 
-HOW THEY WORK: Script approval required before filming, with exact visual demonstrations for agent actions and Notion steps; product name SpeakON must be spelled correctly and mentioned early; drafts reviewed via Frame.io links in email; titles, thumbnails, tracking links, and CTAs (including code thechriscordero for [amount]off and Holiday Sale mention) required; live links and ad codes must be shared after posting. Invoices are raised directly to NOTTA PTE. LTD. using company details provided by Cassie instead of using payment forms.
+HOW THEY WORK: Script approval requires specific visual descriptions (real footage of pressing SpeakON, speaking prompts, readable and editable Notes, Notion syncing, comparison outputs, and confirmation steps). Edits and drafts are reviewed via Frame.io links shared in the email thread. Deliverables include titles and custom thumbnails. Required tracking link and CTA (one-time purchase, no subscription, code thechriscordero for [amount]off, plus mention of Holiday Sale up to [amount]off until Jan 4th) must be included upon posting. Spelling of SpeakON must be strictly observed. Brand requires live links and ad codes (Instagram and TikTok partnership codes) after posting.
 
-WATCH OUT: Do not mark invoices as paid until funds are actually received (Video 1 was wrongly marked paid on Oct 22 before payment arrived). Pay close attention to the spelling of SpeakON.
+WATCH OUT: Ensure ad codes for Instagram and TikTok are generated and sent promptly after publishing, as the brand follows up specifically for these. Pay close attention to the exact spelling of SpeakON in all text and assets.
 
-OPEN NOW: We owe the live links and ad codes for video 2, and then the video 2 invoice.
+OPEN NOW: We owe: the Instagram and TikTok ad codes. Next move is ours to generate and send the ad codes to Cassie.
 
 ## Deal with [[Chris]] (Posted, opened 2026-09-27)
-Last brand reply 2026-12-17, our last reply 2026-12-15.
-AGREED: [amount]per video, 2 videos ([amount]; Cassie, Oct 28). Video 2: one vertical short-form video (20-30s, 9:16, 1080 x 1920) for Instagram Reels with optional TikTok and YouTube Shorts, including split-screen hero shot (0-6s) and hands-on agent demonstration (7s+). Usage rights and payment terms on file.
+Last brand reply 2026-12-22, our last reply 2026-12-22.
+AGREED: Rate [amount]. Deliverables: One vertical short-form video (20-30s, 9:16, 1080 x 1920) for Instagram Reels; optional TikTok and YouTube Shorts; includes split-screen hero shot (0-6s) and hands-on agent demonstration (7s+). Usage rights and payment terms on file.
 
 HISTORY:
 2026-11-25 brand approved script and spelling of SpeakON.
 2026-12-05 us sent first video draft.
 2026-12-08 brand provided feedback.
 2026-12-09 us sent revised video draft.
-2026-12-09 brand requested thumbnail and title.
 2026-12-14 us sent title and thumbnail.
 2026-12-15 brand approved video to publish, provided tracking link and CTA, and requested live links and ad codes.
-2026-12-15 us confirmed video approval and stated they will share live links once posted.
-2026-12-15 brand reminded to share the ad code.
 2026-12-17 brand followed up asking for updates.
+2026-12-22 brand followed up for live link and ad code.
+2026-12-22 us sent live links and stated ad codes are coming shortly.
+2026-12-22 brand acknowledged update and stated they are waiting for the ad code.
 
-BILLING: Billing details on file. Video 1's [amount]was paid through Stripe on Nov 1. Video 2's [amount]is invoiced now that video 2 is posted (not raised yet).
+BILLING: Billing details on file. Final [amount]paid via Stripe; no balance is due.
 
-OPEN NOW: We owe: the live links and ad codes for video 2, then the video 2 invoice.
+OPEN NOW: We owe: the Instagram and TikTok ad codes.
 
 ## Inbound leads
 - Deliverables: 1 short-form video/reel, cross-posted to YouTube Shorts, Instagram and TikTok, with 7-day link in bio and 7-day ad code · Next Step: None (thread closed) · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-11-10 · Last Brand Email: 2026-11-26 · Thread Subject: Collaboration Opportunity with SpeakOn／lindsay.ai · Status: Lost · Creator: Lindsay · Type: Paid offer · Brand Email: riki@ssgmcn.com

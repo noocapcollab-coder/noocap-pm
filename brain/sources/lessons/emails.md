@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A live video's links must reach the brand even when the creator's board has no link columns
+When: A sponsor card is at 12- Posted but the deal's Posted Links is empty (Chris's board has no IG/TikTok/YT link columns)
+Do: Read the links the auto-post writes under the card's "Posted (...)" heading, fill Posted Links and send them to the brand.
+Never: Never leave a brand asking for live links for days because the links sit in the card body instead of a column.
+Seen 1 time(s). Source: Harsh correction.
+## A brand's approval with posting instructions always gets a reply, even when the posting date isn't settled
+When: The brand approves the video and asks for the post sooner than the card's POST DATE ("today or tomorrow")
+Do: Send the undated thank-you (publish_instructions_ack) on its own: we have the posting details and will share every link and the ad codes once live. Ask Harsh for the posting date (Needs you + Discord).
+Never: Never leave the brand unanswered because the dated reply was held. Never quote the card's date when the brand asked for sooner.
+Seen 1 time(s). Source: Harsh correction.
 ## An automated response or out-of-office is nobody writing to us
 When: An email in a deal thread is an auto-responder: "This is an automated response", "Automatic reply", "I am out of the office", often from a payments or finance inbox we copy on the thread.
 Do: Skip it like not_relevant: no fixed reply, no Needs-you draft, no "brand reply" ping to Harsh, no Last Brand Reply. The deal keeps waiting on the real contact and its own terms.
@@ -63,10 +73,10 @@ Do: Address it To the brand person whose email approved the script and greet tha
 Never: Never send it To the deal's billing or payments address while greeting someone else, and never leave the approver off the email
 Seen 1 time(s). Source: System check.
 ## A brand saying it will come back to us needs no reply
-When: The brand's newest email only tells us an update, its review, its feedback or the payment is coming ("they have a meeting tomorrow so I will have an update for you then", "once our updates are done by December 29 I'll review everything and get back to you with any revisions", "the payment will be completed within this week") and asks nothing, sends nothing and gives no notes
+When: The brand's newest email only tells us an update, its review, its feedback, a new brief or the payment is coming, or only that the timing moved ("they have a meeting tomorrow so I will have an update for you then", "once our updates are done by December 29 I'll review everything and get back to you with any revisions", "the payment will be completed within this week", "the client has asked for everything to go live in January", "the brand plans to provide a new brief in late December") and asks nothing, sends nothing and gives no notes
 Do: Write nothing. Note what they said in Deal Memory, set Next Action to waiting on the brand until the time they named, and chase only once that time has passed
 Never: Never draft a reply that only thanks them and says we're ready or we'll wait, never send it to Harsh as a Needs-you reply, and never read a promise of future feedback as script or cut notes: no writer or editor ping, no card at 4.8 or 8, no 'passed your notes' ack
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## An automated no-reply address is never the To
 When: The newest message in a deal's thread is an automated notice from a no-reply address ("this address cannot receive messages, write to community@...")
 Do: Send the next email To the deal's real brand contact and copy the address the notice names; take the no-reply address out of the deal's Thread CC
@@ -81,7 +91,7 @@ Seen 3 time(s). Source: Harsh correction.
 When: Any brand email in a thread where we already wrote, above all a revised cut sent with the same review link, or a saved reply already used in that thread
 Do: Say something new: a revised cut names the round and what changed, says the same review link now opens the updated cut, and closes with a line about this round. An email that matches an earlier one of ours word for word (greeting and sign-off aside) waits in Approvals for Harsh
 Never: Never resend a saved reply or reuse the last cut email's closing lines word for word in the same thread: Gmail hides the repeat behind ••• and the brand sees an empty email
-Seen 3 time(s). Source: Harsh correction.
+Seen 4 time(s). Source: Harsh correction.
 ## A deal booked through a platform gets its live links on the platform, never by email
 When: A sponsor video booked through Faved or creator.co goes live, or the platform sends a nudge, and the deal has posted links but no Links Sent Date
 Do: Treat the platform's 'Submitted Live Video' notice as the links delivered; if a link still needs submitting, tell Harsh once to add it on the platform's deal page. A nudge naming another deal id (deal-ceqxmo, '2nd partnership') belongs to that campaign, not the posted one
@@ -376,7 +386,7 @@ Seen 1 time(s). Source: System check.
 When: A brand asks for the creator's business name, legal name, legal address, contact email, tax ID or bank details (for an agreement, invoice or vendor form), in any email the PM writes
 Do: Leave those details out of the email and ask Harsh on WhatsApp for them; answer the rest of the email (the script, the cut). Only details Harsh gave, or ones already on file word for word, ever go to a brand.
 Never: Fill in a name, company, address or email that is not on file (no 'Lindsay Creative LLC', '123 Maple Street', 'name@noocap.com'), and never put agreement details inside a script, follow-up, tool-access or cut email.
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## An e-sign notice gets no reply email
 When: An automated signing service (agreements@, PandaDoc, DocuSign, a 'Please sign' or 'Completed' notice with a sign link) emails a contract for a creator
 Do: Send the contract and sign link to Harsh on WhatsApp once and link it to the right deal; a 'Completed' notice only records that it is signed.
@@ -416,7 +426,7 @@ Seen 1 time(s). Source: Draft rejected.
 When: Reading what a brand asks in its newest email
 Do: Cut the quoted history at a wrapped 'On ... wrote:' line and at the first '>' line, and ignore leftover pieces of links, before taking a question from the email
 Never: Show Harsh our own quoted question, or a link fragment like 'd/12PP.../edit?', as the brand's question
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Trial and tool accounts brands ask for go to noocaptools@gmail.com
 When: A brand asks which email to use for a trial account, Pro access, credits or a tool login for the creator
 Do: Give noocaptools@gmail.com
@@ -556,7 +566,7 @@ Seen 1 time(s). Source: System check.
 When: Replying in a thread where the brand's latest email changes the subject (hands payment to a colleague, pitches a new brand, asks a rate)
 Do: Read the newest message first. Greet and address whoever wrote it, answer exactly what it asks, and send a rate or new-brand question to Harsh (it opens its own Inbound deal).
 Never: Answer an older question nobody asked again, greet someone who did not write, or skip the question the brand actually asked.
-Seen 11 time(s). Source: System check.
+Seen 12 time(s). Source: System check.
 ## Copy the deal's full Thread CC on every draft
 When: Writing any email to a brand, including a resend from a creator's inbox
 Do: Put every address in the deal's Thread CC into Cc, plus noocapcollab when the brand was asked to reply all.

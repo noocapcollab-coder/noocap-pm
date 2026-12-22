@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: Renoise AI App and desktop video editing workflows, represented by Helen through NoxInfluencer agency, coming to us directly.
+WHO: Renoise AI brand and product (App and desktop video-editing workflows, including Renoise AI Cutting Room). They come to us through NoxInfluencer agency.
 
-CONTACTS: Helen, renoise@net.noxinfluencer.com, agency contact for Renoise AI, signs as Helen Renoise AI Team, must be copied on all emails. Chris Cordero, collab@chriscordero.net, creator. NOOCAP team, noocapcollab@gmail.com, must be CC'd on all emails.
+CONTACTS: Helen, renoise@net.noxinfluencer.com, Renoise AI Team / NoxInfluencer. Must CC: collab@chriscordero.net and noocapcollab@gmail.com on replies.
 
-DEALS: Chris | one Instagram Reel | [amount]| Script Approved | Go-live December 28, 2026.
+DEALS: Renoise x Chris | One Instagram Reel | Rate [amount]| Stage Script Approved | Go-live December 28, 2026.
 
-HOW THEY WORK: Brief shared via Notion; script drafts reviewed via review link or email thread; creator must include line "I dragged it into Renoise AI Cutting Room on my laptop" when filming; product access activated via email noocaptools@gmail.com with a 30-day Standard subscription.
+HOW THEY WORK: Script approval process via email threads and review links (password-protected review pages). Product access provided via creator sign-up at renoise.ai and account activation by the brand for noocaptools@gmail.com. When filming, mention Renoise AI Cutting Room and include specific phrasing as requested during script review.
 
-WATCH OUT: Brand sometimes misses CCing the NOOCAP team email, requiring polite reminders to reply all.
+WATCH OUT: Brand representatives occasionally drop our agency email (noocapcollab@gmail.com) from the CC list on replies; always ensure everyone is included via reply all.
 
-OPEN NOW: Chris needs to film and edit the video for the December 28 go-live. Nothing owed to the brand by email.
+OPEN NOW: Film and edit the video for the December 28 go-live. Nothing pending by email.
 
 
 ## Links

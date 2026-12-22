@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: SpeakOn AI, a product by NOTTA PTE. LTD., coming to us directly.
+WHO: SpeakOn AI is a tech product/brand. They come to us directly.
 
-CONTACTS: Cassie, heduodd@gmail.com, from SpeakOn AI / Notta. Signs as Cassie or Chris's Team (when replying). Copy collab@chriscordero.net.
+CONTACTS: Cassie writes to us at heduodd@gmail.com representing the brand / NOTTA PTE. LTD. Thread CC is collab@chriscordero.net.
 
-DEALS: Chris x SpeakOn AI, two vertical short-form videos (20 to 30s, 9:16, 1080 x 1920) for Instagram Reels with optional TikTok and YouTube Shorts, including split-screen hero shot (0 to 6s) and hands-on agent demonstration (7s+), [amount]per video ([amount]total), Posted, agreed around Oct 28, 2026.
+DEALS: Chris | One vertical short-form video (20 to 30s, 9:16, 1080 by 1920) for Instagram Reels, optional TikTok and YouTube Shorts, split-screen hero shot (0 to 6s), and hands-on agent demonstration (7s+) | Rate [amount] | Stage Posted | Dates: Posted Dec 2026. Note: Deal is part of a 2-video agreement totaling [amount] ([amount]per video).
 
-HOW THEY WORK: Script approval required before filming, with exact visual demonstrations for agent actions and Notion steps; product name SpeakON must be spelled correctly and mentioned early; drafts reviewed via Frame.io links in email; titles, thumbnails, tracking links, and CTAs (including code thechriscordero for [amount]off and Holiday Sale mention) required; live links and ad codes must be shared after posting. Invoices are raised directly to NOTTA PTE. LTD. using company details provided by Cassie instead of using payment forms.
+HOW THEY WORK: Script approval requires specific visual descriptions (real footage of pressing SpeakON, speaking prompts, readable and editable Notes, Notion syncing, comparison outputs, and confirmation steps). Edits and drafts are reviewed via Frame.io links shared in the email thread. Deliverables include titles and custom thumbnails. Required tracking link and CTA (one-time purchase, no subscription, code thechriscordero for [amount]off, plus mention of Holiday Sale up to [amount]off until Jan 4th) must be included upon posting. Spelling of SpeakON must be strictly observed. Brand requires live links and ad codes (Instagram and TikTok partnership codes) after posting.
 
-WATCH OUT: Do not mark invoices as paid until funds are actually received (Video 1 was wrongly marked paid on Oct 22 before payment arrived). Pay close attention to the spelling of SpeakON.
+WATCH OUT: Ensure ad codes for Instagram and TikTok are generated and sent promptly after publishing, as the brand follows up specifically for these. Pay close attention to the exact spelling of SpeakON in all text and assets.
 
-OPEN NOW: We owe the live links and ad codes for video 2, and then the video 2 invoice.
+OPEN NOW: We owe: the Instagram and TikTok ad codes. Next move is ours to generate and send the ad codes to Cassie.
 
 ## Decisions from Harsh
 - 2026-11-16: Brand asked: Send the revised script incorporating the four visual demonstration requirements · Harsh answered: https://higgsfield-ai.notion.site/higgsfield-short-drama-greenscreen ·  · Chris x higgsfield

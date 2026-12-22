@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Approved
-Last brand reply 2026-12-21, our last reply 2026-12-21.
+Last brand reply 2026-12-22, our last reply 2026-12-22.
 AGREED: rate, deliverables, usage rights, payment terms and any agreed dates. Not specified in emails.
 
 HISTORY:
@@ -15,10 +15,11 @@ HISTORY:
 2026-12-14 brand: requested to add a description of benefits to the caption.
 2026-12-17 us: sent personal invite link and updated caption with the required offers.
 2026-12-21 brand: approved the video and requested to publish and share the link.
+2026-12-22 brand: clarified hook recommendation and approved publishing after Christmas, requesting the specific publishing date.
 
 BILLING: not yet
 
-OPEN NOW: We owe: publish the video and share the live link with the brand.
+OPEN NOW: Waiting on brand: nothing pending from them; we owe the specific publishing date and posting the video.
 
 ## Links
 - [[Brad]]

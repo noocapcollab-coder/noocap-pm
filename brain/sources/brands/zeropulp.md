@@ -3,17 +3,31 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: ZeroPulp is a beverage brand. They come to us directly via their representative Mark.
+WHO: ZeroPulp (product: AI Automation), coming to us directly.
 
-CONTACTS: Mark, mark@zeropulp.ai, Brand contact. All correspondence should be sent to this email.
+CONTACTS: Mark (mark@zeropulp.ai), brand representative. Always CC noocapcollab@gmail.com and reply all.
 
-DEALS: Duncan, one short form video cross posted on Instagram, TikTok, and Facebook for [amount], stage: Brief Received, no dates agreed.
+DEALS: Duncan, one short-form video cross-posted on Instagram, TikTok, and Facebook, rate [amount]USD, stage Brief Received.
 
-HOW THEY WORK: All processes including contract signature, concept submission, draft reviews, approvals, tracked links, and payment are managed exclusively through the Upfluence portal.
+HOW THEY WORK: Contract, concept and draft submissions, approvals, tracked link, and payment all run through Upfluence per the brief.
 
-WATCH OUT: No issues reported.
+WATCH OUT: None listed.
 
-OPEN NOW: We owe the script for Duncan (Rudraksh is handling). We are waiting for the contract to be issued by the brand through the Upfluence portal.
+OPEN NOW: Clarify the communication channel (whether to continue on email or through the Upfluence application link). We owe the script (Rudraksh).
+
+## Deal with [[Duncan]] (Brief Received, opened 2026-12-22)
+Last brand reply 2026-12-22, our last reply none.
+AGREED: Rate, deliverables, usage rights, payment terms and dates are not yet confirmed in the emails (Stage: Brief Received).
+
+HISTORY:
+2026-12-22 · brand · Sent email accepting the brief and asking where to continue communication.
+
+BILLING:
+not yet
+
+OPEN NOW:
+Clarify the communication channel.
+We owe:
 
 ## Deal with [[Duncan]] (Brief Received, opened 2026-12-18)
 Last brand reply 2026-12-19, our last reply 2026-12-18.

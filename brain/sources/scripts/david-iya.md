@@ -2,6 +2,19 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-22 STOP BUILDING 15 AI AGENTS: ONE AGENT WITH A PLAYBOOK
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+ANTHROPIC STOPPED BUILDING AI AGENTS
+    Hook 1:
+The engineers at Anthropic stopped building a separate AI agent for every job about a year ago, and honestly you probably should too.
+    Hook 2:
+If you've been building a separate AI agent for every task, you'll probably get more done with one Claude agent that reads a different playbook for each job.
+    Body:
+So typically people spin up a separate agent per task and try to wire them all together, which is usually where things stall. What makes more sense is one agent with a playbook per job, where you write in what finished looks like so Claude grades its own output before you see it. Then you have Claude interview you about the job until it could run it without you, and it saves every template you sign off on next to that playbook, so when something comes out wrong, you fix the playbook once and every run after that gets better.
+    CTA:
+And if you want the exact playbooks we use for client work, they're all inside the Claude Code Club, where like 12,000 of us are, so comment "PLAYBOOK" and I'll send you the three prompts plus an invite to the Club.
+
 ## 2026-12-19 5 FREE GITHUB REPOS TURN CLAUDE INTO MOTION DESIGNER
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -12,6 +25,9 @@ These five free GitHub repos turn Claude into a professional motion designer.
 First is Motionmaxxing, because it cleans up the timing on every movement, and then there's WhisperX and Nebraska, where the first one lines your captions up with exactly when each word is said and the other finds the beats in your track so the cuts land on the music. Then there's Cinetic, which gets Claude making launch-style videos straight in code, and the last one is Reanimate, where you point it at a video you like and it rebuilds it frame by frame and keeps comparing until it matches. And If you want my whole editing setup, that's all inside the Claude Code Club, where like 12,000 of us are and we've got the exact templates we used to get our socials to millions of views.
     CTA:
 So comment "MOTION" and I'll send you all five repos plus an invite to the Club.
+
+### TikTok post failed (21 Dec 2026, 11:45 PM IST, Hook B)
+    Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid, so it needs reconnecting in Zernio. Video (HOOK-B/TK-TOK.mp4) and COVER.jpg both validated fine, and the TikTok Caption now points to the free guide instead of the DM line.
 
 ## 2026-12-21 TURN ANY WEBSITE INTO API FOR AGENTS 50% FASTER
 Type: PERSONAL. Creator: [[David Iya]].
@@ -28,6 +44,32 @@ So comment "API" and I'll get you the repo plus the prompt to start with.
 
 ### TikTok post failed (21 Dec 2026, 5:37 PM IST, Hook A)
     Zernio returned ACCOUNT_DISCONNECTED: David's TikTok (davidiya.co) access token is no longer valid, so nothing was posted. The Hook A TIK-TOK.mp4, COVER.jpg and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and it will go out on the next run.
+
+## 2026-12-21 CLAUDE REVERSE ENGINEERS ANY BRAND'S INSTAGRAM STRATEGY
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+STEAL YOUR COMPETITORS' BEST FORMATS
+    Hook 1:
+Claude can now reverse engineer any brand's Instagram strategy and turn it into your next 30 posts.
+    Hook 2:
+Everyone is guessing what to post next while their competitors' last 50 reels already show which formats work.
+    Body:
+So the way it works is you point it at a competitor's page, and it goes through their last 50 or so reels and works out which formats they keep coming back to and which ones beat the account's average. Then it rewrites the winners around what you sell and turns them into finished videos, so you're starting from something that already worked in your niche. It's called Selfscale and it plugs right into Claude and asks for your approval before anything goes out, so you sign off on every video first.
+    CTA:
+So comment "SCALE" and I'll get you the skill plus the setup guide.
+
+## 2026-12-19 OPENULTRON: FREE ULTRON ON YOUR PC
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+ULTRON JUST REPLACED JARVIS, AND IT'S FREE
+    Hook 1:
+Everyone is posting Jarvis clips while someone just built Ultron on top of Stanford's open-source Jarvis, and it runs for free on your own PC.
+    Hook 2:
+Everyone is posting Jarvis clips while Ultron kind of just killed it.
+    Body:
+You say "Ultron" out loud and it answers you, and then it can open your apps, go through your calendar and emails, and even look at whatever's on your screen to help with it. The setup is probably the part people assume is hard, but you typically just hand the guide to Claude Code, let it do the install and plug in one free API key. A lot of it can even run without internet, which is really nice for something that lives on your own machine.
+    CTA:
+So comment "ULTRON" and I'll get you the setup guide plus where to grab the free key.
 
 ## 2026-12-17 VIRAL VIDEOS WITH CLAUDE
 Type: PERSONAL. Creator: [[David Iya]].
@@ -101,43 +143,3 @@ Anthropic runs a four-month program where its own researchers mentor you on real
 So you don't need a research background for this, although a technical one probably helps, and you're working on real projects with mentors from their team plus around [amount]a month in compute, so it's typically closer to a job than a class. It's open in the US, UK and Canada, remote or from their London and Berkeley offices, and it's called the Anthropic Fellows Program, but I'd check the current terms on their page before you plan around it.
     CTA:
 So comment "FELLOWS" and I'll get you the application link.
-
-## 2026-12-15 MAKE THE FILM - REPO
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-There's a free Claude Code skill that makes a whole short film from a single sentence, and it doesn't call any AI video model at all.
-    Hook 2:
-You can type one sentence into Claude Code and get back a finished short film with its own soundtrack, and there isn't a video model anywhere in the process.
-    Body:
-So you paste the GitHub link into Claude Code, have it install the skill, and then describe whatever you want to see. From there the agent codes up the visuals itself and generates the soundtrack and effects in code too, so the sound lines up with the picture frame for frame. I think the interesting part is that the skill just teaches Claude how a filmmaker would work through a shot, so the look comes from whatever you describe. It typically shows you a smaller preview before rendering the full 1080p version, you'll need FFmpeg installed, and it's called Make the Film.
-    CTA:
-So comment "FILM" and I'll get you the repo plus the install steps.
-
-### TikTok post failed (Dec 18, 5:40 PM IST, Hook A)
-    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected, with TikTok saying the access token is no longer valid. The video (Hook A/Tiktok.mp4) and COVER.jpg were both fine. Reconnect the account in Zernio, then set TikTok Status back to "To post" and the next run will post it.
-
-## 2026-12-18 STANDFORD’S AI AGENT COURSE
-Type: PERSONAL. Creator: [[David Iya]].
-On Screen Hook:
-Stanford's AI agents class is on YouTube 🎓
-    Hook 1:
-Stanford put its whole AI agents course on YouTube for free, and out of the 19 lectures you probably only need about five to get the idea.
-    Body:
-So it opens with the basics of how an agent works, and then it gets into memory and getting several agents to work together, with guest lectures from the teams behind Terminal-Bench and SWE-bench, which are two of the tests AI labs typically use to rank their models. But if you're not an engineer, I'd start with the intro and then the tool use lecture, because that's how an agent goes from chatting to doing real work. After that I'd watch the design patterns lecture along with the Andrew Ng fireside chat, and then the safety one before you give any agent access to your email.
-    CTA:
-So comment "COURSE" and I'll get you the playlist link plus my five picks in order.
-
-### TikTok post failed (Dec 20, 2026, 5:40 PM IST, Hook A)
-    Zernio refused the post because David's TikTok account (davidiya.co) is disconnected and its access token is no longer valid. The video (TikTok H1.mp4), cover and caption are all ready, so once the account is reconnected in Zernio, set TikTok Status back to "To post" and it'll go out on the next run.
-
-## 2026-12-16 6 MONTHS OF FREE CLAUDE
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Could you get six months of a paid Claude plan without paying for it, because there's an offer going around and it takes under a minute to see if you qualify.
-    Hook 2:
-Animated reels are quietly pulling millions of views, and Anthropic is handing out six months of Claude that you can apply for in about 30 seconds and use to make them.
-    Body:
-So the first part is the Claude for Open Source program, where you apply with your GitHub profile and, if you've contributed to open-source projects, you can get six months of Claude Ultra, which is worth around [amount]. 
-    Then you can use Claude to make faceless channels and animated reels like this, and some of these are pulling millions of views and brand deals. Just connect Selfscale and it makes the whole video for you, so if you sell anything it typically creates content that helps you close more sales.
-    CTA:
-So comment "SETUP" and I'll get you the offer page plus the connector link.

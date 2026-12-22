@@ -2,6 +2,13 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-22 Runway AI × Chris
+Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 0.
+Hello team,
+I've started a new email thread with the feedback for Video 2 and the posting instructions for Video 1, which has been officially approved.
+Please check the new thread, as this one was getting quite lengthy and difficult to follow.
+Best,
+
 ## 2026-12-17 Fotor × Chris
 Brand: [[Fotor]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 8.
 Hi! Thank you so much! It looks much better now. However, our team lead would like the opening to be a little slower. Don't worry, we've already made the adjustment for you. We only slowed down the overall pacing of the example clips at the beginning slightly.

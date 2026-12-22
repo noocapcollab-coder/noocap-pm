@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-17, our last reply 2026-12-17.
+Last brand reply 2026-12-17, our last reply 2026-12-22.
 AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Usage rights: 30 days of ad usage rights. Payment terms: Net 30 (payment due within thirty days after approved Reel and Story have been published).
 
 HISTORY:

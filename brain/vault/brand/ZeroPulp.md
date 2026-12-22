@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: ZeroPulp is a beverage brand. They come to us directly via their representative Mark.
+WHO: ZeroPulp (product: AI Automation), coming to us directly.
 
-CONTACTS: Mark, mark@zeropulp.ai, Brand contact. All correspondence should be sent to this email.
+CONTACTS: Mark (mark@zeropulp.ai), brand representative. Always CC noocapcollab@gmail.com and reply all.
 
-DEALS: Duncan, one short form video cross posted on Instagram, TikTok, and Facebook for [amount], stage: Brief Received, no dates agreed.
+DEALS: Duncan, one short-form video cross-posted on Instagram, TikTok, and Facebook, rate [amount]USD, stage Brief Received.
 
-HOW THEY WORK: All processes including contract signature, concept submission, draft reviews, approvals, tracked links, and payment are managed exclusively through the Upfluence portal.
+HOW THEY WORK: Contract, concept and draft submissions, approvals, tracked link, and payment all run through Upfluence per the brief.
 
-WATCH OUT: No issues reported.
+WATCH OUT: None listed.
 
-OPEN NOW: We owe the script for Duncan (Rudraksh is handling). We are waiting for the contract to be issued by the brand through the Upfluence portal.
+OPEN NOW: Clarify the communication channel (whether to continue on email or through the Upfluence application link). We owe the script (Rudraksh).
 
 
 ## Links

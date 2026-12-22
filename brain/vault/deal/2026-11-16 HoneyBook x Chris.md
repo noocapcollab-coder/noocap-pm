@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-14, our last reply 2026-12-16.
+Last brand reply 2026-12-14, our last reply 2026-12-22.
 AGREED:
 Rate: [amount]Deliverables: 1 x Instagram Reel + 1 x Story set (UTM link in bio for 7 days)
 Usage rights: per agreement
@@ -21,13 +21,14 @@ HISTORY:
 2026-12-11 us: followed up on invoice INV-015
 2026-12-14 brand: asked us to resend the invoice
 2026-12-16 us: resent invoice INV-015
+2026-12-22 us: checked in on invoice delivery and due date confirmation
 
 BILLING:
 Billing details: on file
 Invoice status: invoiced, no balance is due according to Stripe invoices
 
 OPEN NOW:
-Waiting on brand: review and payment of invoice INV-015
+Waiting on brand: confirmation and payment of invoice INV-015
 
 ## Links
 - [[Chris]]

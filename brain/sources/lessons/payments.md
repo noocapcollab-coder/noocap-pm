@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Long payment terms never mean silence after we send or re-send an invoice
+When: The brand's terms put the due date weeks away (net 45 after approval) and we've just sent or re-sent the invoice
+Do: Three days after our send with no answer, send one light check-in: did it reach you, is it approved and in line for payment by the due date. Real reminders start once the due date passes.
+Never: Never wait silently for a month because the due date is far off.
+Seen 1 time(s). Source: Harsh correction.
+## A brand that can only pay one way gets Harsh's answer, never our bank details
+When: A brand says which payment methods it can use ("we can only pay via PayPal or Wise, would PayPal work?")
+Do: Ask Harsh on WhatsApp which of the brand's methods works for the creator and draft from his answer word for word
+Never: Decline a method on the creator's behalf ("Chris doesn't take PayPal") or send bank details for a transfer the brand said it cannot make
+Seen 1 time(s). Source: System check.
+## Every brand: keep sending payment reminders until the money is in the account
+When: Any invoice that is sent and not yet in the account, whatever the brand replies: a promise ("before Christmas", "within 48 hours"), "we've paid", or a receipt or transfer reference
+Do: Keep the reminders going on the normal rhythm. Thank them, say it has not reached us yet and ask for an update. Only Stripe showing the invoice paid, or Harsh marking the deal Paid, stops the chase.
+Never: Never treat a promise, a 'we paid' line or a payment screenshot as money received. Never mark a deal Paid from a receipt alone.
+Seen 1 time(s). Source: Harsh correction.
 ## A new campaign's posted video is not invoiced by the brand's older deal
 When: A video card is posted and the same brand x creator has an older deal at Invoiced or Paid, while the card is linked to its own newer deal (a repeat campaign in the same thread)
 Do: Log the revenue row as not invoiced yet, ask for the new campaign's invoice (rate from the new agreement, or ask Harsh) and send the brand the live links and proof it asked for

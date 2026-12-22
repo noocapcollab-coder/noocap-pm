@@ -1,5 +1,5 @@
 # Brad - what performs
-Content OS, videos posted since 2026-08-23: 25 posts across platforms, average 2,549 views. Creator: [[Brad]].
+Content OS, videos posted since 2026-08-24: 25 posts across platforms, average 2,550 views. Creator: [[Brad]].
 ## 2026-11-01 👇 Comment “WEBSITES” below and I'll DM you all the links!
 Instagram Short: 34,912 views, 873 likes, 743 comments, 0 shares, 0 saves.
 ## 2026-11-10 👇 Comment "WEBSITES" and I'll send the links to your DMs
@@ -29,7 +29,7 @@ YouTube Short: 691 views, 8 likes, 0 comments, 0 shares, 0 saves.
 ## 2026-11-01 👇 Go here for all the links!
 TikTok Short: 360 views, 17 likes, 1 comments, 6 shares, 20 saves.
 ## 2026-12-17 🚨 Turn 40 Random Clips Into a Pro Video in 30 Seconds
-YouTube Short: 297 views, 3 likes, 1 comments, 0 shares, 0 saves.
+YouTube Short: 305 views, 3 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-13 Turn One Photo Into Multiple Video Ads 🤯
 YouTube Short: 283 views, 1 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-11-01 🤯 10 Crazy AI Websites You Never Heard Of!

@@ -11,6 +11,9 @@ First is Motionmaxxing, because it cleans up the timing on every movement, and t
     CTA:
 So comment "MOTION" and I'll send you all five repos plus an invite to the Club.
 
+### TikTok post failed (21 Dec 2026, 11:45 PM IST, Hook B)
+    Zernio refused the post because David's TikTok (davidiya.co) is disconnected and its access token is no longer valid, so it needs reconnecting in Zernio. Video (HOOK-B/TK-TOK.mp4) and COVER.jpg both validated fine, and the TikTok Caption now points to the free guide instead of the DM line.
+
 ## Links
 - [[David Iya]]
 - [[David Iya - posted scripts]]

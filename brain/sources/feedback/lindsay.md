@@ -2,20 +2,20 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-16 CapCut × Lindsay (3)
-Brand: [[CapCut]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 1.
+## 2026-12-22 CapCut × Lindsay (3)
+Brand: [[CapCut]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 2.
 Hi Lindsay's Team,
-Thank you for sharing the first draft!
-Our creative team has reviewed the video and provided the following revision notes:
+Thanks for following up! Our creative team has just finished reviewing the revised third video. Please see the feedback below:
 1.
-*Tutorial Demonstrations & CapCut Logo:* All tutorial sections throughout the video must show the actual procedure. Please do not use animations as substitutes for real demonstrations. Also, the CapCut logos currently shown are incorrect, so please replace them with the official CapCut logo.
+*16s:* After explaining the first cut, please briefly show the result of the first generation. 2.
+*19s:* After entering the prompt for the second modification, please also show the updated result. 3.
+*31–35s:* Please replace the circled section with the following reference:
 [screenshot 1]
-2.
-*Video Footage & Editing Process:* We strongly recommend using real-life footage throughout the video instead of AI-generated clips. The voiceover emphasizes: *“That Christmas promo came from a folder of random store clips.”* Therefore, showing actual recorded store footage and then demonstrating how to edit it using the *CapCut plugin* would make the content much more convincing and align better with the message.
-Please make these adjustments and send us the revised draft for review. Thank you! 💞
-Best,
+Since the video contains Christmas-related content, *it must be published by December 24*. We're on a very tight timeline, so please prioritize these revisions and send us the updated version as soon as possible.
+Thank you so much for your cooperation!
+Best regards,
 Sophie
-noocap collab 于2026年12月16日周三 15:05写道：
+noocap collab 于2026年12月22日周二 16:45写道：
 
 ## 2026-12-18 Luma AI × Lindsay #2
 Brand: [[Luma AI]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 0.

@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Valeri]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: KooKo AI is an AI tool platform. They come to us directly.
+WHO: KooKo AI, an AI tool/agent platform. They come to us directly.
 
-CONTACTS: Sophia writes for the brand from creators@kooko.ai. We copy harshkoli201@gmail.com on threads.
+CONTACTS: Sophia, creators@kooko.ai, The KOOKO AI Team. CC harshkoli201@gmail.com. Signed off as Valeri's Team.
 
-DEALS: KooKo AI x Valeri | One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post | [amount] base fee plus [amount] bonus if the video reaches 80K views within 7 days | Approved | Dates: none specified.
+DEALS: Valeri | One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post | [amount] base fee + [amount] bonus if video reaches 80K views within 7 days | Approved | Brief received 2026-11-26, posted/publishing stage.
 
-HOW THEY WORK: Brand sends campaign brief and registration link. We register a KooKo account using noocaptools@gmail.com and share the email so they top up free credits (they issued 8,000 credits). We send script drafts for review via email thread. Script requires CTA: comment KOOKO for the link in DMs, or tap the bio link (no discount code needed). Video drafts are reviewed via Frame.io links (e.g., https://f.io/n9lnTTXg). Covers and captions are reviewed via email; covers must NOT show KOOKO on them. Captions must include current brand promotions (such as New Year deals). Bio link rules: add the specific branded link (https://kooko.onelink.me/E5uI/ow838xlb) directly in the bio of all posting platforms, NOT in a link tree, and keep it there for 7 days. Do not post any other new video within 24 hours after the sponsored one goes live. After posting, we must send all post links (IG, TT, YT, FB) and ad codes for Instagram and TikTok.
+HOW THEY WORK: Brief requires driving viewers to click the KOOKO link in bio and sign up. Focus on showing a specific problem solved with a built-in or custom Skill (avoid generic AI use cases). Script draft sent for review; CTA adjustment ("Comment KOOKO and I'll send you the link straight to your DMs, or just tap the link in my bio", no discount code). Video draft reviewed via Frame.io link. Cover and caption reviewed separately; cover must NOT show KOOKO. Caption includes current campaign promotion. Bio link must be added directly to the bio of all posting platforms (no link tree) for 7 days. Do not post any other new video within 24 hours after the campaign video goes live. Required tags: #KOOKOAI #KOOKOAgent (plus #ad). 30-day ad authorization. Account registration required for free credits (registration email: noocaptools@gmail.com). Deliverables published within 2 weeks after deal is locked in.
 
-WATCH OUT: Standard agreements cannot be amended, but terms confirmed through email exchanges are treated as binding. Creator liability is limited to proven breach, negligence, or willful misconduct with a reasonable liability cap. Missing bio links can result in the post needing to be deleted and republished, or payment withheld.
+WATCH OUT: Standard agreement template cannot be amended, but agreed terms via email exchange prevail (including 30-day ad authorization and limited liability cap). Do not show KOOKO on the video cover. Do not put the tracking link inside a link tree; it must be placed directly in the bio. Do not post another video within 24 hours of publishing.
 
-OPEN NOW: We owe a new cover with no KOOKO on it for brand review, then posting the deliverables across Instagram, TikTok, YouTube, and Facebook, and finally sending the post links and ad codes (IG & TT).
+OPEN NOW: We owe a new cover without KOOKO for review, then posting the video and sending all 4 post links (IG, TikTok, YouTube, Facebook) and IG and TikTok ad codes. Brand owes review of the new cover and payment initiation after posting.
 
 
 ## Links

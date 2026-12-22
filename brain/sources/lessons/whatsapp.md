@@ -171,7 +171,7 @@ Seen 12 time(s). Source: Rulebook.
 When: Alerting Harsh
 Do: Send each thing once. Discord pm alerts are mirrored to WhatsApp, so never send both.
 Never: Send near-duplicate messages or ask about team work (scripts, cuts, uploads).
-Seen 6 time(s). Source: Rulebook.
+Seen 8 time(s). Source: Rulebook.
 ## WhatsApp deals get WhatsApp alerts
 When: A deal came in on WhatsApp
 Do: Alert Harsh (script ready, posted).
