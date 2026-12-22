@@ -48,3 +48,24 @@ test('typos and short questions still reach the count (Harsh, Dec 22 WhatsApp)',
   const s = summarize([{ creator: 'Lindsay', title: 'DEEPSEEK', kind: 'carousel', at: '2026-12-22T16:29:00Z' }, { creator: 'Lindsay', title: 'R', kind: 'reel', at: '2026-12-22T10:00:00Z' }], { from: '2026-12-22', to: '2026-12-22', kind: 'carousel' });
   assert.equal(formatAdded(s, 'today for Lindsay'), '📥 *Added today for Lindsay*\n🎬 Videos: *0*\n🖼️ Carousels: *1*\n\n*Lindsay*: 0 videos, 1 carousel\n🖼️ Carousels (1)\n1) DEEPSEEK');
 });
+
+test('dates and weekdays in the question pick the day (Harsh, Dec 23)', async () => {
+  const { rangeFor } = await import('../lib/reelstats.js');
+  const T = '2026-12-23'; // a Wednesday
+  const day = (q) => { const r = rangeFor(q, T); return `${r.from}..${r.to}`; };
+  assert.equal(day('how many added on 22nd tuesday'), '2026-12-22..2026-12-22');
+  assert.equal(day('how many added tuesday 22nd'), '2026-12-22..2026-12-22');
+  assert.equal(day('how many added on the 21st'), '2026-12-21..2026-12-21');
+  assert.equal(day('how many added monday'), '2026-12-21..2026-12-21');
+  assert.equal(day('how many added 21 dec'), '2026-12-21..2026-12-21');
+  assert.equal(day('how many added dec 20'), '2026-12-20..2026-12-20');
+  assert.equal(day('how many added 21st to 22nd'), '2026-12-21..2026-12-22');
+  assert.equal(day('how many added from monday to today'), '2026-12-21..2026-12-23');
+  assert.equal(day('how many added on 28th'), '2026-11-28..2026-11-28');
+  assert.equal(day('how many added yesterday'), '2026-12-22..2026-12-22');
+  assert.equal(day('how many added today'), '2026-12-23..2026-12-23');
+  assert.equal(day('how many added this week'), '2026-12-17..2026-12-23');
+  assert.equal(day('how many 3 videos added'), '2026-12-23..2026-12-23');
+  assert.equal(rangeFor('how many added on 22nd tuesday', T).label, 'yesterday');
+  assert.equal(rangeFor('how many added on 21st', T).label, 'on Monday 21 Dec');
+});
