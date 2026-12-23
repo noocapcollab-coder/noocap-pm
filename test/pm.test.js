@@ -3519,7 +3519,8 @@ test('payment reminders are never held back (Harsh, Nov 23: "send reminders no m
   assert.match(h, /if \(kind === 'Payment chase'\) \{\n\s+const notes = \[\];/);
   assert.doesNotMatch(h, /no payment chase, the live link the brand asked for has not been sent yet/);
   assert.match(o, /if \(opts\?\.kind === 'Payment chase'\) return false;/);
-  assert.match(o, /kind !== 'Payment chase' && secondReadHolds\(mode\)/);
+  // A flagged chase is rewritten from the whole thread, not dropped; only a rewrite that still contradicts it waits (Dec 23)
+  assert.match(o, /if \(kind === 'Payment chase' && !\/\^Needs you\/i\.test\(why \|\| ''\)\) \{\n\s+const fixed = await rethinkChase/);
 });
 
 test('an email left with only the greeting and sign-off is rewritten or held, never sent (Luma AI x Lindsay, Nov 23)', async () => {
