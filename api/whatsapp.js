@@ -8,6 +8,7 @@ import {
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
 import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
 import { addedQuestion, rangeFor, formatAdded, reelsAdded } from '../lib/reelstats.js';
+import { paidQuestion, paymentsIn, formatPaid } from '../lib/paidstats.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -125,6 +126,14 @@ async function onAddedQuestion(st, text) {
   const s = await reelsAdded({ from: r.from, to: r.to, creator: creator || undefined });
   await say(st, formatAdded(s, `${r.label}${creator ? ` for ${creator}` : ''}`));
 }
+// "Which brand paid yesterday?" answered from Paid Date + Payment Received, never "none" without the latest payments (Dec 23)
+async function onPaidQuestion(st, text) {
+  const today = new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
+  const r = rangeFor(text, today);
+  const creator = creatorIn(text);
+  const s = await paymentsIn({ from: r.from, to: r.to, creator: creator || undefined });
+  await say(st, formatPaid(s, `${r.label}${creator ? ` for ${creator}` : ''}`));
+}
 const say = async (st, text) => { await sendText(st.person.number, text); st.messages.push({ role: 'assistant', content: text, meta: 'wa', at: new Date().toISOString() }); };
 
 // The message is fully handled (answered, handed to a newer message in its burst, or ignored): stop its "typing…"
@@ -227,6 +236,7 @@ async function handleOne(m) {
       else await confirmAnswer(st, ask, text, file);
     }
     // "How many videos did we add today / for Lindsay this week" is counted, never read off the posting schedule (Harsh, Dec 22)
+    else if (!file && !quoted && text && paidQuestion(text)) await onPaidQuestion(st, text);
     else if (!file && !quoted && text && addedQuestion(text)) await onAddedQuestion(st, text);
     else if (!file && !quoted && !replyTo && onlyCreator(text) && !['contract-ask', 'edit-ask', 'info-ask'].includes([...st.messages].reverse().find((x) => x.role === 'assistant')?.meta)) await onReelCreator(st, onlyCreator(text));
     // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
