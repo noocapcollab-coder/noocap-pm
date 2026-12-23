@@ -2,7 +2,7 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-22 Runway AI × Chris
+## 2026-12-23 Runway AI × Chris
 Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 0.
 Hello team,
 I've started a new email thread with the feedback for Video 2 and the posting instructions for Video 1, which has been officially approved.

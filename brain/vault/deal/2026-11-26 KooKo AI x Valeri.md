@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Approved
+Stage: Posted
 Last brand reply 2026-12-21, our last reply 2026-12-22.
 AGREED: Rate: 600. Deliverables: One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post. Usage rights: not specified in deal fields. Payment terms: Initiated within 7 days after all deliverables are published. Agreed dates: none specified.
 HISTORY:

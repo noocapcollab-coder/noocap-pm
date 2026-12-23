@@ -8,6 +8,11 @@ If you type /ui-depth-reveal, you get this. And if you type /swiss-grid, you get
     Comment "CLAUDE" and I'll send you all nine commands.
     CAPTION CHECK (Claude, Dec 21): the card title mentions Arcads AI, but the script says everything was made inside Claude with nine slash commands, so the copy doesn't mention Arcads. I couldn't find a public pack with these exact nine commands, so the guide explains how custom style commands work and says the exact pack comes in the DM. Please confirm the DM has the right link.
 
+### Posted (22 Dec 2026, 11:39 PM IST, Hook A, cover no)
+    YouTube: https://www.youtube.com/watch?v=rNJHWjg7ZZ4
+TikTok: Zernio marks it published but hasn't returned a public link yet (Zernio post id 6b2abcbc39e055c288f7ff3f). TikTok Status is left as is so the next run checks this post again and doesn't post it twice.
+    TikTok (confirmed 23 Dec 2026, 5:40 PM IST run): https://www.tiktok.com/@duncanrogoff/video/7722191973926358285
+
 ## 2026-12-21 FREE GITHUB TOOL FIXES VIBE CODING
 Type: PERSONAL. Creator: [[Duncan]].
 On Screen Text Hook:
@@ -22,6 +27,23 @@ Here's the deal. A vague prompt makes your agent spend hours building the wrong 
 Comment "spec" and I'll send you the install guide.
     CAPTION CHECK (Claude, Dec 21): I couldn't confirm Spec Kit's star count, so "150,000 stars" is left out, and Spec Kit has been out for about a year (it's at 1.0), so the copy drops "just dropped". Please check the hook and on-screen text.
     AUTOPOST HELD (Dec 21, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above; once the hook and on-screen text are confirmed, set both statuses back to "To post" and the next run will post it.
+
+## 2026-12-23 TURN ANY WEBSITE INTO API FOR AGENTS 50% FASTER
+Type: PERSONAL. Creator: [[Duncan]].
+On Screen Hook:
+Turn any website into an API 
+    Hook 1:
+One free repo lets your agent skip the browser entirely and talk to any website like it's a real API.
+    Hook 2:
+This repo turns any website into an API for your agents by reverse engineering the site's network traffic.
+    Body:
+Here's the deal. Most agents open a browser and click around a site the way a person would, which is slow and burns a ton of tokens. This repo watches the hidden traffic the site sends behind the scenes and turns it into an API your agent can call directly, so it skips the clicking completely. The one catch is that your agent needs browser access turned on for that first capture. Pretty freaking cool, and it's exactly the kind of system we break down inside Claude Code Club, where we cover stuff like this every single week.
+    CTA:
+Comment "API" and I'll send you the repo along with an invite to the club.
+
+### Posted (23 Dec 2026, 5:39 PM IST, Hook A, cover no)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7722470194454580493
+YouTube: https://www.youtube.com/watch?v=TGIOojw7szA
 
 ## 2026-12-19 OBSEDIAN WITH CLAUDE (1)
 Type: TRIALS. Creator: [[Duncan]].
@@ -118,30 +140,3 @@ So here's the deal. When Claude edits your video in one pass, you can't see anyt
 Comment SCALE and I'll send you all three plus how to hook them into Claude.
     CAPTION CHECK (Claude, Dec 14): the script says HyperFrames has 77,000 stars, but earlier counts on other cards were nearly 90,000, so the copy leaves the number out. I couldn't pin down a single "OpenFilm" repo (several share the name), so the guide says the exact link comes in the DM. Please confirm the OpenFilm link.
     AUTOPOST HELD (Dec 17, 5:40 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims HyperFrames has 77,000 stars, which conflicts with the nearly 90,000 on other cards, and the OpenFilm link is still unc
-
-## 2026-12-16 3 FREE TOOLS FIX CLAUDE'S SOUND EFFECTS
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Claude's motion graphics are insane right now, but the sound effects it drops in are still terrible. Three free tools fix that.
-    Hook 2:
-Everybody raves about Claude's motion graphics and nobody talks about this. The sound effects it adds sound like a stock library from 2009, and here's how to fix it with three free tools.
-    Body:
-So here's the deal. Claude can't hear, so Earshot listens for it, with 900+ built-in sounds and the option to code a new one from scratch when the one you need isn't in there. sfxwright turns your shot list into a sound list and drops every sound right where it hits on picture. The Openverse API has millions of openly licensed files, but the sound effects you actually want are the 592,000 sitting in Freesound, so tell Claude to search Freesound only and filter for CC0 so you don't owe anyone a credit. And if you want the exact editing system I used to grow my page past 40,000 followers and millions of views, it's inside my Skool community with 13,000+ people building and selling with Claude.
-    CTA:
-Comment SOUND and I'll send you all three links plus access to my community.
-    CAPTION CHECK (Claude, Dec 14): Earshot's 900+ sounds checks out (922 designs). I couldn't confirm "592,000 sound effects in Freesound", "40,000 followers" or "13,000+ people" in the community (another card says over 5,000), so the copy leaves all three numbers out. Please check the voiceover.
-    AUTO-POST HELD (Dec 16, 11:40 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags unverified numbers in the voiceover (592,000 Freesound sounds, 40,000 followers, 13,000+ community members). Once Harsh clears it, reset TikTok Status and YouTube Status to "To post".
-
-## 2026-12-15 CREATOROS TURNS CLAUDE INTO YOUR CREATIVE DIRECTOR
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-This free plugin turns Claude into your entire creative director, with 11 departments running your content while you sleep.
-    Hook 2:
-You can now turn Claude into a full creative director with one free plugin, and it comes with 11 departments that run your whole content operation.
-    Body:
-So here's the deal. Think of this as a whole creative shop running inside Claude, where the editing team handles your cuts and color, design builds your carousels and story frames, and archives digs through your camera roll to pull B-roll for a vlog. Social writes your captions and trial reel variants and lines up your posting, and production batches out videos in your signature style. But the part that blows me away is the research arm, because you drop in any viral video and it breaks down exactly how it was edited, then rebuilds that look on your own footage. Pretty freaking cool. And if you want the exact editing and claude setup I used to grow my page, it's inside my Skool community with 13,000+ people building and selling with Claude.
-    CTA:
-Comment OS and I'll send you the link to this repo plus the link to my Skool community.
-    Creator OS: https://github.com/CamiloRincon96/creator-os
-    CAPTION CHECK (Claude, Dec 14): I could confirm Creator OS's departments but not the count of 11 or "running your content while you sleep", so the copy names the departments without a number. The script's "13,000+ people" in the Skool community conflicts with another card's "over 5,000 members", so it's left out. Please check the hook and voiceover.
-    AUTOPOST HELD (Dec 15, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says Hook A and the voiceover claim "11 departments", "while you sleep" and "13,000+ people" in the Skool community, none of whi

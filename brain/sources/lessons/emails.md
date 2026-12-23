@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Never promise the brand a delivery time nobody on our side gave
+When: A brand asks for a draft, cut or script by a deadline ("share the video draft by EOD on 23rd December") and the reply is written by the PM
+Do: Answer the other asks and send the deadline question to Harsh on WhatsApp; the reply carries his date word for word
+Never: Write "you can expect the draft by EOD today", "we'll send it by Friday" or any delivery time Harsh did not type
+Seen 1 time(s). Source: System check.
+## When the brand moves the conversation to a new thread, reply there and stop using the old one
+When: The brand writes 'I've started a new email thread with the feedback and posting instructions, please check it' or otherwise moves the deal to another thread
+Do: Point the deal's Thread ID and Message ID at the new thread, answer every ask of the newest email there in one reply (approval, posting steps, the other video's status), and leave payments@ off non-money emails
+Never: Draft replies, billing asks or acks into the old thread, or split one brand email into several drafts on duplicate deals
+Seen 2 time(s). Source: System check.
 ## A live video's links must reach the brand even when the creator's board has no link columns
 When: A sponsor card is at 12- Posted but the deal's Posted Links is empty (Chris's board has no IG/TikTok/YT link columns)
 Do: Read the links the auto-post writes under the card's "Posted (...)" heading, fill Posted Links and send them to the brand.
@@ -61,7 +71,7 @@ Seen 1 time(s). Source: System check.
 When: A brand asks for the post caption, or for something added to it, and the card has no Post Caption but the approved script on the card has a CAPTION section
 Do: Write the reply carrying the full caption: start from the CAPTION in the approved script, make the change the brand asked for using only what the approved script and brand notes already say, and apply any earlier brand notes on the caption (spelling of the brand, tags, hashtags)
 Never: Never answer a caption ask with a promise to send it later, and never say the card has no caption without reading the approved script
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A brand that only confirms it got something and waits for our next delivery is owed no email
 When: The brand's latest email only says it received what we sent and will come back to us, or only says where things go next ("we've received the updated version and will get back to you within one day", "please share the amended video through the platform, not this thread")
 Do: Send nothing; the revised cut goes when the editor finishes, and the deal's Next Action stays on the editor
@@ -76,7 +86,7 @@ Seen 1 time(s). Source: System check.
 When: The brand's newest email only tells us an update, its review, its feedback, a new brief or the payment is coming, or only that the timing moved ("they have a meeting tomorrow so I will have an update for you then", "once our updates are done by December 29 I'll review everything and get back to you with any revisions", "the payment will be completed within this week", "the client has asked for everything to go live in January", "the brand plans to provide a new brief in late December") and asks nothing, sends nothing and gives no notes
 Do: Write nothing. Note what they said in Deal Memory, set Next Action to waiting on the brand until the time they named, and chase only once that time has passed
 Never: Never draft a reply that only thanks them and says we're ready or we'll wait, never send it to Harsh as a Needs-you reply, and never read a promise of future feedback as script or cut notes: no writer or editor ping, no card at 4.8 or 8, no 'passed your notes' ack
-Seen 5 time(s). Source: System check.
+Seen 6 time(s). Source: System check.
 ## An automated no-reply address is never the To
 When: The newest message in a deal's thread is an automated notice from a no-reply address ("this address cannot receive messages, write to community@...")
 Do: Send the next email To the deal's real brand contact and copy the address the notice names; take the no-reply address out of the deal's Thread CC
@@ -116,7 +126,7 @@ Seen 1 time(s). Source: System check.
 When: A brand sends PDFs named brief / guide / guideline / deck, or a PDF whose only legal wording is 'terms and conditions'
 Do: File it as the brief; send the brief acknowledgement only
 Never: Never save it to CONTRACTS, send it to WhatsApp to sign, or reply 'thanks for sending the contract, we'll review and sign it'
-Seen 1 time(s). Source: Harsh correction.
+Seen 2 time(s). Source: Harsh correction.
 ## Stop chasing an address that bounced
 When: A follow-up or chase is due on a deal and our last email in its thread came back as a bounce (Delivery Status Notification, address not found), with no brand email since
 Do: Skip the follow-up, set the deal's Next Action to a Needs-you asking Harsh for a working contact (or to close the deal), and wait for him or for the brand to write again
@@ -611,4 +621,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 38 time(s). Source: Rulebook.
+Seen 39 time(s). Source: Rulebook.

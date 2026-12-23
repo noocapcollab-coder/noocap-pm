@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_asteroid_asteroid", "label": "Asteroid", "file_type": "concept", "source_file": "brands/asteroid.md"}], "edges": [{"source": "brands_asteroid_asteroid", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/asteroid.md"}], "hyperedges": []}

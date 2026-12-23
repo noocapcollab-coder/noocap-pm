@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Riverside is a video recording and editing platform. They come to us directly.
+WHO: Riverside is a video and audio recording platform. They come to us directly.
 
-CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, represents Riverside, signs and is copied. We must CC collab@buildroom.ai and sign as Duncan's Team.
+CONTACTS: Jackie Cohen, jackie.cohen@riverside.fm, represents Riverside, signs off, must be copied; thread CC includes collab@buildroom.ai.
 
-DEALS: Riverside x Duncan: video production, thumbnail/caption, specific title/comment requirements, and tagging for [amount], invoiced, go-live 2026-12-08.
+DEALS: Riverside x Duncan: Video production, thumbnail/caption, specific title/comment requirements, and tagging, [amount], Paid, go-live date December 8, 2026.
 
-HOW THEY WORK: We receive the brief, sign the contract, and request account access on noocaptools@gmail.com. We write the script and send it for approval. We film, send drafts via Frame.io, and incorporate feedback regarding b-roll (must use their platform footage), prompt size, and thumbnail text. We send captions, cover pages, and thumbnails for review. The go-live date is agreed upon posting. We send the live link, invoice, and handle title changes, pinned comments with links/coupons (Code: DUNCAN, Link: https://creators.riverside.com/duncanrogoff), and tagging as requested.
+HOW THEY WORK: We send the script for review. They request script changes (focusing on hooks, showing prompts on screen, specific workflow steps). Once approved, we request tool access (they upgrade account access for noocaptools@gmail.com). We send the first cut via Frame.io link. They request changes (b-roll updates using their platform, larger prompt text, thumbnail text adjustments). We send revised cuts. Once the video is approved, we send the caption, thumbnail/cover page, and confirm the go-live date. After going live, we send the live link and Stripe invoice. Edits requested post-live include changing titles, adding a pinned comment with link and coupon, and tagging them. Codes/links used: code DUNCAN, link creators.riverside.com/duncanrogoff. Billing details on file: company_name RiversideFM, Inc., contact_name Jackie Cohen, email jackie.cohen@riverside.fm, address 1111B S Governors Ave STE 23493, Dover, DE 19904, country_code US. Invoices sent via Stripe.
 
-WATCH OUT: Do not forget to use platform-specific b-roll, ensure prompt text is legible, and apply title, tagging, and pinned comment requirements before expecting finance to process payment.
+WATCH OUT: Finance processing is contingent on completing all requested post-live edits (title changes, pinned comments, tagging).
 
-OPEN NOW: Waiting on Riverside finance team to process the payment for invoice INV-008 ([amount]) now that all requested edits, title changes, pinned comments, and tags are complete. Duncan's team owes the next move if any follow-up is needed once payment status updates.
+OPEN NOW: All deals are paid and settled; no pending actions.
 
-## Deal with [[Duncan]] (Invoiced, opened 2026-11-16)
-Last brand reply 2026-12-16, our last reply 2026-12-19.
+## Deal with [[Duncan]] (Paid, opened 2026-11-16)
+Last brand reply 2026-12-16, our last reply 2026-12-23.
 AGREED: Rate: [amount]. Deliverables: Video production, thumbnail/caption, specific title/comment requirements, and tagging. Usage rights: Not specified. Payment terms: Not specified. Agreed dates: Go-live date 2026-12-08.
 
 HISTORY:

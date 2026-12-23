@@ -3,31 +3,26 @@
 Brand. Works with creators: [[Duncan]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: HubSpot, coming through agency Redthread (Redthread.co).
+WHO: HubSpot, coming through the agency Redthread.
 
 CONTACTS:
-Joe Stratton, joe@redthread.co, Redthread, signs as Joe, copy collab@buildroom.ai and piers@redthread.co
-Piers Moore, piers@redthread.co, Redthread, signs as Piers, copy collab@buildroom.ai and piers@redthread.co
+Joe Stratton, joe@redthread.co, Redthread, signs, CC collab@buildroom.ai and piers@redthread.co
+Piers Moore, piers@redthread.co, Redthread, signs, CC collab@buildroom.ai and joe@redthread.co
 
 DEALS:
-Duncan | one dedicated sponsored video plus two Instagram Story frames | [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames) | Approved | Dates: live delayed to January 2027
+HubSpot x Duncan | one dedicated sponsored video plus two Instagram Story frames | [amount]USD ([amount]dedicated video + [amount]for two stories) | Approved | Brief received Nov 20 2026, script approved Dec 2 2026, first draft sent Dec 4 2026, go-live pushed to January 2027.
 
 HOW THEY WORK:
-Brand provides draft contract via Google Docs.
-Product access is provided to noocaptools@gmail.com.
-Script review via thread.
-First draft video reviewed via Frame.io link (https://f.io/Ggo1nUg6).
-Revisions turnaround time is 1 to 2 working days.
-CTA uses specific links provided by the brand (e.g., https://offers.hubspot.com/startups/chatgpt-pipeline).
+We receive briefs via email. We send scripts for brand review in the thread. Once approved, first drafts are sent for brand review via Frame.io link. Edits are turned around within 1 to 2 working days. Product access for creators is provided to noocaptools@gmail.com. CTA for this campaign is the upcoming webinar link: https://offers.hubspot.com/startups/chatgpt-pipeline.
 
 WATCH OUT:
-Internal brand reviews and shifts can cause delays in campaign go-live dates.
+None noted.
 
 OPEN NOW:
-Waiting on brand/client to confirm the exact January go-live date and give final approval to publish.
+Waiting on brand for the confirmed January 2027 go-live date.
 
 ## Deal with [[Duncan]] (Approved, opened 2026-11-20)
-Last brand reply 2026-12-21, our last reply 2026-12-21.
+Last brand reply 2026-12-21, our last reply 2026-12-23.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames

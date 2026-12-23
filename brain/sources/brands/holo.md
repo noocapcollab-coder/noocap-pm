@@ -3,36 +3,24 @@
 Brand. Works with creators: [[Chris]], [[Valeri]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Holo AI / Holo, sponsored short videos and AI tools. They come to us through an agency named Arch Agency.
+WHO: Holo AI / Holo is an AI tool brand. They come to us through Arch Agency.
 
-CONTACTS:
-Anita Dundovic, anitadundovic@arch.agency, Senior Campaign Manager at Arch Agency, signs/copies
-Mateo Beljak, mateobeljak@arch.agency, Campaign Manager at Arch Agency
-Bruna Pejic Dragovic, brunapdragovic@arch.agency, Campaign Manager / team at Arch Agency
-Milda Zvirblyte, milda@tryholo.ai, brand contact for Valeri deal
-collab@chriscordero.net, creator Chris CC
-collab@valchy.ai, creator Valeri CC
-noocapcollab@gmail.com, our email, must be CC'd
+CONTACTS: Anita Dundovic (anitadundovic@arch.agency, Senior Campaign Manager), Mateo Beljak (mateobeljak@arch.agency, Campaign Manager), Bruna Pejic Dragovic (brunapdragovic@arch.agency, Campaign Manager), Milda Zvirblyte (milda@tryholo.ai, brand contact). All emails from us should CC collab@chriscordero.net for Chris and collab@valchy.ai for Valeri. Always reply all.
 
 DEALS:
-Holo AI x Chris | 1x Instagram Reel + 30 days of Partnership Ads usage rights | [amount]USD | Script Sent | Contract signed Nov 17, 2026; script sent Nov 19, 2026.
-Holo x Valeri | Collaboration with 30-day ad usage license | [amount]USD | Paid | Paid Oct 8, 2026.
+Holo AI x Chris | 1x Instagram Reel + 30 days of Partnership Ads usage | [amount]USD | Script Sent | Contract signed, awaiting client script approval
+Holo x Valeri | collaboration | [amount]USD | Paid | Completed
 
-HOW THEY WORK:
-Arch Agency prepares the contract for the influencer to sign.
-Scripts are sent via email for review and client approval.
-Must always click Reply All on emails to keep everyone in the loop.
+HOW THEY WORK: Arch Agency prepares the contract for the influencer to sign. Scripts are reviewed by the client through the agency.
 
-WATCH OUT:
-Do not send pre-signed contracts to Arch Agency; they prepare the contract.
-License tracking issues happened with Valeri where ads ran past the 30-day window; creator declined ad extensions.
+WATCH OUT: Valeri previously flagged expired ad usage running beyond the 30-day limit, and Valeri declined any ad usage extension.
 
 OPEN NOW:
-Holo AI x Chris: Waiting on brand for client script approval.
-Holo x Valeri: Waiting on us to clarify where the active ads were spotted and discuss the ad extension/license option.
+Holo AI x Chris: Waiting on brand for client script approval. Next move is on Bruna / the brand.
+Holo x Valeri: Waiting on us to clarify where the active ads were spotted and discuss the ad extension / license option, though Valeri declined an extension. Next move is on us.
 
 ## Deal with [[Chris]] (Script Sent, opened 2026-11-16)
-Last brand reply 2026-12-22, our last reply 2026-12-21.
+Last brand reply 2026-12-22, our last reply 2026-12-23.
 AGREED:
 Rate: [amount]Deliverables: 1x Instagram Reel
 Usage rights: 30 days of Partnership Ads
@@ -76,7 +64,7 @@ OPEN NOW: Waiting on us: Clarify where the active ads were spotted and discuss t
 
 ## Inbound leads
 - Next Step: Wait for Anita/arch.agency to review the script and reply with feedback. · Last Our Email: 2026-11-23 · Thread Subject: Out of Office Re: Paid Collaboration with Holo AI · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: anitadundovic@arch.agency
-- Deliverables: 1x Instagram Reel + 30 days Partnership Ads usage rights + cross-post to TikTok and YouTube Shorts · Contact Name: Bruna · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-12-21 · Last Brand Email: 2026-12-22 · Thread Subject: Paid Collaboration with Holo AI · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: brunapdragovic@arch.agency
+- Deliverables: 1x Instagram Reel + 30 days Partnership Ads usage rights + cross-post to TikTok and YouTube Shorts · Contact Name: Bruna · Next Step: Handed to noocapcollab: waiting for the brief · Platforms: Instagram, TikTok, YouTube Shorts · Last Our Email: 2026-12-23 · Last Brand Email: 2026-12-22 · Thread Subject: Paid Collaboration with Holo AI · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: brunapdragovic@arch.agency
 - Deliverables: 60–90 second YouTube integration video · Contact Name: Anita · Next Step: No action needed. Brand declined due to low engagement and high CPM. · Platforms: YouTube · Last Our Email: 2026-11-02 · Follow-ups: 2 · Last Brand Email: 2026-11-02 · Thread Subject: Paid Collaboration with Holo AI · Status: Lost · Creator: Lindsay · Type: Paid offer · Brand Email: anitadundovic@arch.agency
 
 ## Decisions from Harsh

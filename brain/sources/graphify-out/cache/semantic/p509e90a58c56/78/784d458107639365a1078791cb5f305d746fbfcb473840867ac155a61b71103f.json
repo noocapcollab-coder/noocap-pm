@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_aiworld_aiworld", "label": "AIWORLD", "file_type": "concept", "source_file": "brands/aiworld.md"}], "edges": [{"source": "brands_aiworld_aiworld", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/aiworld.md"}], "hyperedges": []}

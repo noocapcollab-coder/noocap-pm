@@ -3,35 +3,37 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Zeely AI campaign, coming through the agency Mediacube.
+WHO: Zeely AI product, campaigns handled through agency Mediacube.
 
-CONTACTS: Victoria Ev, victoria@mediacube.io, Mediacube, copied on thread: alilar@mediacube.io, collab@buildroom.ai.
+CONTACTS: Victoria Ev, victoria@mediacube.io, Mediacube, signs as Victoria. CC: alilar@mediacube.io, collab@buildroom.ai.
 
-DEALS: Duncan | one dedicated short-form video integration for Shorts at @duncanrogoff featuring Zeely AI campaign | [amount] remaining | stage Invoiced | invoice sent 2026-11-03. Total deal [amount]first 50% paid 22 Oct 2026 via PayPal.
+DEALS: Duncan, one dedicated short-form video integration for Shorts at @duncanrogoff for Zeely AI campaign, [amount] (remaining 50% of [amount] total), Paid, invoiced through Duncan's Stripe.
 
-HOW THEY WORK: Brief received, draft video delivered and approved, short posted. Invoices for Mediacube must be plain text without QR codes or links as requested by their finance team, including Mediacube Worldwide Ltd details, company info, and payment details.
+HOW THEY WORK: Draft video delivered for brand approval. Invoices for Mediacube must show Mediacube info, creator company info, and payment details as plain text without QR codes or links because their finance team requires it.
 
-WATCH OUT: The transfer confirmation received on Oct 23 was only for the first half of the payment. Stripe still shows the second invoice as sent while the brand claims the second half was sent, so always verify bank/Stripe receipt before confirming payment. Mobbin inquiry regarding long-form versus short-form was declined by the brand as they are only considering long-form videos for now.
+WATCH OUT: Always verify transfer confirmations against actual bank or Stripe deposits before marking invoices paid. Do not accept payment proofs without checking the account.
 
-OPEN NOW: Check bank account and Stripe to see if the second payment of [amount] has arrived, and confirm receipt to Victoria if received.
+OPEN NOW: Brand sent transfer confirmation for the second half of the payment on 2026-12-23. We owe: check bank and Stripe for the payment and update the invoice status.
 
-## Deal with [[Duncan]] (Invoiced, opened 2026-09-28)
-Last brand reply 2026-11-19, our last reply 2026-12-18.
-AGREED: rate [amount]for remaining 50% of fee, deliverables one dedicated short-form video integration for Shorts at @duncanrogoff featuring Zeely AI campaign, usage rights not stated, payment terms 50% remaining balance due upon confirmation, no agreed dates confirmed.
+## Deal with [[Duncan]] (Paid, opened 2026-09-28)
+Last brand reply 2026-12-23, our last reply 2026-12-23.
+AGREED: rate [amount]deliverables one dedicated short-form video integration for Shorts at @duncanrogoff for Zeely AI campaign, usage rights not stated, payment terms 50% remaining balance due upon confirmation, no agreed dates confirmed.
 
 HISTORY:
 2026-10-23 brand first payment transfer confirmation sent.
 2026-10-26 us NOOCAP proposes draft video delivery pending brand approval.
 2026-10-27 us draft video delivered.
-2026-10-30 brand Victoria Ev confirms first payment transfer and indicates waiting for internal brand confirmation before providing feedback.
-2026-11-03 brand Victoria Ev confirms first 50% payment was successful.
-2026-11-13 brand Victoria Ev states the second half of the payment was sent and asks to check it.
-2026-11-17 us Duncan's team replies about short-form collaborations and asks if Mobbin is interested.
-2026-11-17 brand Victoria Ev reacted with an hourglass emoji.
+2026-10-30 brand confirms first payment transfer and indicates waiting for internal brand confirmation before providing feedback.
+2026-11-03 brand confirms first 50% payment was successful.
+2026-11-13 brand states second half of payment was sent and asks to check.
+2026-11-17 us replies about short-form collaborations and asks if Mobbin is interested.
+2026-11-17 brand reacted with an hourglass emoji.
+2026-11-19 brand states they are only considering long-form videos for now for Mobbin.
+2026-12-23 brand attaches transfer confirmation for the second half of the payment.
 
-BILLING: on file with Mediacube (victoria@mediacube.io). Invoice status: first payment received, second payment sent by brand.
+BILLING: company Mediacube, invoice email victoria@mediacube.io, address on file. Invoice status: Stripe invoice final [amount]sent, not yet marked paid in Stripe.
 
-OPEN NOW: Confirm receipt of the second half of the payment and respond to the new message about Mobbin. We owe: check bank account for the second payment, confirm receipt to the brand, and follow up regarding the Mobbin inquiry.
+OPEN NOW: Brand sent transfer confirmation for the second half of the payment. We owe: check bank/Stripe for the payment and update invoice status.
 
 ## Decisions from Harsh
 - 2026-11-17: Brand asked: check bank account for the second payment and confirm receipt to the brand · Harsh answered: is there any new contract in?

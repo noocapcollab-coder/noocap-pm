@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Brand notes that arrive while a video is being edited go to the editor's thread, not only the card
+When: A brand sends script, CTA, on-screen text or recording instructions after the video has gone to an editor (the tracker row is Assigned, Claude running, Manual editing or Editor review)
+Do: Save the notes on the card and post them, as the brand wrote them, in the editor's Discord thread for that video the same run, so the cut follows them
+Never: Never leave late brand instructions only in Brand Notes or the script on the card while the editor is already cutting; the editor does not re-read the card
+Seen 1 time(s). Source: System check.
+## A brand's bio, UTM or tracking link always goes on the card
+When: A brand email gives a bio link, UTM link or tracking link, with rules for it (every platform, not a link tree, keep it N days)
+Do: Copy the link and its rules into the card's Brand Notes word for word, from the brand's own email, even if the reader's summary left it out.
+Never: Never let the bio link live only in the email: the poster and the editor work from the card.
+Seen 1 time(s). Source: Harsh correction.
+## A brand's own video file is never a posted link
+When: Filling Posted Links or writing a posted-links email, and the only link on the card or deal is a Google Drive, Dropbox, Frame.io or f.io file (often the brand's own final file to publish)
+Do: Count only Instagram, TikTok, YouTube, Facebook, X, LinkedIn or Threads post URLs as live links; with none, ask Harsh for the live links and any ad codes the brand asked for
+Never: Put a file-share link in Posted Links or tell the brand the video is now live with a Drive link
+Seen 1 time(s). Source: System check.
 ## An approval that asks for the cover and caption is not cut changes
 When: The brand says the video looks great or is approved and, in the same email, asks us to send the cover and caption for review, maybe with a rule for the cover ("don't show our logo") or a line to add to the caption.
 Do: Treat it as an approval plus an assets ask: the tracker row stays With Brand, the card stays at 9, the caption on the card takes the brand's line and goes back in the reply, and the editor is asked only for a new cover that follows the brand's rule.
@@ -11,7 +26,7 @@ Seen 1 time(s). Source: System check.
 When: A brand approves the video and lists what the post must carry (tag @handle, a CTA, a tracking link in bio, a Story, comment-to-DM automation, a Partnership Ad Code)
 Do: Put the required tag and CTA into the card's Caption that same day, list the other steps (Story, bio link for N days, DM automation, ad code, screenshots to send back) in the Approval Note so the APPROVED alert carries them, and once posted reply with the live links, screenshots and ad code the brand asked for
 Never: Leave a caption without the brand's required tag, post without the Story or bio link, or let the brand be the one to find the missing items on the live post
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## A loop over tracker rows skips rows it has nothing to say about before calling Discord
 When: a heartbeat step reads EDIT TRACKER rows and their Discord threads
 Do: Decide from the row's own fields first (status, dates, freshness) and only open the video thread for rows that can get a message; an old or started row left at Assigned is skipped.
@@ -41,7 +56,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A deal still carries a Posting Hold from an earlier delay and the brand has since approved the video to publish
 Do: Clear the old hold the moment the brand approves publishing, so the card can go live and the team gets no stop alert. On a deal billed per video, keep the memory's BILLING line per video: the earlier video's payment never covers the next one.
 Never: Send a 'Don't post yet' alert from a hold that a later approval already lifted, or write 'paid in full, no balance due' when only the first of several videos was invoiced.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A brand that sends everything to publish has approved the video
 When: The brand's email gives us what to post and when: its own final video file, the caption to use, the cover image, the platforms and the posting days
 Do: Treat it as the video approval: row to To Post with the brand's instructions in Approval Note, card to 10- To Post with POST DATE inside the brand's window, the brand's caption on the card and the brand's file as the video, and the editor gets the APPROVED alert
@@ -81,7 +96,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: The brand writes that its notes are coming ('I'll send you our feedback later today', 'we will give you feedback as soon as possible'), or that a NEW brief is coming later ('quite a few revisions are needed, the brand plans to provide a new brief in late December'), with no notes or link in the email
 Do: Treat it as a brand reply that needs no answer; wait for the real notes, then put the row on Changes and send the fixed changes ack once
 Never: Send 'we've passed your notes to our editor' or put a row on Changes before the notes themselves arrive, and never send that ack a second time the same day
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## An approval with no extra note leaves the Approval Note empty, never "null"
 When: A brand approves a cut and says nothing else (no date, code or version)
 Do: Leave the Approval Note empty, or write what the brand actually said ("approved as is").
@@ -286,4 +301,4 @@ Seen 1 time(s). Source: Rulebook.
 When: A brand sends notes on a cut or a script
 Do: Put the notes on the right video row and send them to the editor (cut) or the script writer (script). Reply to the brand with the fixed acknowledgement from Reply Templates (video_changes_ack / script_changes_ack: thanks, revised cut or script in 1 to 2 working days), every round, on its own. After the editor is done, send the revised-cut email.
 Never: Write an AI reply to change notes (no promises of reshoots, new presenters or 'we'll check with our editor'). The fixed acknowledgement is NOT this: it always goes (Harsh, Nov 26).
-Seen 12 time(s). Source: Rulebook.
+Seen 13 time(s). Source: Rulebook.

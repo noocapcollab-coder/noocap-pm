@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## New brand deal cards must land in the month tab the team is using
+When: A new brand deal card is placed on a creator's board
+Do: Set the card's MONTH to the tab that the creator's cards posting around now already use (Brad: SEPTEMBER)
+Never: Copy the month from an old empty pre-made row, because an old MAY row hides the card from the dashboard
+Seen 1 time(s). Source: Harsh correction.
+## A brief from the same brand contact on another thread belongs to the live deal
+When: A creator's team loops us into a second thread, or the brand starts one, with a brand contact who already has a live deal for that creator
+Do: Add the email to that deal's history and card, and check what the deal already holds (brief, contract route) before writing anything to the brand
+Never: Open a second deal and card, ping the writer again, or ask the brand for a brief or contract they already sent
+Seen 2 time(s). Source: System check.
 ## An email on a deal's own thread belongs to that deal unless it names another one
 When: An agency (one domain, one creator) runs two brands for us and writes in the thread of one of them without naming a brand, e.g. a payment receipt
 Do: File it on the deal whose Thread ID is this email's thread; take money words to the deal with the open or just-paid invoice on that thread; if the email names the other brand, ask Harsh which deal it is

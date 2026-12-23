@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Invoiced
-Last brand reply 2026-12-16, our last reply 2026-12-19.
+Stage: Paid
+Last brand reply 2026-12-16, our last reply 2026-12-23.
 AGREED: Rate: [amount]. Deliverables: Video production, thumbnail/caption, specific title/comment requirements, and tagging. Usage rights: Not specified. Payment terms: Not specified. Agreed dates: Go-live date 2026-12-08.
 
 HISTORY:

@@ -5,33 +5,21 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Valeri]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Holo AI / Holo, sponsored short videos and AI tools. They come to us through an agency named Arch Agency.
+WHO: Holo AI / Holo is an AI tool brand. They come to us through Arch Agency.
 
-CONTACTS:
-Anita Dundovic, anitadundovic@arch.agency, Senior Campaign Manager at Arch Agency, signs/copies
-Mateo Beljak, mateobeljak@arch.agency, Campaign Manager at Arch Agency
-Bruna Pejic Dragovic, brunapdragovic@arch.agency, Campaign Manager / team at Arch Agency
-Milda Zvirblyte, milda@tryholo.ai, brand contact for Valeri deal
-collab@chriscordero.net, creator Chris CC
-collab@valchy.ai, creator Valeri CC
-noocapcollab@gmail.com, our email, must be CC'd
+CONTACTS: Anita Dundovic (anitadundovic@arch.agency, Senior Campaign Manager), Mateo Beljak (mateobeljak@arch.agency, Campaign Manager), Bruna Pejic Dragovic (brunapdragovic@arch.agency, Campaign Manager), Milda Zvirblyte (milda@tryholo.ai, brand contact). All emails from us should CC collab@chriscordero.net for Chris and collab@valchy.ai for Valeri. Always reply all.
 
 DEALS:
-Holo AI x Chris | 1x Instagram Reel + 30 days of Partnership Ads usage rights | [amount]USD | Script Sent | Contract signed Nov 17, 2026; script sent Nov 19, 2026.
-Holo x Valeri | Collaboration with 30-day ad usage license | [amount]USD | Paid | Paid Oct 8, 2026.
+Holo AI x Chris | 1x Instagram Reel + 30 days of Partnership Ads usage | [amount]USD | Script Sent | Contract signed, awaiting client script approval
+Holo x Valeri | collaboration | [amount]USD | Paid | Completed
 
-HOW THEY WORK:
-Arch Agency prepares the contract for the influencer to sign.
-Scripts are sent via email for review and client approval.
-Must always click Reply All on emails to keep everyone in the loop.
+HOW THEY WORK: Arch Agency prepares the contract for the influencer to sign. Scripts are reviewed by the client through the agency.
 
-WATCH OUT:
-Do not send pre-signed contracts to Arch Agency; they prepare the contract.
-License tracking issues happened with Valeri where ads ran past the 30-day window; creator declined ad extensions.
+WATCH OUT: Valeri previously flagged expired ad usage running beyond the 30-day limit, and Valeri declined any ad usage extension.
 
 OPEN NOW:
-Holo AI x Chris: Waiting on brand for client script approval.
-Holo x Valeri: Waiting on us to clarify where the active ads were spotted and discuss the ad extension/license option.
+Holo AI x Chris: Waiting on brand for client script approval. Next move is on Bruna / the brand.
+Holo x Valeri: Waiting on us to clarify where the active ads were spotted and discuss the ad extension / license option, though Valeri declined an extension. Next move is on us.
 
 ## Decisions from Harsh
 - 2026-11-18: Brand asked: Provide billing details to the brand so they can generate the contract · Harsh answered: holo is signed

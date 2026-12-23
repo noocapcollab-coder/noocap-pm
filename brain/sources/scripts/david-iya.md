@@ -15,6 +15,19 @@ So typically people spin up a separate agent per task and try to wire them all t
     CTA:
 And if you want the exact playbooks we use for client work, they're all inside the Claude Code Club, where like 12,000 of us are, so comment "PLAYBOOK" and I'll send you the three prompts plus an invite to the Club.
 
+## 2026-12-23 7 CLAUDE SKILLS TURN 1 SENTENCE INTO 3D ANIMATIONS
+Type: PERSONAL. Creator: [[David Iya]].
+On Scree Text Hook:
+7 CLAUDE SKILLS FOR 3D ANIMATIONS
+    Hook 1:
+I just found seven niche Claude skills that turn one sentence into 3D animations and explainers like these.
+    Hook 2:
+These seven Claude skills each focus on a different kind of animation, and you give any of them a one-line description and get back something you can actually play with.
+    Body:
+So there are really two groups here, and the first is for 3D, where Teardown builds machines you can rotate and Factory builds little assembly lines that show where a process slows down. The second group is more for explaining things, so Anatomy turns a product or even an abstract idea into a blueprint-style breakdown, Tiny Charts does hand-drawn 2D science animations, and another one turns a product into a tidy diagram you can export as video. I think the most interesting one is Anuma, which builds science demos that run on actual physics and adds citations, but I'd still check those sources before you post anything. And if you want the whole setup we use to get millions of views, all the templates and everything are inside the Claude Code Club.
+    CTA:
+ so comment "ANIMATE" and I'll send you all seven links plus an invite to the Club.
+
 ## 2026-12-19 5 FREE GITHUB REPOS TURN CLAUDE INTO MOTION DESIGNER
 Type: PERSONAL. Creator: [[David Iya]].
 Hook 1:
@@ -132,14 +145,3 @@ Claude Code just killed game design, because there's a GitHub repo with like 42,
 So you describe the game you want, something like a city racing game, and a lead agent plans the whole project before handing pieces out to the rest. The art agents typically build it up in layers, starting with the streets and working up to the vehicles and finally your driver, and then the tester agents go looking for bugs before you ever press play, which makes sense because that's usually where solo builds fall apart. I'd probably treat what comes out as a first draft of a game for now, but for a free repo it gets you pretty far.
     CTA:
 So comment "AGENTS" and I'll get you the repo link plus how I'd set it up.
-
-## 2026-12-14 Antropic Fellows Program
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-Anthropic will pay you like [amount]a week to get trained by their own researchers for four months.
-    Hook 2:
-Anthropic runs a four-month program where its own researchers mentor you on real projects and pay you close to [amount] a week while you do it.
-    Body:
-So you don't need a research background for this, although a technical one probably helps, and you're working on real projects with mentors from their team plus around [amount]a month in compute, so it's typically closer to a job than a class. It's open in the US, UK and Canada, remote or from their London and Berkeley offices, and it's called the Anthropic Fellows Program, but I'd check the current terms on their page before you plan around it.
-    CTA:
-So comment "FELLOWS" and I'll get you the application link.

@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## The WhatsApp PM answers like an AI that knows the whole agency, and learns on its own
+When: Any question or instruction on WhatsApp
+Do: Use the strong model, look in every table that could hold the answer (query_data), combine what it finds, and file lasting facts Harsh states into PM MEMORY without being told
+Never: Answer from one narrow lookup or a keyword shortcut, or reply 'none' without widening and checking a second source
+Seen 1 time(s). Source: Harsh correction.
+## Payment questions on WhatsApp get real payment dates, never a bare 'none'
+When: Harsh asks which brand paid on a day or in a range
+Do: Read deals' Paid Date and revenue rows' Payment Received, list brand, creator and amount, and when the day is empty show the latest payments with their dates
+Never: Reply 'No brands paid yesterday' and stop, because US brands often pay overnight and land on our today
+Seen 1 time(s). Source: Harsh correction.
 ## A reel shared on WhatsApp is added once, by one run, into a slot no other reel is using
 When: Pratham shares several reels a few seconds apart, so overlapping bursts reach the PM in parallel runs
 Do: Claim the links in the chat before downloading; only the run whose claim is first handles a link. Take an NA slot by writing the title and link first, read it back, and move to the next slot if another reel is on it. Stay quiet about a reel another run filled minutes ago

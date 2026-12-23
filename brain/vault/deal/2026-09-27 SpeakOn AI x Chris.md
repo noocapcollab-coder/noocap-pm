@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-22, our last reply 2026-12-22.
+Last brand reply 2026-12-23, our last reply 2026-12-22.
 AGREED: Rate [amount]. Deliverables: One vertical short-form video (20-30s, 9:16, 1080 x 1920) for Instagram Reels; optional TikTok and YouTube Shorts; includes split-screen hero shot (0-6s) and hands-on agent demonstration (7s+). Usage rights and payment terms on file.
 
 HISTORY:
@@ -13,13 +13,13 @@ HISTORY:
 2026-12-14 us sent title and thumbnail.
 2026-12-15 brand approved video to publish, provided tracking link and CTA, and requested live links and ad codes.
 2026-12-17 brand followed up asking for updates.
-2026-12-22 brand followed up for live link and ad code.
 2026-12-22 us sent live links and stated ad codes are coming shortly.
 2026-12-22 brand acknowledged update and stated they are waiting for the ad code.
+2026-12-23 brand checked on ad codes for 3 platforms and asked if payment details stay the same for the second payment.
 
 BILLING: Billing details on file. Final [amount]paid via Stripe; no balance is due.
 
-OPEN NOW: We owe: the Instagram and TikTok ad codes.
+OPEN NOW: We owe: the ad codes for the platforms and confirmation regarding payment details for the second payment.
 
 ## Links
 - [[Chris]]

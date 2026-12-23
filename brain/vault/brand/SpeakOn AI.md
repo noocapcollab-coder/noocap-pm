@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: SpeakOn AI is a tech product/brand. They come to us directly.
+WHO: SpeakOn AI (product SpeakON), an AI voice agent tool that integrates with Notion. They come to us directly.
 
-CONTACTS: Cassie writes to us at heduodd@gmail.com representing the brand / NOTTA PTE. LTD. Thread CC is collab@chriscordero.net.
+CONTACTS: Cassie, heduodd@gmail.com, brand contact/agency representative, signs off as Cassie or Chris's Team, must copy collab@chriscordero.net.
 
-DEALS: Chris | One vertical short-form video (20 to 30s, 9:16, 1080 by 1920) for Instagram Reels, optional TikTok and YouTube Shorts, split-screen hero shot (0 to 6s), and hands-on agent demonstration (7s+) | Rate [amount] | Stage Posted | Dates: Posted Dec 2026. Note: Deal is part of a 2-video agreement totaling [amount] ([amount]per video).
+DEALS: Chris | One vertical short-form video (20 to 30s, 9:16, 1080 by 1920) for Instagram Reels, optional TikTok and YouTube Shorts, split-screen hero shot (0 to 6s), hands-on agent demonstration (7s+) | [amount] total for 2 videos ([amount]each) | Posted | First video paid 2026-11-01, second video invoiced upon posting.
 
-HOW THEY WORK: Script approval requires specific visual descriptions (real footage of pressing SpeakON, speaking prompts, readable and editable Notes, Notion syncing, comparison outputs, and confirmation steps). Edits and drafts are reviewed via Frame.io links shared in the email thread. Deliverables include titles and custom thumbnails. Required tracking link and CTA (one-time purchase, no subscription, code thechriscordero for [amount]off, plus mention of Holiday Sale up to [amount]off until Jan 4th) must be included upon posting. Spelling of SpeakON must be strictly observed. Brand requires live links and ad codes (Instagram and TikTok partnership codes) after posting.
+HOW THEY WORK: Brief and script require detailed visual steps including real footage of pressing SpeakON, speaking the prompt, generating a readable and editable Note on the phone, showing results of voice-added details, showing Notion syncing, retrieving onboarding research, comparing with today's note, generating tasks with sources and comparison output visible, and confirming before saving or modifying. Product name SpeakON must be spelled correctly and introduced earlier in the script. Video drafts are reviewed via Frame.io links shared in the email thread. They request title, thumbnail, tracking links (e.g., dada.link/d4amC3), CTAs with discount codes (e.g., thechriscordero for [amount]off, plus Holiday Sale details), live links, and ad codes for all platforms. Billing details: NOTTA PTE. LTD., 9 Raffles Place, #26-01, Republic Plaza, Singapore 048619, contact Cassie. Invoices are raised directly using company details instead of their payment form.
 
-WATCH OUT: Ensure ad codes for Instagram and TikTok are generated and sent promptly after publishing, as the brand follows up specifically for these. Pay close attention to the exact spelling of SpeakON in all text and assets.
+WATCH OUT: Do not use their external payment form; raise invoices using their provided company details (NOTTA PTE. LTD.). Ensure exact spelling of SpeakON. Ensure ad codes are provided promptly upon posting across all requested platforms.
 
-OPEN NOW: We owe: the Instagram and TikTok ad codes. Next move is ours to generate and send the ad codes to Cassie.
+OPEN NOW: We owe the ad codes for the 3 platforms (Instagram, TikTok, YouTube) and confirmation regarding whether the payment details stay the same for the second payment. Cassie owes the next move if she replies, but we must send the ad codes and payment confirmation.
 
 ## Decisions from Harsh
 - 2026-11-16: Brand asked: Send the revised script incorporating the four visual demonstration requirements · Harsh answered: https://higgsfield-ai.notion.site/higgsfield-short-drama-greenscreen ·  · Chris x higgsfield

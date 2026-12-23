@@ -2,6 +2,53 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-23 CLAUDE 5.6 LAUNCHES WITH 3D BUILDS
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+Anthropic just launched Claude over this 5.6 and it beats Fable 5.2 and GPT 6.3 Astra in every head to head.
+    Hook 2:
+4 Claude 5.6 upgrades most people will scroll right past this week.
+    Body:
+First is computer use, so Claude works your screen and solves a jigsaw the old Opus never finished.
+    Second is Sonnet 5.6 on the free plan, which spots far more mistakes buried in long documents.
+    Next, Claude now creates its own images and videos, so you can skip a separate generator tool.
+    And fourth is 3D Builds, so you describe an object and Claude designs it ready to 3D print.
+    One honest catch, 3D Builds is still in beta and only on paid plans.
+    And paid accounts get up to double usage through January 3.
+    CTA:
+Comment upgrade and I'll send you free prompts to try all four.
+
+    Rendered 23 Dec 2026, 03:25 IST by the Milo auto-edit routine
+    Hook used: Hook 2 — Hook 1 has a typo ("Claude over this 5.6") and a big "beats them in every head to head" claim the body never backs up, while Hook 2 sets up exactly the four upgrades the body walks through.
+Length: 32.2 s · transcript check 119/119 words heard (the only differences are whisper writing "4" for "For" and splitting "5.6" into "5 6")
+Stills sheet: Drive
+Beat map:
+    Check before posting: The script's facts (Sonnet 5.6 on the free plan, 3D Builds in beta on paid plans only, double usage through January 3) went in exactly as written and weren't checked by the run, so please confirm them before this goes out. The "a toy rocket" speech bubble and the on-screen counters (FOUND, PRINT %) are illustrations the run added. The older To Film row "CLAUDE OPUS 5.6 VS OPUS 4.5 AI EVOLUTION" was skipped because its page has no script yet.
+
+## 2026-12-23 14 GITHUB REPOS FOR AI AGENT ANIMATION
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+5 free GitHub repos that turn Claude Code into a full animation studio.
+    Hook 2:
+Here are 14 GitHub repos that make your AI agent disgustingly good at animation
+    Body:
+You use each one by giving Claude Code its GitHub link.
+    First is Manim, the library behind those 3Blue1Brown math videos, so Claude can animate equations and graphs.
+    Second is Motion, which makes the buttons and menus on your website move smoothly when someone taps them.
+    Third is Lottie, which runs your After Effects animations inside an app as tiny lightweight files.
+    Next is Motion Canvas, which times your graphics to a voiceover so each visual hits its word.
+    And fifth is Remotion Skills, which teaches Claude to build full videos from code you can tweak.
+    One honest catch, Remotion needs a paid company license once your team goes past three people.
+    CTA:
+Comment studio and I'll send you all five links for free.
+
+    Rendered 23 Dec 2026, 09:31 IST by the Milo auto-edit routine
+    Hook used: Hook 1 — the body walks through exactly five repos, so "5 free GitHub repos" matches what the video delivers, while Hook 2 promises 14.
+Length: 40.0 s · transcript check 139/139 words
+Stills sheet: Drive upload failed
+Beat map:
+    Check before posting: The row title says 14 repos but the script only covers five, so the video follows Hook 1 and says five throughout; you may want to rename the row or the post caption to match. The first voiceover take garbled the line after "3Blue1Brown", so the run re-voiced it with the name written out as "Three Blue One Brown" and the spoken words are otherwise unchanged. The GitHub address typed on the terminal in beat 2 is a generic placeholder (github.com/creator/animation-repo) written by the run, so check you're happy with it. It's worth
+
 ## 2026-12-21 CLAUDE = PAID ADS MACHINE
 Type: PERSONAL. Creator: [[AI Learns]].
 Hook 1:
@@ -281,42 +328,3 @@ Hook used: Hook 1 — it's marked best on the page, it reads cleanly and the bod
 Length: 28.0 s · transcript check 113/116 words exact; the other three are whisper spelling quirks ("assistance", "Open Jarvis", "Come and" for "Comment") that a clip-level check heard correctly, plus "a local AI model", which the voice says softly enough that small.en hears "the" while medium.en hears "a".
 Beat map:
     Check before posting: The on-screen command was written by the run (git clone github.com/open-jarvis/OpenJarvis && ./inst
-
-## 2026-11-11 CLAUDE AI VIDEO EDITOR
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1: 
-    Everyone is editing videos with Claude now, but most people lock the setup behind a course. Give me 60 seconds and I will show you the whole thing. 
-    Hook 2: 
-    Forget paying an editor for every reel, because 3 prompts turn Claude into one.
-
-#### Body:
-    Open Claude Code in the desktop app, because the browser can’t touch your files, and point it at your clips folder.
-    Then paste the first prompt, which installs five free editing tools like FFmpeg for cutting and Whisper for captions. [Prompt 1 on screen]
-    The second prompt teaches Claude your style from three to five reels you love, without copying them. [Prompt 2 on screen]
-    The third prompt cuts the silent gaps from your raw clip, then adds captions and music. [Prompt 3 on screen]
-    If a cut feels wrong, just say it in plain words and it redoes it.
-    That is the full workflow, from an empty folder to a finished reel.
-
-#### CTA: 
-Comment editor and I will send you all three prompts.
-
-    Rendered 7 Nov 2026, 16:13 IST, by the Milo auto-edit routine
-Video: NOT IN DRIVE YET. The reel rendered and passed QA, but this session's Drive connector refuses uploads over about 3.1 MB and the delivery file is 6.6 MB. The finished file sits in the routine's session outputs, so someone from Ops needs to drop it into the Edited Video folder by hand. The stills sheet did upload: stills sheet
-Hook used: Hook 1. It's clear and grammatical, and the body really does walk through the whole setup. Hook 2 was fine too, so the default rule picked Hook 1.
-Length: 43.9 s · transcript check 139/139 words
-Beat map:
-    Check before posting: The run wrote all three on-screen prompts itself because the page has no prompt text, so please check them. Prompt 1 reads "Install the five free editing tools I need, like FF
-
-## 2026-11-04 744B MODEL ON LAPTOP
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1:
-1 free tool that feels illegal to know: a giant AI running on your laptop.
-    Hook 2:
-Someone open-sourced a tool that runs a huge AI offline, so you skip the subscription.
-    Body:
-It's called Colibri, and it runs an AI with 744 billion parameters, meaning a huge model, with no graphics card.
-It keeps about 10 gigs in RAM and reads the rest off your drive as needed, which is how it fits.
-After setup, it works offline and plugs into your own apps like ChatGPT would, so there's no monthly bill.
-One honest catch: replies are slow, and you need 16 gigs of RAM plus 400-plus gigs free.
-    CTA:
-Comment offline and I'll send you the repo plus the full setup steps for free.

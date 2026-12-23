@@ -3,4 +3,4 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Next Step: Wait for brand's response to our rate card/packages (or send rate card if not yet sent) · Last Our Email: 2026-12-22 · Thread Subject: Collaboration Opportunity with Covey AI · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: collab@automateaiconsulting.com
+- Deliverables: 1 dedicated long-form YouTube video · Contact Name: Sissi · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-12-22 · Last Brand Email: 2026-12-23 · Thread Subject: Collaboration Opportunity with Covey AI · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: sissizhu0627@gmail.com

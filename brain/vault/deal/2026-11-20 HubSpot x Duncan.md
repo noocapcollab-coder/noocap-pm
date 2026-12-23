@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Approved
-Last brand reply 2026-12-21, our last reply 2026-12-21.
+Last brand reply 2026-12-21, our last reply 2026-12-23.
 AGREED:
 Rate: [amount]USD ([amount]dedicated sponsored video + [amount]for two Instagram Story frames)
 Deliverables: one dedicated sponsored video plus two Instagram Story frames

@@ -2,6 +2,36 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Invoice check: compare YouTube links by video id, and trust a company the brand already paid an invoice to
+When: The invoice guard checks posted links and the billed-to company
+Do: Match YouTube watch links by their v= id; accept the billed-to company when an earlier invoice to it on the same deal was paid
+Never: Block an invoice because every youtube.com/watch link looks like the same post, or because the company details email is older than the transcript
+Seen 1 time(s). Source: Harsh correction.
+## Multi-video deals: each video's invoice goes out once it posts
+When: A deal covers several videos paid one by one and the next video goes live
+Do: Keep Final Rate as the whole fee (2 × [amount]= [amount]) and invoice what is still owed once the next video posts; put anything that must go with it (ad codes) in Send With Invoice so it's one email
+Never: Treat a paid first invoice as the whole deal, or send the ad codes and the invoice as two separate emails when Harsh wants one
+Seen 1 time(s). Source: Harsh correction.
+## Every reminder is decided from the whole conversation, not from the deal's fields
+When: The PM writes a payment reminder
+Do: Read the whole thread first and write what fits where the payment really stands; when the check finds the reminder contradicts the thread, rewrite it with those findings and check it again
+Never: Send a reminder the check flagged just because 'reminders always go', or log the finding and send anyway
+Seen 1 time(s). Source: Harsh correction.
+## A payment that went to a wrong account is chased as a recall, not as unpaid
+When: The brand paid but the money went to a wrong account (our wrong bank details) and is being recalled or refunded
+Do: Thank them for helping with the recall, ask for an update on it, and say we're ready for the payment to the correct details once it's back
+Never: Send a plain 'when can we expect the payment to land' reminder, as if they never paid
+Seen 1 time(s). Source: Harsh correction.
+## Unpaid invoices get chased at least every 5 days, by name
+When: An invoice is still unpaid after the first reminders
+Do: Chase every 5 days at most until the money lands, and greet the contact by name (Hi Rich)
+Never: Let the gap grow to 9 days on an overdue invoice, or open with Hi there when we know the contact's name
+Seen 1 time(s). Source: Harsh correction.
+## No payment nudge while the brand's payment waits on our own edits
+When: The brand said it will pay once we make changes to the live post (title, pinned comment, tag, link) and nobody on our side has confirmed those changes are live
+Do: Get the changes confirmed live, then send one email saying they are done; the payment question can ride on that email
+Never: Never send a follow-up or check-in that only asks about the payment, and never say all the edits are complete unless someone on our side confirmed each one
+Seen 1 time(s). Source: System check.
 ## Long payment terms never mean silence after we send or re-send an invoice
 When: The brand's terms put the due date weeks away (net 45 after approval) and we've just sent or re-sent the invoice
 Do: Three days after our send with no answer, send one light check-in: did it reach you, is it approved and in line for payment by the due date. Real reminders start once the due date passes.

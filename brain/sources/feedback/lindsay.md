@@ -2,20 +2,20 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-22 CapCut × Lindsay (3)
-Brand: [[CapCut]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 2.
+## 2026-12-23 CapCut × Lindsay (3)
+Brand: [[CapCut]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 3.
 Hi Lindsay's Team,
-Thanks for following up! Our creative team has just finished reviewing the revised third video. Please see the feedback below:
+Thank you for sharing the updated video!
+Our creative team has reviewed it and provided one more adjustment:
 1.
-*16s:* After explaining the first cut, please briefly show the result of the first generation. 2.
-*19s:* After entering the prompt for the second modification, please also show the updated result. 3.
-*31–35s:* Please replace the circled section with the following reference:
+*At 12s:* Please re-record this frame. The brand updated its latest requirements this afternoon, so we no longer need to show Work Mode. Please switch to *Codex Mode* instead. 2.
+*From 12–15s:* For the material upload demonstration, please show the process directly on the Codex Mode page. There's no need to mention Codex Mode in the voiceover.
 [screenshot 1]
-Since the video contains Christmas-related content, *it must be published by December 24*. We're on a very tight timeline, so please prioritize these revisions and send us the updated version as soon as possible.
-Thank you so much for your cooperation!
-Best regards,
+Please make these adjustments and send us the revised video as soon as possible, as we're working with a tight timeline.
+Thank you for your quick cooperation!
+Best,
 Sophie
-noocap collab 于2026年12月22日周二 16:45写道：
+noocap collab 于2026年12月23日周三 13:47写道：
 
 ## 2026-12-18 Luma AI × Lindsay #2
 Brand: [[Luma AI]]. Creator: [[Lindsay]]. Editor: PRATEEK. Revisions: 0.

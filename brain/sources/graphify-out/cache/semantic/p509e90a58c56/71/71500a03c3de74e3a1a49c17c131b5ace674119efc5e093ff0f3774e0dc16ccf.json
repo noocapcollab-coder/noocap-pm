@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_covey_covey_ai", "label": "Covey AI", "file_type": "concept", "source_file": "brands/covey.md"}], "edges": [{"source": "brands_covey_covey_ai", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/covey.md"}], "hyperedges": []}

@@ -1,8 +1,8 @@
 ---
 type: deal
 ---
-Stage: Script Approved
-Last brand reply 2026-12-16, our last reply 2026-12-16.
+Stage: Submitted
+Last brand reply 2026-12-23, our last reply 2026-12-23.
 AGREED: Rate [amount]; deliverables one Instagram Reel; payment terms Net 3-5 days after publication and ad code provision upon receipt of invoice; go-live December 28, 2026.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: not yet
 
-OPEN NOW: Film and edit for the December 28 go-live. Nothing pending by email.
+OPEN NOW: Waiting on brand: review the video
 
 ## Links
 - [[Chris]]

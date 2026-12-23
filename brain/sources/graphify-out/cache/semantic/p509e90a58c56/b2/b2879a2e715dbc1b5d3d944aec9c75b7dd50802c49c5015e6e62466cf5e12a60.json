@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_quackle_quackle", "label": "quackle", "file_type": "concept", "source_file": "brands/quackle.md"}], "edges": [{"source": "brands_quackle_quackle", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/quackle.md"}], "hyperedges": []}

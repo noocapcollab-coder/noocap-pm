@@ -3,44 +3,43 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Dreamina is an AI video generation tool. We work with them through an agency called Katlas Media (outreach@katlasmedia.com) and another entity called ViralVibe LLC (jenny@viralvibe.llc).
+WHO: Dreamina is an AI video generation tool. They work with us both directly and through agencies, specifically ViralVibe LLC and Katlas Media Limited.
 
-CONTACTS: Kepan (outreach@katlasmedia.com) represents Katlas Media; Jenny Guo (jenny@viralvibe.llc) represents ViralVibe LLC. Camila, Charlotte, and Emma (all @viralvibe.llc) are also CCed on ViralVibe threads. Siyu and Silvia (all @katlasmedia.com) are CCed on Katlas threads.
+CONTACTS: Jenny Guo writes from jenny@viralvibe.llc as BD for ViralVibe LLC, with CC to collab@chriscordero.net, camila@viralvibe.llc, charlotte@viralvibe.llc, and emma@viralvibe.llc. Kepan writes from outreach@katlasmedia.com for Katlas Media, with CC to siyu@katlasmedia.com and silvia@katlasmedia.com. Xinyue Wei is contact at Katlas Media.
 
 DEALS:
-Dreamina x Chris: [amount], 1 reel plus 7-day bio link and 1-month ad code, Invoiced, Dec 22 2026.
-Dreamina x Chris: [amount], 1 video posted on Instagram (Unlimited Seedance campaign), Invoiced, Dec 11 2026.
+Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Invoiced | Published Nov 18, 2026
+Dreamina x Chris | 1 video posted on Instagram (Unlimited Seedance campaign) | [amount] | Invoiced | Published Dec 11, 2026
+Dreamina x Chris | Pre-made videos (7-day one link for DMChat), 60-day ad code | [amount] | Paid | Published Oct 2026, Paid Nov 28, 2026
 
-HOW THEY WORK: 
-Katlas Media: Briefs are provided via Feishu links (passwords required). No script is required; once confirmed, we film based on the brief and submit a draft. Logo adjustments (Dreamina AI / ∞ CREDITS UNLIMITED) must be displayed in the top right for 5 seconds at the start and end without distortion. White borders must be removed from logos. Tracking links and specific hashtags (#Dreamina #DreaminaCanvas #Seedance #DreaminaPartner) are mandatory. 
-ViralVibe LLC: Requires invoices to include the publishing date, account link, and post link. 
+HOW THEY WORK: For Katlas Media campaigns, no script is needed; Chris films from the brief and sends the cut for review before publishing. The Katlas briefing link is https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8 with password 023Kdreamina. Required hashtags for Seedance: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner. For ViralVibe, PayPal invoices must be sent to finance@influxtalents.com with CC to samantha@influxtalents.com, specific item name, amount, no due date, and exact terms and conditions stating deliverables and publication link.
 
-WATCH OUT:
-Do not include TikTok content if the brief specifies Instagram only. Invoices may be rejected if they are missing mandatory details such as the specific publishing date, account, and link. ViralVibe LLC has been difficult regarding payment methods, specifically rejecting bank transfers despite previous agreements.
+WATCH OUT: Do not use arbitrary due dates on ViralVibe PayPal invoices; set them to no due date. Ensure all compliance requirements and exact text requested by ViralVibe are included in the PayPal invoice to avoid rejection. Do not send bank transfer requests for ViralVibe as their US entity does not do bank transfers.
 
-OPEN NOW:
-Waiting on ViralVibe LLC: To respond regarding PayPal/Wise payment instructions for the [amount]invoice.
-Waiting on Katlas Media: Payment of the [amount]invoice for the Unlimited Seedance campaign.
+OPEN NOW: For the ViralVibe deal, we owe the PayPal invoice per brand instructions and a signed payment agreement to Jenny Guo. For the Katlas Media Unlimited Seedance deal, we are waiting on the brand to process the [amount] invoice.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-11)
-Last brand reply 2026-12-22, our last reply 2026-12-22.
+Last brand reply 2026-12-23, our last reply 2026-12-23.
 AGREED: Rate: [amount]. Deliverables: 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team). Usage rights: None stated. Payment terms: Net 7 after delivery and publication on Instagram. Agreed dates: None stated.
 
 HISTORY:
-2026-11-27 us provided company contract details and requested brand billing details.
+2026-11-27 us requested brand billing details.
 2026-12-02 brand stated contracting entity is ViralVibe LLC and asked about PayPal.
-2026-12-03 us asked for Stripe or direct bank transfer, and brand replied they can use Wise or direct bank transfer.
-2026-12-06 us confirmed company account, provided the video link, and sent the [amount]invoice to ViralVibe LLC.
-2026-12-06 brand stated US entity does not do bank transfers and asked for PayPal or an alternative billing entity.
-2026-12-08 us requested alternative billing entity details to reissue the invoice.
+2026-12-03 us asked for Stripe or bank transfer; brand replied they can use Wise or bank transfer.
+2026-12-06 us sent the [amount]invoice to ViralVibe LLC with the video link.
+2026-12-06 brand stated US entity does not do bank transfers and requested PayPal or an alternative entity.
+2026-12-08 us asked for alternative billing entity details.
 2026-12-10 us followed up on the pending invoice.
 2026-12-14 brand sent invoice requirements and ViralVibe LLC billing details.
-2026-12-21 brand asked for the reissued invoice as soon as possible to proceed with payment.
-2026-12-22 us sent updated invoice INV-019 with all requested compliance details and payment link.
+2026-12-21 brand requested the invoice to proceed with payment.
+2026-12-22 us sent updated invoice INV-019 with requested compliance details.
+2026-12-22 brand asked if PayPal would work and offered payment instructions.
+2026-12-23 us provided PayPal details and asked for payment confirmation.
+2026-12-23 brand sent instructions for issuing a PayPal invoice to InfluxTalents Co., Limited and requested a signed payment agreement.
 
 BILLING: Brand gave billing details for ViralVibe LLC (30 N Gould St Ste R, Sheridan, WY 82801, invoice email jenny@viralvibe.llc). Invoice status: extra [amount]sent.
 
-OPEN NOW: Waiting on brand: to respond about PayPal or proceed with payment.
+OPEN NOW: We owe: PayPal invoice per brand instructions and signed payment agreement.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-08)
 Last brand reply 2026-12-21, our last reply 2026-12-21.
