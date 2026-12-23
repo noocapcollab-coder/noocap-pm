@@ -5095,3 +5095,16 @@ test('a brand saying feedback has not come yet never settles a reader split as n
   assert.equal(V.feedbackPointerSplit({ event: 'script_changes' }, { agree: false, rightEvent: 'brand_reply' }, 'script', t), null);
   assert.equal(V.pointsToFeedback('Please check the feedback here: https://docs.google.com/document/d/abc'), true);
 });
+
+// ZeroPulp x Duncan, Dec 22 (morning check Dec 23, rule 117): an email in a paused duplicate's thread goes to the live deal
+test('an email on a paused duplicate deal\'s thread goes to the live deal with the same contact', async () => {
+  const { threadDeal, matchDealIndex } = await import('../lib/inbox.js');
+  const live = { brand: 'ZeroPulp', creator: 'Duncan', stage: 'Brief Received', brandEmail: 'mark@zeropulp.ai', threadId: 'aaa', paused: false };
+  const dup = { brand: 'ZeroPulp', creator: 'Duncan', stage: 'Inbound', brandEmail: 'mark@zeropulp.ai', threadId: 'bbb', paused: true };
+  const other = { brand: 'Fotor', creator: 'Duncan', stage: 'Posted', brandEmail: 'zoey@fotor.com', threadId: 'ccc', paused: false };
+  const deals = [live, dup, other];
+  assert.equal(threadDeal(deals, { threadId: 'bbb', text: 'brief attached' }), live);
+  assert.equal(matchDealIndex(deals, { threadId: 'bbb' }, { brand: 'ZeroPulp' }), 0);
+  // a paused deal with no live twin keeps its own thread
+  assert.equal(threadDeal([dup, other], { threadId: 'bbb' }), dup);
+});
