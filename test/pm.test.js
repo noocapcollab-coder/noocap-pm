@@ -5125,3 +5125,15 @@ test('brand notes go to the editor while the video is in edit (Renoise x Chris, 
   for (const s of ['Assigned', 'Claude running', 'Manual editing', 'Editor review']) assert.equal(notesGoToEditorDec23(s), true, s);
   for (const s of ['Changes', 'In Review', 'Send to Brand', 'With Brand', 'To Post', 'Posted', '', null]) assert.equal(notesGoToEditorDec23(s), false, String(s));
 });
+
+// System check Dec 23 night (rule 115 repeated, Dreamina x Chris): Jenny asked for a PayPal invoice, Chris has only a
+// bank on file, and the draft said "Chris doesn't take PayPal" with bank details. A missing asked method goes to Harsh.
+test('a payment method the brand asked for that is not on file is never declined for the creator', async () => {
+  const { pickDetails, askedMethodMissing, asksOtherPayment } = await import('../lib/invoiceguard.js');
+  const row = { 'Account Holder Name': 'Christopher Allen', 'Bank Name': 'Middlesex Federal Savings', 'Account Number / IBAN': '102338317' };
+  const want = asksOtherPayment('Here are the instructions for issuing the PayPal invoice. Login to your PayPal account and send an invoice.');
+  assert.equal(want, 'PayPal');
+  const pick = pickDetails(row, want);
+  assert.equal(askedMethodMissing(pick), true);
+  assert.equal(askedMethodMissing(pickDetails({ ...row, 'PayPal Email': 'contact@chriscordero.net' }, 'PayPal')), false);
+});
