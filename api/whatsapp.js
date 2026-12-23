@@ -7,8 +7,6 @@ import {
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
 import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
-import { addedQuestion, rangeFor, formatAdded, reelsAdded } from '../lib/reelstats.js';
-import { paidQuestion, paymentsIn, formatPaid } from '../lib/paidstats.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -118,22 +116,6 @@ async function readBurst(person, mine) {
   } catch (e) { console.error('WhatsApp burst', e.message); return {}; }
 }
 
-async function onAddedQuestion(st, text) {
-  const today = new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
-  const r = rangeFor(text, today);
-  const creator = creatorIn(text);
-  // Both kinds always, each counted and listed on its own, even when only carousels or videos were asked about (Dec 23)
-  const s = await reelsAdded({ from: r.from, to: r.to, creator: creator || undefined });
-  await say(st, formatAdded(s, `${r.label}${creator ? ` for ${creator}` : ''}`));
-}
-// "Which brand paid yesterday?" answered from Paid Date + Payment Received, never "none" without the latest payments (Dec 23)
-async function onPaidQuestion(st, text) {
-  const today = new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
-  const r = rangeFor(text, today);
-  const creator = creatorIn(text);
-  const s = await paymentsIn({ from: r.from, to: r.to, creator: creator || undefined });
-  await say(st, formatPaid(s, `${r.label}${creator ? ` for ${creator}` : ''}`));
-}
 const say = async (st, text) => { await sendText(st.person.number, text); st.messages.push({ role: 'assistant', content: text, meta: 'wa', at: new Date().toISOString() }); };
 
 // The message is fully handled (answered, handed to a newer message in its burst, or ignored): stop its "typing…"
@@ -236,8 +218,6 @@ async function handleOne(m) {
       else await confirmAnswer(st, ask, text, file);
     }
     // "How many videos did we add today / for Lindsay this week" is counted, never read off the posting schedule (Harsh, Dec 22)
-    else if (!file && !quoted && text && paidQuestion(text)) await onPaidQuestion(st, text);
-    else if (!file && !quoted && text && addedQuestion(text)) await onAddedQuestion(st, text);
     else if (!file && !quoted && !replyTo && onlyCreator(text) && !['contract-ask', 'edit-ask', 'info-ask'].includes([...st.messages].reverse().find((x) => x.role === 'assistant')?.meta)) await onReelCreator(st, onlyCreator(text));
     // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
     else if (!file && !quoted && isBareLink(text)) await onBareLink(st, text)
@@ -470,6 +450,13 @@ async function onText(st, text, quotedText = '') {
     await sendText(st.person.number, reply);
   }
   st.messages.push({ role: 'assistant', content: reply, meta: r.data.meta || 'wa', at: new Date().toISOString(), ...(pending.length ? { pending } : {}) });
+  // Learns on its own from what was said, like Claude's memory (Harsh, Dec 23); skipped when it already saved a memory
+  if (!(r.data.tools_used || []).some((x) => /remember|forget|save_lesson/.test(x))) {
+    try {
+      const earlier = st.messages.slice(-8, -2).filter((x) => x.role === 'user' || x.role === 'assistant').map((x) => `${x.role === 'user' ? 'Person' : 'PM'}: ${String(x.content || '').slice(0, 400)}`).join('\n');
+      await (await import('../lib/autolearn.js')).learnFrom({ said: text, reply, earlier });
+    } catch (e) { console.error('auto-learn', e.message); }
+  }
 }
 
 // Change a draft from WhatsApp: a short instruction is applied by the PM, a full pasted email replaces the body.
