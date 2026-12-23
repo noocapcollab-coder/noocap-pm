@@ -22,3 +22,11 @@ test('a next-video invoice is first in the invoicing queue', async () => {
   const other = { id: 'a', stage: 'Posted', invoiceRequested: true, postedLinks: '', finalRate: 500 };
   assert.equal(invoiceOrder([other, ready])[0].id, 'b');
 });
+
+test('YouTube watch links are told apart and a paid earlier invoice proves the billed-to company', async () => {
+  const { postKey, invoiceProblems } = await import('../lib/invoiceguard.js');
+  assert.notEqual(postKey('https://www.youtube.com/watch?v=-jS--UhpXes'), postKey('https://www.youtube.com/watch?v=abc123'));
+  assert.equal(postKey('https://www.instagram.com/reel/DhDDCbJFtgl/?igsh=x'), 'https://www.instagram.com/reel/DhDDCbJFtgl');
+  const p = invoiceProblems({ deal: { finalRate: 1900 }, bill: { company_name: 'NOTTA PTE. LTD.' }, amount: 950, pct: 50, convo: '📨 2026-12-22 · brand (Cassie) · x\nHi', paidBefore: true });
+  assert.ok(p.find((x) => x.k === 'billing-source').ok);
+});
