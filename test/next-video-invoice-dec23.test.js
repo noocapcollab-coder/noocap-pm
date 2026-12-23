@@ -30,3 +30,9 @@ test('YouTube watch links are told apart and a paid earlier invoice proves the b
   const p = invoiceProblems({ deal: { finalRate: 1900 }, bill: { company_name: 'NOTTA PTE. LTD.' }, amount: 950, pct: 50, convo: '📨 2026-12-22 · brand (Cassie) · x\nHi', paidBefore: true });
   assert.ok(p.find((x) => x.k === 'billing-source').ok);
 });
+
+test('an invoice number Stripe already holds moves to the next one', async () => {
+  const { bumpNumber } = await import('../lib/invoicing.js');
+  assert.equal(bumpNumber('INV-022'), 'INV-023');
+  assert.equal(bumpNumber('10000000016'), '10000000017');
+});
