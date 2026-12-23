@@ -5116,3 +5116,11 @@ test('posting-hold check-in skips live videos and payment holds that wait on our
   assert.equal(holdCheckinFits({ stage: 'Approved' }, 'Payment held pending: pinned comment and tag'), false);
   assert.equal(holdCheckinFits({ stage: 'Approved' }, 'Brand asked not to publish until their launch on Jan 5'), true);
 });
+
+// Renoise x Chris, Dec 23 (afternoon system check): brand notes that arrive while the video is being edited reach the
+// editor's thread, not only the card. Changes / review / approval stages have their own alerts.
+import { notesGoToEditor as notesGoToEditorDec23 } from '../lib/inbox.js';
+test('brand notes go to the editor while the video is in edit (Renoise x Chris, Dec 23)', () => {
+  for (const s of ['Assigned', 'Claude running', 'Manual editing', 'Editor review']) assert.equal(notesGoToEditorDec23(s), true, s);
+  for (const s of ['Changes', 'In Review', 'Send to Brand', 'With Brand', 'To Post', 'Posted', '', null]) assert.equal(notesGoToEditorDec23(s), false, String(s));
+});
