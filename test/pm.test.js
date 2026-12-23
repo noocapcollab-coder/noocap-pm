@@ -5108,3 +5108,11 @@ test('an email on a paused duplicate deal\'s thread goes to the live deal with t
   // a paused deal with no live twin keeps its own thread
   assert.equal(threadDeal([dup, other], { threadId: 'bbb' }), dup);
 });
+
+// Riverside x Duncan, Dec 22 (morning check Dec 23): no posting-hold check-in once live or when the hold is on our edits
+test('posting-hold check-in skips live videos and payment holds that wait on our edits', async () => {
+  const { holdCheckinFits } = await import('../lib/heartbeat.js');
+  assert.equal(holdCheckinFits({ stage: 'Invoiced' }, "Payment held pending: (1) title change removing 'Riverside', (2) pinned comment"), false);
+  assert.equal(holdCheckinFits({ stage: 'Approved' }, 'Payment held pending: pinned comment and tag'), false);
+  assert.equal(holdCheckinFits({ stage: 'Approved' }, 'Brand asked not to publish until their launch on Jan 5'), true);
+});
