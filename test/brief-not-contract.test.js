@@ -19,3 +19,8 @@ test('a real contract email still counts', () => {
   assert.ok(contractIn(email));
   assert.ok(contractIn({ text: 'Here is the brief and the contract', attachments: [pdf('Influencer Agreement.pdf')] }));
 });
+// ZeroPulp x Duncan, Dec 22 (morning check Dec 23): a brief PDF with "contracts run through Upfluence" is no contract
+test('a brief-named PDF whose email says the contract runs through a platform is no contract', () => {
+  const email = { text: 'Hi team, attached is the official creative brief. As noted, contracts, approvals and payments all run through Upfluence. Looking forward to it!', attachments: [pdf('ZeroPulp.ai_creator_brief.pdf')] };
+  assert.equal(contractIn(email), null);
+});
