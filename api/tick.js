@@ -576,11 +576,16 @@ export default async function handler(req, res) {
   // A manual call with ?brief=now still works.
   if (!fromCron && process.env.HEARTBEAT_SOURCE === 'vercel' && req.query?.brief !== 'now') return res.status(200).json({ skipped: 'heartbeat runs from Vercel now' });
   try {
-    const report = await withRun('Heartbeat', `Heartbeat ${new Date(Date.now() + 5.5 * 36e5).toISOString().slice(11, 16)} IST`, () => {
+    // Two crons share this file (Dec 24 audit): the plain one runs the editors, sends and deal emails, ?part=after runs
+    // the briefs, invoices, money and leads 5 minutes later. ?brief=now still runs both. The second one has its own Job
+    // name, because the deal loop and the watchdog read the newest 'Heartbeat' row.
+    const part = req.query?.brief === 'now' ? 'all' : req.query?.part === 'after' ? 'after' : 'deals';
+    const job = part === 'after' ? 'Money and leads' : 'Heartbeat';
+    const report = await withRun(job, `${job} ${new Date(Date.now() + 5.5 * 36e5).toISOString().slice(11, 16)} IST`, () => {
       // If something still hangs, stop at 250s and finish the run with what got done and where it stuck
       const report = { drafts: [], handed_to_harsh: [], brief: null, errors: [], steps: [] };
       return Promise.race([
-        runHeartbeat({ force: req.query?.brief === 'now', report }),
+        runHeartbeat({ force: req.query?.brief === 'now', report, part }),
         new Promise((done) => setTimeout(() => { report.errors.push(`Stopped after ${HARD_STOP_MS / 1000}s, stuck on: ${report.now || 'reading brand deals'}`); done(report); }, HARD_STOP_MS)),
       ]);
     }, { summarize: heartbeatSummary, trigger: fromCron ? 'Vercel' : 'n8n' });

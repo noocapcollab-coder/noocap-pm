@@ -77,12 +77,13 @@ export default async function handler(req, res) {
   const incoming = [];
   for (const e of payload.entry || []) for (const ch of e.changes || []) for (const m of ch.value?.messages || []) incoming.push(m);
   if (!incoming.length) return res.status(200).end(); // delivery / read receipts
+  const { rememberWaba } = await import('../lib/whatsapp.js');
 
   // Side by side, so messages that arrive in one delivery can see each other and be read as one (readBurst)
   // A run that is cut off by the time limit used to leave the message with no answer at all (Higgsfield × Chris,
   // Nov 16, 12:15: timed out after 60 s, Harsh got nothing). The limit is now 300 s, and a message still running
   // near the limit tells Harsh it didn't finish instead of going quiet.
-  const work = async () => { await Promise.all(incoming.map((m) => withDeadline(m, handleMessage(m)).catch((err) => console.error('WhatsApp message failed', err.message)))); };
+  const work = async () => { rememberWaba(payload).catch((e) => console.error('WhatsApp account id', e.message)); await Promise.all(incoming.map((m) => withDeadline(m, handleMessage(m)).catch((err) => console.error('WhatsApp message failed', err.message)))); };
   const inline = await later(work);
   if (inline) await work();
   return res.status(200).end();

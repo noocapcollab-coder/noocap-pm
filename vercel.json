@@ -61,6 +61,10 @@
       "schedule": "4,14,24,34,44,54 * * * *"
     },
     {
+      "path": "/api/tick?part=after",
+      "schedule": "9,19,29,39,49,59 * * * *"
+    },
+    {
       "path": "/api/boards",
       "schedule": "* * * * *"
     },
