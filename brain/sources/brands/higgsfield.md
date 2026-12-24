@@ -19,7 +19,7 @@ HOW THEY WORK: Briefs are received via WhatsApp or email. Content involves short
 
 WATCH OUT: Campaigns managed by AIFY MEDIA are handled separately from Higgsfield directly. Brand will not provide introductions to AIFY MEDIA since they are an entirely separate agency. Portal submissions may affect payment eligibility. Do not confuse misfiled payment receipts from other brands such as Tripo 3D.
 
-OPEN NOW: Rudraksh needs to finish the script for the Lindsay WhatsApp deals. Rudraksh needs to write the script for the Chris deals. For the ChatGPT and Wan 3.0 campaign, we plan to reach out directly to AIFY MEDIA since the brand declined to introduce us.
+OPEN NOW: The script writer needs to finish the script for the Lindsay WhatsApp deals. The script writer needs to write the script for the Chris deals. For the ChatGPT and Wan 3.0 campaign, we plan to reach out directly to AIFY MEDIA since the brand declined to introduce us.
 
 ## Deal with [[Lindsay]] (Posted, opened 2026-11-30)
 Last brand reply none, our last reply none.
@@ -30,7 +30,7 @@ HISTORY:
 
 BILLING: Not known yet. Invoice status: not yet.
 
-OPEN NOW: We owe: Rudraksh to finish the script as per the deal notes.
+OPEN NOW: We owe: The script writer to finish the script as per the deal notes.
 
 ## Deal with [[Lindsay]] (Posted, opened 2026-11-18)
 Last brand reply none, our last reply none.
@@ -43,13 +43,13 @@ Agreed dates: not known yet.
 
 HISTORY:
 2026-11-19 us: Filed brief for Higgsfield and Lindsay.
-2026-11-19 us: Rudraksh notified to begin script.
+2026-11-19 us: The script writer notified to begin script.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Script draft from Rudraksh.
+We owe: Script draft from the script writer.
 
 ## Deal with [[Chris]] (Posted, opened 2026-11-16)
 Last brand reply none, our last reply none.
@@ -68,7 +68,7 @@ BILLING:
 not yet
 
 OPEN NOW:
-We owe: Rudraksh writing the script
+We owe: The script writer writing the script
 
 ## Deal with [[Chris]] (Posted, opened 2026-11-09)
 Last brand reply none, our last reply none.
@@ -79,7 +79,7 @@ HISTORY:
 
 BILLING: not known yet
 
-OPEN NOW: We owe: Rudraksh to write the script
+OPEN NOW: We owe: The script writer to write the script
 
 ## Deal with [[Lindsay]] (Posted, opened 2026-10-16)
 Last brand reply 2026-11-02, our last reply 2026-11-09.

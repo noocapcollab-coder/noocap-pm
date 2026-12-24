@@ -15,7 +15,7 @@ HOW THEY WORK: Brief format via Feishu link: https://pcnxptz5rmg6.feishu.cn/wiki
 
 WATCH OUT: none recorded yet.
 
-OPEN NOW: Script must be written by Rudraksh and sent to Buzzy AI for approval for both Valeri and Brad deals. We owe: delivery of script drafts to the brand.
+OPEN NOW: Script must be written by the script writer and sent to Buzzy AI for approval for both Valeri and Brad deals. We owe: delivery of script drafts to the brand.
 
 ## Deal with [[Valeri]] (Signed, opened 2026-10-27)
 Last brand reply none, our last reply none.
@@ -25,7 +25,7 @@ HISTORY: not known yet
 
 BILLING: Billing details on file. Invoice status not known yet.
 
-OPEN NOW: Script must be written by Rudraksh and sent to Buzzy AI for approval. We owe: delivery of script draft to brand.
+OPEN NOW: Script must be written by the script writer and sent to Buzzy AI for approval. We owe: delivery of script draft to brand.
 
 ## Deal with [[Brad]] (Posted, opened 2026-10-27)
 Last brand reply none, our last reply none.
@@ -35,7 +35,7 @@ HISTORY: not known yet
 
 BILLING: on file
 
-OPEN NOW: We owe: write and send script to Buzzy AI for approval (Rudraksh to action).
+OPEN NOW: We owe: write and send script to Buzzy AI for approval (The script writer to action).
 
 ## Inbound leads
 - Deliverables: 1 Instagram Reel with concept & script, 2 revision rounds, performance recap 7 days after posting · Next Step: Replied 2026-11-03, waiting on the brand · Platforms: Instagram · Last Our Email: 2026-11-03 · Last Brand Email: 2026-11-03 · Thread Subject: Partnership Opportunity with Buzzy (AI Video Creation) · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Wants UGC: true · Brand Email: cecelia@buzzy.now

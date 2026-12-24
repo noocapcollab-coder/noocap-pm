@@ -56,7 +56,7 @@ def build(write_vault=True):
             for line in re.findall(r'^- \((.+?), (\d{4}-\d\d-\d\d)\) (.+)$', md, re.M):
                 cat, dt, text = line
                 words = ' '.join(text.split()[:7])
-                add(f'{dt} {cat}: {words}', 'rule', rel, text, [parent] + [c for c in ('Chris', 'Lindsay', 'Duncan', 'Valeri', 'Brad', 'Emtech', 'Nicole', 'Harsh', 'Pratham', 'Rudraksh') if c in text])
+                add(f'{dt} {cat}: {words}', 'rule', rel, text, [parent] + [c for c in ('Chris', 'Lindsay', 'Duncan', 'Valeri', 'Brad', 'Emtech', 'Nicole', 'Harsh', 'Pratham') if c in text])
         else:
             hub_kind = 'creator' if top == 'creators' else 'hub'
             parent = add(title, hub_kind, rel, head)

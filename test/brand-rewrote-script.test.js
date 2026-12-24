@@ -1,5 +1,5 @@
 // System check Nov 24 (afternoon): Fotor x Chris (Marina) and Fotor x Duncan (Zoey) each sent their OWN rewritten
-// version of our script, asking if it works for the creator. Both were read as script_changes: Rudraksh was told to
+// version of our script, asking if it works for the creator. Both were read as script_changes: The script writer was told to
 // rewrite and Marina got "you'll have the revised script within 2 to 3 working days". Their version is the revised
 // script; the yes on it is Harsh's call.
 import test from 'node:test';

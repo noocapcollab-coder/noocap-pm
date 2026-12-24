@@ -13,7 +13,7 @@ function draftPage() {
     Subject: { type: 'title', title: [{ plain_text: 'Re: Paid Collaboration with Dreamina' }] },
     Status: { type: 'select', select: { name: 'Draft' } }, Kind: { type: 'select', select: { name: 'Script' } },
     Attach: { type: 'select', select: { name: 'Script PDF' } }, To: rtx('outreach@katlasmedia.com'),
-    Why: rtx('Rudraksh\'s script for "Dreamina × Chris" is ready (status 5). Sends on its own in 30 min unless you reject it.'),
+    Why: rtx('The script writer\'s script for "Dreamina × Chris" is ready (status 5). Sends on its own in 30 min unless you reject it.'),
     Body: rtx('Hi Anna,\n\nHere is the script for the Dreamina video. Let us know if you approve or have any feedback.\n\nBest,\nChris\'s Team'),
     Creator: { type: 'select', select: { name: 'Chris' } }, Video: { type: 'url', url: CARD },
     Deal: { type: 'relation', relation: [{ id: 'deal-new' }] }, Error: rtx(''),

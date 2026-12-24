@@ -204,7 +204,7 @@ Never: File the whole email under one event and drop the other ask
 Seen 2 time(s). Source: Harsh correction.
 ## One ping per card, and check what fires before changing anything by hand
 When: Claude or the team makes a card, moves a row or queues a message by hand
-Do: First work out which PM or n8n step reacts to that change (new sponsor card = Rudraksh is pinged on the next run) and let that one step do the announcing
+Do: First work out which PM or n8n step reacts to that change (new sponsor card = the script writer is pinged on the next run) and let that one step do the announcing
 Never: Queue a second ping for something an automation will already announce
 Seen 1 time(s). Source: Claude.
 ## A script-writer flag belongs to the card it was picked on
@@ -225,7 +225,7 @@ Seen 6 time(s). Source: Harsh correction.
 ## Notes on an edited cut go to the editor, never the script writer
 When: Harsh forwards or types fixes with timestamps, shots, avatar, music or captions, often with a second line naming the deal ("Brad x promo cut changes")
 Do: Read messages sent together as one; send cut notes to the named deal's EDIT TRACKER row as Changes so the editor is pinged
-Never: Send cut notes to Rudraksh as script changes, guess the deal from the last card in the chat, or treat a deal label as the answer a brand is waiting for
+Never: Send cut notes to the script writer as script changes, guess the deal from the last card in the chat, or treat a deal label as the answer a brand is waiting for
 Seen 2 time(s). Source: Harsh correction.
 ## A cut link after script approval is a Draft video email
 When: Someone on WhatsApp or chat hands over an edited video link (Drive, Frame.io) to send to a brand whose script is already approved

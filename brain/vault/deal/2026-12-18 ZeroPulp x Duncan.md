@@ -15,7 +15,7 @@ HISTORY:
 
 BILLING: not yet (payment through Upfluence per the brief).
 
-OPEN NOW: We owe: the script (Rudraksh). The contract comes through Upfluence, nothing to send from our side.
+OPEN NOW: We owe: the script (The script writer). The contract comes through Upfluence, nothing to send from our side.
 
 ## Links
 - [[Duncan]]

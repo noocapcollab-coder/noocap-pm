@@ -18,7 +18,7 @@ BILLING:
 not yet
 
 OPEN NOW:
-We owe: Rudraksh writing the script
+We owe: The script writer writing the script
 
 ## Links
 - [[Chris]]

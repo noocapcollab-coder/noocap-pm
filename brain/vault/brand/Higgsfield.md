@@ -21,7 +21,7 @@ HOW THEY WORK: Briefs are received via WhatsApp or email. Content involves short
 
 WATCH OUT: Campaigns managed by AIFY MEDIA are handled separately from Higgsfield directly. Brand will not provide introductions to AIFY MEDIA since they are an entirely separate agency. Portal submissions may affect payment eligibility. Do not confuse misfiled payment receipts from other brands such as Tripo 3D.
 
-OPEN NOW: Rudraksh needs to finish the script for the Lindsay WhatsApp deals. Rudraksh needs to write the script for the Chris deals. For the ChatGPT and Wan 3.0 campaign, we plan to reach out directly to AIFY MEDIA since the brand declined to introduce us.
+OPEN NOW: The script writer needs to finish the script for the Lindsay WhatsApp deals. The script writer needs to write the script for the Chris deals. For the ChatGPT and Wan 3.0 campaign, we plan to reach out directly to AIFY MEDIA since the brand declined to introduce us.
 
 
 ## Links

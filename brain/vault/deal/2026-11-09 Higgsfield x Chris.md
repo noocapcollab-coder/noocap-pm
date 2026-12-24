@@ -10,7 +10,7 @@ HISTORY:
 
 BILLING: not known yet
 
-OPEN NOW: We owe: Rudraksh to write the script
+OPEN NOW: We owe: The script writer to write the script
 
 ## Links
 - [[Chris]]

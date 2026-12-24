@@ -9,7 +9,7 @@ test("'Waiting for <creator>'s team / our team' is our move, never a brand follo
   assert.equal(ourMoveText("Waiting for Chris's team to send the script", 'Chris'), true);
   assert.equal(ourMoveText('Waiting for Chris to film the video', 'Chris'), true);
   assert.equal(ourMoveText('Waiting on our team to finish the script', 'Lindsay'), true);
-  assert.equal(ourMoveText('Waiting for Rudraksh to write the script', 'Lindsay'), true);
+  assert.equal(ourMoveText('Waiting for the script writer to write the script', 'Lindsay'), true);
   assert.equal(ourMoveText('Waiting for the editor to finish the cut', 'Brad'), true);
   assert.equal(ourMoveText('Waiting for Harsh to confirm the date', 'Brad'), true);
   // the brand still owes it: chase as before

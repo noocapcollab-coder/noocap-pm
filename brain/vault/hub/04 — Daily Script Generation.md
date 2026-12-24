@@ -13,7 +13,7 @@ We write a lot of scripts for a lot of creators, and every creator sounds differ
 
 ### Who is involved
 - Owner: The Ops Manager
-- Users: the content strategist (Rudraksh) and anyone reviewing scripts
+- Users: the content strategist (The script writer) and anyone reviewing scripts
 
 ### When it runs
 Automatically every morning, India time (IST).

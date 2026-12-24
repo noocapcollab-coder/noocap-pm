@@ -26,7 +26,7 @@ OPEN NOW:
 ElevenLabs x Valeri (Negotiating): Waiting on brand to decide whether to move forward with paid advertising.
 ElevenLabs x Duncan (Negotiating): Waiting on brand response to our confirmation of Duncan's whitelisting rate.
 ElevenLabs x Valeri (Posted): We owe Instagram insights. Waiting on brand response to the whitelisting quote, billing details, and bank transfer receipt.
-ElevenLabs x Chris (Brief Received): Rudraksh is writing the script. We owe the complete script draft.
+ElevenLabs x Chris (Brief Received): The script writer is writing the script. We owe the complete script draft.
 ElevenLabs x Duncan (Paid, INV-007): Waiting for payment, due 2026-12-25. No reminder needed before then.
 
 

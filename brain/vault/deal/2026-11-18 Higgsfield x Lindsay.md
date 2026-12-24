@@ -12,13 +12,13 @@ Agreed dates: not known yet.
 
 HISTORY:
 2026-11-19 us: Filed brief for Higgsfield and Lindsay.
-2026-11-19 us: Rudraksh notified to begin script.
+2026-11-19 us: The script writer notified to begin script.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-We owe: Script draft from Rudraksh.
+We owe: Script draft from the script writer.
 
 ## Links
 - [[Higgsfield]]

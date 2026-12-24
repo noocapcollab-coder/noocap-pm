@@ -15,7 +15,7 @@ HOW THEY WORK: The brief, contract, concept and draft submissions, official appr
 
 WATCH OUT: Do not send contracts or draft submissions via email because they must go through the Upfluence platform. Do not confuse duplicate threads (BD-121 was a duplicate of BD-118 and was paused).
 
-OPEN NOW: Rudraksh is writing the script for Duncan, and we owe the script submission through the Upfluence platform once ready.
+OPEN NOW: The script writer is writing the script for Duncan, and we owe the script submission through the Upfluence platform once ready.
 
 
 ## Links

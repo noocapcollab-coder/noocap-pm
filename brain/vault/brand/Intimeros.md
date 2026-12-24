@@ -15,7 +15,7 @@ HOW THEY WORK:
 
 WATCH OUT: 
 
-OPEN NOW: We owe Rudraksh writing the script for the Chris deal.
+OPEN NOW: We owe the script writer writing the script for the Chris deal.
 
 
 ## Links

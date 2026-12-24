@@ -280,7 +280,7 @@ test('sponsor cards: Type read from a select or a multi-select (Lindsay\'s board
   assert.equal(typeName(undefined), '');
 });
 
-test('brand-script pings tag Harsh, never Rudraksh or the old writer (Nov 25)', async () => {
+test('brand-script pings tag Harsh, never the script writer or the old writer (Nov 25)', async () => {
   const old = process.env.SHREYA_DISCORD_ID; process.env.SHREYA_DISCORD_ID = '111';
   process.env.SCRIPTWRITER_DISCORD_ID = '333'; delete process.env.SCRIPTS_TAG_DISCORD_ID;
   const { tag } = await import('../lib/briefs.js');
@@ -488,7 +488,7 @@ test('deal check-ins: the brand is not chased while the next move is ours', asyn
   assert.equal(ourMoveText('Chris to opt in on Creator.co so Bluehost can approve him', 'Chris'), true);
   assert.equal(ourMoveText('Management: review and sign the contract', 'Lindsay'), true);
   assert.equal(ourMoveText('Management to sign the contract', 'Lindsay'), true);
-  assert.equal(ourMoveText('Rudraksh writing the script', 'Lindsay'), true);
+  assert.equal(ourMoveText('The script writer writing the script', 'Lindsay'), true);
   assert.equal(ourMoveText('Waiting for Bluehost to share the contract and brand brief', 'Chris'), false);
   assert.equal(ourMoveText('Waiting for the brand to approve the script', 'Chris'), false);
 });
@@ -884,7 +884,7 @@ test('second reader: which decisions get checked, and what it is shown', async (
   assert.match(t, /event: payment_confirmed/);
   assert.match(V.RULES, /payment queue/);
   assert.equal(V.DEFAULT_MODE, 'team');
-  // team mode checks only what would reach Rudraksh or an editor
+  // team mode checks only what would reach the script writer or an editor
   assert.equal(V.pingsTeam({ event: 'brief' }), true);
   assert.equal(V.pingsTeam({ event: 'script_changes' }), true);
   assert.equal(V.pingsTeam({ event: 'video_feedback' }), true);
@@ -1334,7 +1334,7 @@ test('tool-access email after script approval', async () => {
   assert.equal(await ib.askToolAccess({ id: 'x', threadId: '', brand: 'A' }, {}), null, 'no thread, no email');
 });
 
-// Nov 7: "Total fee: USD $1,300 ..." reached Rudraksh's channel
+// Nov 7: "Total fee: USD $1,300 ..." reached the script writer's channel
 test('script writer channel drops fee / total / package amounts but keeps product prices', async () => {
   const { forScriptWriter } = await import('../lib/briefs.js');
   const out = forScriptWriter('✏️ Brief updated: Luma AI × Chris\n• Total fee: USD $1,300 for Instagram Reel and Story package\n• Deliverables confirmed: Reel, Story, Comment-to-DM automation\n• Plans start from $25 a month');
@@ -2493,7 +2493,7 @@ test('safety net: an ask the PM did nothing about is reported (Nov 17)', async (
   // handled properly: nothing to report
   assert.deepEqual(missedAsks(nov16, { event: 'video_feedback', from_role: 'brand' }, 'Deal Approved, Video Intake set to To Post'), []);
   const nov17 = 'Hi, please publish it as soon as possible.\n\nHere are the revision notes for the second script: the hook should focus on budget pressure.';
-  assert.deepEqual(missedAsks(nov17, { event: 'script_changes', from_role: 'brand' }, 'Script changes sent to Rudraksh · video approved: CapCut × Chris set to To Post'), []);
+  assert.deepEqual(missedAsks(nov17, { event: 'script_changes', from_role: 'brand' }, 'Script changes sent to the script writer · video approved: CapCut × Chris set to To Post'), []);
   assert.deepEqual(missedAsks(nov17, { event: 'brand_reply', from_role: 'brand' }, 'Harsh notified'), ['approved a video or asked us to publish', 'sent notes on a script']);
   assert.deepEqual(missedAsks('Can you send the invoice with your bank details?', { event: 'brand_reply', from_role: 'brand' }, 'Left unread for Harsh to reply [unread thread:1]'), []);
   assert.deepEqual(missedAsks(nov16, { event: 'brand_reply', from_role: 'noocap' }, ''), []);

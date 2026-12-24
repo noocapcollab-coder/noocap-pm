@@ -768,7 +768,7 @@ async function showDrafts(st, text) {
 // ---------- a new brand deal forwarded from a creator ----------
 // Brad / Emtech / Chris send their own deal info ("Here's the Luma info, brief, due Oct 21") and Harsh forwards it here.
 // The PM works out whose deal it is and which brand, shows that with buttons, and on ✅ files it exactly like a brief
-// email: a deal row (Brief Received, Needs Check), a card on the creator's board with the brief, and Rudraksh pinged.
+// email: a deal row (Brief Received, Needs Check), a card on the creator's board with the brief, and the script writer pinged.
 // A tap that arrives before the offer's own save finishes: look again in the saved chat a few times before giving up
 async function findPending(st, finder) {
   for (let i = 0; i < 3; i++) {
@@ -814,7 +814,7 @@ async function maybeNewDeal(st, text, forwarded) {
   }, required: ['kind', 'is_brand_deal', 'creator', 'brand', 'gist'] } };
   const r = await claude({ _job: 'whatsapp', model: HAIKU, max_tokens: 400, tools: [tool], tool_choice: { type: 'tool', name: 'classify' }, messages: [{ role: 'user', content: `Today is ${new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10)} (IST).\nNOOCAP creators: ${roster.join(', ')}.\nOpen deals: ${deals.map((d) => `${d.brand} (${d.creator})`).join(', ').slice(0, 2500)}\n\nMessage Harsh ${forwarded ? 'forwarded' : 'sent'} to the PM:\n${t.slice(0, 6000)}` }] });
   const x = (r.content || []).find((c) => c.type === 'tool_use')?.input;
-  // "Add 4 more videos of Higgsfield" with new brief links was read as script feedback (Nov 9) and sent to Rudraksh
+  // "Add 4 more videos of Higgsfield" with new brief links was read as script feedback (Nov 9) and sent to the script writer
   // as script changes. New briefs or an ask for more videos are new cards, whatever the model said.
   // A list of dated videos for a brand the creator already has a deal or card with is more videos, not a new deal to
   // fold into that old deal ("The brand requires three videos..." for Lindsay x Higgsfield, Nov 9)
@@ -838,7 +838,7 @@ async function maybeNewDeal(st, text, forwarded) {
     entry.whose = true;
     await sendText(st.person.number, `${head}\n\nWhose deal is this? Reply with the creator's name (${roster.join(', ')}).`);
   } else {
-    await sendButtons(st.person.number, `${head}\n\nFile it? I'll ${already ? 'add the brief to that deal and its card' : `open the deal, make the card on ${x.creator}'s board with the brief`} and tell Rudraksh.\n\n*WhatsApp* = ${x.creator} handles the brand, so I never email them. *Email* = we run it from our inbox.\nWrong creator? Just reply with the right name.`, [{ id: 'dealwa', title: '✅ File · WhatsApp' }, { id: 'dealmail', title: '📧 File · Email' }, { id: 'dealno', title: '✖️ Not a deal' }]);
+    await sendButtons(st.person.number, `${head}\n\nFile it? I'll ${already ? 'add the brief to that deal and its card' : `open the deal, make the card on ${x.creator}'s board with the brief`} and tell the script writer.\n\n*WhatsApp* = ${x.creator} handles the brand, so I never email them. *Email* = we run it from our inbox.\nWrong creator? Just reply with the right name.`, [{ id: 'dealwa', title: '✅ File · WhatsApp' }, { id: 'dealmail', title: '📧 File · Email' }, { id: 'dealno', title: '✖️ Not a deal' }]);
   }
   return true;
 }
@@ -846,7 +846,7 @@ async function maybeNewDeal(st, text, forwarded) {
 // ---------- more videos for a brand the creator already works with ----------
 // "I am telling you to add 4 more videos of Higgsfield: 1. Today's video ... Brief: <link> 2. ..." (Harsh, Nov 9).
 // Each described video becomes its own card on the creator's board (Script Draft, sponsor, brief link, post date), and
-// Rudraksh hears about them in one message. Videos asked for without a brief are listed as still to come.
+// The script writer hears about them in one message. Videos asked for without a brief are listed as still to come.
 export function moreVideosAsk(text) {
   // WhatsApp pastes hide word-joiners and zero-width spaces after list numbers ("1.\u2060 \u2060Today's Video")
   const t = String(text || '').replace(/[\u200b-\u200d\u2060\ufeff]/g, '');
@@ -893,7 +893,7 @@ async function showMore(st, entry, roster) {
   } else if (!videos.length) {
     await sendText(st.person.number, `${entry.content}\n\nSend me the brief link and post date for each one and I'll make the cards.`);
   } else {
-    await sendButtons(st.person.number, `${entry.content}\n\nAdd them? I'll make ${videos.length === 1 ? 'a card' : 'one card each'} on ${creator}'s board (Script Draft, sponsor, brief linked, post date set) and send Rudraksh the briefs. A brief already on the board keeps its card.\nWrong creator? Just reply with the right name.`, [{ id: 'moreyes', title: `➕ Add ${videos.length} card${videos.length === 1 ? '' : 's'}` }, { id: 'moreno', title: '✖️ Don\'t add' }]);
+    await sendButtons(st.person.number, `${entry.content}\n\nAdd them? I'll make ${videos.length === 1 ? 'a card' : 'one card each'} on ${creator}'s board (Script Draft, sponsor, brief linked, post date set) and send the script writer the briefs. A brief already on the board keeps its card.\nWrong creator? Just reply with the right name.`, [{ id: 'moreyes', title: `➕ Add ${videos.length} card${videos.length === 1 ? '' : 's'}` }, { id: 'moreno', title: '✖️ Don\'t add' }]);
   }
 }
 async function addMoreVideos(st) {
@@ -907,7 +907,7 @@ async function addMoreVideos(st) {
     p.resolved = 'added';
     const fresh = made.filter((m) => !m.existed), old = made.filter((m) => m.existed);
     const lines = [
-      fresh.length ? `✅ Added ${fresh.length} card${fresh.length === 1 ? '' : 's'} on ${p.creator}'s board and sent Rudraksh the brief${fresh.length === 1 ? '' : 's'}:\n${fresh.map((m) => `• ${m.title}: ${m.url}`).join('\n')}` : null,
+      fresh.length ? `✅ Added ${fresh.length} card${fresh.length === 1 ? '' : 's'} on ${p.creator}'s board and sent the script writer the brief${fresh.length === 1 ? '' : 's'}:\n${fresh.map((m) => `• ${m.title}: ${m.url}`).join('\n')}` : null,
       old.length ? `${fresh.length ? '' : '👍 Nothing new to add. '}Already on the board with this brief, so I didn't make another card:\n${old.map((m) => `• ${m.title}: ${m.url}`).join('\n')}` : null,
       p.missing ? `Still to come: ${p.missing} more. Send their briefs and I'll add them.` : null,
     ].filter(Boolean);
@@ -917,7 +917,7 @@ async function addMoreVideos(st) {
 
 // ---------- a brand's script feedback forwarded on WhatsApp ----------
 // Chris pastes the brand's notes in the creator group, Harsh forwards them here: the PM says whose script it is and,
-// on ✏️, sends the notes to Rudraksh exactly like script-change emails (Discord ping, notes on the card, card back to Script Draft).
+// on ✏️, sends the notes to the script writer exactly like script-change emails (Discord ping, notes on the card, card back to Script Draft).
 const pendingNotes = (st) => [...st.messages].reverse().slice(0, 12).find((x) => x.meta === 'notes-confirm' && !x.resolved && Date.now() - Date.parse(x.at) < 6 * 36e5);
 async function offerScriptNotes(st, t, x, deals, roster) {
   const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -925,8 +925,8 @@ async function offerScriptNotes(st, t, x, deals, roster) {
   const deal = key && deals.find((d) => norm(d.brand).includes(key) && (!x.creator || d.creator === x.creator));
   const creator = x.creator || deal?.creator || null;
   const entry = { role: 'assistant', meta: 'notes-confirm', notes: t.slice(0, 6000), brand: deal?.brand || x.brand, creator, at: new Date().toISOString() };
-  // Notes on the edited video go to the editor, not Rudraksh: subtitles, logos, shots, timestamps, or a video that is
-  // already edited (Inworld × Chris, Nov 22: "subtitle says nWorld … drop our logo into the video" was offered to Rudraksh)
+  // Notes on the edited video go to the editor, not the script writer: subtitles, logos, shots, timestamps, or a video that is
+  // already edited (Inworld × Chris, Nov 22: "subtitle says nWorld … drop our logo into the video" was offered to the script writer)
   entry.video = looksLikeCutNotesSync(t) || /\b(subtitles?|captions?|logo|in the video|into the video|the cut|frame\.io|f\.io)\b/i.test(t) || await videoIsEdited(entry.brand, creator).catch(() => false);
   entry.content = entry.video ? `🎬 *Video changes: ${entry.brand || 'brand?'} × ${creator || 'whose?'}*\n• ${x.gist}` : `✏️ *Script feedback: ${entry.brand || 'brand?'} × ${creator || 'whose?'}*\n• ${x.gist}`;
   st.messages.push(entry);
@@ -942,7 +942,7 @@ async function offerScriptNotes(st, t, x, deals, roster) {
 function sendNotesButtons(st, p, lead = '') {
   return p.video
     ? sendButtons(st.person.number, `${lead || p.content}\n\nSend it to the editor? I'll put the changes on the Edit Tracker row (status Changes), post them in the editor's video thread and move the card to 8- Changes.\nScript notes instead? Reply "script". Wrong creator? Reply with the right name.`, [{ id: 'vidnoteson', title: '🎬 Send to editor' }, { id: 'notesno', title: '✖️ Don\'t send' }])
-    : sendButtons(st.person.number, `${lead || p.content}\n\nSend it to Rudraksh? I'll ping him on Discord with the notes, add them to the video card and move the card back to Script Draft.\nVideo changes instead? Reply "video". Wrong creator? Just reply with the right name.`, [{ id: 'noteson', title: '✏️ Send to Rudraksh' }, { id: 'notesno', title: '✖️ Don\'t send' }]);
+    : sendButtons(st.person.number, `${lead || p.content}\n\nSend it to the script writer? I'll ping him on Discord with the notes, add them to the video card and move the card back to Script Draft.\nVideo changes instead? Reply "video". Wrong creator? Just reply with the right name.`, [{ id: 'noteson', title: '✏️ Send to the script writer' }, { id: 'notesno', title: '✖️ Don\'t send' }]);
 }
 // The brand's video already has an edit (an Edit Tracker row past editing): its notes are for the editor
 async function videoIsEdited(brand, creator) {
@@ -973,7 +973,7 @@ async function sendScriptNotes(st) {
   try {
     const r = await resendScriptChanges({ brand: p.brand, creator: p.creator, feedback: forScriptWriter(p.notes) });
     p.resolved = 'sent';
-    await say(st, `✅ Sent *${r.deal}*'s script notes to Rudraksh${r.ok ? '' : ' (the Discord ping failed, but the notes are on the video card)'}.${r.video ? ` Card moved to ${r.video}.` : ''}`);
+    await say(st, `✅ Sent *${r.deal}*'s script notes to the script writer${r.ok ? '' : ' (the Discord ping failed, but the notes are on the video card)'}.${r.video ? ` Card moved to ${r.video}.` : ''}`);
   } catch (e) { p.resolved = 'failed'; await say(st, `⚠️ I couldn't send it: ${e.message}. Tell me the brand name as it is on the board and I'll try again.`); }
 }
 
@@ -995,7 +995,7 @@ async function fileNewDeal(st, channel = 'WhatsApp') {
   const r = await briefFromText({ text: `From: ${p.creator} (forwarded on WhatsApp by ${st.person.name})\nDate: ${new Date().toISOString()}\n\n${p.dealText}`, subject: `${p.brand || 'Brand'} brand deal`, dealId: p.dealId, creator: p.creator, channel });
   p.resolved = 'filed';
   const link = r.video || r.card || r.url || r.deal;
-  const done = r.action === 'needs_help' ? `⚠️ I couldn't file it: ${r.why || 'unknown reason'}.` : `✅ Filed *${p.brand} × ${p.creator}*.${r.action === 'updated' ? ' The brief was added to the existing deal and card.' : ` New deal (marked Needs Check so you can add the rate) and a card on the board with the brief. Rudraksh has been told.`}${channel === 'WhatsApp' ? `\nHandled on WhatsApp: I won't email the brand. When the cut is ready I'll send you the link here to pass on.` : `\nHandled on email: add the brand's email on the deal so I can follow up.`}${''}${link ? `\n${link}` : ''}`;
+  const done = r.action === 'needs_help' ? `⚠️ I couldn't file it: ${r.why || 'unknown reason'}.` : `✅ Filed *${p.brand} × ${p.creator}*.${r.action === 'updated' ? ' The brief was added to the existing deal and card.' : ` New deal (marked Needs Check so you can add the rate) and a card on the board with the brief. The script writer has been told.`}${channel === 'WhatsApp' ? `\nHandled on WhatsApp: I won't email the brand. When the cut is ready I'll send you the link here to pass on.` : `\nHandled on email: add the brand's email on the deal so I can follow up.`}${''}${link ? `\n${link}` : ''}`;
   await say(st, done);
 }
 

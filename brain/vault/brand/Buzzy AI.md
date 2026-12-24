@@ -17,7 +17,7 @@ HOW THEY WORK: Brief format via Feishu link: https://pcnxptz5rmg6.feishu.cn/wiki
 
 WATCH OUT: none recorded yet.
 
-OPEN NOW: Script must be written by Rudraksh and sent to Buzzy AI for approval for both Valeri and Brad deals. We owe: delivery of script drafts to the brand.
+OPEN NOW: Script must be written by the script writer and sent to Buzzy AI for approval for both Valeri and Brad deals. We owe: delivery of script drafts to the brand.
 
 
 ## Links

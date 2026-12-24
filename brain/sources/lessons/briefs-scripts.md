@@ -24,7 +24,7 @@ Never: Never leave the card at Waiting For Brief with an empty Brief field once 
 Seen 1 time(s). Source: Harsh correction.
 ## Notes on a deal with several videos: what we sent last decides if they are script or cut notes
 When: A brand sends notes on a deal with more than one video, where earlier videos are already posted or invoiced so the deal stage sits at Invoiced or Posted
-Do: Look at the last script or cut we sent in the thread: if it was a script, the notes are script changes and go to Rudraksh on that video's card; if it was a cut, they go to the editor
+Do: Look at the last script or cut we sent in the thread: if it was a script, the notes are script changes and go to the script writer on that video's card; if it was a cut, they go to the editor
 Never: Never hold the email as unclear just because the deal stage is past scripting, and never read a quoted script line such as "edit your videos" as notes on a cut
 Seen 1 time(s). Source: Harsh correction.
 ## "Don't film until it's approved" is the approval gate, not a hold
@@ -50,7 +50,7 @@ Seen 2 time(s). Source: System check.
 ## Another campaign's brief shared for an overview is not the brief
 When: A brand shares a brief link 'in the meantime' or 'for an overview' (often an older or current campaign's brief) and says the final brief for our deal will come later
 Do: Treat it as reference: thank them if a reply is due, keep the card at 2- Waiting For Brief with the brand's posting window as POST DATE, keep the overview link OUT of the card's Brief field (put it in the page body as reference), and wait for the final brief before the script writer starts.
-Never: File it as the deal's brief, move the card to Script Draft, ask Rudraksh for a script or send a script written from it.
+Never: File it as the deal's brief, move the card to Script Draft, ask the script writer for a script or send a script written from it.
 Seen 2 time(s). Source: System check.
 ## A new script at 5 goes to the brand whatever the deal stage says
 When: A video card is back at 5- Script Approval with a script the brand hasn't had, while the deal stage still shows a later step (Submitted, Approved) from an earlier round
@@ -65,12 +65,12 @@ Seen 1 time(s). Source: System check.
 ## A brand's own rewritten script is their revised script, not notes for the writer
 When: The brand sends back its OWN rewritten version of our script (in the email or attached: "we've made a few adjustments to the script, revised version below", "we've attached our revised version, does it work for the creator?") without saying it is approved
 Do: Treat their version as the revised script. Keep the card where it is, save their text on the card, and ask Harsh once on WhatsApp whether the creator films it as written; his answer becomes the reply. If they also say it is approved, it is an approval (card to To Film).
-Never: Send it to Rudraksh as script changes, move the card to 4.8, or reply "we've passed your notes to our writer, revised script in 2 to 3 working days".
+Never: Send it to the script writer as script changes, move the card to 4.8, or reply "we've passed your notes to our writer, revised script in 2 to 3 working days".
 Seen 3 time(s). Source: System check.
 ## A cold 'share your usual rates' email is an inquiry, never a brief
 When: A brand writes for the first time asking if the creator is interested and what their rates are, with a description of the idea
 Do: Open the deal at Inbound and put it to Harsh for a rate; no card, no script
-Never: Never file it as a brief, open a deal at Brief Received or ask Rudraksh for a script before a price is agreed
+Never: Never file it as a brief, open a deal at Brief Received or ask the script writer for a script before a price is agreed
 Seen 1 time(s). Source: Harsh correction.
 ## A repeat deal whose card belongs to the old deal still sends its script
 When: A brand comes back for a new campaign in the same thread, a new deal opens, and the script is written on the existing card that is still linked to the old deal
@@ -79,12 +79,12 @@ Never: Never let a script sit at 5 because the card is linked to an older, invoi
 Seen 2 time(s). Source: Harsh correction.
 ## A revised script must really differ from the one the brand already has
 When: A script card comes back to 5- Script Approval after the brand's script notes
-Do: Send it as the revised script only when the card's script text changed since the last Script email (its fingerprint differs); otherwise leave it with Rudraksh
+Do: Send it as the revised script only when the card's script text changed since the last Script email (its fingerprint differs); otherwise leave it with the script writer
 Never: Never send the same script again saying the brand's notes are worked in, never send the same revised script twice, and never send another 'revised' script when the brand has given no new notes since the last one we sent
 Seen 3 time(s). Source: System check.
 ## Notes on our script are script changes, even when the brand calls it a video draft
 When: A brand sends notes while the deal is at Script Sent (or earlier) and no cut has gone out, but the email says 'your first video draft' or 'the video'
-Do: Check what we actually sent: only a script means script_changes, the notes go to Rudraksh on the card and the revised script goes back when the card returns to 5
+Do: Check what we actually sent: only a script means script_changes, the notes go to the script writer on the card and the revised script goes back when the card returns to 5
 Never: Never file it as video_feedback or hand it to Harsh as a reader split when no cut exists
 Seen 1 time(s). Source: System check.
 ## One email about several scripts: move only the card the brand approved
@@ -99,7 +99,7 @@ Never: Never treat a Paid deal with a Script Sent Date as finished while its vid
 Seen 1 time(s). Source: System check.
 ## Brand script feedback moves the card to 4.8- Script Changes; back at 5 the revised script goes
 When: A brand sends changes on a script we already sent
-Do: Move every card of that deal still in scripting to 4.8- Script Changes, put the brand's notes on the card, and tag Rudraksh. When the card is moved back to 5, send the script again as the revised version, all cards ready together in one email
+Do: Move every card of that deal still in scripting to 4.8- Script Changes, put the brand's notes on the card, and tag the script writer. When the card is moved back to 5, send the script again as the revised version, all cards ready together in one email
 Never: Never leave the card at 5 or 4.5 after brand feedback (nobody can tell it needs work), and never treat a card returning to 5 after changes as already sent
 Seen 1 time(s). Source: Harsh correction.
 ## A card moved to 5 sends its script, including later videos of a posted deal and revised scripts
@@ -155,7 +155,7 @@ Seen 1 time(s). Source: System check.
 ## No team ping for work that hasn't started
 When: A brand asks to pause, or any update arrives, on a deal with no brief and no video card yet
 Do: Keep the hold on the deal and keep following up with the brand, but only tell the script writer or an editor when a video card exists for that deal, meaning work was actually handed to them.
-Never: Never ping Rudraksh or an editor to stop or change work on a video they were never given.
+Never: Never ping the script writer or an editor to stop or change work on a video they were never given.
 Seen 1 time(s). Source: Harsh correction.
 ## Scripts at Script Approval go to the brand
 When: A card reaches 5- Script Approval
@@ -165,7 +165,7 @@ Seen 2 time(s). Source: Rulebook.
 ## An approval with the brand's own script is an approval
 When: Brand/platform says 'Approved Idea, Script', 'validated version', or Next Step 'Draft video'
 Do: Card to To Film, deal Script Approved, save their version as the final script.
-Never: Send it to Rudraksh as changes or a brief update.
+Never: Send it to the script writer as changes or a brief update.
 Seen 1 time(s). Source: Rulebook.
 ## No money for the team
 When: Writing cards, briefs, team pings, the access page

@@ -69,7 +69,7 @@ Never: Summarise the ask as praise ('Brand loves the video') or leave it out of 
 Seen 1 time(s). Source: System check.
 ## A file Harsh sends after answering the brand himself is for the team, not an email
 When: Harsh sends a file on WhatsApp (often the brand's own brief) for a deal where he has already answered the brand by hand
-Do: Pass the file to the team (brief to Rudraksh) and ask Harsh once if he also wants it emailed; check the thread for our newer email first
+Do: Pass the file to the team (brief to the script writer) and ask Harsh once if he also wants it emailed; check the thread for our newer email first
 Never: Never email the brand their own brief back, never write facts Harsh did not type, and never tell a brand we are ready to sign a contract
 Seen 1 time(s). Source: System check.
 ## A countersigned agreement with billing details is one message: time to invoice
@@ -145,7 +145,7 @@ Seen 2 time(s). Source: System check.
 ## "Add N videos" means new cards, not script notes
 When: Harsh tells the PM on WhatsApp to add videos, cards or a multi-video campaign for a creator
 Do: Create one card per video on that creator's board (with the brief link and date he gave) under the right deal, and ask once which deal it belongs to if unclear
-Never: Never turn it into 'script feedback' for Rudraksh on an existing deal
+Never: Never turn it into 'script feedback' for the script writer on an existing deal
 Seen 1 time(s). Source: System check.
 ## A message about another creator or another brand never answers this question
 When: Harsh writes on WhatsApp while a brand question for the same brand but a different creator is open (two ElevenLabs deals, one Duncan and one Chris).

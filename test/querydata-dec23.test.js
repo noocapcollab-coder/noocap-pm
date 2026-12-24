@@ -23,5 +23,5 @@ test('query_data turns loose filters into Notion filters by field type', () => {
 test('the learning pass skips greetings and bare links', () => {
   assert.ok(!worthLearning('hi'));
   assert.ok(!worthLearning('https://instagram.com/reel/abc'));
-  assert.ok(worthLearning('Rudraksh writes all of Duncan\'s scripts from now on'));
+  assert.ok(worthLearning('The script writer writes all of Duncan\'s scripts from now on'));
 });

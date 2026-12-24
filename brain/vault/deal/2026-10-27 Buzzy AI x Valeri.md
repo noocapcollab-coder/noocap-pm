@@ -9,7 +9,7 @@ HISTORY: not known yet
 
 BILLING: Billing details on file. Invoice status not known yet.
 
-OPEN NOW: Script must be written by Rudraksh and sent to Buzzy AI for approval. We owe: delivery of script draft to brand.
+OPEN NOW: Script must be written by the script writer and sent to Buzzy AI for approval. We owe: delivery of script draft to brand.
 
 ## Links
 - [[Buzzy AI]]

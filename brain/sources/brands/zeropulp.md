@@ -13,7 +13,7 @@ HOW THEY WORK: The brief, contract, concept and draft submissions, official appr
 
 WATCH OUT: Do not send contracts or draft submissions via email because they must go through the Upfluence platform. Do not confuse duplicate threads (BD-121 was a duplicate of BD-118 and was paused).
 
-OPEN NOW: Rudraksh is writing the script for Duncan, and we owe the script submission through the Upfluence platform once ready.
+OPEN NOW: The script writer is writing the script for Duncan, and we owe the script submission through the Upfluence platform once ready.
 
 ## Deal with [[Duncan]] (Brief Received, opened 2026-12-22)
 Last brand reply 2026-12-22, our last reply 2026-12-22.
@@ -45,4 +45,4 @@ HISTORY:
 
 BILLING: not yet (payment through Upfluence per the brief).
 
-OPEN NOW: We owe: the script (Rudraksh). The contract comes through Upfluence, nothing to send from our side.
+OPEN NOW: We owe: the script (The script writer). The contract comes through Upfluence, nothing to send from our side.

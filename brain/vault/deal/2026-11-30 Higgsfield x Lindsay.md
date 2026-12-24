@@ -10,7 +10,7 @@ HISTORY:
 
 BILLING: Not known yet. Invoice status: not yet.
 
-OPEN NOW: We owe: Rudraksh to finish the script as per the deal notes.
+OPEN NOW: We owe: The script writer to finish the script as per the deal notes.
 
 ## Links
 - [[Higgsfield]]
