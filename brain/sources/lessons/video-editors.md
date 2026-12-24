@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand video is Posted only when every platform has its live link
+When: A brand deal's video card is moved to 12- Posted
+Do: Check that every platform in the deal has a live post link. Look on the card and in the creator's own feeds first, and tell Harsh which platforms are missing.
+Never: Move the deal to Posted, email the links or raise the invoice while a platform has no live post. A brand's Drive file is never a post link.
+Seen 1 time(s). Source: Harsh correction.
+## A disconnected social account must be reported the same hour
+When: An account used for auto-posting is rejected or needs reconnecting in Zernio
+Do: Post it in #pm-alerts with the account name and where to reconnect it
+Never: Let auto-posting stay broken without telling anyone
+Seen 1 time(s). Source: Harsh correction.
 ## Brand notes that arrive while a video is being edited go to the editor's thread, not only the card
 When: A brand sends script, CTA, on-screen text or recording instructions after the video has gone to an editor (the tracker row is Assigned, Claude running, Manual editing or Editor review)
 Do: Save the notes on the card and post them, as the brand wrote them, in the editor's Discord thread for that video the same run, so the cut follows them
@@ -26,7 +36,7 @@ Seen 1 time(s). Source: System check.
 When: A brand approves the video and lists what the post must carry (tag @handle, a CTA, a tracking link in bio, a Story, comment-to-DM automation, a Partnership Ad Code)
 Do: Put the required tag and CTA into the card's Caption that same day, list the other steps (Story, bio link for N days, DM automation, ad code, screenshots to send back) in the Approval Note so the APPROVED alert carries them, and once posted reply with the live links, screenshots and ad code the brand asked for
 Never: Leave a caption without the brand's required tag, post without the Story or bio link, or let the brand be the one to find the missing items on the live post
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## A loop over tracker rows skips rows it has nothing to say about before calling Discord
 When: a heartbeat step reads EDIT TRACKER rows and their Discord threads
 Do: Decide from the row's own fields first (status, dates, freshness) and only open the video thread for rows that can get a message; an old or started row left at Assigned is skipped.

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-10-06, our last reply 2026-12-18.
+Last brand reply 2026-10-06, our last reply 2026-12-24.
 AGREED: rate, deliverables, and usage rights not confirmed in emails. Deal fields show Sourceful x Duncan, stage Invoiced. Payment terms and dates not stated in conversation.
 
 HISTORY:
@@ -15,6 +15,7 @@ HISTORY:
 2026-11-24 us followed up once again regarding the unpaid invoice.
 2026-12-03 us sent another follow-up about the unpaid invoice.
 2026-12-18 us followed up regarding the open invoice.
+2026-12-24 us followed up again asking for payment status.
 
 BILLING: not yet
 

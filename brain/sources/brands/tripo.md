@@ -3,32 +3,34 @@
 Brand. Works with creators: [[Valeri]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Tripo, a global AI 3D modeling platform. They come to us through an agency named Tec-Do.
+WHO: Tripo is an AI 3D modeling platform. They engage us through an agency called Creativault.
 
-CONTACTS: Nina, collab@creativault.vip, Tec-Do representative for Tripo. Who signs is not specified. Thread must CC collab@valchy.ai.
+CONTACTS: Nina (collab@creativault.vip) represents Creativault for Tripo. All emails from us should be signed by Valeri Team and copied to collab@valchy.ai.
 
-DEALS: Tripo x Valeri, 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code, [amount], stage Price Agreed, dates not agreed yet.
+DEALS:
+Valeri: 1 Instagram Reel (cross-posted to Facebook, TikTok, YouTube Shorts), final file plus re-editing permission after our approval, Linkin.bio automation instead of 7-day bio link, 30-day Instagram ad code for [amount]; Price Agreed; dates pending.
 
-HOW THEY WORK: Agentic Canvas direction link is https://biu6ihvvco.feishu.cn/docx/FrlnduiiaogXJbxX5hoclEGqnlb. Brief format, script approval, review process, portals, codes, posting rules, tool access, and billing details are not yet provided by the brand.
+HOW THEY WORK: We have been provided with the Agentic Canvas direction document at https://biu6ihvvco.feishu.cn/docx/FrlnduiiaogXJbxX5hoclEGqnlb. No further process details are available until the brief and contract are received.
 
-WATCH OUT: On Dec 6, the PM filed this email on the Partnerly deal named Valchy AI by mistake.
+WATCH OUT: An email thread for this brand was previously filed under the wrong brand (Valchy AI) by mistake; ensure all future Tripo correspondence is kept in the correct thread.
 
-OPEN NOW: Waiting on brand for the contract and brief.
+OPEN NOW: Waiting on brand: Nina must send the formal brief and the contract before we can proceed with the script.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-12-06)
-Last brand reply none, our last reply 2026-12-21.
+Last brand reply none, our last reply 2026-12-24.
 AGREED: rate: [amount]; deliverables: 1 Instagram Reel cross-posted to Facebook, TikTok and YouTube Shorts, final file plus re-editing permission after our approval of the re-edit, Linkin.bio automation in place of a 7-day bio link, 30-day Instagram ad code; usage rights: not specified in deal fields; payment terms: not specified in deal fields; dates: none agreed yet.
 
 HISTORY:
-2026-12-06 us: Asked Nina to share the brief and contract in the thread.
+2026-12-06 us: Asked Nina to share the brief and contract.
 2026-12-09 us: Checked in with Nina on the brief and contract.
-2026-12-14 us: Followed up with Nina again for the brief and contract.
-2026-12-17 us: Sent another nudge to Nina for the brief and contract.
+2026-12-14 us: Followed up with Nina for the brief and contract.
+2026-12-17 us: Sent a nudge to Nina for the brief and contract.
 2026-12-21 us: Followed up with Nina for the brief and contract.
+2026-12-24 us: Checked in again with Nina for the brief and contract.
 
 BILLING: billing details: not yet; invoice status: not yet.
 
-OPEN NOW: Waiting on brand: for the contract and brief.
+OPEN NOW: Waiting on brand: Nina to send the brief and contract.
 
 ## Inbound leads
 - Next Step: No action needed, deal declined by brand. · Last Our Email: 2026-12-21 · Last Brand Email: 2026-12-21 · Thread Subject: Update regarding our Tripo collaboration · Status: Lost · Creator: Chris · Type: Paid offer · Brand Email: kira@creator.aquamindagency.com

@@ -2,6 +2,10 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
+## 2026-12-24 Renoise × Chris
+Brand: [[Renoise]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+Add short clip of the editing process (Making-of) from Cutting Room in the opening; add more animation in captions, transitions, and visual variety in pricing section toward the end; fix two typos in captions; add quick screen recording of chatting with Renoise Agent on phone. Review link: https://review.renoise.ai/s/cd0e18aef736ea534518cd3bab1a1cf9
+
 ## 2026-12-23 Runway AI × Chris
 Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 0.
 Hello team,

@@ -82,3 +82,27 @@ Active. The PM's board sync calls this when a card moves to 12- Posted, and the 
 
 ## NOOCAP — Editor Auto-Assign (suggest mode)
 Active. Every 10 minutes, Monday to Saturday 9 AM to 8 PM IST, finds ready videos with no editor on every client dashboard and logs who should get each one (leave, daily caps, Creator Routing) to the Assignment Log in Notion. Suggest mode, so the dashboards are left untouched.
+
+## NOOCAP — Editor Auto-Assign
+Active. Every 10 minutes Mon to Sat, 9 AM to 6 PM IST, assigns ready videos to Prabal, Sumith and Prateek from EDIT TRACKER load, leave and daily limits, logs each pick, resends missed pings, and posts a morning plan, a 2 PM check and problems to Discord.
+
+## NOOCAP — PM watchdog (is Vercel up?)
+Active. Every 15 minutes checks the PM on Vercel is answering and its heartbeat ran in the last 35 minutes; posts to Discord alerts once if not, and again when it's back.
+
+## Reel intake (Instagram → creator board) / NOOCAP — Reel intake (DM → Notion card)
+Active. Pratham's reference reels DMed to @harshhh__ai are transcribed by Hooked and turned into a card at 3- Transcript on the creator's Notion board, through the PM.
+
+## Posted videos to #manychat
+Active. When a card moves to 12- Posted, the PM's board sync calls this; the bot posts it in #manychat, opens a thread, and 2 minutes later says whether Hooked attached the lead magnet.
+
+## Hooked alerts to Discord
+Active. Receives "something broke" alerts from the Hooked DM app and posts them into the #pm-alerts Discord channel.
+
+## Lead magnet link lookup
+Active. ManyChat calls this webhook to get the latest lead magnet link for a client (?client=lindsay).
+
+## Content OS · YouTube sync / Instagram + Facebook + TikTok sync
+Active. Sync creators' published content and stats from the platforms into Content OS.
+
+## Final Review System
+Active. Older final-review automation for finished videos.

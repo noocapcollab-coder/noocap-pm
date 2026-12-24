@@ -1,5 +1,5 @@
 # Valeri - what performs
-Content OS, videos posted since 2026-08-25: 171 posts across platforms, average 10,657 views. Creator: [[Valeri]].
+Content OS, videos posted since 2026-08-26: 168 posts across platforms, average 10,157 views. Creator: [[Valeri]].
 ## 2026-10-25 Claude Can Build Interactive 3D Business Dashboards
 YouTube Short: 240,815 views, 2,469 likes, 61 comments, 0 shares, 0 saves.
 ## 2026-10-23 What if you could find potential web design clients and show them a we
@@ -12,8 +12,6 @@ TikTok Short: 111,300 views, 3,687 likes, 21 comments, 1,228 shares, 4,750 saves
 Facebook Short: 98,652 views, 897 likes, 702 comments, 147 shares, 0 saves.
 ## 2026-10-11 Comment KIMI and I'll send you the link 👇
 Facebook Short: 96,576 views, 814 likes, 1,020 comments, 131 shares, 0 saves. Brand: [[Kimi]].
-## 2026-08-25 Comment KIMI and I'll send you the link 👇
-Facebook Short: 87,219 views, 596 likes, 687 comments, 95 shares, 0 saves. Brand: [[Kimi]].
 ## 2026-10-01 Comment “HOLO” and I’ll send you the link.
 Instagram Short: 81,703 views, 98 likes, 46 comments, 0 shares, 0 saves. Brand: [[Holo AI]].
 ## 2026-10-25 Comment “DASHBOARD” and I’ll send you the step-by-step guide. 👇🎮
@@ -26,8 +24,6 @@ Instagram Short: 49,505 views, 1,177 likes, 888 comments, 0 shares, 0 saves.
 Instagram Short: 43,040 views, 750 likes, 426 comments, 0 shares, 0 saves.
 ## 2026-11-11 30 Claude Code plugins, skills, and resources organized by what you ac
 Instagram Short: 28,673 views, 473 likes, 715 comments, 0 shares, 0 saves.
-## 2026-08-25 Comment KIMI and I'll send you the link 👇
-Instagram Short: 27,584 views, 558 likes, 466 comments, 0 shares, 0 saves. Brand: [[Kimi]].
 ## 2026-09-06 Comment “SETUP” and I’ll send you the full step-by-step.
 Instagram Short: 26,305 views, 395 likes, 491 comments, 0 shares, 0 saves.
 ## 2026-10-23 Comment “LEADS” and I’ll DM you the full setup. 👇
@@ -50,3 +46,7 @@ Instagram Short: 11,853 views, 74 likes, 24 comments, 0 shares, 0 saves.
 YouTube Short: 11,713 views, 327 likes, 7 comments, 0 shares, 0 saves.
 ## 2026-09-09 Comment “LINKS” and I’ll DM you all 7 GitHub repos.
 Instagram Short: 10,838 views, 148 likes, 53 comments, 0 shares, 0 saves.
+## 2026-11-04 Most people still think building a premium website takes weeks, design
+Instagram Short: 10,597 views, 132 likes, 140 comments, 0 shares, 0 saves.
+## 2026-08-26 Comment “TRAINING” and learn how to build AI voice agents you can sell
+Instagram Short: 10,397 views, 41 likes, 10 comments, 0 shares, 0 saves.

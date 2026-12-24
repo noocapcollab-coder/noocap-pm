@@ -1,9 +1,7 @@
 # Duncan - what performs
-Content OS, videos posted since 2026-08-25: 210 posts across platforms, average 25,856 views. Creator: [[Duncan]].
+Content OS, videos posted since 2026-08-26: 213 posts across platforms, average 23,631 views. Creator: [[Duncan]].
 ## 2026-11-15 Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude
 YouTube Long: 2,094,125 views, 17,668 likes, 313 comments, 0 shares, 0 saves.
-## 2026-08-25 Check the pinned comment below for the GitHub repo link 👇
-TikTok Short: 400,400 views, 26,000 likes, 170 comments, 2,568 shares, 19,633 saves.
 ## 2026-10-25 What if you could turn a PDF, report, or pitch deck into an animated e
 TikTok Short: 163,300 views, 7,132 likes, 37 comments, 1,538 shares, 7,743 saves.
 ## 2026-11-29 The Most Valuable Claude Code Training You'll Ever Watch
@@ -50,3 +48,5 @@ YouTube Long: 33,063 views, 503 likes, 46 comments, 0 shares, 0 saves.
 Facebook Short: 31,054 views, 342 likes, 303 comments, 59 shares, 0 saves.
 ## 2026-11-05 What if you could bring your favorite business thinkers into one AI bo
 TikTok Short: 30,000 views, 1,416 likes, 25 comments, 723 shares, 2,117 saves. Brand: [[Avori]].
+## 2026-10-27 Comment “OPEN” and I’ll send you the link. 👇🎬
+Facebook Short: 29,308 views, 307 likes, 215 comments, 52 shares, 0 saves.

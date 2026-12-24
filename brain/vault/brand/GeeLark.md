@@ -5,27 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: GeeLark is an anti-detect browser and mobile phone management tool for social media marketing. They come to us directly.
+WHO: GeeLark is a cloud phone and automation platform. They come to us directly.
 
-CONTACTS:
-Sophia, Sophia@geelark.com, Marketing and BD Team at GeeLark, signs as Sophia, copy ninjaaitools@gmail.com and noocapcollab@gmail.com.
+CONTACTS: Sophia, Marketing and BD Team, Sophia@geelark.com. All emails must CC ninjaaitools@gmail.com.
 
-DEALS:
-Brad | 1 Instagram Reel and 1 newsletter cross-posted across TikTok, Instagram, Facebook, and YouTube Shorts (published on the same day), rate not specified, Brief Received stage, dates not specified.
+DEALS: Brad, 1 Instagram Reel (cross-posted to TikTok, Instagram, Facebook, YouTube Shorts) and 1 newsletter (posted same day as Reel), Script Sent, dates pending.
 
-HOW THEY WORK:
-We must register for a GeeLark account, share the registered email with Sophia, and she will share a redemption code to unlock the Pro version. They provided an eVoucher code keu8SOohDS9I with instructions.
-Content planning requires sharing the video outline or draft with Sophia for review.
-Timeline is ideally within two weeks of account activation for the first draft, up to one month max.
-Brief link: https://docs.google.com/document/d/1pa95mYJ_DZ_tny9cwap1YGDGe08UdQvXv3me36bwpw0/edit?tab=t.0
-Voucher guide: https://docs.google.com/document/d/1pa95mYJ_DZ_tny9cwap1YGDGe08UdQvXv3me36bwpw0/edit?tab=t.o3quxjjpd24
-Affiliate link guide: https://docs.google.com/document/d/1pa95mYJ_DZ_tny9cwap1YGDGe08UdQvXv3me36bwpw0/edit?tab=t.8wdl819tqcju
+HOW THEY WORK: We must register for a GeeLark account and share the email with Sophia so she can provide a redemption code for the Pro version. The brand requires inclusion of AI Agent Integration and Automation features, specifically highlighting API, CLI, and MCP connectivity with AI tools like Claude. Video descriptions must include the creator's unique affiliate referral link. Script reviews are conducted via email threads.
 
-WATCH OUT:
-None noted yet.
+WATCH OUT: None reported.
 
-OPEN NOW:
-Deal with Brad is at Brief Received stage. We owe registering a GeeLark account, sharing our registered email with Sophia, confirming whether the Reel is cross-posted across TikTok, Instagram, Facebook, and YouTube Shorts, and following up on the formal contract.
+OPEN NOW: We owe the revised script to Sophia within 2 to 3 working days from 2026-12-24.
 
 
 ## Links

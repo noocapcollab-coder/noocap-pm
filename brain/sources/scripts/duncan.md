@@ -28,6 +28,25 @@ Comment "spec" and I'll send you the install guide.
     CAPTION CHECK (Claude, Dec 21): I couldn't confirm Spec Kit's star count, so "150,000 stars" is left out, and Spec Kit has been out for about a year (it's at 1.0), so the copy drops "just dropped". Please check the hook and on-screen text.
     AUTOPOST HELD (Dec 21, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above; once the hook and on-screen text are confirmed, set both statuses back to "To post" and the next run will post it.
 
+## 2026-12-24 CLAUDE CODE: 25 COMMANDS RANKED BY DEPTH
+Type: PERSONAL. Creator: [[Duncan]].
+On Screen Text Hook:
+The Claude Code iceberg: 
+25 commands most people never find (recommended)
+    Hook 1:
+There are 25 commands inside Claude Code, and the deeper you go, the more insane it gets.
+    Hook 2:
+Here are 25 Claude Code commands ranked from beginner all the way down to the deep end, and most people never make it past the first five.
+    Body:
+At the top you've got help, init, clear, model and compact, which is the stuff everyone uses on day one. One layer down it's resume, rewind, plan, usage and context, and that's still pretty safe. The next layer is where it gets interesting, with memory, permissions, hooks, skills and btw, because now you're actually building. Go deeper and you hit loop, sandbox, branch, remote control and security review. Pretty freaking cool. And right at the bottom you've got teleport, batch, autofix PR, ultra review and heap dump. If you know all 25, you're basically one of us down here.
+    CTA:
+And if you're still up at the top, Claude Code Club is where we take you all the way down, so comment "CCC" and I'll send you an invite.
+    CAPTION CHECK (Claude, Dec 21): every command in the script is in Claude Code's current command reference except "plan", which is now plan mode (Shift+Tab) rather than a /plan command, so the copy and guide call it plan mode. Please check the on-screen text if it shows "/plan".
+
+### Posted (24 Dec 2026, 5:40 PM IST, Hook A, cover no)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7722841660501134606
+YouTube: https://www.youtube.com/watch?v=VOD4K-6j4bo
+
 ## 2026-12-23 TURN ANY WEBSITE INTO API FOR AGENTS 50% FASTER
 Type: PERSONAL. Creator: [[Duncan]].
 On Screen Hook:
@@ -113,30 +132,4 @@ So here's the deal. This drops 11 specialist YouTube skills straight into Claude
 Comment YOUTUBE and I'll send you all 11 skills.
     YouTube skills: https://github.com/Jakeschincariol/youtube-agent-skill
     CAPTION CHECK (Claude, Dec 14): I couldn't confirm "21 hook formulas", so the copy says it scores your hooks. The script says the Skool community has "13,000+ people", but Duncan's Squarespace card says "over 5,000 members" in Claude Code Club, so the copy leaves the number out. Please confirm which figure is right before the video posts.
-    AUTOPOST HELD (Dec 16, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims "21 hook formulas" and "13,000+ people" in the Skool community, which couldn't be confirmed. Set TikTok/YouTube Status back to "To post" once the video is confirmed 
-
-## 2026-12-22 CLAUDE BUILDS AND RUNS FREE MARKETING PLAN
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Someone built a Claude command that runs your entire marketing for you, and the setup takes 30 seconds.
-    Hook 2:
-There is a hidden slash command in Claude that builds you a marketing plan and then runs it every single week for you.
-    Body:
-Here's the deal. You install this plugin in Claude, type slash marketing and paste in your website, and it builds a full marketing plan around your actual business. Then it pulls your competitors' ads from the public ad libraries, sees what's working for them, and rebuilds your plan around that. And once you connect your ad and social accounts, it checks every week what's bringing in customers and tells you where to move your budget. Pretty freaking cool. And if you want to learn how to build more stuff like this with Claude, you can join Claude Code Club, where you get the exact systems we use for everything from editing videos and building games to selling what you build and landing clients.
-    CTA:
-Drop "MARKETING" in the comments and I'll send you the plugin along with an invite to the club.
-    CAPTION CHECK (Claude, Dec 21): the script doesn't name the plugin, and I couldn't pin down one /marketing plugin that does all of this, so the guide describes the workflow and says the exact plugin link comes in the DM. I also left out "setup takes 30 seconds". Please confirm which plugin the DM sends.
-    AUTOPOST HELD (Dec 22, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above about the unnamed plugin and the "setup takes 30 seconds" line in the hook; once that's confirmed, set both statuses back to "To post" and the next run will post it.
-
-## 2026-12-17 STOP EDITING VIDEOS IN CLAUDE: 3 FREE EDITORS
-Type: PERSONAL. Creator: [[Duncan]].
-Hook 1:
-Stop editing videos in Claude. Seriously. Every tiny fix forces a full restart, and there are three free editors that solve this.
-    Hook 2:
-Editing videos in Claude is literally the worst way to do it, and these three free editors fix the biggest problem nobody talks about.
-    Body:
-So here's the deal. When Claude edits your video in one pass, you can't see anything until the final export, and one small change means starting over, so the fix is giving Claude a better place to work. OpenFilm lets you watch the video come together as Claude builds it, so you can grab any clip and drag it where it belongs. HyperFrames from HeyGen, with 77,000 stars, is a free studio for Claude's motion graphics, and every tweak you make by hand saves straight into the project. And OpenChatCut puts Claude on a real timeline, adding captions and cutting pauses while you keep the final say. Pretty freaking cool.And if you just connect SelfScale to Claude, it picks ideas, writes the content, edits your videos and publishes them once you approve, then learns from how every post did, so it basically does all the heavy lifting for you.
-    CTA:
-Comment SCALE and I'll send you all three plus how to hook them into Claude.
-    CAPTION CHECK (Claude, Dec 14): the script says HyperFrames has 77,000 stars, but earlier counts on other cards were nearly 90,000, so the copy leaves the number out. I couldn't pin down a single "OpenFilm" repo (several share the name), so the guide says the exact link comes in the DM. Please confirm the OpenFilm link.
-    AUTOPOST HELD (Dec 17, 5:40 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims HyperFrames has 77,000 stars, which conflicts with the nearly 90,000 on other cards, and the OpenFilm link is still unc
+    AUTOPOST HELD (Dec 16, 5:38 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK above says the voiceover claims "21 hook formulas" and "13,000+ people" in the Skool community, which couldn't be confirmed. Set TikTok/YouTube Status back to "To post" once the video is confirmed

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-11-30, our last reply 2026-12-21.
+Last brand reply 2026-11-30, our last reply 2026-12-24.
 AGREED: rate [amount]; deliverables, usage rights, and payment terms not yet stated; no dates specified.
 
 HISTORY:

@@ -9,7 +9,7 @@ HISTORY: not known yet
 
 BILLING: on file
 
-OPEN NOW: We owe: write and send script to Buzzy AI for approval (The script writer to action).
+OPEN NOW: We owe: write and send script to Buzzy AI for approval (the script writer to action).
 
 ## Links
 - [[Brad]]

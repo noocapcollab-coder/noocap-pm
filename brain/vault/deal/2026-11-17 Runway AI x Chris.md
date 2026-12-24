@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-23, our last reply 2026-12-23.
+Last brand reply 2026-12-24, our last reply 2026-12-23.
 AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921 (2 short form videos), usage rights not known yet, payment terms not known yet, agreed dates: Video 1 to be posted within 24 hours of Dec 22 approval, Video 2 draft due by EOD Dec 23, 2026.
 
 HISTORY:
@@ -19,7 +19,7 @@ HISTORY:
 
 BILLING: on file
 
-OPEN NOW: We owe: posting Video 1, submitting the Video 2 draft by EOD Dec 23, and sending live links and ad codes for Video 1 once posted.
+OPEN NOW: We owe: posting Video 1, submitting the Video 2 draft, and sending live links and ad codes for Video 1 once posted.
 
 ## Links
 - [[Chris]]

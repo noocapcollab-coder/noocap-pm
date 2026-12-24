@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Name the payment method that is really on file
+When: An invoice email carries the creator's own payment details instead of a pay link
+Do: Say PayPal when the details are a PayPal address, and bank transfer only when bank details are given.
+Never: Write 'pay by bank transfer' above a PayPal address.
+Seen 1 time(s). Source: Harsh correction.
+## Every part of the PM reads the same billing numbers, and a fix reaches stuck deals on its own
+When: Dec 24, 2026
+Do: Take fee, paid and still-owed from billState() in the invoicer, the guard and Deal Memory; after a new build, retry deals an older build stopped
+Never: Let one part compute what's owed its own way, or leave a deal stuck behind an old 'didn't go on its own' note after the bug is fixed
+Seen 1 time(s). Source: Harsh correction.
+## The rest of a split deal is the right invoice amount
+When: Dec 24, 2026
+Do: When earlier invoices on the deal are paid, accept an invoice for the fee minus what's already paid
+Never: Stop a balance invoice as 'doesn't match the agreed fee' just because it's less than the whole fee
+Seen 1 time(s). Source: Harsh correction.
 ## Invoice check: compare YouTube links by video id, and trust a company the brand already paid an invoice to
 When: The invoice guard checks posted links and the billed-to company
 Do: Match YouTube watch links by their v= id; accept the billed-to company when an earlier invoice to it on the same deal was paid
@@ -41,7 +56,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A brand says which payment methods it can use ("we can only pay via PayPal or Wise, would PayPal work?")
 Do: Ask Harsh on WhatsApp which of the brand's methods works for the creator and draft from his answer word for word
 Never: Decline a method on the creator's behalf ("Chris doesn't take PayPal") or send bank details for a transfer the brand said it cannot make
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## Every brand: keep sending payment reminders until the money is in the account
 When: Any invoice that is sent and not yet in the account, whatever the brand replies: a promise ("before Christmas", "within 48 hours"), "we've paid", or a receipt or transfer reference
 Do: Keep the reminders going on the normal rhythm. Thank them, say it has not reached us yet and ask for an update. Only Stripe showing the invoice paid, or Harsh marking the deal Paid, stops the chase.

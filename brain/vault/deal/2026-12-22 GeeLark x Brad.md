@@ -1,20 +1,22 @@
 ---
 type: deal
 ---
-Stage: Brief Received
-Last brand reply 2026-12-22, our last reply 2026-12-22.
-AGREED: Rate: not specified yet. Deliverables: one Instagram Reel and one newsletter published on the same day (brand asked to confirm cross-posting across TikTok, Instagram, Facebook, and YouTube Shorts). Usage rights: not specified yet. Payment terms: not specified yet. Agreed dates: none yet.
+Stage: Script Sent
+Last brand reply 2026-12-24, our last reply 2026-12-24.
+AGREED: Rate: not specified. Deliverables: 1 Instagram Reel (cross-posted across TikTok, Instagram, Facebook, and YouTube Shorts) and 1 newsletter (published on the same day as the Reel). Usage rights: not specified. Payment terms: not specified. Agreed dates: none.
 
 HISTORY:
-2026-12-22 creator: Brad replied to confirm interest, added his team, and stated the newsletter publishes on the same day as the Reel and his team will send the Reel script and newsletter copy for review.
-2026-12-22 brand: Sophia asked to confirm if the Reel was agreed to be cross-posted across TikTok, Instagram, Facebook, and YouTube Shorts.
-2026-12-22 us: Brad's team replied asking the brand to share the brief and contract in the thread.
-2026-12-22 brand: Sophia sent the brief link, an eVoucher code with instructions, and next steps for account setup, content planning, and timeline.
+2026-12-22 creator: Brad expressed interest and noted the newsletter publishes on the same day as the Reel.
+2026-12-22 brand: Sophia confirmed the cross-posting requirements for the Reel.
+2026-12-22 us: Asked for the brief and contract.
+2026-12-22 brand: Provided brief, eVoucher code, and setup instructions.
+2026-12-24 us: Confirmed cross-posting and sent the script for brand approval.
+2026-12-24 brand: Provided feedback requesting inclusion of AI Agent Integration and Automation features.
+2026-12-24 us: Confirmed revision is underway.
 
 BILLING: Billing details: not yet. Invoice status: not yet.
 
-OPEN NOW: Brand provided the brief link and account setup steps, while cross-posting confirmation and contract details remain pending.
-We owe: registering a GeeLark account, sharing the registered email, confirming Reel cross-posting, and following up on the contract.
+OPEN NOW: We owe: Revised script to be sent within 2 to 3 working days.
 
 ## Links
 - [[Brad]]

@@ -3,23 +3,23 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Higgsfield or Higgsfield.AI provides AI video tools and comes to us both directly and through a separate agency named AIFY MEDIA.
+WHO: Higgsfield / Higgsfield.AI, an AI brand. They come to us both directly and through agencies (such as AIFY MEDIA).
 
-CONTACTS: Higgsfield IM Team writes to us at higgsfield.ai@jeevmedia.net. Thread CC includes collab@automateaiconsulting.com.
+CONTACTS: Higgsfield IM Team, higgsfield.ai@jeevmedia.net, brand. Thread CC: collab@automateaiconsulting.com. We sign as Lindsay's Team or NOOCAP.
 
 DEALS:
-Higgsfield x Lindsay: 1 Instagram Reel and DM automation, rate [amount]USD, stage Posted, dates not confirmed.
-Higgsfield x Lindsay: 1 Instagram Reel plus Link in bio for 7 days, rate [amount]USD, stage Paid, paid on 2026-10-15.
-Higgsfield x Lindsay: deliverables 1 video, rate not known, stage Posted, dates not known.
-Higgsfield x Lindsay: deliverables 1 video, rate not known, stage Posted, dates not known.
-Higgsfield x Chris: short drama greenscreen video, rate not known, stage Posted, dates not known.
-Higgsfield x Chris: deliverables not known, rate not known, stage Posted, dates not known.
+Higgsfield x Lindsay | 1 Instagram Reel + Link in bio for 7 days | Rate: [amount] | stage Paid | Paid 2026-10-15
+Higgsfield.AI x Lindsay | 1 Instagram Reel and DM automation | Rate: [amount] | stage Posted | Dates not confirmed
+Higgsfield x Lindsay | Deliverables: 1 video | stage Posted | Dates not known
+Higgsfield x Lindsay | Deliverables: 1 video | stage Posted | Dates not known
+Higgsfield x Chris | Short drama greenscreen video | stage Posted | Dates not known
+Higgsfield x Chris | Deliverables: not known | stage Posted | Dates not known
 
-HOW THEY WORK: Briefs are received via WhatsApp or email. Content involves short videos, greenscreen dramas, reels, and link in bio or DM automation. Brand shared an invoice template. A separate agency named AIFY MEDIA manages certain campaigns.
+HOW THEY WORK: Brief received via email or WhatsApp, video card created, script writer notified to write the script. Portal submission may cause payment eligibility disputes; live links must be provided.
 
-WATCH OUT: Campaigns managed by AIFY MEDIA are handled separately from Higgsfield directly. Brand will not provide introductions to AIFY MEDIA since they are an entirely separate agency. Portal submissions may affect payment eligibility. Do not confuse misfiled payment receipts from other brands such as Tripo 3D.
+WATCH OUT: Campaigns may be declared ineligible for payment if submitted through portals rather than handled correctly; always ensure live links are provided. AIFY MEDIA is a separate agency, and the brand will not provide introductions to them. Do not misfile payment receipts from other brands (such as Tripo 3D) into Higgsfield threads.
 
-OPEN NOW: The script writer needs to finish the script for the Lindsay WhatsApp deals. The script writer needs to write the script for the Chris deals. For the ChatGPT and Wan 3.0 campaign, we plan to reach out directly to AIFY MEDIA since the brand declined to introduce us.
+OPEN NOW: Across the deals, script writers need to finish writing scripts for the pending Lindsay and Chris video cards. For the ChatGPT and Wan 3.0 campaign, the brand declined to introduce us to AIFY MEDIA, so we plan to reach out to AIFY MEDIA directly.
 
 ## Deal with [[Lindsay]] (Posted, opened 2026-11-30)
 Last brand reply none, our last reply none.
@@ -126,4 +126,3 @@ Chris · Thread Subject: thechriscordero, Paid Brand Collab X HiggsField · Stat
 - Deliverables: Dedicated YouTube video (or short integration) · Contact Name: Emma · Next Step: No further action needed (thread closed by agency). · Platforms: YouTube, Instagram · Last Our Email: 2026-11-25 · Last Brand Email: 2026-11-25 · Thread Subject: Collaboration Opportunity- Higgsfield · Status: Lost · Creator: Lindsay · Type: Unclear · Brand Email: clarkecl@jointeamheekentertainment.com
 - Deliverables: 1 Instagram Reel and DM automation per campaign · Contact Name: Higgsfield · Next Step: Contact AIFY MEDIA directly for campaign details and rate discussion · Platforms: Instagram · Last Our Email: 2026-10-21 · Deal: 1 linked · Last Brand Email: 2026-10-22 · Thread Subject: @lindsay.ai X Higgsfield.AI · Status: Locked · Creator: Lindsay · Type: Unclear · Brand Email: higgsfield.ai@jeevmedia.net
 - Next Step: Wait for brand to confirm if [amount]rate works or counter-offer · Platforms: YouTube · Last Our Email: 2026-08-20 · Last Brand Email: 2026-08-20 · Thread Subject: Paid Collaboration - thechriscordero x Higgsfield AI · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: emmacl@gocreators-heekentertainment.com
-- Deliverables: 10 Instagram Reels for Higgsfield AI API launch · Next Step: Wait for brand to confirm acceptance of [amount]/video rate and finalize terms · Platforms: Instagram · Last Our Email: 2026-09-17 · Last Brand Email: 2026-09-16 · Thread Subject: Collaboration Opportunity – Higgsfield AI x thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: marketing@creators-heekentertainmentcloud.com

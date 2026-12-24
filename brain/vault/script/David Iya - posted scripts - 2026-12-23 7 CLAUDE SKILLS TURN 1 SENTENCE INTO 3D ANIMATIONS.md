@@ -13,6 +13,9 @@ So there are really two groups here, and the first is for 3D, where Teardown bui
     CTA:
  so comment "ANIMATE" and I'll send you all seven links plus an invite to the Club.
 
+### TikTok post failed (23 Dec 2026, 11:40 PM IST, Hook A)
+    Zernio refused the post because David's TikTok (@davidiya.co) is disconnected and its access token is no longer valid (ACCOUNT_DISCONNECTED). The video (HOOK-A/TIK-TOK.mp4), cover (COVER.jpg) and caption are all ready, so once the account is reconnected in Zernio this can be retried.
+
 ## Links
 - [[David Iya]]
 - [[David Iya - posted scripts]]

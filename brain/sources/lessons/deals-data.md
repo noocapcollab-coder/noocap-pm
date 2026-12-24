@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## When a brand asks for a delete and repost, the old links and codes are dead
+When: A brand asks us to delete a live sponsored video and post it again
+Do: Hold the posted links email and the invoice, and ask the creator for the new links and ad codes once it is reposted
+Never: Send the old post links, codes from the old post, or an invoice that points at the deleted video
+Seen 1 time(s). Source: Harsh correction.
 ## New brand deal cards must land in the month tab the team is using
 When: A new brand deal card is placed on a creator's board
 Do: Set the card's MONTH to the tab that the creator's cards posting around now already use (Brad: SEPTEMBER)

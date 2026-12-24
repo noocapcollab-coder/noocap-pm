@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A step skipped for lack of time is a failure, even when the run says OK
+When: Any automation run that stops early or skips a step
+Do: Count skipped steps and tell Harsh when the same step is skipped 5 runs in a row
+Never: Show a run as OK while invoices or follow-ups are being skipped every time
+Seen 1 time(s). Source: Harsh correction.
+## Former team members are never named: say 'the script writer'
+When: Dec 24, 2026
+Do: Refer to whoever writes scripts as 'the script writer' in every message, ping, note and log
+Never: Name a person who has left NOOCAP anywhere the PM writes
+Seen 1 time(s). Source: Harsh correction.
 ## The test bank only switches off a new lesson that could have reached the broken case
 When: the test bank gate finds regressions after a new lesson
 Do: Blame only a fresh lesson that lessonsFor would have put in the prompt of a case that broke; leave others on and treat the failure as model noise or a code issue.

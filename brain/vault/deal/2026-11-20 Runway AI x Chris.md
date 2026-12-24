@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Approved
-Last brand reply 2026-12-23, our last reply 2026-12-23.
+Last brand reply 2026-12-24, our last reply 2026-12-23.
 AGREED: Rate: not specified in deal fields. Deliverables: two videos for Runway. Usage rights: per agreement. Payment terms: 100% net 30 after posting upon valid invoice with stats. Agreed dates: none specified.
 
 HISTORY:

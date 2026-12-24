@@ -3,23 +3,24 @@
 Brand. Works with creators: [[Brad]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Bluehost offers web hosting and related AI products. Deals run through Creator.co.
+WHO: Bluehost is a web hosting company. They engage our creators through the agency Creator.co.
 
-CONTACTS: Smahi Grover, smahi@creator.co, Campaign Specialist at Creator.co; Rohan Muradia, rohanmuradia@creatortube.in; Javed, javed@creatortube.co; Chris's Team, collab@chriscordero.net.
+CONTACTS: Smahi Grover (smahi@creator.co) is the Campaign Specialist at Creator.co handling the campaign. Copy collab@chriscordero.net on Chris's emails. Rohan Muradia (rohanmuradia@creatortube.in) and Javed (javed@creatortube.co) are contacts for Brad.
 
 DEALS:
-Bluehost x Brad | Price Agreed | Email
-Bluehost 2 x Chris | [amount]| 1 Instagram Reel (under 60s) featuring one Bluehost AI product, Instagram only, via Creator.co | Price Agreed | Timeline: draft within 7 days of product access, publish within 3 days of approval, live by Dec 31, 2026.
-Bluehost x Chris | [amount]| 1 video on one agreed platform featuring one Bluehost AI product, via Creator.co | Lost | Live by Dec 31, 2026.
+Bluehost x Brad: rate and deliverables pending. Stage: Price Agreed.
+Bluehost 2 x Chris: 1 Instagram Reel (under 60s) featuring one Bluehost AI product. Rate: [amount] (5% Creator.co fee applies). Stage: Price Agreed. Timeline: draft within 7 days of product access, publish within 3 days of approval, live by Dec 31, 2026.
 
-HOW THEY WORK: Deliveries and contracts are handled through the Creator.co platform where creators must opt in. Creator.co deducts a 5% processing fee. Drafts are due within 7 days of product access, and publication must happen within 3 days of approval. Bluehost reviews drafts with up to 2 revisions.
+HOW THEY WORK: Creator.co platform is mandatory for onboarding, contracts, and payment. For Chris, Bluehost requires an opt-in via a platform link to trigger the official offer. Deliverables follow a brief PDF and include Bluehost review with up to 2 revisions.
 
-WATCH OUT: Avoid using stray threads that lack Chris's inbox on CC. Ensure thread and message IDs link correctly to avoid opening new unlinked threads.
+WATCH OUT: Dashboard registration often fails for our creators due to strict platform eligibility requirements. When this happens, the brand must send a bypass link.
 
-OPEN NOW: We owe a reply to the brand regarding the new Bluehost deal from Brad's team. We also owe checking if Chris received the resent bypass link from Smahi and can successfully opt in.
+OPEN NOW:
+We owe: Confirm with Chris if he received the resent bypass link from Smahi Grover and verify if he can successfully opt in.
+We owe: Reply to Rohan Muradia regarding the new Bluehost deal for Brad.
 
 ## Deal with [[Brad]] (Price Agreed, opened 2026-12-14)
-Last brand reply none, our last reply none.
+Last brand reply 2026-12-24, our last reply none.
 AGREED: rate not known yet, deliverables not known yet, usage rights not known yet, payment terms not known yet, dates not known yet.
 
 HISTORY:

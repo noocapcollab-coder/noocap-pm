@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Text saved to Notion is never cut through the middle of an emoji
+When: Saving the WhatsApp chat, or any text the PM shortens before writing it to Notion
+Do: Cut text only between whole characters and send Notion well-formed text, so a save never fails on half an emoji
+Never: Never slice a transcript or message at a fixed length without checking for a surrogate pair at the cut
+Seen 1 time(s). Source: System check.
 ## The WhatsApp PM answers like an AI that knows the whole agency, and learns on its own
 When: Any question or instruction on WhatsApp
 Do: Use the strong model, look in every table that could hold the answer (query_data), combine what it finds, and file lasting facts Harsh states into PM MEMORY without being told

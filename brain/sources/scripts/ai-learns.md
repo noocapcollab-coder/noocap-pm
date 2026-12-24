@@ -25,6 +25,29 @@ Stills sheet: Drive
 Beat map:
     Check before posting: The script's facts (Sonnet 5.6 on the free plan, 3D Builds in beta on paid plans only, double usage through January 3) went in exactly as written and weren't checked by the run, so please confirm them before this goes out. The "a toy rocket" speech bubble and the on-screen counters (FOUND, PRINT %) are illustrations the run added. The older To Film row "CLAUDE OPUS 5.6 VS OPUS 4.5 AI EVOLUTION" was skipped because its page has no script yet.
 
+## 2026-12-24 NVIDIA OPEN SOURCES NOCA SANDBOX AGENT
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+Forget giving an AI agent your laptop, because NVIDIA's free NOCA gets its own machine.
+    Hook 2:
+NVIDIA's CEO just open sourced his own Jarvis, and it makes Sam Altman's Skydive look risky. It's called Noca. 
+    Body:
+Most AI agents that use a computer for you work inside your real one, so they can touch your email and every file you have open.
+    NOCA gets its own walled-off machine, called a sandbox, so if it messes something up, you wipe that machine and start fresh.
+    First, your API keys, which are the passwords to your AI accounts, stay outside the sandbox completely.
+    Second, every action it takes gets logged, so you can look back at exactly what happened.
+    Third, anything risky pauses and waits until you approve it.
+    And the best part? NVIDIA's demos show it booking a train trip and fixing a circuit board.
+    CTA:
+Comment sandbox and I'll send you the free NOCA link.
+
+    Rendered 23 Dec 2026, 17:36 IST by the Milo auto-edit routine
+    Hook used: Hook 1, because Hook 2's "his own Jarvis" and Skydive lines couldn't be confirmed and Hook 1 matches what the body actually explains.
+Length: 35.3 s · transcript check 133/133 words
+Stills sheet: stills sheet in the Edited Video folder
+Beat map:
+    Check before posting: The line about NVIDIA's demos booking a train trip and fixing a circuit board is still unverified, as the caption check already said, so please confirm it or cut it. NOCA is voiced as "Noca", so check that pronunciation is the one Milo wants. The "NVIDIA" name appears only as plain text labels, with no logo. The activity-log lines on screen ("opened browser", "searched train times" and so on) are illustrative and were written by the run.
+
 ## 2026-12-23 14 GITHUB REPOS FOR AI AGENT ANIMATION
 Type: PERSONAL. Creator: [[AI Learns]].
 Hook 1:
@@ -304,27 +327,3 @@ Hook 1:
     Hook used: Hook 2, "Forget buying a new streaming stick…", because Hook 1 read as if Claude Code broke people's TVs and had a typo.
 Length: 39.8 s · transcript check 141/141 words · −14.0 LUFS
 Check before posting: the on-screen prompt was written in the edit ("Connect to my TV over ADB and list every preinstalled app so I can choose which ones to remove."), and on Fire TV you tap the device name in About seven times rather than the build number.
-
-## 2026-11-12 OpenJarvis - Open-source Jarvis
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1 ✅ BEST: 
-    People pay monthly for AI assistants, but you can run your own Jarvis for free in three minutes.
-    Hook 2: 
-    Your own Jarvis runs free on your computer, and it reads you your inbox every morning.
-
-#### Body:
-    It’s called OpenJarvis, and it comes out of two AI labs at Stanford.
-    First, open Terminal and paste this one command, which installs the app and a local AI model in about three minutes. [Command on screen]
-    Then sign in with Google once, so it can read your Gmail and calendar.
-    Next, turn on the morning digest, and every morning it reads you what came in overnight, your schedule and the news.
-    And the best part? The AI runs on your own computer, not someone else’s servers, so there’s no subscription.
-    CTA: 
-    Comment Jarvis and I’ll send you the link for free
-    Resource link: github.com/open-jarvis/OpenJarvis
-
-    Rendered 8 Nov 2026, 03:56 IST by the Milo auto-edit routine
-Video: Not in Drive yet. The Drive copy (3.9 MB) was over this session's ~3.1 MB connector limit, and the Discord post was blocked by the session's permissions, so the finished file is attached in the routine's session only. The stills sheet is in the Edited Video folder: stills sheet
-Hook used: Hook 1 — it's marked best on the page, it reads cleanly and the body delivers the free three-minute setup it promises.
-Length: 28.0 s · transcript check 113/116 words exact; the other three are whisper spelling quirks ("assistance", "Open Jarvis", "Come and" for "Comment") that a clip-level check heard correctly, plus "a local AI model", which the voice says softly enough that small.en hears "the" while medium.en hears "a".
-Beat map:
-    Check before posting: The on-screen command was written by the run (git clone github.com/open-jarvis/OpenJarvis && ./inst

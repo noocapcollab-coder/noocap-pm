@@ -3,17 +3,17 @@
 Brand. Works with creators: [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: ZeroPulp (AI automation product). They come to us through an agency named Upfluence.
+WHO: ZeroPulp is an AI automation brand. They work with us directly, but utilize the Upfluence platform for administrative and financial processes.
 
-CONTACTS: Mark Brier, mark@zeropulp.ai, brand contact, signs as Mark, copy mark@zeropulp.ai.
+CONTACTS: Mark Brier, mark@zeropulp.ai, Brand contact. All emails must include noocapcollab@gmail.com in the CC field.
 
-DEALS: Duncan, one short-form video cross-posted on Instagram, TikTok, and Facebook for [amount]USD, stage Brief Received, agreed Dec 18, 2026. Note that duplicate thread BD-121 was paused and merged into this deal BD-118.
+DEALS: Duncan, one short-form video for Instagram/TikTok/Facebook, [amount]Stage: Brief Received.
 
-HOW THEY WORK: The brief, contract, concept and draft submissions, official approvals, tracked links, and payments must be handled and managed through the Upfluence platform. This email thread is used for other communication.
+HOW THEY WORK: All official project management, including contract execution, concept submissions, draft reviews, and approvals, must be conducted through the Upfluence platform. Email communication is used for general coordination. The brand provides a creator brief that serves as the primary guideline for the content.
 
-WATCH OUT: Do not send contracts or draft submissions via email because they must go through the Upfluence platform. Do not confuse duplicate threads (BD-121 was a duplicate of BD-118 and was paused).
+WATCH OUT: Do not ask for contract or payment details via email, as the brand requires these to be handled exclusively within Upfluence. Maintain the workflow separation between email (coordination) and Upfluence (formal project steps).
 
-OPEN NOW: The script writer is writing the script for Duncan, and we owe the script submission through the Upfluence platform once ready.
+OPEN NOW: The script is currently being written by our team. We are waiting for the brand to provide the contract and further instructions via the Upfluence platform. No further action is required from us on the administrative side until the platform notification is received.
 
 ## Deal with [[Duncan]] (Brief Received, opened 2026-12-22)
 Last brand reply 2026-12-22, our last reply 2026-12-22.
@@ -45,4 +45,4 @@ HISTORY:
 
 BILLING: not yet (payment through Upfluence per the brief).
 
-OPEN NOW: We owe: the script (The script writer). The contract comes through Upfluence, nothing to send from our side.
+OPEN NOW: We owe: the script (the script writer). The contract comes through Upfluence, nothing to send from our side.

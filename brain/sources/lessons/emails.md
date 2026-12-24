@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A posted-links email carries every link and ad code the brand asked for, or waits for Harsh
+When: Any email that carries posted links (a links email, an invoice email, a billing reply) on a deal where the brand listed the platforms and ad codes it wants back
+Do: Check the brand's list against Posted Links on the deal; if every platform link and ad code is there, send one email with all of them; if any is missing, ask Harsh on WhatsApp for exactly the missing links and codes and send one complete email from his answer
+Never: Send a links email with only some of the platforms or without the ad codes the brand asked for, or split links and the billing ask into two emails in the same thread
+Seen 4 time(s). Source: System check.
 ## Never promise the brand a delivery time nobody on our side gave
 When: A brand asks for a draft, cut or script by a deadline ("share the video draft by EOD on 23rd December") and the reply is written by the PM
 Do: Answer the other asks and send the deadline question to Harsh on WhatsApp; the reply carries his date word for word
@@ -341,7 +346,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A guard takes made-up details, filler or a foreign link out of a draft and little is left, or a reply is written to a brand email that only acknowledges something or asks for a fact only Harsh has
 Do: Write the email again saying what it is for and leave out only the part we have no facts for; the missing fact goes to Harsh. If the brand only acknowledged ("sounds good", "thanks for the update"), write no reply at all. If the brand asked for something only Harsh has (an account email, a date), ask Harsh instead of sending thanks.
 Never: Never save or send a draft whose body is just 'Hi X,' and 'Best, X's Team', or only 'thanks for X / great news / we'll keep an eye out / we look forward / we saw your message / it was a pleasure or great working with you / we enjoyed working with you / we'd love to collaborate again'
-Seen 6 time(s). Source: System check.
+Seen 7 time(s). Source: System check.
 ## A draft the last send check refuses goes to Harsh once, it is not retried forever
 When: Autopilot tries to send a waiting draft and a pre-send check refuses it ("Not sent: ...", e.g. the scripts already went, someone already replied, wrong amount)
 Do: Mark the draft Needs you with the reason the check gave and post one hold card, so Harsh decides and Approvals stops saying it will send on its own
@@ -353,10 +358,10 @@ Do: Remove any speculation about bank recalls or returned wire transfers from in
 Never: Write about bank recalls, wire returns or returned money on corrected invoice emails
 Seen 1 time(s). Source: Draft edit.
 ## Each follow-up is worded fresh, never a copy of the one before
-When: Writing a second or later follow-up on the same deal
+When: Writing a second or later follow-up or payment chase on the same deal
 Do: Read our previous follow-ups in the thread and word the new one differently: name what we sent and when, and ask one clear question (approved, or changes?)
 Never: Never send a follow-up whose text matches our previous email word for word, and never add an offer to cancel the project, which is Harsh's call
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A creator's loop-in always gets the take-over reply, even when it carries the brief
 When: The creator's team (their own domain, e.g. buildroom.ai) copies noocapcollab and hands the brand over, in any wording: 'loop in', 'in the loop', 'take things forward from here'
 Do: Open the deal with the brand's outside address as Brand Email, file the brief, and send the fixed take-over reply asking only for what's missing (contract)
@@ -621,4 +626,4 @@ Seen 3 time(s). Source: Rulebook.
 When: Writing any email
 Do: Give the thing if we have it, otherwise leave the promise out.
 Never: Write 'shortly', 'within a few hours', 'we'll send it today', [DATE], [name] or invented dates.
-Seen 39 time(s). Source: Rulebook.
+Seen 40 time(s). Source: Rulebook.

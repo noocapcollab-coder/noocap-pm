@@ -3,24 +3,24 @@
 Brand. Works with creators: [[Chris]], [[Duncan]].
 
 ## Brand wiki (from every email with them)
-WHO: Framia Pro, coming through agency Luminary SM.
+WHO: Framia Pro is a brand represented by the agency Luminary SM.
 
-CONTACTS: Vera, vera@luminarysm.com, Luminary SM.
+CONTACTS: Vera at vera@luminarysm.com. She is the primary contact for all deals. Copy noocapcollab@gmail.com on all correspondence.
 
 DEALS:
-Chris: one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code, rate [amount]USD, stage Price Agreed.
-Duncan: one video, YouTube reposting on brand official channel, 3-month paid advertising and official reposting on brand channels, derivative edits permitted with creator final approval on all edits before going live, 30-day native content boosting with 30-day ad codes for cross-posted content on Instagram, TikTok, and Facebook, rate [amount]USD, stage Price Agreed.
+Chris: [amount] for one custom Instagram Reel and 30-day IG Partnership Ad code. Stage: Price Agreed.
+Duncan: [amount] for one video, YouTube reposting, 3-month paid usage rights, derivative edits with approval, and 30-day native boosting/ad codes. Stage: Price Agreed.
 
-HOW THEY WORK: Payment terms for Chris are full payment within 15 days after the Reel goes live.
+HOW THEY WORK: They require a formal brief and contract to be sent after the proposal is approved. Derivative edit feedback and approvals for Duncan must be returned within a 3 to 4 day window. They prefer using UTM tracking links in Instagram bios for 30 days but have discussed 7-day alternatives.
 
-WATCH OUT: None stated.
+WATCH OUT: The brand consistently requests a 30-day Instagram bio link placement with UTM tracking. They have been resistant to using DM automation as a replacement for this requirement across multiple deals.
 
 OPEN NOW:
-Framia Pro x Chris: Waiting on brand to reply whether a 7-day bio link placement works for them.
-Framia Pro x Duncan: Waiting on brand for a response regarding bio link requirements.
+Chris: Waiting for the brand to confirm if the 7-day bio link placement is acceptable so we can receive the brief and contract.
+Duncan: Waiting for the brand to receive a response regarding their request to reconsider the 7-day bio link placement, despite the creator's existing commitment to a Skool community link.
 
 ## Deal with [[Chris]] (Price Agreed, opened 2026-12-09)
-Last brand reply 2026-12-10, our last reply 2026-12-21.
+Last brand reply 2026-12-10, our last reply 2026-12-24.
 AGREED: rate [amount]; deliverables: one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code; usage rights: not specified; payment terms: full payment within 15 days after the Reel goes live; agreed dates: none confirmed.
 
 HISTORY:
@@ -30,13 +30,14 @@ HISTORY:
 2026-12-13 us: Offered a 7-day bio link placement with UTM tracking via DM automation and asked if this works for the brand.
 2026-12-16 us: Followed up to check if the 7-day bio link placement works for the brand.
 2026-12-21 us: Followed up again to see if the 7-day bio link placement works for the brand.
+2026-12-24 us: Followed up again to see if the 7-day bio link placement works for the brand.
 
 BILLING:
 Billing details: not yet.
 Invoice status: not yet.
 
 OPEN NOW:
-Waiting on brand: Reply whether a 7-day bio link placement works for them.
+Waiting on brand: Reply whether a 7-day bio link placement works for their needs so we can proceed with the brief and contract.
 
 ## Deal with [[Duncan]] (Price Agreed, opened 2026-11-16)
 Last brand reply 2026-12-07, our last reply 2026-12-06.

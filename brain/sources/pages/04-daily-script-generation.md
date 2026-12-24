@@ -1,6 +1,6 @@
 # 04 — Daily Script Generation
 
-Notion page under [[NOOCAP Systems — SOP Library]], last edited 2026-11-08.
+Notion page under [[NOOCAP Systems — SOP Library]], last edited 2026-12-24.
 
 Loom video: [ADD Loom link]
 In one line: Every morning, Claude writes new scripts in each creator's own voice and puts them in their Notion dashboard, and Discord tells us they're ready to review.
@@ -10,7 +10,7 @@ We write a lot of scripts for a lot of creators, and every creator sounds differ
 
 ### Who is involved
 - Owner: The Ops Manager
-- Users: the content strategist (The script writer) and anyone reviewing scripts
+- Users: the content strategist and anyone reviewing scripts
 
 ### When it runs
 Automatically every morning, India time (IST).

@@ -3,68 +3,57 @@
 Brand. Works with creators: [[Duncan]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Fotor, an AI-powered motion graphics and video creation tool (Fotor Agent). They come to us directly.
+WHO: Fotor is an AI photo editing and video creation tool featuring Fotor Agent for motion graphics. They come to us directly.
 
 CONTACTS:
-- Zoey Rachel, zoey@fotor.me, contact at Fotor, signs as Zoey or Fotor Team, CC: zoey@fotor.me
-- Marina Xu, marina@fotor.me, contact at Fotor, signs as Marina, CC: collab@chriscordero.net
+Zoey Rachel, zoey@fotor.me, Fotor team, signs as Zoey or Fotor Team, CC zoey@fotor.me.
+Marina Xu, marina@fotor.me, Fotor team, signs as Marina, CC collab@chriscordero.net for Chris.
 
 DEALS:
-- Fotor x Duncan | 1 dedicated video published on Instagram Reels, TikTok, and Facebook | [amount]USD | Posted | Publishing deadline extended to December 15, 2026.
-- Fotor x Chris | 1 dedicated video for Fotor posted on Instagram & TikTok | [amount]USD | Invoiced | Published December 2026.
+Duncan | 1 dedicated video published on Instagram Reels, TikTok, and YouTube | [amount]USD | Invoiced | 2026-12-24 (invoice sent)
+Chris | 1 dedicated video posted on Instagram & TikTok | [amount]USD | Invoiced | 2026-12-23 (invoice sent)
 
-HOW THEY WORK:
-- Videos go through multiple review rounds via Frame.io links provided by us or Google Drive links provided by them when they edit/adjust things on their end.
-- Publishing requirements include using specific tracking links in the bio (e.g., fotor.me/Dun or bio link provided by them), specific cover images with the text "Motion Graphics" and the Fotor Agent logo, exact captions with required hashtags (#FotorAgent, #MotionGraphics or #MotionDesign, plus niche tags), account tags, and Instagram Collab invitations.
-- For Chris, billing details provided are: Company Name: Hong Kong Everimaging Science And Technology Co., Limited; Address: Flat/rm 19H, Maxgrand Plaza, No.3 Tai Yau Street, San Po Kong, Kowloon, Hong Kong; Country Code: HK; Contact Name: Marina Xu; Email: marina@fotor.me.
-- Invoices must follow Fotor's specific invoice template (PayPal invoice template or bank transfer template provided via Google Docs).
+HOW THEY WORK: Fotor provides detailed revision notes, reference links, assets, and even edited sample files or final cuts. They require specific cover images with text and logos, exact captions with hashtags (#FotorAgent, etc.), tracking or bio links (e.g., fotor.me links), account tags, and Instagram Collab invitations. For Chris, the brand provided their own edited final video file, biolink, and cover. Fotor requires invoices to follow their own invoice template (sent by Marina as a template) and sent via PayPal or bank transfer.
 
-WATCH OUT:
-- Do not show too many example videos on screen at the same time (e.g., six at once was rejected by their team lead; three-video carousels or specific single-clip references are preferred).
-- Ensure all specific clip timings and replacements requested by their team lead are strictly followed to avoid multiple rounds of revisions.
+WATCH OUT: Fotor requires invoices to be formatted using their own provided invoice template.
 
-OPEN NOW:
-- Fotor x Duncan: We owe publishing the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube.
-- Fotor x Chris: Waiting on brand to review the invoice and complete payment.
+OPEN NOW: Duncan deal: waiting on brand to review the live video links and pay invoice INV-009 within 3 working days. Chris deal: waiting on brand to pay invoice INV-022, and we owe a response to the brand's inquiry regarding video performance insights, improvement suggestions, and potential paid promotion.
 
-## Deal with [[Duncan]] (Posted, opened 2026-11-18)
-Last brand reply 2026-12-17, our last reply 2026-12-14.
-AGREED: rate: [amount]; deliverables: 1 dedicated video published on Instagram Reels, TikTok, and Facebook; usage rights: not specified; payment terms: full [amount]on a PayPal invoice after the video goes live (to contract email with company title and video link), paid within 3 working days of the invoice; agreed dates: campaign publishing deadline extended to December 15.
+## Deal with [[Duncan]] (Invoiced, opened 2026-11-18)
+Last brand reply 2026-12-17, our last reply 2026-12-24.
+AGREED: rate [amount]deliverables 1 dedicated video published on Instagram Reels, TikTok, and YouTube, usage rights not specified, payment terms full [amount]on a PayPal invoice after the video goes live (to the account email in the contract, with company title and video link) paid within 3 working days of the invoice, agreed dates none.
 
 HISTORY:
-2026-11-28 us: Sent the first cut of the video for brand review.
-2026-12-01 brand: Sent feedback on the first cut and requested revisions.
-2026-12-01 us: Sent the revised cut of the video incorporating brand feedback.
-2026-12-07 brand: Confirmed review with boss and extended publishing deadline to December 15.
-2026-12-08 brand: Sent additional revision requests on the revised cut.
-2026-12-11 us: Sent the latest revised cut of the video for brand review.
-2026-12-11 brand: Sent feedback that points 3 and 4 need further updates.
-2026-12-14 us: Sent the revised cut addressing points 3 and 4 for brand review.
-2026-12-14 brand: Acknowledged receipt of updated cut and requested cover image and caption.
-2026-12-15 brand: Sent final video file, cover image, caption, and publishing instructions.
-2026-12-17 brand: Sent a reminder to publish the video for December 16 to 17.
+2026-12-08 us: Sent note that revised cut would be ready within 1 to 2 working days.
+2026-12-11 us: Sent the revised cut addressing latest feedback.
+2026-12-11 brand: Sent feedback that points 3 and 4 were not fully implemented.
+2026-12-14 us: Sent the revised cut addressing points 3 and 4.
+2026-12-14 brand: Acknowledged cut and requested cover image and final posting caption.
+2026-12-15 brand: Sent enhanced final video file, cover image, caption, and publishing instructions.
+2026-12-17 brand: Sent a reminder to publish the video on December 16 to 17.
+2026-12-24 us: Sent notice that the video is live across Instagram, TikTok, and YouTube, along with the invoice.
 
-BILLING: not yet
+BILLING: company, invoice email, address not yet; invoice status: not yet
 
-OPEN NOW: We owe: publish the final video using the brand's provided video link, cover image, caption, and tracking link on TikTok, Instagram, and YouTube.
+OPEN NOW: Waiting on brand: to review the live video links and pay the invoice within 3 working days.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-13)
-Last brand reply 2026-12-22, our last reply 2026-12-23.
-AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram & TikTok; full payment on a PayPal invoice sent after the video goes live, paid within 3 working days of the invoice, following Fotor's template. Usage rights are not specified.
+Last brand reply 2026-12-24, our last reply 2026-12-23.
+AGREED: [amount]rate; 1 dedicated video for Fotor posted on Instagram & TikTok; full payment via PayPal invoice after the video goes live, paid within 3 working days of the invoice, following Fotor's template.
 
 HISTORY:
 2026-12-16 us sent revised video cut (round 8).
 2026-12-17 brand requested peach clip timing adjustment and replacement.
 2026-12-18 us sent revised video cut (round 9).
 2026-12-18 brand provided final edited version, biolink, cover, captions, and approval to publish.
-2026-12-18 brand asked about invoice templates.
-2026-12-21 brand noted video published, requested Ads Code and bio link, and shared invoice templates.
+2026-12-21 brand noted video published, requested Ads Code and bio link.
 2026-12-22 brand requested description update and Ads Code.
-2026-12-23 us sent Ads Code and attached invoice INV-022.
+2026-12-23 us sent Ads Code and invoice INV-022.
+2026-12-24 brand acknowledged receipt of invoice and inquired about video performance.
 
-BILLING: on file (Fotor template provided); invoice status is pending payment.
+BILLING: Billing details are on file (Fotor template used); invoice INV-022 is pending payment.
 
-OPEN NOW: Waiting on brand: review of the invoice and subsequent payment.
+OPEN NOW: Waiting on brand: payment for invoice INV-022 and response to the brand's inquiry regarding video performance and potential paid promotion.
 
 ## Inbound leads
 - Deliverables: Short-form video · Contact Name: Marina · Next Step: Review feedback doc from Marina and apply revisions if needed · Platforms: Instagram, TikTok · Last Our Email: 2026-12-23 · Deal: 1 linked · Last Brand Email: 2026-12-21 · Thread Subject: Paid Collab: Become One of the Fotor Agent Creators · Status: Locked · Creator: Chris · Type: Paid offer · Brand Email: marina@fotor.me

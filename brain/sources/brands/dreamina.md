@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Dreamina is an AI video generation tool. They work with us both directly and through agencies, specifically ViralVibe LLC and Katlas Media Limited.
+WHO: Dreamina, an AI video and image generation platform. They come to us through agencies, specifically ViralVibe LLC and Katlas Media Limited.
 
-CONTACTS: Jenny Guo writes from jenny@viralvibe.llc as BD for ViralVibe LLC, with CC to collab@chriscordero.net, camila@viralvibe.llc, charlotte@viralvibe.llc, and emma@viralvibe.llc. Kepan writes from outreach@katlasmedia.com for Katlas Media, with CC to siyu@katlasmedia.com and silvia@katlasmedia.com. Xinyue Wei is contact at Katlas Media.
+CONTACTS: Jenny Guo, jenny@viralvibe.llc, BD at ViralVibe LLC, who signs. Kepan, outreach@katlasmedia.com, at Katlas Media Limited. Siyu, siyu@katlasmedia.com, and Silvia, silvia@katlasmedia.com, copied at Katlas Media. Samantha, samantha@influxtalents.com, copied at InfluxTalents. Charlotte, charlotte@viralvibe.llc, Emma, emma@viralvibe.llc, and Camila, camila@viralvibe.llc, copied at ViralVibe. We must copy collab@chriscordero.net.
 
 DEALS:
-Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Invoiced | Published Nov 18, 2026
-Dreamina x Chris | 1 video posted on Instagram (Unlimited Seedance campaign) | [amount] | Invoiced | Published Dec 11, 2026
-Dreamina x Chris | Pre-made videos (7-day one link for DMChat), 60-day ad code | [amount] | Paid | Published Oct 2026, Paid Nov 28, 2026
+Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Team) | [amount] | Invoiced | Published Nov 18, 2026.
+Dreamina x Chris | 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok | [amount] | Invoiced | Published Dec 11, 2026.
+Dreamina x Chris | Pre-made videos, 7-day one link for DMChat, 60-day ad code | [amount] | Paid | Paid Nov 28, 2026.
 
-HOW THEY WORK: For Katlas Media campaigns, no script is needed; Chris films from the brief and sends the cut for review before publishing. The Katlas briefing link is https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8 with password 023Kdreamina. Required hashtags for Seedance: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner. For ViralVibe, PayPal invoices must be sent to finance@influxtalents.com with CC to samantha@influxtalents.com, specific item name, amount, no due date, and exact terms and conditions stating deliverables and publication link.
+HOW THEY WORK: For the Unlimited Seedance campaign, no script is needed; Chris films directly from the brief and sends the cut for review before publishing. Brief link: https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8. Logo requirements: display the Dreamina AI credits unlimited logo in the top-right corner for about 5 seconds at the beginning and end of the video, keeping its original aspect ratio and removing any white border. Required hashtags: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner.
 
-WATCH OUT: Do not use arbitrary due dates on ViralVibe PayPal invoices; set them to no due date. Ensure all compliance requirements and exact text requested by ViralVibe are included in the PayPal invoice to avoid rejection. Do not send bank transfer requests for ViralVibe as their US entity does not do bank transfers.
+WATCH OUT: Do not use bank transfers for the US ViralVibe entity as their US entity does not process them; use PayPal or Wise as requested. Avoid passing the invoice due date on PayPal invoices to prevent revision blocks.
 
-OPEN NOW: For the ViralVibe deal, we owe the PayPal invoice per brand instructions and a signed payment agreement to Jenny Guo. For the Katlas Media Unlimited Seedance deal, we are waiting on the brand to process the [amount] invoice.
+OPEN NOW: For the ViralVibe deal, we owe the PayPal invoice per brand instructions (billed to InfluxTalents Co., Limited, finance@influxtalents.com, item name 2026 November Dreamina Influencer Marketing Campaign , thechriscordero) and the signed payment agreement. For the Katlas Media deal, we are waiting on the brand for a payment update or transfer confirmation.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-11)
 Last brand reply 2026-12-23, our last reply 2026-12-23.
@@ -42,7 +42,7 @@ BILLING: Brand gave billing details for ViralVibe LLC (30 N Gould St Ste R, Sher
 OPEN NOW: We owe: PayPal invoice per brand instructions and signed payment agreement.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-08)
-Last brand reply 2026-12-21, our last reply 2026-12-21.
+Last brand reply 2026-12-21, our last reply 2026-12-24.
 AGREED: Rate [amount]. Deliverables: 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok. Usage rights, payment terms: not specified. Agreed dates: none specified.
 
 HISTORY:
@@ -55,10 +55,11 @@ HISTORY:
 2026-12-14 us: checked on payment status of the invoice.
 2026-12-19 us: followed up on the unpaid invoice.
 2026-12-21 brand: said they would follow up with finance to prioritize the payment before Christmas.
+2026-12-24 us: followed up on the unpaid invoice and asked for a transfer confirmation.
 
 BILLING: Brand has given billing details (Katlas Media Limited, admin@katlasmedia.com, 30 N Gould St Ste R, Sheridan, WY 82801, United States, EIN 93-2015780). Invoice status: Stripe invoice sent for [amount]unpaid.
 
-OPEN NOW: Waiting on brand: payment of the invoice.
+OPEN NOW: Waiting on brand: payment update or transfer confirmation.
 
 ## Deal with [[Chris]] (Paid, opened 2026-09-28)
 Last brand reply 2026-12-14, our last reply 2026-12-14.

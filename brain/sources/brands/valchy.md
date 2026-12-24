@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Valeri]].
 
 ## Brand wiki (from every email with them)
-WHO: Valchy AI, an AI video generation agent, coming through the agency Partnerly.
+WHO: Valchy AI is an AI video generation agent. They work through an influencer marketing agency called Partnerly.
 
-CONTACTS: Kico He, kico@partnerly.us, Influencer Marketing at Partnerly. Thread CC: collab@valchy.ai. We sign as Valeri's Team.
+CONTACTS: Kico He, kico@partnerly.us, Influencer Marketing at Partnerly. CC collab@valchy.ai on all correspondence.
 
-DEALS: Valeri x Valchy AI, rate [amount]deliverables and usage rights not yet stated, stage Price Agreed, no dates specified.
+DEALS: Valeri, [amount]USD, rate agreed, stage: paused by brand for product update.
 
-HOW THEY WORK: We sign off as Valeri's Team.
+HOW THEY WORK: Project is currently paused pending a product update. No contract or brief has been provided yet. 
 
-WATCH OUT: The project was paused by the brand due to a product update. The [amount]rate is confirmed to still stand.
+WATCH OUT: None reported.
 
-OPEN NOW: Waiting on brand to finish the product update and send the contract and brief, with us owing the last check-ins.
+OPEN NOW: Waiting on brand: Kico He to finish the product update and provide the contract and brand brief to restart the project.
 
 ## Deal with [[Valeri]] (Price Agreed, opened 2026-11-05)
-Last brand reply 2026-11-30, our last reply 2026-12-21.
+Last brand reply 2026-11-30, our last reply 2026-12-24.
 AGREED: rate [amount]; deliverables, usage rights, and payment terms not yet stated; no dates specified.
 
 HISTORY:

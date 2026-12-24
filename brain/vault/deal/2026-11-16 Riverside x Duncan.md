@@ -16,10 +16,11 @@ HISTORY:
 2026-12-11 us Notified brand that video is live and sent Stripe invoice for [amount].
 2026-12-13 brand Forwarded invoice to finance, requested title change, pinned comment, and tagging.
 2026-12-16 us/brand Exchanged messages regarding pending edits, payment, and provided link/code.
+2026-12-23 brand paid INV-008 [amount]in full through Duncan's Stripe.
 
-BILLING: Billing details on file (RiversideFM, Inc.). Invoice status: Invoice sent, [amount]balance remains.
+BILLING: RiversideFM, Inc. INV-008 [amount]paid in Stripe on 2026-12-23. Nothing owed.
 
-OPEN NOW: Waiting on brand: Invoice payment processing.
+OPEN NOW: Nothing owed by the brand. Optional: thank-you email for the payment.
 
 ## Links
 - [[Duncan]]
