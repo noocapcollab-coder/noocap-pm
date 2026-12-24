@@ -21,7 +21,7 @@ const now = Date.parse('2026-12-24T12:00:00Z');
 const deal = { id: '424508e9-9dda-81d6-bfa2-f2cfc63f314b', brand: 'KooKo AI', creator: 'Valeri', stage: 'Posted', platforms: ['Instagram', 'TikTok', 'YouTube Shorts'], deliverables: '1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post', postedLinks: 'https://www.tiktok.com/@valeridoesai/video/77 https://www.youtube.com/watch?v=0Hu' };
 
 test("the ask is read from the brand's list, and our promise is not a code", () => {
-  assert.deepEqual(A.codeAsk(kooko), { platforms: ['Instagram', 'TikTok'], days: 30, date: '2026-12-21' });
+  assert.deepEqual(A.codeAsk(kooko), { platforms: ['Instagram', 'TikTok'], days: 30, date: '2026-12-21', future: true });
 });
 test('a code sent by hand after the ask closes it (Fotor x Chris)', () => {
   const l = [line('2026-12-22', 'brand ("Marina Xu" <m@fotor.me>)', 'Also, could you please share the Ads Code with us as soon as possible?')];
@@ -47,7 +47,7 @@ test('a repost request makes the old links worthless and holds the invoice until
 });
 test('what is missing shrinks as codes come in', () => {
   const ask = A.codeAsk(kooko);
-  assert.deepEqual(A.missingFor(deal, ask, ['Instagram', 'TikTok']), { repost: '', codes: ['Instagram', 'TikTok'], links: ['Instagram'], days: 30 });
+  assert.deepEqual(A.missingFor(deal, ask, ['Instagram', 'TikTok']), { repost: '', old: false, codes: ['Instagram', 'TikTok'], links: ['Instagram'], days: 30 });
   assert.deepEqual(A.missingFor({ ...deal, adCodes: `Instagram: ${IG}` }, ask).codes, ['TikTok']);
   assert.deepEqual(A.missingFor({ ...deal, adCodes: `TikTok: ${TT}` }, { platforms: [] }).codes, []);
 });
@@ -88,4 +88,15 @@ test('ordinary chat after a code ask is not taken as the answer', async () => {
   assert.equal(infoAskFor(st, null, 'raise the Luma invoice'), null);
   assert.equal(infoAskFor(st, null, `here it is ${TT}`), m);
   assert.equal(infoAskFor(st, m, 'he will send it later'), m);
+});
+test("last month's link is not this month's post (Luma x Lindsay), and a deal with no link asks for it (Fotor x Duncan)", () => {
+  const ask = A.codeAsk(A.entries([line('2026-12-17', 'brand ("Upendra Singh" <u@n.co>)', 'Once the Reel is live, generate and share your Instagram Partnership Ad Code.')]));
+  const luma = { ...deal, brand: 'Luma AI', platforms: ['Instagram'], deliverables: '1 Instagram Reel', linksSent: '2026-11-28', postedLinks: 'Reel: https://www.instagram.com/reel/DgQ0EeRoC1k/' };
+  const miss = A.missingFor(luma, ask);
+  assert.deepEqual([miss.old, miss.links, miss.codes], [true, ['Instagram'], ['Instagram']]);
+  assert.match(A.forwardText(luma, miss, 'x'), /once your Luma AI video is up/);
+  // asked after the links went out, about the same video: only the code is missing
+  const same = A.codeAsk(A.entries([line('2026-12-17', 'brand ("x" <x@x.co>)', 'Could you please send the Instagram ad code?')]));
+  assert.deepEqual(A.missingFor(luma, same).links, []);
+  assert.deepEqual(A.missingFor({ ...deal, postedLinks: 'https://drive.google.com/file/d/1/view' }, same).links, ['Instagram', 'TikTok', 'YouTube', 'Facebook']);
 });

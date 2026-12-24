@@ -16,7 +16,7 @@ export default async function handler(req, res) {
     if (req.method === 'GET') return res.status(200).json(view((await stateOf(deal)).miss));
 
     const codes = {}, links = {}, problems = {};
-    const old = repostPending(deal) ? Object.values(postLinks(deal.postedLinks)) : [];
+    const old = repostPending(deal) || (await stateOf(deal)).miss.old ? Object.values(postLinks(deal.postedLinks)) : [];
     for (const [k, v] of Object.entries(src.codes || {})) {
       const t = String(v || '').trim(); if (!t) continue;
       if (![...PLATFORMS.map((p) => p.name), 'Any'].includes(k)) continue;
