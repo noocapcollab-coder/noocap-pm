@@ -31,7 +31,7 @@ test('collector numbers also sort the picks that have no type, using the caption
   assert.equal(r.code, 200);
   assert.equal(r.j.updated, 1);
   assert.equal(r.j.categorized, 1); // made-up type and unknown number are dropped
-  const ai = calls.filter((c) => c.u.includes('api.anthropic.com'));
+  const ai = calls.filter((c) => c.u.includes('api.anthropic.com') && c.body.tool_choice?.name === 'categorize');
   assert.equal(ai.length, 1);
   assert.match(ai[0].body.messages[0].content, /my hot take/);
   assert.doesNotMatch(ai[0].body.messages[0].content, /Pick 2/); // already sorted, never overwritten

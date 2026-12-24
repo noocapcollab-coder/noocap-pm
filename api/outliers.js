@@ -6,7 +6,8 @@
 import { checkAuth } from '../lib/auth.js';
 import { notion, plain } from '../lib/notion.js';
 import { uploadToNotion } from '../lib/briefs.js';
-import { categorize, pickCarousels, CONTENT_TYPES } from '../lib/outliertypes.js';
+import { categorize, pickCarousels, funnelFit, CONTENT_TYPES } from '../lib/outliertypes.js';
+import { CREATORS } from '../lib/creatorfunnels.js';
 
 export const config = { maxDuration: 120 };
 
@@ -23,6 +24,12 @@ function findProp(props, types, re) {
 const TYPE_RE = /^content type$/i, ANGLE_RE = /^content angle$/i, FORMAT_RE = /^format$/i;
 // The copy kept in Notion. Its link is only good for an hour, but every inbox read brings a fresh one.
 const IMAGE_COL = 'Image copy';
+// Funnel notes hold one line per creator ("Duncan MOF: the video he'd make"); NO_FIT marks a pick checked that suits nobody.
+const FUNNEL_NOTES_RE = /^funnel notes$/i, FUNNEL_RE = /^funnel$/i, NO_FIT = 'No creator fit';
+function readFunnel(text) {
+  if (text == null) return null;
+  return String(text).split('\n').map((l) => l.match(/^(\w+) (TOF|MOF|BOF): (.*)$/)).filter(Boolean).map(([, creator, stage, how]) => ({ creator, stage, how }));
+}
 const keptImage = (P) => { const f = P[IMAGE_COL]?.files?.[0]; return f ? f.file?.url || f.external?.url || null : null; };
 function rowOf(page) {
   const P = page.properties || {};
@@ -57,6 +64,7 @@ function rowOf(page) {
     type: plain(get(['select'], TYPE_RE)) || null,
     format: plain(get(['select'], FORMAT_RE)) || 'Reel',
     angle: plain(get(['rich_text'], ANGLE_RE)) || '',
+    funnel: readFunnel(plain(get(['rich_text'], FUNNEL_NOTES_RE))),
     thumb: keptImage(P) || plain(thumb) || page.cover?.external?.url || page.cover?.file?.url || null,
   };
 }
@@ -130,7 +138,7 @@ async function saveReelNumbers(items) {
   }
   // The numbers are saved by now, so a failed AI call must not fail the whole update; the board sorts the rest when opened
   const typed = await sortPicks(pages.map(rowOf), byCode).catch((e) => ({ categorizeError: String(e.message || e).slice(0, 200) }));
-  return { updated, columnsAdded: Object.keys(add), ...typed };
+  return { updated, columnsAdded: Object.keys(add), ...typed, ...(await tagFunnelsSafely(byCode, 35000)) };
 }
 
 const codeOf = (u) => (String(u || '').match(/instagram\.com\/(?:[^/]+\/)?(?:reel|reels|p)\/([A-Za-z0-9_-]+)/) || [])[1] || null;
@@ -239,6 +247,34 @@ async function keepImages(ms = 50000) {
   return { imagesKept: kept, ...(failed ? { imagesFailed: failed } : {}), ...(queue.length ? { imagesLeft: queue.length } : {}) };
 }
 const keepImagesSafely = () => keepImages().catch((e) => ({ imageError: String(e.message || e).slice(0, 200) }));
+// Tags picks that have no funnel notes yet with the creators they suit and the stage (Harsh, Dec 24, Funnel Playbook).
+// Works in batches until its time is up; the board asks again for whatever is left.
+async function tagFunnels(byCode = new Map(), ms = 40000) {
+  const until = Date.now() + ms;
+  cache.inboxAt = 0;
+  const todo = (await readInbox()).rows.filter((r) => r.funnel == null).map((r) => ({ ...r, caption: byCode.get(codeOf(r.link))?.caption }));
+  if (!todo.length) return { funnelTagged: 0 };
+  const have = (await notion('GET', `/data_sources/${INBOX_DS}`)).properties || {};
+  const add = {};
+  if (!Object.keys(have).some((n) => FUNNEL_RE.test(n))) add.Funnel = { multi_select: { options: CREATORS.flatMap((c) => ['TOF', 'MOF', 'BOF'].map((s) => ({ name: `${c.name} · ${s}` }))) } };
+  if (!Object.keys(have).some((n) => FUNNEL_NOTES_RE.test(n))) add['Funnel notes'] = { rich_text: {} };
+  if (Object.keys(add).length) await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: add });
+  const funnelCol = Object.keys(have).find((n) => FUNNEL_RE.test(n)) || 'Funnel';
+  const notesCol = Object.keys(have).find((n) => FUNNEL_NOTES_RE.test(n)) || 'Funnel notes';
+  let tagged = 0;
+  for (let i = 0; i < todo.length && Date.now() < until; i += 10) {
+    const found = await funnelFit(todo.slice(i, i + 10));
+    for (const [id, fits] of found) {
+      const notes = fits.length ? fits.map((f) => `${f.creator} ${f.stage}: ${f.how}`).join('\n') : NO_FIT;
+      await notion('PATCH', `/pages/${id}`, { properties: { [funnelCol]: { multi_select: fits.map((f) => ({ name: `${f.creator} · ${f.stage}` })) }, [notesCol]: { rich_text: [{ text: { content: notes.slice(0, 1900) } }] } } });
+      tagged++;
+    }
+  }
+  cache.inboxAt = 0;
+  const left = todo.length - tagged;
+  return { funnelTagged: tagged, ...(left ? { funnelLeft: left } : {}) };
+}
+const tagFunnelsSafely = (byCode, ms) => tagFunnels(byCode, ms).catch((e) => ({ funnelError: String(e.message || e).slice(0, 200) }));
 async function setType(id, type) {
   const page = await notion('GET', `/pages/${id}`);
   const col = Object.keys(page.properties || {}).find((n) => TYPE_RE.test(n));
@@ -258,7 +294,7 @@ export default async function handler(req, res) {
     }
     if (b.action === 'carousels') {
       if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
-      try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])), ...(await keepImagesSafely()) }); }
+      try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])), ...(await tagFunnelsSafely(new Map((Array.isArray(b.items) ? b.items : []).map((i) => [String(i.code), i])), 35000)), ...(await keepImagesSafely()) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 600) }); }
     }
     // The collector's --backfill asks which picks still lack numbers or a thumbnail, then revisits only those accounts.
@@ -280,7 +316,8 @@ export default async function handler(req, res) {
       if (body.action === 'categorize') {
         cache.inboxAt = 0;
         const done = await sortPicks((await readInbox()).rows);
-        return res.status(200).json({ ok: true, ...done, inbox: (await readInbox()).rows });
+        const fun = await tagFunnels(new Map(), 60000);
+        return res.status(200).json({ ok: true, ...done, ...fun, inbox: (await readInbox()).rows });
       }
       const id = String(body.id || '').replace(/-/g, '');
       if (!/^[0-9a-f]{32}$/i.test(id)) return res.status(400).json({ error: 'Missing or bad outlier id' });
@@ -302,6 +339,6 @@ export default async function handler(req, res) {
       const noAccess = /404|object_not_found|restricted/i.test(inbox.error);
       return res.status(502).json({ error: noAccess ? "HQ's Notion key can't see the Outlier Inbox yet. In Notion, open the inbox's ••• menu → Connections and add the HQ integration." : inbox.error });
     }
-    return res.status(200).json({ ...(stats || {}), inboxUrl: INBOX_URL, contentTypes: CONTENT_TYPES, inbox: inbox.rows || null, inboxColumns: inbox.columns || [], inboxError: inbox.error || null });
+    return res.status(200).json({ ...(stats || {}), inboxUrl: INBOX_URL, contentTypes: CONTENT_TYPES, creators: CREATORS.map((c) => c.name), inbox: inbox.rows || null, inboxColumns: inbox.columns || [], inboxError: inbox.error || null });
   } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
 }

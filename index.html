@@ -1629,7 +1629,7 @@
   let trSel = 'all';
 
   // Outliers: picks from the Instagram outlier scraper (GET /api/outliers, data from the Cloudflare Worker)
-  let ol = null, olLoading = false, olType = 'all', olFormat = 'all', olSorted = false;
+  let ol = null, olLoading = false, olType = 'all', olFormat = 'all', olCreator = 'all', olStage = 'all', olSorted = false;
   async function loadOutliers() {
     if (olLoading) return; olLoading = true;
     $('olErr').textContent = '';
@@ -1680,6 +1680,19 @@
     const cars = picks.filter(isCar).length;
     if (!cars) olFormat = 'all';
     const inFormat = picks.filter((r) => olFormat === 'all' || isCar(r) === (olFormat === 'Carousel'));
+    // Creator and funnel stage (Harsh, Dec 24, NOOCAP Funnel Playbook): pick a creator, then TOF / MOF / BOF
+    const creators = ol.creators || [];
+    const fitsOf = (r) => (r.funnel || []).filter((f) => olCreator === 'all' || f.creator === olCreator);
+    const forCreator = inFormat.filter((r) => olCreator === 'all' || fitsOf(r).length);
+    const stageOk = (r) => olStage === 'all' || fitsOf(r).some((f) => f.stage === olStage);
+    const STAGE_NAME = { TOF: 'Top of funnel', MOF: 'Middle of funnel', BOF: 'Bottom of funnel' };
+    const chipRow = (attr, cur, list) => `<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px">${list.map(([v, l, n, tip]) => `<button class="obtn" type="button" ${attr}="${esc(v)}" aria-pressed="${v === cur}"${tip ? ` title="${esc(tip)}"` : ''} style="min-height:34px;padding:0 12px;font-size:13px;${v === cur ? 'background:var(--accent-soft);color:var(--accent);border-color:var(--accent)' : n ? '' : 'opacity:.5'}"${n || v === cur ? '' : ' disabled'}>${esc(l)}&nbsp;<b>${n}</b></button>`).join('')}</div>`;
+    const hasFunnel = picks.some((r) => r.funnel && r.funnel.length);
+    const cchips = hasFunnel ? chipRow('data-olcreator', olCreator, [['all', 'All creators', inFormat.length], ...creators.map((c) => [c, c, inFormat.filter((r) => (r.funnel || []).some((f) => f.creator === c)).length])])
+      + chipRow('data-olstage', olStage, [['all', 'All stages', forCreator.length], ...['TOF', 'MOF', 'BOF'].map((s) => [s, STAGE_NAME[s], forCreator.filter((r) => fitsOf(r).some((f) => f.stage === s)).length, { TOF: 'Reach: viral remixes, CTA follow', MOF: 'Leads: walkthroughs and results with a keyword CTA', BOF: 'Sales: stories and member wins by the real creator' }[s]])]) : '';
+    const funnelLine = (r) => { const f = fitsOf(r).filter((x) => olStage === 'all' || x.stage === olStage);
+      if (r.funnel && !r.funnel.length && olCreator === 'all') return '<div style="font-size:12px;color:var(--muted);margin-top:3px">No creator fit</div>';
+      return f.map((x) => `<div style="font-size:12px;white-space:normal;margin-top:3px"><span class="tr-tag" style="margin:0 4px 0 0">${esc(x.creator)} · ${esc(x.stage)}</span>${esc(x.how)}</div>`).join(''); };
     const typeCount = (n) => inFormat.filter((r) => r.type === n).length;
     const fchips = cars ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px">${[['all', 'Reels + carousels', picks.length], ['Reel', 'Reels', picks.length - cars], ['Carousel', 'Carousels', cars]]
       .map(([v, l, n]) => `<button class="obtn" type="button" data-olformat="${v}" aria-pressed="${v === olFormat}" style="min-height:34px;padding:0 12px;font-size:13px;${v === olFormat ? 'background:var(--accent-soft);color:var(--accent);border-color:var(--accent)' : ''}">${l}&nbsp;<b>${n}</b></button>`).join('')}</div>` : '';
@@ -1687,17 +1700,17 @@
     const chips = types.length && picks.some((r) => r.type) ? `<div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px">${[['all', 'All', inFormat.length], ...types.map((n) => [n, n, typeCount(n)])]
       .map(([v, l, n]) => `<button class="obtn" type="button" data-oltype="${esc(v)}" aria-pressed="${v === olType}" title="${esc((ol.contentTypes || {})[v] || 'Every pick')}" style="min-height:34px;padding:0 12px;font-size:13px;${v === olType ? 'background:var(--accent-soft);color:var(--accent);border-color:var(--accent)' : n ? '' : 'opacity:.5'}"${n ? '' : ' disabled'}>${esc(l)}&nbsp;<b>${n}</b></button>`).join('')}</div>` : '';
     const typeSel = (r) => r.id && r.type ? `<select data-oltypeid="${esc(r.id)}" aria-label="Content type" title="${esc((ol.contentTypes || {})[r.type] || '')}" style="background:var(--panel3);color:var(--text);border:1px solid var(--line2);border-radius:8px;padding:5px 8px;font-size:12px">${[...new Set([...types, r.type])].map((n) => `<option${n === r.type ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>` : '<span style="color:var(--muted)">—</span>';
-    const recent = ordered.filter((r) => inFormat.includes(r) && (olType === 'all' || r.type === olType)).slice(0, 60).map((r) => `<tr>
+    const recent = ordered.filter((r) => forCreator.includes(r) && stageOk(r) && (olType === 'all' || r.type === olType)).slice(0, 60).map((r) => `<tr>
       <td class="nm"><div style="display:flex;gap:12px;align-items:flex-start">${thumb(r)}<div style="min-width:0">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title || 'Reel')} ↗</a>${isCar(r) ? '<span class="tr-tag">carousel</span>' : ''}` : esc(r.title || 'Reel')}
         <div style="font-size:12px;margin-top:3px">${r.account ? `<a href="https://www.instagram.com/${esc(handle(r.account))}/" target="_blank" rel="noopener" style="color:var(--text)">@${esc(handle(r.account))}</a>` : ''}${r.clients && r.clients.length ? ` <span style="color:var(--muted)">· for ${esc(r.clients.join(', '))}</span>` : ''}</div>
-        <div style="font-size:12px;color:var(--muted);white-space:normal;margin-top:3px">${esc(r.why || '')}</div>${r.angle ? `<div style="font-size:12px;white-space:normal;margin-top:3px"><b>Use it for:</b> ${esc(r.angle)}</div>` : ''}</div></div></td>
+        <div style="font-size:12px;color:var(--muted);white-space:normal;margin-top:3px">${esc(r.why || '')}</div>${r.angle ? `<div style="font-size:12px;white-space:normal;margin-top:3px"><b>Use it for:</b> ${esc(r.angle)}</div>` : ''}${funnelLine(r)}</div></div></td>
       <td>${typeSel(r)}</td>
       ${carView ? '' : `<td class="num">${k(r.views)}</td>`}<td class="num">${k(r.likes)}</td><td class="num">${k(r.comments)}</td><td class="num">${k(r.shares)}</td><td class="num">${carView ? total(r) : er(r)}</td>
       <td class="num" title="${isCar(r) ? 'Likes and comments vs this account\'s usual. Instagram shows no views for carousels.' : 'Views vs this account\'s usual'}">${r.score ? r.score + 'x' : '—'}</td><td style="white-space:nowrap">${esc(day(r.posted)) || '—'}</td><td style="white-space:nowrap">${tag(r.status)}</td><td style="white-space:nowrap">${act(r)}</td></tr>`).join('');
     const runs = (ol.runs || []).map((r) => `<tr><td>${esc(day(r.started_at))}</td><td class="num">${r.reels_saved ?? '—'}</td><td class="num">${r.picks ?? '—'}</td><td style="color:var(--muted)">${r.processed_at ? esc(r.note || '') : 'still running'}</td></tr>`).join('');
     const card = (h, body, empty) => `<section class="ocard"><h2>${h}</h2>${body ? body : `<div class="empty">${empty}</div>`}</section>`;
     $('olBody').innerHTML = `<div style="display:flex;flex-direction:column;gap:16px">
-      ${card(waiting ? `To review · ${waiting}` : 'Latest picks', recent && `${fchips}${chips}<div class="tscroll"><table><tr><th>Reel</th><th>Content type</th>${carView ? '' : '<th class="num">Views</th>'}<th class="num">Likes</th><th class="num">Comments</th><th class="num">Shares</th>${carView ? '<th class="num" title="Likes + comments + shares. Instagram shows a carousel\'s views only to its owner.">Total engagement</th>' : '<th class="num" title="(likes + comments + shares) ÷ views">Eng. rate</th>'}<th class="num">Score</th><th>Posted</th><th>Status</th><th></th></tr>${recent}</table></div>`, 'No picks yet. The first run is on Saturday at 7 AM.')}
+      ${card(waiting ? `To review · ${waiting}` : 'Latest picks', recent && `${fchips}${cchips}${chips}<div class="tscroll"><table><tr><th>Reel</th><th>Content type</th>${carView ? '' : '<th class="num">Views</th>'}<th class="num">Likes</th><th class="num">Comments</th><th class="num">Shares</th>${carView ? '<th class="num" title="Likes + comments + shares. Instagram shows a carousel\'s views only to its owner.">Total engagement</th>' : '<th class="num" title="(likes + comments + shares) ÷ views">Eng. rate</th>'}<th class="num">Score</th><th>Posted</th><th>Status</th><th></th></tr>${recent}</table></div>`, 'No picks yet. The first run is on Saturday at 7 AM.')}
       ${card('By client', clients && `<div class="tscroll"><table><tr><th>Client</th><th class="num">Picks</th><th class="num">To review</th><th class="num">Approved</th><th class="num">Rejected</th><th class="num">Approval rate</th></tr>${clients}</table></div>`, 'Each client shows up here after their first pick.')}
       ${card('Best source accounts', accounts && `<div class="tscroll"><table><tr><th>Account</th><th class="num">Picks</th><th class="num">Approved</th><th class="num">Best score</th></tr>${accounts}</table></div>`, 'Shows which watchlist accounts give you the most approved picks.')}
       ${card('Runs', runs && `<div class="tscroll"><table><tr><th>Date</th><th class="num">Reels checked</th><th class="num">Picks</th><th>Note</th></tr>${runs}</table></div>`, 'No runs yet.')}
@@ -1705,18 +1718,23 @@
     if (ol.inboxError) $('olErr').textContent = 'Approve buttons are off: ' + ol.inboxError;
     $('olBody').querySelectorAll('[data-olid]').forEach((b) => b.onclick = () => decideOutlier(b.dataset.olid, b.dataset.st, b));
     $('olBody').querySelectorAll('[data-oltype]').forEach((b) => b.onclick = () => { olType = b.dataset.oltype; renderOutliers(); });
+    $('olBody').querySelectorAll('[data-olcreator]').forEach((b) => b.onclick = () => { olCreator = b.dataset.olcreator; olStage = 'all'; renderOutliers(); });
+    $('olBody').querySelectorAll('[data-olstage]').forEach((b) => b.onclick = () => { olStage = b.dataset.olstage; renderOutliers(); });
     $('olBody').querySelectorAll('[data-olformat]').forEach((b) => b.onclick = () => { olFormat = b.dataset.olformat; renderOutliers(); });
     $('olBody').querySelectorAll('[data-oltypeid]').forEach((b) => b.onchange = () => retypeOutlier(b.dataset.oltypeid, b.value));
   }
   // Picks the collector didn't sort yet (or whose AI call failed) get their content type the first time the board is opened
   async function sortOutliers() {
-    if (olSorted || !(ol.inbox || []).some((r) => !r.type)) return; olSorted = true;
+    if (olSorted || !(ol.inbox || []).some((r) => !r.type || r.funnel == null)) return; olSorted = true;
     try {
-      const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ action: 'categorize' }) });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok) throw new Error(j.error || 'try again later');
-      ol.inbox = j.inbox; renderOutliers();
-    } catch (e) { $('olErr').textContent = 'Content types could not be added: ' + e.message; }
+      for (let i = 0; i < 6; i++) {
+        const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ action: 'categorize' }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(j.error || 'try again later');
+        ol.inbox = j.inbox; renderOutliers();
+        if (!j.funnelLeft || !j.funnelTagged) break;
+      }
+    } catch (e) { $('olErr').textContent = 'Content types or funnel stages could not be added: ' + e.message; }
   }
   async function retypeOutlier(id, type) {
     const row = (ol.inbox || []).find((r) => r.id === id); if (!row) return;
