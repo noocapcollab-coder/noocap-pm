@@ -100,3 +100,11 @@ test("last month's link is not this month's post (Luma x Lindsay), and a deal wi
   assert.deepEqual(A.missingFor(luma, same).links, []);
   assert.deepEqual(A.missingFor({ ...deal, postedLinks: 'https://drive.google.com/file/d/1/view' }, same).links, ['Instagram', 'TikTok', 'YouTube', 'Facebook']);
 });
+test("a queued ask keeps the creator's link and the codes it wants when the chat is saved", async () => {
+  const { keepMessage } = await import('../lib/chats.js');
+  const m = keepMessage({ role: 'assistant', content: 'x', meta: 'pending-ask', infoAsk: { dealId: 'd', brand: 'Luma AI', forward: 'Hi Lindsay, https://x.co/codes.html?d=1&k=2', codes: ['Instagram'] } });
+  assert.match(m.infoAsk.forward, /codes\.html/);
+  assert.deepEqual(m.infoAsk.codes, ['Instagram']);
+  assert.equal(A.isCodesAsk({ content: 'x\nForward the next message to Lindsay.' }), true);
+  assert.equal(A.isCodesAsk({ content: 'is asking for: the invoice', infoAsk: {} }), false);
+});
