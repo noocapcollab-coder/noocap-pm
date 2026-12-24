@@ -5137,3 +5137,13 @@ test('a payment method the brand asked for that is not on file is never declined
   assert.equal(askedMethodMissing(pick), true);
   assert.equal(askedMethodMissing(pickDetails({ ...row, 'PayPal Email': 'contact@chriscordero.net' }, 'PayPal')), false);
 });
+
+test('a former staff name in old notes is still our side and is never named to a brand (system check, Dec 24)', async () => {
+  const { namesInternal } = await import('../lib/outbox.js');
+  const { ourMoveText } = await import('../lib/heartbeat.js');
+  const { FORMER_STAFF } = await import('../lib/formerstaff.js');
+  const n = FORMER_STAFF[0];
+  assert.equal(namesInternal(`Hi Mia,<br />${n} is updating the script now.<br />Best,<br />Chris's Team`), true);
+  assert.equal(ourMoveText(`Waiting on ${n} to revise the script`, 'Chris'), true);
+  assert.equal(namesInternal('Hi Mia,<br />Here is the script.<br />Best,<br />Chris\'s Team'), false);
+});
