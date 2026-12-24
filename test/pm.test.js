@@ -5147,3 +5147,12 @@ test('a former staff name in old notes is still our side and is never named to a
   assert.equal(ourMoveText(`Waiting on ${n} to revise the script`, 'Chris'), true);
   assert.equal(namesInternal('Hi Mia,<br />Here is the script.<br />Best,<br />Chris\'s Team'), false);
 });
+
+test('an invoice waits for the Facebook post when the deal includes one (KooKo AI x Valeri, Dec 24)', async () => {
+  const { platformChecks } = await import('../lib/invoicing.js');
+  const d = { deliverables: 'One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post', postedLinks: 'https://www.tiktok.com/@v/video/1\nhttps://www.youtube.com/watch?v=x\nhttps://www.instagram.com/reel/abc/' };
+  const fb = platformChecks(d).find((c) => c.k === 'link-facebook');
+  assert.equal(fb?.ok, false);
+  assert.equal(platformChecks({ ...d, postedLinks: d.postedLinks + '\nhttps://www.facebook.com/reel/123' }).every((c) => c.ok), true);
+  assert.equal(platformChecks({ deliverables: '1 Instagram Reel, no Facebook', postedLinks: 'https://www.instagram.com/reel/abc/' }).every((c) => c.ok), true);
+});
