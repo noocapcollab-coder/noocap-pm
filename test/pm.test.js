@@ -4280,6 +4280,16 @@ test('EDIT TRACKER row follows a card moved forward on the board (Dec 1)', async
   assert.equal(rowStatusForCard('10- To Post', 'Changes'), null);
 });
 
+// Runway AI x Chris #2, Dec 24 night check: a sponsor cut the brand never saw was caught up to To Post from a card at 10
+test('a sponsor cut the brand has not seen never follows its card to To Post (Dec 24)', async () => {
+  const { rowStatusForCard } = await import('../lib/trackersync.js');
+  assert.equal(rowStatusForCard('10- To Post', 'In Review', { type: 'SPONSOR', sentToBrand: '' }), null);
+  assert.equal(rowStatusForCard('11- Ready', 'In Review', { type: 'SPONSOR' }), null);
+  assert.equal(rowStatusForCard('10- To Post', 'In Review', { type: 'SPONSOR', sentToBrand: '2026-12-23T12:47:00.000Z' }), 'To Post');
+  assert.equal(rowStatusForCard('10- To Post', 'In Review', { type: 'PERSONAL' }), 'To Post');
+  assert.equal(rowStatusForCard('12- Posted', 'In Review', { type: 'SPONSOR' }), 'Posted');
+});
+
 // CapCut x Chris, Nov 30: INV-011 ($2,000, first 2 of 3 videos) was raised by hand after INV-010 was voided; the heartbeat
 // must not raise or email a full-fee final for the rest
 test('a hand invoice for part of the fee stops the automatic final invoice and its email', async () => {
