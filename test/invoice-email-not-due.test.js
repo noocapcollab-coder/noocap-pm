@@ -38,3 +38,14 @@ test('a filler sentence left after the rewrite is taken out, and "as soon as it 
   // nothing but the promise: kept as it was so the draft is held instead of going out empty
   assert.equal(dropFillerSentences('Hi Mia,\n\nWe will post it shortly.\n\nBest,\nTeam'), 'Hi Mia,\n\nWe will post it shortly.\n\nBest,\nTeam');
 });
+
+// System check, Dec 24 afternoon (KooKo AI x Valeri): the final invoice email waits for every platform the deal names
+test('a final invoice email waits while a platform the deal names has no link', () => {
+  const kooko = { stage: 'Posted', paymentTerms: 'Initiated within 7 days after all deliverables are published.', finalRate: 600,
+    deliverables: 'One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post',
+    postedLinks: 'https://www.tiktok.com/@valeridoesai/video/1\nhttps://www.youtube.com/watch?v=x' };
+  const l = [{ part: 'final', id: 'in_k', status: 'draft', amount: 600 }];
+  assert.deepEqual(draftsToEmail(kooko, l), []);
+  const all = { ...kooko, postedLinks: kooko.postedLinks + '\nhttps://www.instagram.com/reel/a\nhttps://www.facebook.com/reel/b' };
+  assert.deepEqual(draftsToEmail(all, l).map((x) => x.id), ['in_k']);
+});
