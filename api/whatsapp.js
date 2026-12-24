@@ -6,6 +6,7 @@ import {
   draftCard, draftButtons, windowOpen, sentId, catchUp, flushPending,
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
+import { codeTokens, postLinks } from '../lib/adcodes.js';
 import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
 
 export const config = { api: { bodyParser: false } };
@@ -690,7 +691,13 @@ const teamNotes = (text = '') => /^\s*[\w .&'-]{2,40}\s+(x|×)\s+[\w .&'-]{2,40}
 export function isGreeting(text) {
   return /^\s*(hi+|hey+|hello+|helo|hiya|yo|gm|good (morning|afternoon|evening|night))[\s.!,]*(harsh|pm|there|team)?[\s.!👋]*$/i.test(String(text || ''));
 }
+// An ad code ask is only answered by a swipe-reply or by a message that really holds a code or a post link: anything else
+// Harsh types after it is ordinary chat and must reach the chat brain (lib/adcodes.js)
 export function infoAskFor(st, replyTo, text = '') {
+  const hit = infoAskIn(st, replyTo, text);
+  return hit?.infoAsk?.codes && hit !== replyTo && !codeTokens(text).length && !Object.keys(postLinks(text)).length ? null : hit;
+}
+function infoAskIn(st, replyTo, text = '') {
   if (!replyTo && isGreeting(text)) return null;
   if (replyTo?.meta === 'info-ask' && replyTo.infoAsk && !replyTo.resolved) return replyTo;
   const forOther = (x) => namesOtherCreator(text, x?.infoAsk?.creator) || labelNamesOtherBrand(text, x?.infoAsk?.brand);
@@ -715,6 +722,21 @@ export function infoAskFor(st, replyTo, text = '') {
 export function isBareAck(text) {
   return isGreeting(text) || /^\s*(ok(ay)?|k|kk|okk+|sure|fine|noted|got it|cool|alright|thanks|thank you|ty|yes ok|👍|👌|✅)[\s.!]*$/i.test(String(text || ''));
 }
+// Ad codes: saved on the deal and sent by the collector, word for word (lib/adcodes.js)
+async function answerCodes(st, msg, deal, text) {
+  const a = msg.infoAsk;
+  const A = await import('../lib/adcodes.js');
+  const got = { codes: A.parseCodes(text, a.codes), links: A.postLinks(text) };
+  if (Object.keys(got.codes).length || Object.keys(got.links).length) {
+    const { miss, sent } = await A.received(deal, got);
+    if (miss.codes.length || miss.links.length) { await say(st, `Saved. ${deal.brand} still needs ${A.needWords(miss)}.`); return; }
+    msg.resolved = 'answered';
+    await say(st, sent === 'in the invoice email' ? `Saved. The codes go to ${deal.brand} in the invoice email.` : sent ? `Saved. The email to ${deal.brand} goes out in about 30 minutes.` : `Saved. I'll send it to ${deal.brand} on my next run.`);
+    return;
+  }
+  await say(st, `I couldn't find a code in that, so nothing was saved. Paste ${A.needWords({ codes: a.codes, links: [] })} for ${deal.brand}.`);
+  return;
+}
 async function answerInfoAsk(st, msg, text, file) {
   const a = msg.infoAsk;
   if (!file && isBareAck(text)) { await say(st, `I haven't written anything to ${a.brand || 'them'}: that didn't hold the ${a.need}. Swipe-reply to the question with it (text, codes, links or a file) and I'll draft the email.`); return; }
@@ -722,6 +744,7 @@ async function answerInfoAsk(st, msg, text, file) {
   const { openDeals } = await import('../lib/briefs.js');
   const deal = (await openDeals({ withClosed: true })).find((d) => d.id === a.dealId);
   if (!deal) { await say(st, 'I couldn\'t find that deal anymore.'); return; }
+  if (a.codes && !file) { await answerCodes(st, msg, deal, text); return; }
   const here = { ...deal, threadId: a.threadId || deal.threadId, messageRfc: a.messageRfc || deal.messageRfc, threadSubject: a.subject || deal.threadSubject, brandEmail: a.brandEmail || deal.brandEmail };
   const { writeEmail, createDraft } = await import('../lib/outbox.js');
   const mail = await writeEmail({ kind: 'Reply', deal: here, facts: { their_latest_message: a.theirMessage, they_asked_for: a.need, we_provide: text || '(see the attached file)', note: 'Give them exactly what we_provide says, word for word for any codes, links or numbers. Keep it short.' } });

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Ad codes</title>
+<style>
+  :root { --bg:#0d0e11; --card:#15171c; --line:#2c313a; --ink:#eef0f3; --mute:#9aa1ac; --go:#3ccf8e; --acc:#8b7cff; --red:#ff8080; --on:#fff; }
+  @media (prefers-color-scheme: light) { :root { --bg:#f5f6f8; --card:#fff; --line:#d9dde3; --ink:#14161a; --mute:#59606b; --go:#0f7d4d; --acc:#5a48e0; --red:#c62828; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:28px 16px 64px; }
+  h1 { margin:0 0 6px; font-size:26px; letter-spacing:-.02em; line-height:1.2; }
+  .sub { color:var(--mute); margin:0 0 22px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin:0 0 12px; }
+  label { display:block; font-weight:650; margin-bottom:6px; }
+  ol { margin:0 0 12px; padding-left:20px; color:var(--mute); font-size:14px; }
+  input { width:100%; padding:13px 12px; font-size:16px; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:10px; }
+  input:focus-visible, button:focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+  .err { color:var(--red); font-size:14px; margin:8px 0 0; }
+  button { width:100%; padding:15px; font-size:16px; font-weight:650; color:var(--on); background:var(--acc); border:0; border-radius:12px; cursor:pointer; }
+  button[disabled] { opacity:.6; }
+  .ok { color:var(--go); font-weight:650; }
+</style>
+</head>
+<body>
+<main id="m" aria-live="polite"><p class="sub">Loading…</p></main>
+<script>
+const q = new URLSearchParams(location.search), d = q.get('d') || '', k = q.get('k') || '';
+const m = document.getElementById('m');
+const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids); return e; };
+const days = (n) => n ? 'Choose ' + n + ' days, or the closest option above it' : 'Choose how long the brand can use it';
+const HOW = {
+  Instagram: () => ['Open the post in the Instagram app', 'Tap the 3 dots at the top right', 'Tap "Partnership label & ads"', 'Turn on "Get partnership ad code" and copy it'],
+  TikTok: (n) => ['Open the video in the TikTok app', 'Tap the 3 dots, then "Ad settings"', 'Turn on "Ad authorization"', days(n), 'Generate the code and copy it'],
+  Facebook: () => ['Open the post on Facebook', 'Tap the 3 dots at the top right', 'Tap "Share partnership ad code"', 'Turn on "Get partnership ad code" and copy it'],
+  YouTube: () => ['Paste the Google Ads sharing link or code for this video'],
+};
+function field(kind, name, label, steps) {
+  const id = kind + '-' + name;
+  const b = el('div', { className: 'box' }, el('label', { htmlFor: id, textContent: label }));
+  if (steps) b.append(el('ol', {}, ...steps.map((s) => el('li', { textContent: s }))));
+  b.append(el('input', { id, autocomplete: 'off', autocapitalize: 'off', spellcheck: false, placeholder: kind === 'link' ? 'Paste the link' : 'Paste the code' }), el('p', { className: 'err', id: 'e-' + id, hidden: true }));
+  return b;
+}
+function show(v, saved) {
+  document.title = v.brand + ' ad codes';
+  m.replaceChildren();
+  if (v.done) { m.append(el('h1', { textContent: 'All done, thank you!' }), el('p', { className: 'sub', textContent: 'We have everything for ' + v.brand + ' and will pass it on.' })); return; }
+  m.append(el('h1', { textContent: v.brand + ' × ' + v.creator }));
+  if (saved) m.append(el('p', { className: 'ok', textContent: 'Saved. These are still missing:' }));
+  else m.append(el('p', { className: 'sub', textContent: v.repost ? 'Fill this in once the video is posted again. Use the new post for every link and code.' : 'You can save what you have now and come back to this link for the rest.' }));
+  const f = el('form', { noValidate: true });
+  for (const n of v.links) f.append(field('link', n, n + (v.repost ? ' link (new post)' : ' link')));
+  const any = v.codes.includes('Any');
+  if (any) f.append(el('p', { className: 'sub', textContent: 'The brand did not say which platform, so paste the codes you have.' }));
+  for (const n of any ? ['Instagram', 'TikTok'] : v.codes) f.append(field('code', n, n + ' ad code', HOW[n](v.days)));
+  const btn = el('button', { type: 'submit', textContent: 'Save' }), err = el('p', { className: 'err', hidden: true });
+  f.append(btn, err);
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const body = { d, k, codes: {}, links: {} };
+    for (const i of f.querySelectorAll('input')) { const [t, n] = i.id.split('-'); if (i.value.trim()) body[t + 's'][n] = i.value.trim(); }
+    f.querySelectorAll('.err').forEach((x) => { x.hidden = true; });
+    btn.disabled = true; btn.textContent = 'Saving…';
+    try {
+      const r = await fetch('/api/codes', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+      const j = await r.json();
+      if (r.ok) { show(j, true); scrollTo(0, 0); return; }
+      for (const [id, t] of Object.entries(j.problems || {})) { const p = document.getElementById('e-' + id); if (p) { p.textContent = t; p.hidden = false; } }
+      if (j.error) { err.textContent = j.error; err.hidden = false; }
+    } catch { err.textContent = "That didn't save. Check your connection and try again."; err.hidden = false; }
+    btn.disabled = false; btn.textContent = 'Save';
+  };
+  m.append(f);
+}
+fetch('/api/codes?d=' + encodeURIComponent(d) + '&k=' + encodeURIComponent(k)).then(async (r) => { const j = await r.json(); if (!r.ok) throw new Error(j.error); show(j); })
+  .catch((e) => m.replaceChildren(el('h1', { textContent: "This page couldn't open" }), el('p', { className: 'sub', textContent: (e.message || 'Something went wrong') + '. Ask the NOOCAP team for a fresh link.' })));
+</script>
+</body>
+</html>

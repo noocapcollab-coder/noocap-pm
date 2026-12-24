@@ -51,6 +51,9 @@
     "api/creator.js": {
       "maxDuration": 60
     },
+    "api/codes.js": {
+      "maxDuration": 60
+    },
     "api/outliers.js": {
       "maxDuration": 120
     }

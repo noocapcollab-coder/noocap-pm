@@ -4077,7 +4077,7 @@ test('a failed WhatsApp nudge still gets the brand ask to Harsh on Discord', asy
   assert.match(t, /HoneyBook × Chris/);
   assert.doesNotMatch(t, /Swipe-reply/);
   const src = fs.readFileSync(new URL('../lib/whatsapp.js', import.meta.url), 'utf8');
-  assert.match(src, /reportPushFailure\(person, e\)[\s\S]{0,120}if \(!postedToDiscord\) postedToDiscord = await postAskToDiscord\(text\)/);
+  assert.match(src, /reportPushFailure\(person, e\)[\s\S]{0,120}if \(!postedToDiscord\) postedToDiscord = await postAskToDiscord\(text[,)]/);
 });
 
 test('sentFilesAll: every Send File goes out beside the Stripe invoice PDF, none is fine (W-9, Nov 30)', async () => {
