@@ -29,6 +29,8 @@ test('the playbook covers every creator and all three stages', () => {
   assert.deepEqual(CREATORS.map((c) => c.name), ['Duncan', 'David', 'Lindsay', 'Valeri', 'Suleiman', 'Chris', 'Milo']);
   for (const c of CREATORS) for (const s of ['TOF', 'MOF', 'BOF']) assert.ok(c[s], `${c.name} ${s}`);
   assert.match(funnelBrief(), /Claude Code Club/);
+  for (const c of CREATORS) if (c.name !== 'Suleiman') assert.ok(c.worksForThem, `${c.name} account study`);
+  assert.match(funnelBrief(), /What already works on their own account/);
 });
 
 test('untagged picks get creator and stage; bad answers are dropped; a no-fit pick is marked', async () => {
