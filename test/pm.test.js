@@ -5166,3 +5166,12 @@ test('an invoice waits for the Facebook post when the deal includes one (KooKo A
   assert.equal(platformChecks({ ...d, postedLinks: d.postedLinks + '\nhttps://www.facebook.com/reel/123' }).every((c) => c.ok), true);
   assert.equal(platformChecks({ deliverables: '1 Instagram Reel, no Facebook', postedLinks: 'https://www.instagram.com/reel/abc/' }).every((c) => c.ok), true);
 });
+
+// System check Dec 25 (CapCut x Brad): billing details after the video is live never get 'invoice comes when the video is up'
+import { billingAckStale as billingAckStaleDec25 } from '../lib/inbox.js';
+test('billing_details_ack is stale once the video is live or invoiced (CapCut x Brad, Dec 25)', () => {
+  assert.equal(billingAckStaleDec25({ postedLinks: 'Instagram: https://www.instagram.com/reel/DcWFG2gtxIx/' }), true);
+  assert.equal(billingAckStaleDec25({ stage: 'Posted' }), true);
+  assert.equal(billingAckStaleDec25({ invoiceSent: '2026-12-23' }), true);
+  assert.equal(billingAckStaleDec25({ stage: 'Approved', postedLinks: '' }), false);
+});
