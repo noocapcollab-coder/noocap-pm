@@ -5175,3 +5175,12 @@ test('billing_details_ack is stale once the video is live or invoiced (CapCut x 
   assert.equal(billingAckStaleDec25({ invoiceSent: '2026-12-23' }), true);
   assert.equal(billingAckStaleDec25({ stage: 'Approved', postedLinks: '' }), false);
 });
+
+// System check Dec 26 (morning): Luma AI x Lindsay, Upendra asked for Wise details or another payment option and the
+// reply asked for NJ Agency's billing details instead.
+test('asksHowToPayUs catches a Wise / other payment option ask (Luma AI x Lindsay, Dec 26)', () => {
+  const up = "Hey Team Lindsay,\n\nWe've just received the payment from the Luma team, but we're facing an issue with our payment method. Could you please send us your Wise account details, or any other payment option you prefer, so we can complete your payment today?\n\nBest,\nUpendra";
+  assert.match(asksHowToPayUsDec5(up), /Wise account details/);
+  assert.ok(asksHowToPayUsDec5('Can you share the payment method you prefer?'));
+  assert.equal(asksHowToPayUsDec5('We have paid via Wise today, please confirm receipt.'), '');
+});
