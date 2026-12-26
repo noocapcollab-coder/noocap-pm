@@ -21,3 +21,14 @@ test('different creators or brands on one thread are not duplicates, and a settl
   assert.equal(duplicatesToSettle([d({ num: 1, threadId: 't' }), d({ num: 2, threadId: 't', brand: 'CapCut' })]).length, 0);
   assert.equal(duplicatesToSettle([d({ num: 94, stage: 'Paid' }), d({ num: 95, notes: 'DUPLICATE of BD-94', paused: true, status: 'Done', nextAction: 'Duplicate of BD-94 (Paid): nothing to do here' })]).length, 0);
 });
+
+test('a repeat-campaign deal in the old thread is its own deal, not a copy (Luma AI x Chris BD-107, Dec 26)', () => {
+  const nov = d({ num: 65, brand: 'Luma AI', creator: 'Chris', stage: 'Paid', threadId: 't', stripe: 'extra | in_1 | paid | 1300', linkedVideo: 'v1' });
+  const dec = d({ num: 107, brand: 'Luma AI', creator: 'Chris', stage: 'Invoiced', threadId: 't', stripe: 'extra | in_2 | sent | 1300', linkedVideo: 'v2',
+    notes: 'Repeat campaign: new brief in the thread of the earlier Luma AI deal (https://x).' });
+  assert.equal(duplicatesToSettle([nov, dec]).length, 0);
+  const autoNoted = { ...dec, notes: `${dec.notes} DUPLICATE of BD-65 (same email thread, settled by the PM on 2026-12-24).` };
+  assert.equal(duplicatesToSettle([nov, autoNoted]).length, 0);
+  // a DUPLICATE note a person wrote still settles it
+  assert.equal(duplicatesToSettle([nov, { ...dec, notes: `${dec.notes} DUPLICATE of BD-65` }]).length, 1);
+});
