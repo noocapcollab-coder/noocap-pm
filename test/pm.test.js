@@ -2879,6 +2879,14 @@ test('a Stripe payment gives Harsh a note to forward to the creator (Harsh, Nov 
   assert.ok(!/Forward this to/.test(t));
 });
 
+test('an invoice marked paid outside Stripe is never told to arrive with a Stripe payout (Luma AI x Chris, Dec 26)', async () => {
+  const { paidForwardText } = await import('../lib/invoicing.js');
+  const t = paidForwardText({ brand: 'Luma AI', creator: 'Chris' }, { amount_paid: 130000, number: 'INV-009', customer_name: 'NJ Agency', paid_out_of_band: true, status_transitions: { paid_at: Date.parse('2026-12-26T07:05:00Z') / 1000 } }, 'extra');
+  assert.match(t, /paid outside Stripe/);
+  assert.ok(!/came in through Stripe/.test(t));
+  assert.ok(!/next payout/.test(t));
+});
+
 test('a payment Stripe confirms gets the fixed thank-you, no ask to Harsh (Harsh, Nov 19)', async () => {
   const fs = await import('node:fs');
   const src = fs.readFileSync(new URL('../lib/inbox.js', import.meta.url), 'utf8');
