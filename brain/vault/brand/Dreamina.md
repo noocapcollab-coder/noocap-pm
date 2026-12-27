@@ -14,7 +14,7 @@ Dreamina x Chris | 1 reel + 7-day bio link + 1-month ad code (Topic 2, Artist Te
 Dreamina x Chris | 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok | [amount] | Invoiced | Published Dec 11, 2026.
 Dreamina x Chris | Pre-made videos, 7-day one link for DMChat, 60-day ad code | [amount] | Paid | Paid Nov 28, 2026.
 
-HOW THEY WORK: For the Unlimited Seedance campaign, no script is needed; Chris films directly from the brief and sends the cut for review before publishing. Brief link: https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8. Logo requirements: display the Dreamina AI credits unlimited logo in the top-right corner for about 5 seconds at the beginning and end of the video, keeping its original aspect ratio and removing any white border. Required hashtags: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner.
+HOW THEY WORK: For the Unlimited Seedance campaign, no script is needed; Chris films directly from the brief and sends the cut for review before publishing. Brief link: https://winddownclub.feishu.cn/wiki/WliSwqr52i54SrkJglxcRxw7nQ8 (password removed; ask the team). Logo requirements: display the Dreamina AI credits unlimited logo in the top-right corner for about 5 seconds at the beginning and end of the video, keeping its original aspect ratio and removing any white border. Required hashtags: #Dreamina #DreaminaCanvas #Seedance #DreaminaPartner.
 
 WATCH OUT: Do not use bank transfers for the US ViralVibe entity as their US entity does not process them; use PayPal or Wise as requested. Avoid passing the invoice due date on PayPal invoices to prevent revision blocks.
 

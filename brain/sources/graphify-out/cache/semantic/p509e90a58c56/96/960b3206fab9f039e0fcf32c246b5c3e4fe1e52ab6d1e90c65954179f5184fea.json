@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_shuut_shuut", "label": "shuut", "file_type": "document", "source_file": "brands/shuut.md"}], "edges": [{"source": "brands_shuut_shuut", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/shuut.md"}], "hyperedges": []}

@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-22, our last reply 2026-12-23.
+Last brand reply 2026-12-26, our last reply 2026-12-23.
 AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Usage rights: 30-day paid ad usage rights within six months of publication. Payment terms: Net 30 after the approved Reel and Story are published and the invoice is received. Agreed dates: none.
 
 HISTORY:
@@ -15,11 +15,11 @@ HISTORY:
 2026-12-17 brand: Approved the video, provided the tracking link, and outlined publishing steps.
 2026-12-21 brand: Followed up about the missing Reel tag, Story, and bio link, requesting completion and proof.
 2026-12-22 us: Sent the story link, ad code, screenshots, confirmation that the Reel tag, Story, and bio link are live, and the invoice.
-2026-12-22 brand: Stated payment is scheduled to be completed this week.
+2026-12-26 brand: Stated they received payment from Luma but face a payment method issue, asking for Wise or alternative payment details.
 
 BILLING: Billing details on file. Invoice status: final [amount]sent, no balance is due.
 
-OPEN NOW: Waiting on brand: payment.
+OPEN NOW: We owe: Wise or alternative payment details to complete the transfer.
 
 ## Links
 - [[Lindsay]]

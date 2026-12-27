@@ -1,7 +1,7 @@
 ---
 type: deal
 ---
-Stage: Invoiced
+Stage: Paid
 Last brand reply 2026-12-22, our last reply 2026-12-22.
 AGREED: Rate [amount]base; optional [amount]for 30-day ad usage rights if exercised within 6-month window; deliverables Reel + Story repost; payment terms Net 30 after approved Reel and Story published.
 

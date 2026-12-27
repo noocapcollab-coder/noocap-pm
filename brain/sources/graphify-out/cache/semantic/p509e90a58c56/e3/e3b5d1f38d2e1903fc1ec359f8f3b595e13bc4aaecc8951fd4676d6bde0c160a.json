@@ -1,0 +1,1 @@
+{"nodes": [{"id": "performance_chris_chris", "label": "Chris", "file_type": "concept", "source_file": "performance/chris.md"}], "edges": [{"source": "performance_chris_chris", "target": "performance_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "performance/chris.md"}], "hyperedges": []}

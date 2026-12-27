@@ -5,33 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: Upfluence, an AI influencer marketing assistant platform. They come to us directly.
+WHO: Upfluence is a brand offering an AI influencer marketing assistant (Jaice) that finds creators, writes outreach, and runs campaigns through chat. They come to us directly.
 
-CONTACTS:
-Manambintsoa Rabetrano, manam.rabetrano+mkt@upfluence.com, Upfluence, signs as Manambintsoa Rabetrano or Upfluence Collabs Team.
-Tanya, brand team.
-William, brand team.
-Upfluence Collabs Team, collabs@upfluence.com, brand team, signs as Upfluence Collabs Team.
-Publishr, publishr@upfluence.co, automated sender (never To), signs as The Upfluence Team.
-Collab Buildroom, collab@buildroom.ai, agency / team member, must be copied on all threads.
+CONTACTS: Tanya writes for Duncan's team; William writes for Duncan's team; Manambintsoa Rabetrano (manam.rabetrano+mkt@upfluence.com) is the brand contact; Upfluence Collabs Team (collabs@upfluence.com) handles general emails; publishr@upfluence.co sends automated payment notifications (never To); Harsh is from NOOCAP Media. We must CC collab@buildroom.ai on all emails.
 
-DEALS:
-Upfluence x Duncan | 2x YouTube Shorts (syndicated to TikTok, Facebook, Instagram), 2x Instagram Stories (minimum 2 frames each) | [amount] | Stage: Posted | Dec 17, 2026 payment request sent.
+DEALS: Duncan: 2x YouTube Shorts (syndicated to TikTok, Facebook, Instagram), 2x Instagram Stories (minimum 2 frames each), [amount], Posted, agreed Nov-Dec 2026.
 
-HOW THEY WORK:
-Communication happens via email, with drafts and scripts reviewed through the Upfluence creator portal or direct links.
-Scripts must be submitted for brand approval before filming.
-Draft videos must be uploaded through the contribution link for final check before posting: https://creators.upfluence.com/contribution/upfluence-creator-for-ai-tools-and-mcp-duncan-rogoff-ai-automation-10838846/create-draft
-Instagram stories and accounts must be connected to the creator space for stats sync: https://creators.upfluence.com/stories-invitation
-Required tags and elements: @upfluence.co, hashtag Upfluence, hashtag UpfluencePartners, tracking links, paid partnership label.
-Resources and logos: https://docs.google.com/spreadsheets/d/1G9cvYx5RTrDm947fGGI1JG-3dA5qZFmoeDBNLYwSnb4/edit?gid=744956315#gid=744956315
+HOW THEY WORK: Drafts and final videos must be uploaded through the Upfluence drafting contribution link before posting for a final check (https://creators.upfluence.com/contribution/upfluence-creator-for-ai-tools-and-mcp-duncan-rogoff-ai-automation-10838846/create-draft). Duncan's Instagram must be connected to his creator space for Story stats to sync (https://creators.upfluence.com/stories-invitation). Required tags and assets include @upfluence.co, #Upfluence, #UpfluencePartners, the tracking link (https://upf.ai/pt00f0y0), paid partnership disclosure, and brand resources/logos from their provided spreadsheet. For Stories, add the tracking link as a link sticker. No manual invoice is needed; billing and payment go through Upfluence Pay setup in the creator account (https://creators.upfluence.com/account/settings/billing).
 
-WATCH OUT:
-Do not ask for company billing details or try to send manual invoices, as they operate exclusively through Upfluence Pay.
-Always Reply All to keep noocapcollab@gmail.com in the loop.
+WATCH OUT: Do not forget to Reply All so collab@buildroom.ai stays in the loop. Do not ask for billing details or send manual invoices, as they use Upfluence Pay exclusively.
 
-OPEN NOW:
-Waiting on Upfluence to clarify the payment status after the creator portal showed the [amount]payment was already claimed.
+OPEN NOW: Waiting on brand to clarify the [amount]payment status after the portal showed the payment was already claimed. Duncan's team owes the next move once the brand replies.
 
 
 ## Links

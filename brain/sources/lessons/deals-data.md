@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## The creator's team handing a deal over is our email, never the brand's
+When: A creator's team loops noocapcollab into a brand thread and the PM records that email on the deal
+Do: Record it as ours: Last Our Reply, a HISTORY line naming the creator's team, and OPEN NOW saying what our side promised (they will sign the contract, they asked for billing details)
+Never: Never set Last Brand Reply from it, never write 'brand:' in Deal Memory for it, and never turn our team's promise into 'Waiting on brand'
+Seen 2 time(s). Source: System check.
 ## When a brand asks for a delete and repost, the old links and codes are dead
 When: A brand asks us to delete a live sponsored video and post it again
 Do: Hold the posted links email and the invoice, and ask the creator for the new links and ad codes once it is reposted
@@ -185,18 +190,18 @@ Seen 2 time(s). Source: System check.
 ## An invite to the brand's next campaign is a new deal
 When: A brand whose deal is posted, invoiced or paid invites the creator to a new campaign in the same thread, even inside an email about payment and without asking for a rate
 Do: Open a deal of its own at Inbound (same thread, Needs Check), ask Harsh on WhatsApp whether the creator joins, and keep the payment news on the old deal
-Never: Fold the invite into the finished deal's memory or Next Action, or treat it as a brief on the old deal
-Seen 6 time(s). Source: System check.
+Never: Fold the invite into the finished deal's memory or Next Action, treat it as a brief on the old deal, or pause the new campaign's deal as a duplicate of the old one because they share a thread
+Seen 7 time(s). Source: System check.
 ## A rate ask on a finished deal is a new inquiry
 When: A brand whose deal is already Posted, Invoiced or Paid writes in the same thread asking for our rate for something new (another video, an event, a session).
 Do: Open a separate deal at Inbound for the new ask with the thread's IDs, and put the rate question to Harsh. Leave the finished deal's memory and stage as they were.
 Never: Never fold the new ask into the finished deal or rewrite its Deal Memory, and never guess a rate.
 Seen 1 time(s). Source: System check.
 ## A deal opened from our own handover email still needs the brand's address
-When: The creator's team writes 'please add noocapcollab to this thread' and the PM opens a deal from that email
+When: The PM opens a deal from an email our side forwarded or wrote (a handover, a new-inquiry forward), so the sender is not the brand
 Do: Set Brand Email to the brand person our email was written to (first To/Cc address that is not ours, the creator's or a no-reply robot), and copy the Thread CC
 Never: Leave Brand Email empty because the email came from our side, so no reply or script can be addressed later
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A brand question is not a hold
 When: A brand asks us a question or says they could not do something on their side
 Do: Treat it as a question we owe an answer to (ask Harsh once if only he knows) and keep the deal moving.

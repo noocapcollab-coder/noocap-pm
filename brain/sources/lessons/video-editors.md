@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A sponsor cut goes to the brand before it can reach To Post
+When: A SPONSOR video's EDIT TRACKER row is In Review and the brand has never been sent the cut (Sent To Brand At empty), even if its board card already sits at 10- To Post or 11- Ready
+Do: Leave the row In Review for Harsh's check so the cut goes to the brand (Send to Brand). If the card is at 10 before the brand saw anything, the card is wrong, not the row.
+Never: Never move such a row to To Post or send the editor an APPROVED alert: only the brand approves a sponsor video for posting.
+Seen 1 time(s). Source: System check.
 ## A brand video is Posted only when every platform has its live link
 When: A brand deal's video card is moved to 12- Posted
 Do: Check that every platform in the deal has a live post link. Look on the card and in the creator's own feeds first, and tell Harsh which platforms are missing.

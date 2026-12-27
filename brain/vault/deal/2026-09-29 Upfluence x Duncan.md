@@ -15,7 +15,7 @@ HISTORY:
 2026-12-03 brand approved second video draft.
 2026-12-17 brand sent payment request for [amount]via Upfluence Pay.
 2026-12-18 us reported payment portal shows payment already claimed.
-2026-12-22 us followed up on payment status and claim issue.
+2026-12-27 brand sent automated payment reminder that payment is still waiting.
 
 BILLING: Upfluence Pay setup required in creator account; no manual invoice needed. Invoice status: not yet.
 

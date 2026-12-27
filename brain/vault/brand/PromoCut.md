@@ -5,17 +5,29 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: PromoCut is an AI video editing app. They come to us through Quil Media.
+WHO: PromoCut is an AI-powered video editing and translation app. They work with us through their agency, Quil Media.
 
-CONTACTS: Nicole Rodrigues (nicole@quilmedia.com) and Hamza Tariq (hamza@quilmedia.com) are at Quil Media, the brand agency. We sign as Brad's Team. Thread CC: partnerships@ninjaaitools.com, hamza@quilmedia.com.
+CONTACTS:
+Nicole Rodrigues, nicole@quilmedia.com, agency (Quil Media), signs as Nicole / Nicole Rodrigues, copies Hamza
+Hamza Tariq, hamza@quilmedia.com, agency (Quil Media), signs as Hamza, copied on thread
 
-DEALS: Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | [amount]USD | Invoiced | Go-live date: 2026-12-17.
+DEALS:
+Brad | 1 Instagram Reel with ManyChat automation, reposted to Facebook, TikTok, and YouTube Shorts | [amount]| Invoiced | Live date December 17, 2026
 
-HOW THEY WORK: Scripts are submitted for review and client approval. Videos require prominent product demonstrations showing editing and translation workflows inside the PromoCut app rather than excessive B-roll. Drafts are reviewed via Frame.io links (send versions separately for comparison if needed). Tracking link required: https://dg887.app.link/ninjaaitools-nov. Tag @withpromocut and include campaign hashtags. Post must include ad authorization codes for boosting. App access given via Pro Plan codes or email addition to noocaptools@gmail.com. Billing details: Send PayPal invoice and tax form (W-9 for US creators) upon posting.
+HOW THEY WORK:
+The agency handles script approval, client feedback, and production timelines.
+App access for product demonstrations is provided via Apple redemption codes or web app access.
+Drafts are reviewed via Frame.io links.
+Before publishing, creators must use the unique assigned tracking link in the caption or bio, tag @withpromocut, and include required campaign hashtags.
+Once published, creators must send the live post URLs and ad codes to the agency.
+Invoices are sent via PayPal alongside a W-9 tax form.
 
-WATCH OUT: Do not rely heavily on B-roll; client requires prominent screen recordings of actual app workflows (editing and translation). Ensure translated audio is clearly audible in hook 1 when requested. Always send separate links when multiple draft versions are under review.
+WATCH OUT:
+Product demonstrations must clearly show the editing and translation features inside the PromoCut app using screen recordings, avoiding excessive B-roll.
+Ensure separate links are provided when multiple video versions are submitted for comparison.
 
-OPEN NOW: Waiting on brand: Payment of the [amount]PayPal invoice. Next move belongs to the brand.
+OPEN NOW:
+Waiting on brand: Payment processing by January 15, 2027.
 
 ## Decisions from Harsh
 - 2026-11-13: Brand asked: Clarify whether the redemption link works for filming the demo on noocaptools@gmail.com or if direct account access is needed; confirm receipt and status; proceed to filming if access is sufficient · Harsh answered: Brad x promo cut changes

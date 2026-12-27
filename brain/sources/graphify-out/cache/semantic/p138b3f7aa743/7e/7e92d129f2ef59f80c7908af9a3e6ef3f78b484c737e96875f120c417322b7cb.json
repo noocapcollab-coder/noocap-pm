@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_hivex_hivex", "label": "HiveX", "file_type": "document", "source_file": "brands/hivex.md", "_origin": "semantic"}], "edges": [{"source": "brands_hivex_hivex", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/hivex.md", "_origin": "semantic"}], "hyperedges": []}

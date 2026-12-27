@@ -2,6 +2,16 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## The test bank only scores drafts production would actually write
+When: A test bank writer case is run for a kind (Invoice, Posted links, Payment chase, Follow-up...) whose production path has its own gate before the draft is written
+Do: Mirror the production gate in heartbeatSkip (lib/testbank.js) so the case is skipped exactly when production would not draft, e.g. a final invoice while a platform the deliverables name has no live link (draftsToEmail/platformChecks)
+Never: Never report a case as broken by a commit or a lesson when production would not have written that draft, because a false regression switches a good lesson off or tells the system check to undo a good commit
+Seen 1 time(s). Source: System check.
+## The test bank records its verdict before slow Notion write-backs
+When: A test bank or gate run is close to the 300 s function limit
+Do: Log the verdict first, then write case results back only while there is 30 s of room
+Never: Never let per-case write-backs run before the verdict is logged
+Seen 1 time(s). Source: System check.
 ## A step skipped for lack of time is a failure, even when the run says OK
 When: Any automation run that stops early or skips a step
 Do: Count skipped steps and tell Harsh when the same step is skipped 5 runs in a row

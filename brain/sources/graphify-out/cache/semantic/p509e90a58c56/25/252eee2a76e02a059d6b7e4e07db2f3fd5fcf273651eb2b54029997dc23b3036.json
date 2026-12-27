@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_zinley_zinley", "label": "Zinley", "file_type": "document", "source_file": "brands/zinley.md"}], "edges": [{"source": "brands_zinley_zinley", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/zinley.md"}], "hyperedges": []}

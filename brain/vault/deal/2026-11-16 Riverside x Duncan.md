@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Paid
-Last brand reply 2026-12-16, our last reply 2026-12-23.
+Last brand reply 2026-12-27, our last reply 2026-12-27.
 AGREED: Rate: [amount]. Deliverables: Video production, thumbnail/caption, specific title/comment requirements, and tagging. Usage rights: Not specified. Payment terms: Not specified. Agreed dates: Go-live date 2026-12-08.
 
 HISTORY:
@@ -15,12 +15,11 @@ HISTORY:
 2026-12-08 brand Provided billing details.
 2026-12-11 us Notified brand that video is live and sent Stripe invoice for [amount].
 2026-12-13 brand Forwarded invoice to finance, requested title change, pinned comment, and tagging.
-2026-12-16 us/brand Exchanged messages regarding pending edits, payment, and provided link/code.
-2026-12-23 brand paid INV-008 [amount]in full through Duncan's Stripe.
+2026-12-27 brand Confirmed payment processing.
 
-BILLING: RiversideFM, Inc. INV-008 [amount]paid in Stripe on 2026-12-23. Nothing owed.
+BILLING: RiversideFM, Inc. INV-008 [amount]paid in full, no balance is due.
 
-OPEN NOW: Nothing owed by the brand. Optional: thank-you email for the payment.
+OPEN NOW: Nothing is pending.
 
 ## Links
 - [[Duncan]]

@@ -22,25 +22,6 @@ Hook A :
     - Install: npx skills add https://github.com/emilkowalski/skills --skill apple-design
     - Skill breakdown (rules + use cases): https://open-design.ai/skills/apple-design/
 
-## 2026-12-17 MCP IS DEAD (1)
-Type: TRIALS, REPOST. Creator: [[Valeri]].
-Hook 1: Cloudflare just shrank 1.17 million tokens of MCP tools down to one thousand. MCP is done.
-    Hook 2:
-Cloudflare quietly killed MCP, and Anthropic is already baking the replacement into Claude.
-    Body:
-So MCP has your agent ping the model on every tool call.
-    Cloudflare burned 1.17 million tokens running one workflow.
-    So they built CodeMode and dropped the same job to a thousand tokens.
-    Your MCP tools turn into a TypeScript API.
-    The model writes a chain script that runs in a sandbox. Boom.
-    Anthropic calls this programmatic tool calling, which it's basically the same idea in Claude.
-    CTA:
-DM me CODE and I'll send the Cloudflare breakdown. Let's go.
-
-### Posted to TikTok + YouTube (Nov 27, 3:56 AM IST, Hook A, with cover)
-    - TikTok: https://www.tiktok.com/@valeridoesai/video/7712610111595875617
-    - YouTube: https://www.youtube.com/shorts/iNHrmnvx79k
-
 ## 2026-12-15 WAN 2.2: FREE AI FILM STUDIO DIRECTED BY CLAUDE
 Type: PERSONAL. Creator: [[Valeri]].
 OnScreen Hook:
@@ -60,19 +41,3 @@ DM me WAN and I'll send you the setup. Let's go.
 ### Posted (Dec 15, 2026, 11:33 PM IST, Hook A, cover yes)
     TikTok: https://www.tiktok.com/@valeridoesai/video/7719592829198109985
 YouTube: https://www.youtube.com/watch?v=dFg8BqZpW0U
-
-## 2026-12-08 30 Best Claude Plugins (1)
-Type: TRIALS, REPOST. Creator: [[Valeri]].
-Hook A :
-    These are the 30 most viral Claude plugins on GitHub.
-    Hook B :
-    If you installed every viral Claude plugin, you’re literally paying for noise, so here are the only 30 worth knowing, sorted by the job they do.
-
-#### BODY:
-    If you write code, take this first row, because it makes Claude work like a senior dev — Superpowers, Matt Pocock’s skills, ECC, Karpathy skills, Ponytail and Agent Skills.
-    If you research or need to understand something big, there’s Graphify, Agent Reach, Understand Anything, Last 30 Days, CareerOps and REA.
-    If your projects are huge and your tokens keep running out, there’s gstack, Caveman, Claude Mem, Headroom, GSD and the BMAD method.
-    For design and visuals, there’s UI UX Pro Max, Taste, Archify, Impeccable, PPT Master and Diagram Design.
-    And for writing and video, there’s Skills by Anthropic, Open Montage, HyperFrames, Humanizer, I Have ADHD and Marketing Skills.
-    CTA: 
-    Comment PLUGINS and I’ll send you all 30 links. Let’s go.

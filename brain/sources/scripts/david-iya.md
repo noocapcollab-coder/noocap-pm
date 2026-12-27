@@ -74,6 +74,19 @@ So the way it works is you point it at a competitor's page, and it goes through 
     CTA:
 So comment "SCALE" and I'll get you the skill plus the setup guide.
 
+## 2026-12-25 10 FREE CLAUDE SKILLS THAT FEEL ALMOST ILLEGAL
+Type: PERSONAL. Creator: [[David Iya]].
+On Screen Text Hook:
+THESE SHOULDN'T BE PUBLIC
+    Hook 1:
+10 out of 10 claude skills, but they increasingly get more illegal to know.
+    Hook 2:
+These Claude skills feel like they shouldn't be public, and the last one rebuilds any software from just a link.
+    Body:
+So number one is Reddit Buyer Hunter, where you describe what you're selling and it goes looking for threads where people are actively searching for that kind of fix, which makes sense for anyone doing outreach. Then there's the competitor ad one, which breaks down the hooks and angles behind a competitor's best-performing ads so you can see what's working before you write your own. And then the digital footprint one sends an agent out to request removal of your info from as many sites as it can, and the replica skill takes a link to a piece of software and builds you a rough version of it from scratch, which is a pretty handy starting point if you build software for clients like I do. 
+    CTA:
+So comment "SKILLS" and I'll get you the links plus my notes on each one.
+
 ## 2026-12-19 OPENULTRON: FREE ULTRON ON YOUR PC
 Type: PERSONAL. Creator: [[David Iya]].
 On Screen Text Hook:
@@ -135,16 +148,3 @@ Hook 1:
     And the best one is Open Generative AI, which gives you about 200 image and video models in one studio, so you pay per generation instead of a Higgsfield subscription.
     CTA:
     So comment "7" and I'll send you all seven links.
-
-## 2026-12-14 CLAUDE SKILL KILLED GAME STUDIO
-Type: PERSONAL. Creator: [[David Iya]].
-On Screen Text Hook:
-Claude just killed game design 🎮
-    Hook 1:
-This GitHub repo lets Claude build an entire game for you, and it does it with 49 AI agents that each have their own job.
-    Hook 2:
-Claude Code just killed game design, because there's a GitHub repo with like 42,000 stars that builds an entire game for you.
-    Body:
-So you describe the game you want, something like a city racing game, and a lead agent plans the whole project before handing pieces out to the rest. The art agents typically build it up in layers, starting with the streets and working up to the vehicles and finally your driver, and then the tester agents go looking for bugs before you ever press play, which makes sense because that's usually where solo builds fall apart. I'd probably treat what comes out as a first draft of a game for now, but for a free repo it gets you pretty far.
-    CTA:
-So comment "AGENTS" and I'll get you the repo link plus how I'd set it up.

@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A payment marked paid outside Stripe never arrives with a Stripe payout
+When: A Stripe invoice turns paid because someone marked it paid after the brand paid by Wise, bank transfer or PayPal
+Do: Say the invoice was marked paid outside Stripe and that the money sits in the account the brand sent it to
+Never: Tell the creator or Harsh that it came in through Stripe or reaches the bank with Stripe's next payout
+Seen 1 time(s). Source: System check.
+## A brand asking how else to pay an invoice we already sent gets a payment answer, never a billing-details ask
+When: The brand writes after our invoice went out that it has a payment-method problem and asks for Wise, PayPal or another payment option we prefer
+Do: Answer the payment question: point to the pay link or invoice already sent in the thread word for word, and if they need another method (Wise, PayPal, bank), ask Harsh on WhatsApp which one and use only the details he gives.
+Never: Ask for their company billing details or promise to 'send an invoice through Stripe' when the deal already has billing details on file and an invoice sent; never type bank or Wise details Harsh did not give.
+Seen 1 time(s). Source: System check.
+## Billing details after the video is live mean the invoice gets issued or re-issued, never 'the invoice comes when the video is up'
+When: A brand sends its company or billing details for the invoice on a deal whose video is already live or whose invoice already went out (deal at Posted, Invoiced or Paid, Posted Links filled, or our posted-links email in the thread).
+Do: Treat it as a request to issue the invoice, or re-issue it billed to the company they named. If the creator invoices by hand (Brad), tell Harsh with the exact billing details and send nothing until the re-issued invoice exists; otherwise raise the invoice to those details.
+Never: Never send the billing_details_ack ('we'll send the invoice together with the live video link as soon as the video is up') once the video is live or an invoice has gone, and never leave Next Action as 'post the video' on a posted deal.
+Seen 2 time(s). Source: System check.
 ## Name the payment method that is really on file
 When: An invoice email carries the creator's own payment details instead of a pay link
 Do: Say PayPal when the details are a PayPal address, and bank transfer only when bank details are given.

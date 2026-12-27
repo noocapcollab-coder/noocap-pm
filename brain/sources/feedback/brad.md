@@ -2,10 +2,6 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-11-18 VIRASH
-Brand: [[Virash AI]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 2.
-Replace the clips from 19-21 seconds with footage generated using Virash templates.
-
 ## 2026-12-18 CapCut × Brad
 Brand: [[CapCut]]. Creator: [[Brad]]. Editor: Prabal. Revisions: 2.
 Hi Brad's team,
@@ -22,6 +18,10 @@ Once you have published the video, kindly share the links and ad code with us. L
 Alisa / Business Development Manager
 mailto:alisa@globeinflu.com | https://www.globeinflu.com/
 Influencers That Move Global Market
+
+## 2026-11-18 VIRASH
+Brand: [[Virash AI]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 2.
+Replace the clips from 19-21 seconds with footage generated using Virash templates.
 
 ## 2026-11-28 Teamily AI × Brad
 Brand: [[Teamily]]. Creator: [[Brad]]. Editor: PRATEEK. Revisions: 0.

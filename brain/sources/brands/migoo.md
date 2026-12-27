@@ -1,19 +1,42 @@
-# Migoo (in-person session)
+# Migoo
 
 Brand. Works with creators: [[Brad]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Migoo, a product that hosts in-person research sessions. They reach us through AdsMarch, their agency.
+WHO: Migoo is an AI video creation tool, and they come to us through agencies named Insmark Agency and AdsMarch.
 
-CONTACTS: Clara at AdsMarch (collab@adsmarch.com) writes to us on behalf of Migoo. Thread is CC'd to partnerships@ninjaaitools.com.
+CONTACTS:
+Christy, christy@insmarkagency.com, Insmark Agency, signs and must be copied.
+Clara, collab@adsmarch.com, AdsMarch (for Migoo).
+Partnerships team, partnerships@ninjaaitools.com, copied on AdsMarch threads.
 
-DEALS: Brad, in-person product research session at offline event (feedback and discussion with CEO), rate TBD, stage inbound, event dates Dec 7-12, 2026, location WeWork downtown Silicon Valley or hotel not yet confirmed. Travel fully covered by Migoo.
+DEALS:
+Migoo x Brad, deliverables not stated, rate not stated, Price Agreed, December 27 2026.
+Migoo (in-person session) x Brad, deliverables in-person product research session with Migoo CEO, rate not stated, Inbound, December 7 to 12 2026.
+Migoo x Brad, deliverables Migoo video, paid, completed October 10 2026.
 
-HOW THEY WORK: Inquiry stage only. No process details yet.
+HOW THEY WORK:
+Brad invoices by hand.
 
-WATCH OUT: This is a separate new deal from the earlier paid Migoo video (BD-28, closed Oct 10). Do not confuse them.
+WATCH OUT:
+The system check on November 6 noted that an in-person session inquiry came in the thread of the paid Migoo deal, which stays closed and is tracked separately.
 
-OPEN NOW: Harsh must confirm Brad's availability for Dec 7-12 and his rate for the session. Once we send those, we await Migoo's response on location confirmation and next steps.
+OPEN NOW:
+For Migoo x Brad, Brad's team needs to send the signed contract to Christy, and the brief has not been received yet.
+For Migoo (in-person session) x Brad, we owe Brad's rate for the session and his availability, which is Harsh's call.
+
+## Deal with [[Brad]] (Price Agreed, opened 2026-12-26)
+Last brand reply none, our last reply none.
+AGREED: rate not stated; deliverables not stated; usage rights not stated; payment terms not stated; agreed dates none confirmed.
+
+HISTORY:
+2026-12-27 Brad's team: Agreed to move forward, said they will sign the contract and send it to Christy, and looped in noocapcollab.
+
+BILLING:
+Billing details: not yet. Invoice status: not yet.
+
+OPEN NOW:
+We owe: Brad's team to send the signed contract to Christy. Brief not received yet.
 
 ## Deal with [[Brad]] (Inbound, opened 2026-11-06)
 Last brand reply 2026-11-06, our last reply none.

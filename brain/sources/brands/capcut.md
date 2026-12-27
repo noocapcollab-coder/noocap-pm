@@ -3,25 +3,21 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: CapCut App and plugin integrations, sponsoring short-form videos through agencies GrowMaxValue and GlobeInflu.
+WHO: CapCut App and plugin integrations, working through agencies GrowMaxValue, Mediacube, and Globeinflu.
 
-CONTACTS: Sophie Wilson (sophie.wilson@growmaxvalue.com) at GrowMaxValue, CC collab@automateaiconsulting.com; Mia Brown (mia.brown@growmaxvalue.com) at GrowMaxValue, CC collab@chriscordero.net; Victoria Ev (victoria@mediacube.io) at Mediacube, CC collab@buildroom.ai, alilar@mediacube.io; Alisa (alisa@globeinflu.com) at GlobeInflu.
+CONTACTS: Sophie Wilson (sophie.wilson@growmaxvalue.com) for GrowMaxValue/Lindsay, CC collab@automateaiconsulting.com; Mia Brown (mia.brown@growmaxvalue.com) for GrowMaxValue/Chris, CC collab@chriscordero.net; Victoria Ev (victoria@mediacube.io) for Mediacube/Duncan, CC collab@buildroom.ai, alilar@mediacube.io; Alisa (alisa@globeinflu.com) and Hyman (hyman@globeinflu.com) for Globeinflu/Brad.
 
-DEALS:
-CapCut x Lindsay: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, [amount]total, stage Invoiced, published by December 24, 2026.
-CapCut x Chris: 3 short-form videos, [amount]total, stage Invoiced, publication deadline for video three is Beijing time, December 30, 2026.
-CapCut x Duncan: 1 short-form video with 3-month ad code for CapCut, [amount]total, stage Invoiced, go-live deadline October 30, 2026.
-CapCut x Brad: 3 short-form videos for Ninja AI Tools campaign, [amount]total ([amount]per video), stage Posted, published November 23-27, 2026.
+DEALS: 
+CapCut x Lindsay: 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, script approval before filming, up to 2 revisions, published within 3 days of approval, 60-day ad code authorization per video, [amount]total ([amount]paid, [amount]outstanding), stage Invoiced, published by December 24.
+CapCut x Chris: 3 short-form videos via GrowMaxValue, [amount]total, publication deadline December 30, stage Invoiced.
+CapCut x Duncan: 1 short-form video with 3-month ad code, [amount]total ([amount]paid, [amount]remaining), go-line deadline October 30, stage Invoiced.
+CapCut x Brad: 3 short-form videos for CapCut ChatGPT workflow via Globeinflu, [amount]total ([amount]per video), stage Posted.
 
-HOW THEY WORK: Brief review and script approval required before filming, with up to 2 revisions. Drafts are reviewed via Frame.io. Publishing requires specific tracking links, hashtags, captions, and ad code delivery. Invoices must include both parties company info and payment details in text format.
+HOW THEY WORK: Script approval needed before filming. Drafts reviewed via Frame.io links. Captions must include specific tracking links, mandatory hashtags, and required wording when specified by the brand. Publishing deadlines are strict and tied to campaign schedules. Account registration region (US or non-US) and UID may be required for feature and CapCut Pro access. Billing details must match exact corporate names and addresses provided by each agency.
 
-WATCH OUT: Do not use phrasing like now you can use CapCut inside ChatGPT to edit your video. Ensure tool access and region settings match brand requirements.
+WATCH OUT: Do not miss strict publishing deadlines such as Christmas Eve or Beijing time year-end targets. Ensure subtitles avoid banned colors like yellow when specific color schemes are requested. Do not mix up agency contacts and campaign channels, as CapCut runs multiple campaigns through different agencies like Globeinflu and GrowMaxValue.
 
-OPEN NOW:
-CapCut x Lindsay: We owe posting the approved video and providing the live link and ad code to the brand.
-CapCut x Chris: We owe production and publication of the third video by Beijing time, December 30, 2026.
-CapCut x Duncan: Awaiting final [amount]payment or transfer confirmation from the brand.
-CapCut x Brad: Waiting on brand review of posted links and ad codes, and subsequent payment processing.
+OPEN NOW: Lindsay deal: we owe posting the approved video and providing the live link and ad code to Sophie. Chris deal: waiting on brand review of the video 3 cut. Duncan deal: awaiting final [amount]payment or transfer confirmation from Victoria. Brad deal: we owe Brad re-issuing his PayPal invoice billed to Globeinflu Technology Co., Limited with contact Hyman and sending it in Alisa's thread.
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-11-11)
 Last brand reply 2026-12-24, our last reply 2026-12-24.
@@ -43,7 +39,7 @@ BILLING: Brand details are on file. The Stripe invoice for the initial [amount]i
 OPEN NOW: We owe: posting the approved video and providing the live link and ad code to the brand.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-05)
-Last brand reply 2026-12-24, our last reply 2026-12-24.
+Last brand reply 2026-12-24, our last reply 2026-12-27.
 AGREED: Rate: [amount]. Deliverables: 3 short-form videos (signed contract, GrowMaxValue agency). Usage rights: not stated. Payment terms: not stated. Agreed dates: publication deadline for video three is Beijing time, December 30, 2026.
 HISTORY:
 2026-11-26 brand: Requested promo text be moved from caption to pinned comment.
@@ -57,7 +53,7 @@ HISTORY:
 2026-12-15 brand: Sent further script revision comments and updated link page.
 2026-12-24 brand: Confirmed membership and credits application for the account.
 BILLING: Billing details on file. Invoice status: extra [amount]paid; final [amount]draft.
-OPEN NOW: We owe: Production and publication of the third video by Beijing time, December 30, 2026.
+OPEN NOW: Waiting on brand: review of the video 3 cut.
 
 ## Deal with [[Duncan]] (Invoiced, opened 2026-11-01)
 Last brand reply 2026-11-09, our last reply 2026-12-23.
@@ -80,23 +76,23 @@ BILLING: Mediacube Worldwide Ltd, Makariou III 134 Ground Floor, 3021 Limassol, 
 OPEN NOW: Awaiting final [amount]payment or transfer confirmation. Waiting on brand: provide payment confirmation or transfer receipt.
 
 ## Deal with [[Brad]] (Posted, opened 2026-10-20)
-Last brand reply 2026-12-22, our last reply 2026-12-23.
+Last brand reply 2026-12-25, our last reply 2026-12-27.
 AGREED: [amount]per video (total [amount]for three videos); 100% payment due within 7 days after video publication, upon receipt of 7-day performance metrics and payment documentation (W-9/W-8, payment details, invoice). Deliverable: CapCut x ChatGPT workflow video.
 
 HISTORY:
-2026-11-25 us: Submitted Brad's revised script.
-2026-12-01 brand: Approved script and requested production.
 2026-12-11 us: Submitted video draft.
 2026-12-14 brand: Provided revision feedback.
-2026-12-15 us: Submitted revised cut (round 2).
+2026-12-15 us: Submitted revised cut round 2.
 2026-12-18 brand: Provided further revision feedback.
-2026-12-21 us: Submitted revised cut (round 3).
+2026-12-21 us: Submitted revised cut round 3.
 2026-12-22 brand: Approved final cut and provided publishing requirements.
 2026-12-23 us: Published video and shared links, ad codes, and invoice.
+2026-12-25 brand: Provided correct billing details for the invoice.
+2026-12-27 us: Resent links and invoice to Hyman.
 
-BILLING: not yet
+BILLING: Brand provided billing details (GLOBEINFLU TECHNOLOGY CO.,LIMITED, hyman@globeinflu.com, ROOM22, 11/F CHINA UNITED PLAZA, 1008 TAI NAN WEST ST, LAI CHI KOK, HONG KONG). Invoice status: not yet.
 
-OPEN NOW: Waiting on brand: review of posted links and ad codes, and subsequent payment processing.
+OPEN NOW: We owe: Brad re-issuing his PayPal invoice billed to GLOBEINFLU TECHNOLOGY CO.,LIMITED with contact Hyman and sending it in Alisa's thread.
 
 ## Inbound leads
 - Deliverables: 1 video (Instagram, TikTok, or YouTube) + ad code + link in bio/DM · Contact Name: Anna · Next Step: Replied 2026-12-24, waiting on the brand · Platforms: Instagram, TikTok, YouTube · Last Our Email: 2026-12-24 · Last Brand Email: 2026-12-24 · Thread Subject: 🚀CapCut X lindsay.ai | Exclusive Paid Collaboration Opportunity · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Wants UGC: true · Brand Email: felicity.lind@growmaxvalue.com

@@ -29,6 +29,27 @@ Comment "INVOICE" and I'll send you all twenty-five.
     YouTube description:
     This Short runs through 2
 
+## 2026-12-25 SEND 10000 EMAILS DAILY WITHOUT SPAM
+Type: PERSONAL. Creator: [[Lindsay]].
+[ON SCREEN TEXT HOOK]
+Never cold email from your domain.
+    [HOOK 1]
+This is the only cold email setup you need to land clients in twenty twenty-seven — and it can send up to ten thousand emails a day without landing in spam.
+    [HOOK 2]
+Your cold emails are probably sitting in spam right now, and this four-step setup is how people get up to ten thousand a day into the inbox instead.
+    [BODY]
+    Here's how it works. Step one, have Claude come up with lookalike domains with prefixes like "try" or "get," buy them on Spaceship and redirect them all to your main site. Step two, give every domain three inboxes and keep each one to twenty or thirty emails a day, so you get the volume without burning anything. Step three, warm them all up in Instantly for two full weeks. Step four, load your contacts into Instantly, paste your copy and start sending. And if you want to learn how to build and sell with AI, you can join my Skool community.
+    [CTA]
+Comment "INBOX" and I'll send you the exact setup and a invite to my community.
+
+    - Keyword: INBOX
+    - Guide: https://noocap.notion.site/Cold-Email-Setup-Starter-Guide-43f508e99dda81619cb9edbd14c3bee1
+    - Note: the Lead Magnet field used to point to a private draft in NOOCAP LEADMAGNET (The Cold Email Setup That Stays Out of Spam), which wasn't public or registered, so INBOX comments had nothing to send. It now points to the public guide above.
+    Instagram / Facebook caption:
+    Sending cold email from your main domain is the fastest way to get your real inbox flagged, so this setup uses cheap lookalike domains with three inboxes each and two weeks of warmup in Instantly before anything goes out. Comment "INBOX" and I'll send you the exact setup and an invite to my community.
+    Follow me so the DM can reach you.
+    
+
 ## 2026-12-21 ANTHROPIC'S 4-STEP PROMPT PYRAMID FRAMEWORK FOR BETTER AI RESULTS
 Type: PERSONAL. Creator: [[Lindsay]].
 [HOOK 1]
@@ -115,50 +136,3 @@ Bonus: Machine Skill
 
 #claude #claudeai #ai #aitools #3danimation
     CAPTION CHECK (
-
-## 2026-12-18 MCP IS DEAD (1)
-Type: REPOST. Creator: [[Lindsay]].
-[HOOK 1]
-Cloudflare's replacement handles the same workload on roughly one thousand tokens — down from 1.17 million.
-    [HOOK 2]
-Anthropic is quietly replacing MCP inside Claude, and the new version uses less than a thousandth of the tokens.
-    [BODY]
-Here's the problem. With MCP, every tool call pings the model, waits, pings again, and the tool manifest keeps piling onto your context window. Cloudflare slammed into this at 2,500 endpoints — a single workflow was burning through 1.17 million tokens. Enter CodeMode. Your tools become a TypeScript library, Claude writes a single script that strings them together, and it all executes inside a sandbox. Same job, two calls, about a thousand tokens. Anthropic already shipped this inside Claude as programmatic tool calling. Block Goose is heading the same way. 
-    [CTA]
-Comment "LINK" below and I'll DM you the full Cloudflare write-up.
-
-    - Keyword: LINK
-    - Guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
-    Instagram / Facebook caption:
-    MCP keeps piling every tool onto Claude's context, and Cloudflare hit a wall at 2,500 endpoints where one workflow burned through 1.17 million tokens. Code Mode lets Claude write one small script that runs in a sandbox instead, so the same job takes about a thousand tokens. Comment "LINK" and I'll send you the full Cloudflare write-up.
-Follow me so the DM can reach you.
-#claudeai #mcp #cloudflare #aiagents #claudecode
-    TikTok caption:
-    Cloudflare found a way for Claude to work with 2,500 tools on about a thousand tokens instead of 1.17 million, and it's called Code Mode.
-Get the free guide: https://noocap.notion.site/Cloudflare-Code-Mode-Guide-421508e99dda813db34fec8e6a0025e0
-#claudeai #mcp #aiagents #cloudflare
-    YouTube Shorts
-
-## 2026-12-16 COPY ANYONES EDITNG STYLE (1)
-Type: REPOST. Creator: [[Lindsay]].
-[ON SCREEN HOOK]
-Steal any creator's editing style
-    [HOOK 1]
-    Someone just dropped a Claude skill that clones any creator's editing style from one link, and it's honestly scary how close it gets.
-    [HOOK 2]
-    There's a Claude skill that can look at any creator's video and rebuild their editing style from scratch, and I tested it on my favorite creator last night.
-    [BODY]
-    You find a creator whose edits you love, paste their YouTube, Reel or TikTok link into Claude Code and type slash style, then let it run overnight, and when you wake up their whole look is sitting in your folder as a preset. What it's doing while you sleep is going through the video one edit at a time every cut, every transition, every graphic mapping it all out and rebuilding each one from scratch using HyperFrames.
-    Then you drop your brand colors onto that preset, and your next ten videos already look just like that creator's edits.
-    [CTA]
-    Comment "STYLE" below and I'll send you the skill. 
-
-    - Keyword: STYLE
-    - Guide: https://noocap.notion.site/Copy-Style-Guide-427508e99dda813d9cd1e9c2b6f8dbbc
-    Instagram / Facebook caption:
-    Find a creator whose editing you love, paste their video link into Claude Code, and this free skill studies it frame by frame and then makes you a brand new example in that same style. You can ask it to swap in your own brand colors, so you end up learning how great editors build their look instead of guessing. Comment "STYLE" and I'll send you the skill.
-Follow me so the DM can reach you.
-#claudecode #videoediting #contentcreator #aitools #hyperframes
-    TikTok caption:
-    Paste a creator's video link into Claude Code and this free skill copies their editing style into a brand new example video you can put your own colors on.
-Get the fre

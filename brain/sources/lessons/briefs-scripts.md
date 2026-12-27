@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand's thanks-only reply carries no new script notes
+When: The brand's latest email only says thanks ("Thank you! :)", "Thanks, noted!") after we acknowledged their script notes
+Do: Record it on the deal and do nothing else: no writer ping, no card move, no reply
+Never: Never re-send the older notes quoted under it to the script writer or move the card back to 4.8 again
+Seen 1 time(s). Source: System check.
 ## A shared Instagram link is filed by what the post really is: a video becomes a reel card with a transcript, a picture carousel a carousel card
 When: Pratham shares a reference post to the PM on WhatsApp and the link is instagram.com/p/… (Instagram shares reels as /p/ links too)
 Do: Ask the reel downloader what the post is (video, carousel or photo) and set Type, status and transcript from that; match duplicates on the post's code, so /reel/X and /p/X are the same post

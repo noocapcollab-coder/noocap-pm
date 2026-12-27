@@ -3,8 +3,7 @@ type: brand
 ---
 # FlovaAI
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Lindsay]].
 
 ## Links
-- [[Chris]]
 - [[Lindsay]]

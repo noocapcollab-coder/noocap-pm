@@ -2,11 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A chase never states a timing fact that isn't true on the day it sends
+When: Writing a follow-up or payment chase around holidays, weekends or a date the brand named
+Do: Check the calendar on the day the email will actually leave (the brand's time zone) and only refer to a holiday, week or date as past if it really is; otherwise just ask for the update.
+Never: Write 'now that the holidays have passed', 'now that the week is over' or 'since the date has passed' unless it is true when the email sends.
+Seen 1 time(s). Source: System check.
+## A brand saying the account is ready and to start producing is not a script approval
+When: A brand writes after the script was approved earlier that it set up the account, membership, credits or access and asks us to start producing (no script attached, nothing approved in this email)
+Do: Treat it as a go-ahead for the team: no reply is owed unless the brand asked a question. The next email to the brand is the cut.
+Never: Never send script_approved_ack ('Thanks for approving the script!') or quote a new delivery time such as '3 to 4 working days' to an email that approves nothing.
+Seen 1 time(s). Source: System check.
 ## A posted-links email carries every link and ad code the brand asked for, or waits for Harsh
 When: Any email that carries posted links (a links email, an invoice email, a billing reply) on a deal where the brand listed the platforms and ad codes it wants back
 Do: Check the brand's list against Posted Links on the deal; if every platform link and ad code is there, send one email with all of them; if any is missing, ask Harsh on WhatsApp for exactly the missing links and codes and send one complete email from his answer
 Never: Send a links email with only some of the platforms or without the ad codes the brand asked for, or split links and the billing ask into two emails in the same thread
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## Never promise the brand a delivery time nobody on our side gave
 When: A brand asks for a draft, cut or script by a deadline ("share the video draft by EOD on 23rd December") and the reply is written by the PM
 Do: Answer the other asks and send the deadline question to Harsh on WhatsApp; the reply carries his date word for word
@@ -236,7 +246,7 @@ Seen 1 time(s). Source: Draft rejected.
 When: Deciding whether to chase a brand that told us when it would answer or asked us to wait for its go-ahead
 Do: Wait until the time the brand named has fully passed (the end of the week it named, the event it named, its own confirmation) before any follow-up.
 Never: Chase a brief the brand said comes later, or chase feedback on work the brand said should wait for its final brief. EXCEPTION (Harsh, Dec 14): once we have sent them a script, cut or review link after their message, they owe us an answer on it and the normal 3-day chase applies.
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## Do not send redundant replies to already addressed brand inquiries
 When: Drafting a response to a brand email that follows an existing confirmation or answer.
 Do: Check the thread for an existing response or confirmation before drafting any reply. If the brand's inquiry was already addressed or the information was already provided, drop the draft.
@@ -286,7 +296,7 @@ Seen 1 time(s). Source: System check.
 When: A brand asks us to confirm a setup step (comment-DM automation, access, upload, the release file) before posting, or asks for changes to a post that is already live (title, pinned comment, tag)
 Do: Answer with what will be done, or hold the draft for Harsh to confirm the fact; facts come only from the thread, the card or Harsh's words
 Never: Write 'we have the DM automation set up', 'access is working', 'it's uploaded', or 'we've made those changes / the title now reads / we've added a pinned comment / we've tagged you' when nobody on our side said so
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## An agreement the brand accepts by an email reply is never answered with 'we'll sign it'
 When: A brand attaches an agreement or rules and says a written reply such as "Agree with the Influencer Cooperation Rules" is enough and no signature is needed
 Do: File the agreement, send Harsh the file saying no signature is needed and that agreeing is his reply, and leave the written 'Agree' reply plus any account email to him
@@ -409,9 +419,9 @@ Never: Never draft a reply to the signing service's address, never greet the cam
 Seen 2 time(s). Source: System check.
 ## A loop-in reply asks only for what the brand hasn't sent
 When: A creator's team loops noocapcollab into a brand thread
-Do: Check the thread for a brief link or file and an attached contract, and ask only for what is missing
+Do: Check the thread for a brief link or file and an attached contract, AND read what the creator's team wrote in the handover itself ('based on the brief that you shared' = brief in; 'we'll get the contract signed and send it over' = contract is with us), greet the person they wrote to, and ask only for what is missing
 Never: Never ask the brand for a brief or contract that is already in the thread
-Seen 1 time(s). Source: Harsh correction.
+Seen 3 time(s). Source: Harsh correction.
 ## A rejected draft waits for a new email before it is written again
 When: Any draft that Harsh or the system check rejected, or that expired
 Do: Draft it again only once the brand or we send a new email in that deal (the 3-day cooldown still caps the wait)
@@ -573,10 +583,10 @@ Do: Count the follow-ups in the deal's history since the brand last wrote (inclu
 Never: Draft a follow-up numbered from a stale counter, or promise to start work 'right away' to push a silent brand.
 Seen 1 time(s). Source: System check.
 ## A waiting draft dies once the brand has moved past it
-When: A draft is waiting in Approvals and the brand writes again on that deal (in any of our inboxes, including the creator's own)
+When: A draft is waiting in Approvals and the brand writes again on that deal (in any of our inboxes, including the creator's own), or a day or deadline the draft names has already passed
 Do: Before a waiting draft goes out, read the brand's newest message on the deal and the matching Lead. If it answers or overtakes the draft (they got the file, they forwarded it to the client, they asked something new), reject the draft and answer the newest email instead.
 Never: Leave a 'did you get it?' or 'just making sure this reached you' draft waiting after the brand has already confirmed receipt or acted on it.
-Seen 1 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## Answer the brand's newest email, to the person who wrote it
 When: Replying in a thread where the brand's latest email changes the subject (hands payment to a colleague, pitches a new brand, asks a rate)
 Do: Read the newest message first. Greet and address whoever wrote it, answer exactly what it asks, and send a rate or new-brand question to Harsh (it opens its own Inbound deal).

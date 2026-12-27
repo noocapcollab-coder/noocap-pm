@@ -3,7 +3,7 @@ type: creator
 ---
 # Brad
 
-NOOCAP creator. Brands: [[GeeLark]], [[Unknown]], [[Buzzy AI]], [[Bluehost]], [[Walala.ai]], [[Topview AI]], [[Migoo (in-person session)]], [[Teamily]], [[Luma AI]], [[PromoCut]], [[CapCut]].
+NOOCAP creator. Brands: [[GeeLark]], [[Unknown]], [[Buzzy AI]], [[Bluehost]], [[Walala.ai]], [[Topview AI]], [[Migoo]], [[Teamily]], [[Luma AI]], [[PromoCut]], [[CapCut]].
 
 ## Links
 - [[Bluehost]]
@@ -11,7 +11,7 @@ NOOCAP creator. Brands: [[GeeLark]], [[Unknown]], [[Buzzy AI]], [[Bluehost]], [[
 - [[CapCut]]
 - [[GeeLark]]
 - [[Luma AI]]
-- [[Migoo (in-person session)]]
+- [[Migoo]]
 - [[PromoCut]]
 - [[Teamily]]
 - [[Topview AI]]

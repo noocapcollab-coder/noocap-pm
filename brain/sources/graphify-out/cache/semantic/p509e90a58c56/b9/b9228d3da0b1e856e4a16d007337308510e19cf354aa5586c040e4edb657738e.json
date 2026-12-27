@@ -1,0 +1,1 @@
+{"nodes": [{"id": "performance_nicole_nicole", "label": "Nicole", "file_type": "concept", "source_file": "performance/nicole.md"}], "edges": [{"source": "performance_nicole_nicole", "target": "performance_nicole_nicole", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "performance/nicole.md"}], "hyperedges": []}

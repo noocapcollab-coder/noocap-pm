@@ -3,11 +3,12 @@ type: lead
 ---
 Deliverables: Dedicated review or tutorial, or integration in an upcoming video
 Contact Name: Yulia
-Next Step: New brand: management to reply with pricing
+Next Step: Replied 2026-12-25, waiting on the brand
 Platforms: YouTube
+Last Our Email: 2026-12-25
 Last Brand Email: 2026-12-24
 Thread Subject: Collaboration request from SendPulse
-Status: New offer
+Status: Waiting on brand
 Creator: Lindsay
 Type: Paid offer
 Brand Email: creative.team@sendpulse.ai

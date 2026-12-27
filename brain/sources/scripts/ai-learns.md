@@ -2,6 +2,66 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-26 1 PROMPT 10 DIFFERENT AI ANIMATION STYLES
+Type: PERSONAL. Creator: [[AI Learns]].
+10 animation styles in thirty seconds. Let's go. Claymation, rubber hose, paper cutout, ukiyo-e, pixel art, art deco, stained glass, watercolor storybook, low poly, and vaporwave. Comment down below, and I'll send you the full list with all the prompts.
+
+    Rendered 24 Dec 2026, 00:15 IST by the Milo auto-edit routine
+    Hook used: the script's own opening line ("10 animation styles in thirty seconds"), since this draft has no Hook 1 / Hook 2 options to choose between.
+Length: 15.7 s · transcript check 40/40 words
+Stills sheet: stills sheet in Edited Video
+Beat map:
+    Check before posting: The script has no comment keyword, so the comment box on screen just types "Send me the list!" and you may want a keyword there if a DM automation is planned. The paintings are simple drawn style signifiers of one robot, so they show what each style looks like but aren't real AI generations from the prompt, and the "a little robot waving hello on a hill" prompt card was written by the run, so check that it fits what Milo will actually share. Transcription heard "ukiyo-e" as "Yukiyo-e", so give that word a quick listen. At 15.7 s the reel has 6 beats instead of the usual 7–11, because the whole script is under 45 words.
+
+## 2026-12-26 3 FREE EDITORS TO FIX CLAUDE VIDEO EDITING
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+3 free editors that let Claude cut your videos without starting over every time. Letting Claude cut a whole video in one shot means you only see it at the end, and every little change restarts the job.
+    Hook 2:
+Stop editing videos in Claude. Seriously, every tiny fix forces a full restart and there are three free editors that solve this
+    Body:
+    First is HyperFrames by HeyGen, where Claude builds animated graphics and anything you adjust by hand stays saved.
+    Second is OpenChatCut, giving Claude a proper timeline to caption and trim pauses while you sign off.
+    Third is OpenFilm, so you watch the edit build live and drag any clip to a new spot.
+    CTA:
+Comment editor and I'll DM you the three links plus setup steps for free.
+
+    Rendered 24 Dec 2026, 03:39 IST by the Milo auto-edit routine
+    Hook used: Hook 1, because it's clear, grammatical and matches what the body delivers. Hook 2 opens with "Stop editing videos in Claude", which sounds like the reel tells people to quit, when it actually shows them better ways to edit with Claude.
+Length: 26.2 s · transcript check 108/108 words heard (the checker flags one "mismatch" only because the reference transcript misheard HeyGen as "Heijen", and the final mix is heard correctly as HeyGen)
+Stills sheet: Drive
+Beat map:
+    Check before posting: There's no on-screen prompt in this script, so nothing was written by the run. Please confirm the tool facts are right before posting, since the visuals take the script at its word that HyperFrames is by HeyGen, keeps hand edits, OpenChatCut captions and trims pauses on a timeline, and OpenFilm shows a live build with drag-to-reorder. The voice reads OpenChatCut as "Open Chat Cut" and the captions show it as one word.
+
+## 2026-12-25 FREE CLAUDE MAP ANIMATION KIT
+Type: PERSONAL. Creator: [[AI Learns]].
+Generated 23 Dec 2026 by routine
+    Hook 1:
+Map explainers are blowing up, and one creator just gave away his Claude setup free.
+    Hook 2:
+Forget hiring a motion designer, because one free Claude kit builds map explainers for you.
+    Body:
+You've seen the style, where old paper maps fill the screen and the numbers tick up one at a time.
+    One creator made his inside Claude in roughly ten minutes, and it hit 1.4 million views in two days.
+    So rather than charge for the method, he turned it into a free kit.
+    Then you swap in any story you like, from how your own business started to a turning point in history.
+    One honest catch, Claude can get dates wrong, so check every number before you post.
+    CTA:
+Comment explainer and I'll DM you the whole kit for free.
+    Length:
+~46 seconds (114 words, Hook 1 + Body + CTA)
+    Voice reference:
+Modeled on 8 posted scripts from 2026-12-16 to 2026-12-23 (7-day window). Closest: HERE'S HOW YOU CAN MAKE THIS, Minimalistic Graphics Claude.
+⚠️ Overlaps with Minimalistic Graphics Claude from 2026-12-18 (Claude-made map animation).
+📌 Check before filming: confirm the kit is still free to download and the 1.4 million views in two days figure. The reference caption also promotes a community the kit is discussed in, which was left out because it isn't Milo's.
+
+    Rendered 23 Dec 2026 21:42 IST by the Milo auto-edit routine
+    Hook used: Hook 1, because it's accurate and matches what the body delivers, while Hook 2's "forget hiring a motion designer" promises more than the body backs up.
+Length: 29.6 s · transcript check 115/115 words
+Stills sheet: Drive
+Beat map:
+    Check before posting: The script still says the reel was made "in roughly ten minutes" and "hit 1.4 million views in two days", and the caption check earlier to
+
 ## 2026-12-23 CLAUDE 5.6 LAUNCHES WITH 3D BUILDS
 Type: PERSONAL. Creator: [[AI Learns]].
 Hook 1:
@@ -24,6 +84,28 @@ Length: 32.2 s · transcript check 119/119 words heard (the only differences are
 Stills sheet: Drive
 Beat map:
     Check before posting: The script's facts (Sonnet 5.6 on the free plan, 3D Builds in beta on paid plans only, double usage through January 3) went in exactly as written and weren't checked by the run, so please confirm them before this goes out. The "a toy rocket" speech bubble and the on-screen counters (FOUND, PRINT %) are illustrations the run added. The older To Film row "CLAUDE OPUS 5.6 VS OPUS 4.5 AI EVOLUTION" was skipped because its page has no script yet.
+
+## 2026-12-26 CLAUDE BANS BUILDERS FROM TRAINING NEW LLMS
+Type: PERSONAL. Creator: [[AI Learns]].
+Hook 1:
+Breaking news developers are cancelling Claude right now, and it's trending as hashtag d claud. And why? Because
+    Hook 2:
+Everyone is arguing about Claude's new rule, but few explain what it covers.
+    Body:
+Anthropic announced that its next Opus model will turn down any request to create a new large language model, which is the kind of AI behind chatbots.
+    That covers the whole recipe, from gathering training data to scaling a model up, and it applies at every size.
+    What upset developers most is that the models Anthropic uses in-house for research skip this restriction.
+    Anthropic's reasoning is that faster progress here might let someone build a dangerous model or make AI harder for people to control.
+    And if you use Claude for everyday coding, like building an app or a website, Anthropic says that isn't the target.
+    CTA:
+Comment rule and I'll send you a plain-English breakdown of the full policy.
+
+    Rendered 23 Dec 2026, 6:45 pm IST by the Milo auto-edit routine
+    Hook used: Hook 2. Hook 1 has typos ("hashtag d claud"), trails off at "Because", and claims developers are cancelling Claude and that it's trending, which nobody could confirm.
+Length: 36.6 s · transcript check 133/133 words
+Stills sheet: Drive upload failed (the connector wouldn't take the file from the shell in this session)
+Beat map:
+    Check before posting: The policy details on screen (next Opus, training data through scaling, every size, in-house research models exempt) come straight from the script, so it's worth confirming once more that they still match Anthropic's Dec 18 announcement. The Claude Code bot mascot carries a ">_ Claude Code" text tag as the house style asks, even though the script itself only says "Claude". The whip transitions at about 9.0 s, 27.6 s 
 
 ## 2026-12-24 NVIDIA OPEN SOURCES NOCA SANDBOX AGENT
 Type: PERSONAL. Creator: [[AI Learns]].
@@ -248,82 +330,3 @@ Length: 31.2 s · transcript check 110/110 words heard (the checker flags "Zack 
 Stills sheet: not uploaded, because the row has no Edited Video Drive folder yet
 Beat map:
     Check before posting: The on-screen command names (/zack d films, /map route, /graph, /breakdown, /minimalistic graphics, /stick figure) were written by the run from how the script says them, because the run couldn't open the GitHub repo, so please match them to the real skill names in claude-animation-skills. The repo being free and having exactly six skills also comes straight from the script and wasn't verified. "Zack D Films" is a real creator's name; it only appears as text, with no likeness. The script line "Second, if you type slash map route, so type home to the gym" was voiced exactly as written even though it reads a little awkwardly, since the scr
-
-## 2026-11-14 100 fake customers
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1: 100 buyers will judge your business idea before you spend a single dollar, and none of them are real.
-    Hook 2: Did you know Claude can test your business idea on 100 buyers before you spend a dollar? It's basically 11 free Claude skills. 
-    Body:
-    Each buyer gets their own income and their own doubts, then says yes or no and exactly why.
-    So pitch a [amount]dog-walking service and hear the real objection before you print one flyer.
-    Next, an offer builder answers those doubts with a guarantee, then re-tests it on the same buyers.
-    Then a CFO works out your real margin and when you break even.
-    And a board built on ideas from Hormozi, Thiel and Steve Jobs pressure-tests the whole plan.
-    It’s called Founder, eleven free Claude skills with no signup.
-    CTA: Comment PANEL and I’ll send you the link and the run order for free.
-    SOURCE:
-    https://github.com/Jakeschincariol/founder-skill
-
-    Rendered 12 Nov 2026, 10:00 IST by the Milo auto-edit routine
-    Hook used: Hook 1 — it is clear and accurate, and Hook 2 repeats the "11 free Claude skills" line that the body already ends on.
-Length: 34.4 s · transcript check 125/125 words · −14.1 LUFS, peak −1.2 dB
-Stills sheet: not uploaded, because the row has no Edited Video Drive folder yet.
-Beat map:
-    Check before posting: The numbers on screen ([amount] and [amount] incomes, the 38% margin and the YES 2/5 → 5/5 meter) are illustrative props I made up for the visuals, so swap them if Milo would rather show real output from the Founder skills. The board members appear as generic mascots with text name plates only, which keeps real people's likenesses out of the reel. The row had no Edited Video folder, so the stills sheet is not on Drive.
-
-## 2026-11-13 Claude Effects
-Type: PERSONAL. Creator: [[AI Learns]].
-- The terminal prompt in beat 2 (Add a spotlight effect when I say "lit") was written by the run, so please check it.
-    - Whisper hears "Claude Code" in the hook as "Claude Coe", and "/effects spotlight" as "slash effect spotlight". Both are in the clean voice track, so the music isn't burying them. Please give 0:03–0:08 a listen and decide whether the "d" in Code is crisp enough.
-    - Please verify the facts in the script: that the skill is called Claude Video Effects, that it's free and that it has 51 effects.
-    - The reel runs 45 s, which is about 10 s longer than the TV hack one.
-
-## 2026-12-18 Day trader skill
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1: 5 free AI tools that run a day trader’s desk, and the last one replays your trade 10,000 times.
-    Body:
-    The first tracks breaking news on every stock you watch.
-    The second scans thousands of charts for setups.
-    The third reads Congress’s public stock-trade filings the minute they post.
-    The fourth sets your stop-loss and your target before you enter.
-    And the fifth replays the rest of the day 10,000 times from the stock’s own recent price moves.
-    In its own Tesla example, it said close to a coin flip, and it won’t dress that up.
-    One honest catch, most day traders lose money, so nothing trades without your yes, and fake-money paper trading is the default.
-    They’re from the Day Trader skill, eleven free Claude skills you install by pasting one link into Claude.
-    CTA: Comment STOCKS and I’ll send you the link for free.
-    resource:
-- https://github.com/Jakeschincariol/day-trader-skill
-
-    Rendered 12 Nov 2026 07:12 IST by the Milo auto-edit routine
-    Hook used: Hook 1, the only hook on the page. It reads cleanly and matches the body, since the fifth tool really is the one that replays the day 10,000 times.
-Length: 44.3 s · transcript check 149/149 words heard (the checker counts "stop-loss" as one joined word, so it reports a single token difference, but nothing is missing or buried)
-Stills sheet: the row has no Edited Video Drive folder, so the sheet is attached here instead.
-    Beat map:
-    Check before posting: The script is 144 words, so the reel runs a little long at 44 s. The terminal shows the real link from the page (github.com/Jakeschincariol/day-trader-skill), and the 50/50 sign, the 2,400 chart count and the stock tickers (AAA, BBB, CCC) are illustrative visuals the run made up, so it's worth confirming you're happy 
-
-## 2026-11-11 CLAUDE CODE TV HACK
-Type: PERSONAL. Creator: [[AI Learns]].
-Hook 1: 
-    Claude Code literally killed your TV’s and this trick feels illegal to know.
-    Hook 2 : 
-    Forget buying a new streaming stick, because Claude Code can clean up the TV you already own.
-
-#### Body:
-    Your smart TV ships with apps you never asked for, and they slow everything down.
-    First, put your computer and TV on the same Wi-Fi.
-    Then go to settings, open About, and tap the build number seven times to unlock developer options.
-    Inside, turn on debugging, which lets Claude talk to your TV over Wi-Fi.
-    Now paste this prompt, and Claude lists every preinstalled app so you pick what goes. 
-    [Prompt on screen]
-    This only works on Google TV, Android TV and Fire TV, so Samsung and LG are out.
-    One honest catch, only remove apps you recognize, and if something breaks, a factory reset brings it all back.
-    When you’re done, switch debugging off again.
-    CTA: 
-    Comment TV and I’ll send you the exact prompt for free.
-    RESOURCE:
-- https://github.com/Gathin23/cleanyourtv
-
-    Edited 4 Nov 2026 in Harsh's session with Claude (the reel the auto-edit routine copies from)
-    Hook used: Hook 2, "Forget buying a new streaming stick…", because Hook 1 read as if Claude Code broke people's TVs and had a typo.
-Length: 39.8 s · transcript check 141/141 words · −14.0 LUFS
-Check before posting: the on-screen prompt was written in the edit ("Connect to my TV over ADB and list every preinstalled app so I can choose which ones to remove."), and on Fire TV you tap the device name in About seven times rather than the build number.

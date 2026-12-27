@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_kingrver_kingrver", "label": "KINGRVER", "file_type": "document", "source_file": "brands/kingrver.md"}], "edges": [{"source": "brands_kingrver_kingrver", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/kingrver.md"}], "hyperedges": []}

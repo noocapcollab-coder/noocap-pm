@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-12-10, our last reply 2026-12-24.
+Last brand reply 2026-12-25, our last reply 2026-12-24.
 AGREED: rate [amount]; deliverables: one custom Instagram Reel and 30-day Instagram Partnership Ad authorization code; usage rights: not specified; payment terms: full payment within 15 days after the Reel goes live; agreed dates: none confirmed.
 
 HISTORY:
@@ -13,13 +13,14 @@ HISTORY:
 2026-12-16 us: Followed up to check if the 7-day bio link placement works for the brand.
 2026-12-21 us: Followed up again to see if the 7-day bio link placement works for the brand.
 2026-12-24 us: Followed up again to see if the 7-day bio link placement works for the brand.
+2026-12-25 brand: Stated 7-day placement does not meet requirements and asked us to reconsider a 30-day bio link placement.
 
 BILLING:
 Billing details: not yet.
 Invoice status: not yet.
 
 OPEN NOW:
-Waiting on brand: Reply whether a 7-day bio link placement works for their needs so we can proceed with the brief and contract.
+We owe: Reply to the brand regarding whether we can reconsider the 30-day bio link placement requirement.
 
 ## Links
 - [[Chris]]

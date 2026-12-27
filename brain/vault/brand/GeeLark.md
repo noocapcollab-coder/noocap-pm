@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: GeeLark is a cloud phone and automation platform. They come to us directly.
+WHO: GeeLark (cloud phone and automation tool for social media workflows). They come to us directly.
 
-CONTACTS: Sophia, Marketing and BD Team, Sophia@geelark.com. All emails must CC ninjaaitools@gmail.com.
+CONTACTS: Sophia, Sophia@geelark.com, Marketing and BD Team at GeeLark, signs as Sophia, copy ninjaaitools@gmail.com.
 
-DEALS: Brad, 1 Instagram Reel (cross-posted to TikTok, Instagram, Facebook, YouTube Shorts) and 1 newsletter (posted same day as Reel), Script Sent, dates pending.
+DEALS: GeeLark x Brad | 1 Instagram Reel (cross-posted across TikTok, Instagram, Facebook, YouTube Shorts) and 1 newsletter on the same day | Rate not specified | Stage Script Sent | Started Dec 22, 2026.
 
-HOW THEY WORK: We must register for a GeeLark account and share the email with Sophia so she can provide a redemption code for the Pro version. The brand requires inclusion of AI Agent Integration and Automation features, specifically highlighting API, CLI, and MCP connectivity with AI tools like Claude. Video descriptions must include the creator's unique affiliate referral link. Script reviews are conducted via email threads.
+HOW THEY WORK: Register a GeeLark account, share registered email to receive an eVoucher code to manually redeem for the Pro version. Add affiliate referral link in video description. Brief: https://docs.google.com/document/d/1pa95mYJ_DZ_tny9cwap1YGDGe08UdQvXv3me36bwpw0/edit. Send video outline or draft for review. Target first draft within two weeks to one month of account activation. Send scripts via email thread for approval.
 
-WATCH OUT: None reported.
+WATCH OUT: None yet.
 
-OPEN NOW: We owe the revised script to Sophia within 2 to 3 working days from 2026-12-24.
+OPEN NOW: Waiting on the brand (Sophia) to approve the revised script sent on Dec 27, 2026.
 
 
 ## Links
