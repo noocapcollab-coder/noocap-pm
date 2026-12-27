@@ -5218,3 +5218,13 @@ test('a go-live moved to January holds the follow-up until January (HubSpot x Du
   assert.equal(followupWaitsForBrand(tr, '2027-01-02'), null);
   assert.equal(brandClock('Could we go live in January?', '2026-12-21'), null);
 });
+
+// System check Dec 27: a tool-access email never goes alone over a brand chasing the content (panda-chris-content-when-tool-access-nov18)
+import { toolAccessHold as toolAccessHoldDec27 } from '../lib/inbox.js';
+test('tool access waits for Harsh when the brand chases the content or asks when (Panda x Chris, Dec 27)', () => {
+  const camila = 'Hi Chris,\n\nCan you please provide a response? The client approved the script several says ago and they are waiting to receive the content for approval.\n\nBest,\nCamila';
+  assert.ok(toolAccessHoldDec27(camila));
+  assert.ok(toolAccessHoldDec27('Approved! When can we expect the first draft?'));
+  assert.equal(toolAccessHoldDec27('The script is approved, please go ahead with filming. Thanks!'), '');
+  assert.equal(toolAccessHoldDec27('Looks great, approved.\n\nOn Mon, Dec 21, 2026 at 9:00 AM noocap collab wrote:\n> When can you film?'), '');
+});
