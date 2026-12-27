@@ -5236,3 +5236,15 @@ test('how-to-pay ask: a reply with no link or details is held (Luma AI x Lindsay
   assert.ok(checkDraftDec27({ body: 'Hi Upendra,\n\nWe prefer to receive payments via Stripe, and we will send over our Stripe details separately.\n\nBest,\nLindsay\'s Team', creator: 'Lindsay', brandText: ask }).issues.some((i) => /how to pay us/.test(i)));
   assert.ok(!checkDraftDec27({ body: 'Hi Upendra,\n\nYou can pay the invoice here: https://invoice.stripe.com/i/abc\n\nBest,\nLindsay\'s Team', creator: 'Lindsay', brandText: ask }).issues.some((i) => /how to pay us/.test(i)));
 });
+
+test('platform claim reminder is never payment_confirmed (Upfluence x Duncan, Dec 27)', async () => {
+  const { isPlatformPayRequest, applyTextGuards } = await import('../lib/inbox.js');
+  const text = 'Reminder: your payment request of $4,000.00 from Upfluence is still waiting to be claimed. Log in to Upfluence Pay to claim your payment.';
+  assert.ok(isPlatformPayRequest(text, 'Upfluence <publishr@upfluence.co>'));
+  assert.ok(!isPlatformPayRequest('We have sent the payment today, please check.', 'jackie.cohen@riverside.fm'));
+  const x = { event: 'payment_confirmed', from_role: 'brand', deal_stage: 'Paid' };
+  applyTextGuards(x, { text, from: 'publishr@upfluence.co' });
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(x.deal_stage, null);
+  assert.equal(x.needs_reply, false);
+});
