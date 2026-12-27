@@ -5228,3 +5228,11 @@ test('tool access waits for Harsh when the brand chases the content or asks when
   assert.equal(toolAccessHoldDec27('The script is approved, please go ahead with filming. Thanks!'), '');
   assert.equal(toolAccessHoldDec27('Looks great, approved.\n\nOn Mon, Dec 21, 2026 at 9:00 AM noocap collab wrote:\n> When can you film?'), '');
 });
+
+// System check Dec 27: a reply to "how can we pay you" carries a pay link or details, or waits (luma-lindsay-wise-or-other-payment-option-dec26)
+import { checkDraft as checkDraftDec27 } from '../lib/outbox.js';
+test('how-to-pay ask: a reply with no link or details is held (Luma AI x Lindsay, Dec 27)', () => {
+  const ask = 'Could you please send us your Wise account details, or any other payment option you prefer, so we can complete your payment today?';
+  assert.ok(checkDraftDec27({ body: 'Hi Upendra,\n\nWe prefer to receive payments via Stripe, and we will send over our Stripe details separately.\n\nBest,\nLindsay\'s Team', creator: 'Lindsay', brandText: ask }).issues.some((i) => /how to pay us/.test(i)));
+  assert.ok(!checkDraftDec27({ body: 'Hi Upendra,\n\nYou can pay the invoice here: https://invoice.stripe.com/i/abc\n\nBest,\nLindsay\'s Team', creator: 'Lindsay', brandText: ask }).issues.some((i) => /how to pay us/.test(i)));
+});
