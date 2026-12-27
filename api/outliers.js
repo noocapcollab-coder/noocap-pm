@@ -342,6 +342,21 @@ export default async function handler(req, res) {
       try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])), ...(await tagFunnelsSafely(new Map((Array.isArray(b.items) ? b.items : []).map((i) => [String(i.code), i])), 35000)), ...(await keepImagesSafely()) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 600) }); }
     }
+    // Picks approved before Approve sent them to the REELS boards (Harsh, Dec 27: "today morning I approved few").
+    // One pick per call (reading a transcript can take two minutes); `dry` only lists them.
+    if (b.action === 'send-approved') {
+      if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
+      try {
+        cache.inboxAt = 0;
+        const { rows } = await readInbox();
+        const todo = rows.filter((r) => r.status === 'Approved' && !(r.onBoards || []).length && boardTargets(r).length);
+        const list = todo.map((r) => ({ id: r.id, title: r.title, account: r.account, creators: boardTargets(r).map((t) => t.creator) }));
+        if (b.dry || !todo.length) return res.status(200).json({ ok: true, left: list.length, list });
+        const one = todo[0];
+        const done = await sendToBoards(one.id);
+        return res.status(200).json({ ok: true, sent: { title: one.title, account: one.account, ...done }, left: list.length - 1 });
+      } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
+    }
     // The collector's --backfill asks which picks still lack numbers or a thumbnail, then revisits only those accounts.
     if (b.action === 'picks') {
       if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
