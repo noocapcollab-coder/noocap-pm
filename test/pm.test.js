@@ -3127,6 +3127,21 @@ test('a loop-in reply asks only for what the thread is still missing (Topview x 
   assert.equal(handoverHas({ text: 'hi', attachments: [{ filename: 'Agreement.pdf' }] }).contractShared, true);
 });
 
+test('a loop-in reply reads the creator team\'s own words for the brief and contract (Migoo x Brad, LitMedia x Duncan, Dec 26)', async () => {
+  const { handoverAckText, handoverHas, handoverGreetName } = await import('../lib/inbox.js');
+  const lit = "Hi Erica,\n\nThanks for the update! Yes, we'll start scripting for the video based on the brief that you shared, and we'll send over the invoice to you shortly. I've added noocapcollab@gmail.com to this thread.";
+  assert.deepEqual(handoverHas({ text: lit }), { briefShared: true, contractShared: false });
+  assert.equal(handoverGreetName(lit), 'Erica');
+  const t = handoverAckText({ name: handoverGreetName(lit), brand: 'LitMedia', creator: 'Duncan', ...handoverHas({ text: lit }) });
+  assert.match(t, /^Hi Erica,/);
+  assert.doesNotMatch(t, /brief and the contract/);
+  const mig = "Hey,\n\nWe are excited to move forward with the collab. We'll get the contract signed and we'll send it over to you. We are adding noocapcollab@gmail.com in the thread.";
+  assert.deepEqual(handoverHas({ text: mig }), { briefShared: false, contractShared: true });
+  assert.equal(handoverGreetName(mig), '');
+  // Riverside's own handover asks the brand for both, so the reply still asks for both
+  assert.deepEqual(handoverHas({ text: 'Please send over the contract and the brand brief, and we\'ll start on the scripting.' }), { briefShared: false, contractShared: false });
+});
+
 test('a held loop-in still gets its deal opened, never a reply (Harsh, Nov 20: Topview x Lindsay)', async () => {
   const { heldNeedsDeal } = await import('../lib/inbox.js');
   const email = { threadId: 't1', from: 'collab <collab@automateaiconsulting.com>', to: 'limsuwern@topview.ai', cc: 'noocapcollab@gmail.com', text: 'We are adding noocapcollab@gmail.com in the thread. My team can take it over from here.' };
