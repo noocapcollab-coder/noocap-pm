@@ -8,8 +8,10 @@ import { notion, plain } from '../lib/notion.js';
 import { uploadToNotion } from '../lib/briefs.js';
 import { categorize, pickCarousels, funnelFit, CONTENT_TYPES } from '../lib/outliertypes.js';
 import { CREATORS } from '../lib/creatorfunnels.js';
+import { reelIntake, boardOf } from '../lib/reelintake.js';
+import { readReel } from '../lib/reelwa.js';
 
-export const config = { maxDuration: 120 };
+export const config = { maxDuration: 300 };
 
 const INBOX_DS = process.env.OUTLIER_INBOX_DS || '439508e9-9dda-8127-a32d-000b6bc9785d';
 const INBOX_URL = 'https://www.notion.so/439508e99dda8120aabecc03e18d2f19';
@@ -65,6 +67,7 @@ function rowOf(page) {
     format: plain(get(['select'], FORMAT_RE)) || 'Reel',
     angle: plain(get(['rich_text'], ANGLE_RE)) || '',
     funnel: readFunnel(plain(get(['rich_text'], FUNNEL_NOTES_RE))),
+    onBoards: readBoards(plain(P[BOARDS_COL])),
     thumb: keptImage(P) || plain(thumb) || page.cover?.external?.url || page.cover?.file?.url || null,
   };
 }
@@ -101,6 +104,48 @@ async function setStatus(id, status) {
   const [name, p] = f;
   await notion('PATCH', `/pages/${id}`, { properties: { [name]: p.type === 'status' ? { status: { name: status } } : { select: { name: status } } } });
   if (cache.inbox) { const row = cache.inbox.rows.find((r) => r.id === page.id); if (row) row.status = status; }
+}
+
+// Approving a pick puts it on the REELS board of each creator it's tagged for (Harsh, Dec 27: "it should get added in
+// that specific client's dashboard"). Same route as Pratham's reel intake (lib/reelintake.js): it fills that week's NA
+// slot at "3- Transcript" with the transcript, so the daily script routines pick it up; the same reel twice is caught
+// there. The creators come from the funnel tags, else the Worker's "For" clients. Where it landed is kept on the
+// inbox row ("On boards"), so approving again or Undo never makes a second card.
+const BOARDS_COL = 'On boards';
+const STAGE_NAME = { TOF: 'top of funnel', MOF: 'middle of funnel', BOF: 'bottom of funnel' };
+export function boardTargets(row) {
+  const fits = (row.funnel || []).filter((f) => boardOf(f.creator));
+  if (fits.length) return fits.map((f) => ({ creator: f.creator, note: `From the Outliers board: ${f.creator}, ${STAGE_NAME[f.stage] || f.stage}. ${f.how || ''}`.trim() }));
+  return [...new Set(row.clients || [])].filter((c) => boardOf(c)).map((c) => ({ creator: c, note: `From the Outliers board, picked for ${c}.${row.why ? ' ' + row.why : ''}` }));
+}
+async function sendToBoards(id, { read = readReel, make = reelIntake } = {}) {
+  const page = await notion('GET', `/pages/${id}`);
+  const row = rowOf(page);
+  if (!row.link) return { added: [], skipped: [], error: 'This pick has no post link' };
+  const done = String(plain(page.properties?.[BOARDS_COL]) || '');
+  const targets = boardTargets(row).filter((t) => !new RegExp(`^${t.creator}:`, 'm').test(done));
+  if (!targets.length) return { added: [], skipped: [], note: done ? 'Already on the boards' : 'No creator to send it to: tag a creator first' };
+  const kind = row.format === 'Carousel' ? 'carousel' : 'reel';
+  const r = kind === 'reel' ? await read(row.link) : { caption: null, transcript: null };
+  const added = [], failed = [];
+  for (const t of targets) {
+    try {
+      const res = await make({ creator: t.creator, link: row.link, caption: r.caption, transcript: r.transcript, from: 'Outliers board', kind, note: t.note });
+      if (res.ok) added.push({ creator: t.creator, url: res.url, duplicate: !!res.duplicate, slot: res.slot || res.newDay || null });
+      else failed.push({ creator: t.creator, error: res.error });
+    } catch (e) { failed.push({ creator: t.creator, error: String(e.message || e).slice(0, 160) }); }
+  }
+  if (added.length) {
+    if (!page.properties?.[BOARDS_COL]) await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: { [BOARDS_COL]: { rich_text: {} } } }).catch(() => {});
+    const text = [done, ...added.map((a) => `${a.creator}: ${a.url}`)].filter(Boolean).join('\n').slice(0, 1900);
+    await notion('PATCH', `/pages/${id}`, { properties: { [BOARDS_COL]: { rich_text: [{ type: 'text', text: { content: text } }] } } }).catch((e) => console.error('outlier on boards', e.message));
+    if (cache.inbox) { const c = cache.inbox.rows.find((x) => x.id === page.id); if (c) c.onBoards = readBoards(text); }
+  }
+  return { added, failed, transcript: kind === 'reel' ? !!r.transcript : null };
+}
+export const _sendToBoards = sendToBoards;
+function readBoards(text) {
+  return String(text || '').split('\n').map((l) => l.match(/^(\w+): (\S+)$/)).filter(Boolean).map(([, creator, url]) => ({ creator, url }));
 }
 
 // The collector (Mac) sends per-reel numbers the Worker doesn't keep: comments, likes, shares, posted date, thumbnail.
@@ -328,7 +373,9 @@ export default async function handler(req, res) {
       }
       if (!STATUSES.includes(body.status)) return res.status(400).json({ error: 'Status must be Approved, Rejected or New' });
       await setStatus(id, body.status);
-      return res.status(200).json({ ok: true, id, status: body.status });
+      // Approved -> a card on the REELS board of each creator it's for (Harsh, Dec 27)
+      const boards = body.status === 'Approved' ? await sendToBoards(id).catch((e) => ({ error: String(e.message || e).slice(0, 200) })) : null;
+      return res.status(200).json({ ok: true, id, status: body.status, boards });
     }
     if (req.method !== 'GET') return res.status(405).json({ error: 'GET or POST only' });
     const [inbox, stats] = await Promise.all([

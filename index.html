@@ -1664,7 +1664,10 @@
     const tag = (s) => `<span class="tr-tag" style="${s === 'Approved' || s === 'Used' ? '' : s === 'Rejected' ? 'opacity:.6' : 'background:var(--accent);color:#000'}">${esc(s === 'New' ? 'to review' : s.toLowerCase())}</span>`;
     const act = (r) => r.id ? (r.status === 'New'
       ? `<button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="Approved" style="padding:4px 10px">Approve</button> <button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="Rejected" style="padding:4px 10px;opacity:.75">Reject</button>`
-      : `<button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="New" style="padding:4px 10px;opacity:.6" title="Put back to review">Undo</button>`) : '';
+      : `<button class="obtn" type="button" data-olid="${esc(r.id)}" data-st="New" style="padding:4px 10px;opacity:.6" title="Put back to review (cards already on a REELS board stay there)">Undo</button>`) : '';
+    // Where an approved pick landed: a link to the card on each creator's REELS board
+    const boardsLine = (r) => ((r.onBoards || []).length ? `<div style="font-size:12px;margin-top:4px;white-space:normal">On REELS board: ${r.onBoards.map((b) => `<a href="${esc(b.url)}" target="_blank" rel="noopener" style="color:var(--accent)">${esc(b.creator)}</a>`).join(', ')}</div>` : '')
+      + (r.boardMsg ? `<div style="font-size:12px;margin-top:3px;color:var(--muted);white-space:normal">${esc(r.boardMsg)}</div>` : '');
     const ordered = [...picks].sort((a, z) => (a.status === 'New' ? 0 : 1) - (z.status === 'New' ? 0 : 1) || String(z.run || '').localeCompare(String(a.run || '')) || (z.score || 0) - (a.score || 0));
     const er = (r) => { const e = (r.likes || 0) + (r.comments || 0) + (r.shares || 0); return r.views && (r.likes != null || r.comments != null) ? (e / r.views * 100).toFixed(e / r.views >= 0.1 ? 0 : 1) + '%' : '—'; };
     // Instagram shows a carousel's views only to its owner, so the Carousels view swaps views and rate for the total (Harsh, Dec 22)
@@ -1703,7 +1706,7 @@
     const recent = ordered.filter((r) => forCreator.includes(r) && stageOk(r) && (olType === 'all' || r.type === olType)).slice(0, 60).map((r) => `<tr>
       <td class="nm"><div style="display:flex;gap:12px;align-items:flex-start">${thumb(r)}<div style="min-width:0">${r.link ? `<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.title || 'Reel')} ↗</a>${isCar(r) ? '<span class="tr-tag">carousel</span>' : ''}` : esc(r.title || 'Reel')}
         <div style="font-size:12px;margin-top:3px">${r.account ? `<a href="https://www.instagram.com/${esc(handle(r.account))}/" target="_blank" rel="noopener" style="color:var(--text)">@${esc(handle(r.account))}</a>` : ''}${r.clients && r.clients.length ? ` <span style="color:var(--muted)">· for ${esc(r.clients.join(', '))}</span>` : ''}</div>
-        <div style="font-size:12px;color:var(--muted);white-space:normal;margin-top:3px">${esc(r.why || '')}</div>${r.angle ? `<div style="font-size:12px;white-space:normal;margin-top:3px"><b>Use it for:</b> ${esc(r.angle)}</div>` : ''}${funnelLine(r)}</div></div></td>
+        <div style="font-size:12px;color:var(--muted);white-space:normal;margin-top:3px">${esc(r.why || '')}</div>${r.angle ? `<div style="font-size:12px;white-space:normal;margin-top:3px"><b>Use it for:</b> ${esc(r.angle)}</div>` : ''}${funnelLine(r)}${boardsLine(r)}</div></div></td>
       <td>${typeSel(r)}</td>
       ${carView ? '' : `<td class="num">${k(r.views)}</td>`}<td class="num">${k(r.likes)}</td><td class="num">${k(r.comments)}</td><td class="num">${k(r.shares)}</td><td class="num">${carView ? total(r) : er(r)}</td>
       <td class="num" title="${isCar(r) ? 'Likes and comments vs this account\'s usual. Instagram shows no views for carousels.' : 'Views vs this account\'s usual'}">${r.score ? r.score + 'x' : '—'}</td><td style="white-space:nowrap">${esc(day(r.posted)) || '—'}</td><td style="white-space:nowrap">${tag(r.status)}</td><td style="white-space:nowrap">${act(r)}</td></tr>`).join('');
@@ -1750,9 +1753,20 @@
     const was = row.status; row.status = status; renderOutliers();
     try {
       const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ id, status }) });
+      if (status === 'Approved') { row.boardMsg = 'Adding to the creators’ REELS boards…'; renderOutliers(); }
       const j = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(j.error || 'Could not save');
-    } catch (e) { row.status = was; renderOutliers(); $('olErr').textContent = e.message; }
+      const b = j.boards;
+      if (b) {
+        row.onBoards = [...(row.onBoards || []), ...(b.added || []).map((a) => ({ creator: a.creator, url: a.url }))];
+        const bits = [];
+        if ((b.added || []).length && b.transcript === false) bits.push('no transcript could be read, so it needs one by hand');
+        (b.failed || []).forEach((f) => bits.push(`couldn’t add to ${f.creator}: ${f.error}`));
+        if (b.error) bits.push(b.error); if (b.note) bits.push(b.note);
+        row.boardMsg = bits.join(' · ');
+      } else row.boardMsg = '';
+      renderOutliers();
+    } catch (e) { row.status = was; row.boardMsg = ''; renderOutliers(); $('olErr').textContent = e.message; }
   }
   function renderTrials() {
     if (!tr) return;
