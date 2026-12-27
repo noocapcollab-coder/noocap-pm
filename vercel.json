@@ -92,6 +92,10 @@
       "schedule": "31 * * * *"
     },
     {
+      "path": "/api/outliers?cron=transcribe",
+      "schedule": "3,13,23,33,43,53 * * * *"
+    },
+    {
       "path": "/api/duewatch",
       "schedule": "17,47 * * * *"
     }

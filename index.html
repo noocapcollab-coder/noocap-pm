@@ -1753,18 +1753,9 @@
     const was = row.status; row.status = status; renderOutliers();
     try {
       const r = await fetch('/api/outliers', { method: 'POST', headers: headers(), body: JSON.stringify({ id, status }) });
-      if (status === 'Approved') { row.boardMsg = 'Adding to the creators’ REELS boards…'; renderOutliers(); }
       const j = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error(j.error || 'Could not save');
-      const b = j.boards;
-      if (b) {
-        row.onBoards = [...(row.onBoards || []), ...(b.added || []).map((a) => ({ creator: a.creator, url: a.url }))];
-        const bits = [];
-        if ((b.added || []).length && b.transcript === false) bits.push('no transcript could be read, so it needs one by hand');
-        (b.failed || []).forEach((f) => bits.push(`couldn’t add to ${f.creator}: ${f.error}`));
-        if (b.error) bits.push(b.error); if (b.note) bits.push(b.note);
-        row.boardMsg = bits.join(' · ');
-      } else row.boardMsg = '';
+      row.boardMsg = status === 'Approved' && !(row.onBoards || []).length ? 'The card goes on the REELS board; its transcript is added within about 10 minutes' : '';
       renderOutliers();
     } catch (e) { row.status = was; row.boardMsg = ''; renderOutliers(); $('olErr').textContent = e.message; }
   }

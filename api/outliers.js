@@ -8,8 +8,9 @@ import { notion, plain } from '../lib/notion.js';
 import { uploadToNotion } from '../lib/briefs.js';
 import { categorize, pickCarousels, funnelFit, CONTENT_TYPES } from '../lib/outliertypes.js';
 import { CREATORS } from '../lib/creatorfunnels.js';
-import { reelIntake, boardOf } from '../lib/reelintake.js';
+import { boardOf, transcriptBlocks, titleFor, cleanTitle } from '../lib/reelintake.js';
 import { readReel } from '../lib/reelwa.js';
+import { cronAllowed } from '../lib/hook.js';
 
 export const config = { maxDuration: 300 };
 
@@ -106,44 +107,74 @@ async function setStatus(id, status) {
   if (cache.inbox) { const row = cache.inbox.rows.find((r) => r.id === page.id); if (row) row.status = status; }
 }
 
-// Approving a pick puts it on the REELS board of each creator it's tagged for (Harsh, Dec 27: "it should get added in
-// that specific client's dashboard"). Same route as Pratham's reel intake (lib/reelintake.js): it fills that week's NA
-// slot at "3- Transcript" with the transcript, so the daily script routines pick it up; the same reel twice is caught
-// there. The creators come from the funnel tags, else the Worker's "For" clients. Where it landed is kept on the
-// inbox row ("On boards"), so approving again or Undo never makes a second card.
+// Approved picks: the outlier Worker puts the card on the client's REELS board ("From the outlier scraper", link only).
+// HQ finds that card and adds the transcript and a title (Harsh, Dec 27: "it's not transcribing"), so the card is ready
+// for scripting the same as one from Pratham's reel intake. HQ makes no cards of its own: the Worker already does, and
+// two routes would double them. Done cards are kept on the inbox row ("On boards"), so each is transcribed once.
+// Runs every 10 minutes (Vercel cron), at most two reels a run (reading a transcript can take two minutes).
 const BOARDS_COL = 'On boards';
-const STAGE_NAME = { TOF: 'top of funnel', MOF: 'middle of funnel', BOF: 'bottom of funnel' };
-export function boardTargets(row) {
-  const fits = (row.funnel || []).filter((f) => boardOf(f.creator));
-  if (fits.length) return fits.map((f) => ({ creator: f.creator, note: `From the Outliers board: ${f.creator}, ${STAGE_NAME[f.stage] || f.stage}. ${f.how || ''}`.trim() }));
-  return [...new Set(row.clients || [])].filter((c) => boardOf(c)).map((c) => ({ creator: c, note: `From the Outliers board, picked for ${c}.${row.why ? ' ' + row.why : ''}` }));
+const LOOK_DAYS = 14;
+const pf = (props, test) => Object.entries(props || {}).find(([n, p]) => test(n.trim(), p)) || null;
+async function workerCard(ds, code, seen) {
+  const since = new Date(Date.now() - LOOK_DAYS * 864e5).toISOString();
+  const r = await notion('POST', `/data_sources/${ds}/query`, { page_size: 40, filter: { timestamp: 'last_edited_time', last_edited_time: { on_or_after: since } }, sorts: [{ timestamp: 'last_edited_time', direction: 'descending' }] });
+  for (const pg of r.results || []) {
+    if (pg.in_trash || pg.archived) continue;
+    if (!seen.has(pg.id)) seen.set(pg.id, notion('GET', `/blocks/${pg.id}/children?page_size=12`).then((k) => k.results || []).catch(() => []));
+    const blocks = await seen.get(pg.id);
+    const text = blocks.map((bl) => (bl[bl.type]?.rich_text || []).map((t) => t.plain_text ?? t.text?.content ?? '').join('') + ' ' + (bl[bl.type]?.rich_text || []).map((t) => t.href || t.text?.link?.url || '').join(' ')).join('\n');
+    if (text.includes(code) && /from the outlier scraper/i.test(text)) return { page: pg, blocks, done: blocks.some((bl) => bl.type === 'heading_2' && /transcript/i.test((bl.heading_2.rich_text || []).map((t) => t.plain_text ?? t.text?.content ?? '').join(''))) };
+  }
+  return null;
 }
-async function sendToBoards(id, { read = readReel, make = reelIntake } = {}) {
-  const page = await notion('GET', `/pages/${id}`);
-  const row = rowOf(page);
-  if (!row.link) return { added: [], skipped: [], error: 'This pick has no post link' };
-  const done = String(plain(page.properties?.[BOARDS_COL]) || '');
-  const targets = boardTargets(row).filter((t) => !new RegExp(`^${t.creator}:`, 'm').test(done));
-  if (!targets.length) return { added: [], skipped: [], note: done ? 'Already on the boards' : 'No creator to send it to: tag a creator first' };
-  const kind = row.format === 'Carousel' ? 'carousel' : 'reel';
+async function fillCard(card, row, kind, read) {
   const r = kind === 'reel' ? await read(row.link) : { caption: null, transcript: null };
-  const added = [], failed = [];
-  for (const t of targets) {
-    try {
-      const res = await make({ creator: t.creator, link: row.link, caption: r.caption, transcript: r.transcript, from: 'Outliers board', kind, note: t.note });
-      if (res.ok) added.push({ creator: t.creator, url: res.url, duplicate: !!res.duplicate, slot: res.slot || res.newDay || null });
-      else failed.push({ creator: t.creator, error: res.error });
-    } catch (e) { failed.push({ creator: t.creator, error: String(e.message || e).slice(0, 160) }); }
-  }
-  if (added.length) {
-    if (!page.properties?.[BOARDS_COL]) await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: { [BOARDS_COL]: { rich_text: {} } } }).catch(() => {});
-    const text = [done, ...added.map((a) => `${a.creator}: ${a.url}`)].filter(Boolean).join('\n').slice(0, 1900);
-    await notion('PATCH', `/pages/${id}`, { properties: { [BOARDS_COL]: { rich_text: [{ type: 'text', text: { content: text } }] } } }).catch((e) => console.error('outlier on boards', e.message));
-    if (cache.inbox) { const c = cache.inbox.rows.find((x) => x.id === page.id); if (c) c.onBoards = readBoards(text); }
-  }
-  return { added, failed, transcript: kind === 'reel' ? !!r.transcript : null };
+  if (kind === 'reel') await notion('PATCH', `/blocks/${card.page.id}/children`, { children: transcriptBlocks({ transcript: r.transcript, kind }) });
+  const P = card.page.properties || {}, props = {};
+  const title = pf(P, (n, p) => p.type === 'title');
+  if (title && !plain(title[1])) props[title[0]] = { title: [{ type: 'text', text: { content: (await titleFor({ transcript: r.transcript, caption: r.caption || row.title })) || cleanTitle(row.title) || 'REFERENCE REEL' } }] };
+  const ref = pf(P, (n, p) => /^ref(erence)?( ?video)?$/i.test(n) && ['url', 'rich_text'].includes(p.type));
+  if (ref && !plain(ref[1])) props[ref[0]] = ref[1].type === 'url' ? { url: row.link } : { rich_text: [{ type: 'text', text: { content: row.link, link: { url: row.link } } }] };
+  if (Object.keys(props).length) await notion('PATCH', `/pages/${card.page.id}`, { properties: props }).catch((e) => console.error('outlier card props', e.message));
+  return { transcript: kind === 'reel' ? !!r.transcript : null };
 }
-export const _sendToBoards = sendToBoards;
+async function recordBoard(id, page, creator, url) {
+  const done = String(plain(page.properties?.[BOARDS_COL]) || '');
+  if (!page.properties?.[BOARDS_COL]) await notion('PATCH', `/data_sources/${INBOX_DS}`, { properties: { [BOARDS_COL]: { rich_text: {} } } }).catch(() => {});
+  const text = [done, `${creator}: ${url}`].filter(Boolean).join('\n').slice(0, 1900);
+  await notion('PATCH', `/pages/${id}`, { properties: { [BOARDS_COL]: { rich_text: [{ type: 'text', text: { content: text } }] } } });
+  if (page.properties) page.properties[BOARDS_COL] = { type: 'rich_text', rich_text: [{ plain_text: text }] };
+}
+// The boards the Worker sends a pick to: its "For" clients (funnel tags only if it has none).
+export function boardTargets(row) {
+  const c = [...new Set(row.clients || [])].filter((x) => boardOf(x));
+  return c.length ? c : [...new Set((row.funnel || []).map((f) => f.creator))].filter((x) => boardOf(x));
+}
+export async function transcribeApproved({ read = readReel, budgetMs = 200000, maxReads = 2 } = {}) {
+  const t0 = Date.now();
+  cache.inboxAt = 0;
+  const { rows } = await readInbox();
+  const todo = rows.filter((r) => (r.status === 'Approved' || r.status === 'Used') && r.link && codeOf(r.link))
+    .map((r) => ({ r, left: boardTargets(r).filter((c) => !(r.onBoards || []).some((b) => b.creator === c)) }))
+    .filter((x) => x.left.length);
+  const seen = new Map(), out = { filled: [], waiting: [], left: 0 };
+  let reads = 0;
+  for (const { r, left } of todo) {
+    for (const creator of left) {
+      if (Date.now() - t0 > budgetMs || reads >= maxReads) { out.left++; continue; }
+      const card = await workerCard(boardOf(creator), codeOf(r.link), seen).catch((e) => { console.error('outlier card find', e.message); return null; });
+      if (!card) { out.waiting.push({ title: r.title, creator }); continue; }
+      const kind = r.format === 'Carousel' ? 'carousel' : 'reel';
+      let res = { transcript: null, already: true };
+      if (!card.done) { reads += kind === 'reel' ? 1 : 0; res = await fillCard(card, r, kind, read); }
+      const page = await notion('GET', `/pages/${r.id}`);
+      await recordBoard(r.id, page, creator, card.page.url);
+      out.filled.push({ title: r.title, creator, url: card.page.url, ...res });
+    }
+  }
+  return out;
+}
+
 function readBoards(text) {
   return String(text || '').split('\n').map((l) => l.match(/^(\w+): (\S+)$/)).filter(Boolean).map(([, creator, url]) => ({ creator, url }));
 }
@@ -342,20 +373,11 @@ export default async function handler(req, res) {
       try { return res.status(200).json({ ok: true, ...(await addCarousels(Array.isArray(b.items) ? b.items : [])), ...(await tagFunnelsSafely(new Map((Array.isArray(b.items) ? b.items : []).map((i) => [String(i.code), i])), 35000)), ...(await keepImagesSafely()) }); }
       catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 600) }); }
     }
-    // Picks approved before Approve sent them to the REELS boards (Harsh, Dec 27: "today morning I approved few").
-    // One pick per call (reading a transcript can take two minutes); `dry` only lists them.
-    if (b.action === 'send-approved') {
+    // Run the transcript sweep now (the cron runs it every 10 minutes)
+    if (b.action === 'transcribe') {
       if (!(await keyIsGood(b.key))) return res.status(401).json({ error: 'Bad collector key' });
-      try {
-        cache.inboxAt = 0;
-        const { rows } = await readInbox();
-        const todo = rows.filter((r) => r.status === 'Approved' && !(r.onBoards || []).length && boardTargets(r).length);
-        const list = todo.map((r) => ({ id: r.id, title: r.title, account: r.account, creators: boardTargets(r).map((t) => t.creator) }));
-        if (b.dry || !todo.length) return res.status(200).json({ ok: true, left: list.length, list });
-        const one = todo[0];
-        const done = await sendToBoards(one.id);
-        return res.status(200).json({ ok: true, sent: { title: one.title, account: one.account, ...done }, left: list.length - 1 });
-      } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
+      try { return res.status(200).json({ ok: true, ...(await transcribeApproved()) }); }
+      catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
     }
     // The collector's --backfill asks which picks still lack numbers or a thumbnail, then revisits only those accounts.
     if (b.action === 'picks') {
@@ -388,11 +410,14 @@ export default async function handler(req, res) {
       }
       if (!STATUSES.includes(body.status)) return res.status(400).json({ error: 'Status must be Approved, Rejected or New' });
       await setStatus(id, body.status);
-      // Approved -> a card on the REELS board of each creator it's for (Harsh, Dec 27)
-      const boards = body.status === 'Approved' ? await sendToBoards(id).catch((e) => ({ error: String(e.message || e).slice(0, 200) })) : null;
-      return res.status(200).json({ ok: true, id, status: body.status, boards });
+      return res.status(200).json({ ok: true, id, status: body.status });
     }
     if (req.method !== 'GET') return res.status(405).json({ error: 'GET or POST only' });
+    if (req.query?.cron === 'transcribe') {
+      if (!cronAllowed(req)) return res.status(401).json({ error: 'Cron only' });
+      try { return res.status(200).json({ ok: true, ...(await transcribeApproved()) }); }
+      catch (e) { return res.status(500).json({ error: String(e.message || e).slice(0, 300) }); }
+    }
     const [inbox, stats] = await Promise.all([
       readInbox().catch((e) => ({ error: String(e.message || e).slice(0, 300) })),
       readStats(),
