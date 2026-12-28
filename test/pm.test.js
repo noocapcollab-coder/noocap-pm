@@ -4548,6 +4548,11 @@ test('POLAR - 2, Dec 3: an approval note of "null" is no note', async () => {
   assert.equal(cleanApprovalNote(' None '), '');
   assert.equal(cleanApprovalNote(null), '');
   assert.equal(cleanApprovalNote('Publish Dec 8 with code DUNCAN30'), 'Publish Dec 8 with code DUNCAN30');
+  // Renoise x Chris, Dec 28: no money in the editor's APPROVED alert (rule 24)
+  const renoise = cleanApprovalNote('Video draft (round 4) approved by the brand<br />Ready to post, ideally before December 31<br />Asked for Reel link, 30-day partnership ad code, and USD 1,000 invoice billed to YouWare HK Limited');
+  assert.equal(renoise, 'Video draft (round 4) approved by the brand<br />Ready to post, ideally before December 31');
+  assert.ok(!/USD|invoice|1,000/.test(renoise));
+  assert.equal(cleanApprovalNote('Post Dec 30\nPay $500 after posting'), 'Post Dec 30');
 });
 
 // System check Dec 5: Flova AI x Duncan follow-up 8 conceded the deliverable dispute for the third time (rule 91)
