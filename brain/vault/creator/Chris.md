@@ -3,7 +3,7 @@ type: creator
 ---
 # Chris
 
-NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMITED]], [[HighLevel]], [[Submagic]], [[Kling]], [[Vizard]], [[CES 2027]], [[Tripo]], [[KooKo AI]], [[Renoise]], [[Manus AI]], [[HubSpot]], [[Intimeros]], [[Virash AI]], [[HoneyBook]], [[CodeRabbit]], [[Framia Pro]], [[Fotor]], [[Vmake AI]], [[Unknown]], [[Joylo]], [[Holo AI]], [[Pine AI]], [[Pollo.AI]], [[OiiOii]], [[Halliday]], [[Buzzy AI]], [[Bluehost]], [[Flova AI]], [[Topview AI]], [[Kylon]], [[Migoo]], [[GetRamped]], [[AistLabs]], [[Higgsfield]], [[Teamily]], [[Hyper3D]], [[Polar]], [[Luma AI]], [[Manyfast]], [[PromoCut]], [[SpeakOn AI]], [[Emergent]], [[Tripo 3D]], [[CapCut]], [[ElevenLabs]], [[Panda Security]], [[Runway AI]], [[Dreamina]], [[Faved]], [[Ritual Ads]], [[KINGRVER]], [[Zinley]], [[whispy]], [[Maxiom]], [[Sume]], [[JEEVMEDIA]], [[Manto]], [[Cuddler AI]], [[SuperProfile]], [[PostGrowly]], [[Holafly]], [[Playyy]], [[Meshy AI]], [[ImagineArt]], [[Karpo]], [[RunningHub]], [[Freebeat AI]], [[Grobird Influence]], [[Aheadfour / AI video app]], [[Ali Asghar Digital Planners]], [[X-Sense]], [[Syntx AI]], [[Zoice.com]], [[StarryHub]], [[KREA]], [[Meraky Builder]], [[Doremi AI]], [[OWLED]], [[Embarko]], [[AlphaDrama]], [[AI 3D creation platform (brand name undisclosed)]], [[MinMax]], [[Wanna AI]], [[Ssemble]], [[Holopix AI]], [[TransClipper]], [[CapCut PC]], [[Agency 313]], [[Zeemo]], [[Jumpspeak]], [[Sutyo]], [[Pantheon Studio]], [[Info Science Labs]], [[Macaron AI]], [[POPUP.AI]], [[MVLAND]], [[ARTOZIS]], [[Surgence]], [[AI-Powered 3D Creation Tool]], [[Mediamz]], [[TapNow]], [[AI Class Pro]], [[Wifaq Media]], [[Alibaba.com]], [[DeeVid]], [[Willow]], [[DM Automation]], [[OpenArt AI]], [[Notta]], [[Knowin AI]], [[Moodio]], [[PHYSCE]], [[Subotiz]], [[OJO]], [[CAISHENYE]], [[Scrape Atlas]], [[Soldy]], [[Violoop]], [[V2Fun]], [[BytePlus]], [[Reframes]], [[Selectra]], [[Galleri5 AI Studio]], [[Plaud AI]], [[Creative Fabrica / idea.ai]], [[Tipsy.Chat]], [[Nebula]], [[Dashpad]], [[Soshals]], [[WorkBuddy]], [[Staff]], [[Cantina]], [[Avori]], [[Cardboard AI]], [[Generative AI Tool]], [[Paradigm.study]], [[AIKONIC]], [[PixVerse]], [[MOVO AI]], [[Anna AI]], [[August]], [[Fintech brand]], [[HubPost]], [[Desktronic]], [[Voiskey]], [[OmniRogue]], [[Storyx]], [[BloomLogic]], [[Fetra AI]], [[goodspace]], [[MyDesigns]], [[CreatorGrid]], [[Vocci]], [[CreatorRates]], [[SkyFable]], [[CamScanner]], [[Neta]], [[Rokid]], [[INNOCN]], [[AppDeploy.ai]], [[Klap.app]], [[VisualGPT]], [[Dear my…]], [[Aderra]], [[AIMAR]], [[Microsoft]], [[Uplot]], [[Dubedo AI]], [[Tapflow]], [[Nenu AI]], [[Triplenso]], [[Tencent Cloud]], [[Storytime]], [[Marlow AI]], [[Tigerless Labs]], [[AgentHelp.ai]], [[Narrative / Narrative Group]], [[Popmaker]], [[Kleo AI]], [[Clueso]], [[Vmake Labs]], [[Future AGI]], [[Vina AI]], [[MEDIHEAL]], [[Starnet Talent]], [[REA Handbook]], [[NoteGPT]], [[Xmax AI]], [[Igniters Media]], [[Wondershare Filmora]], [[Aeocky]], [[Spacesheep]], [[HBADA]], [[CMMSN™]], [[Predis.ai]], [[Moonshot]], [[VC Digital Experience]], [[Boring Funnels]], [[Feiye Media]], [[Launchpoint]], [[Inworld]], [[Gologin]], [[Rail Akhmetov]], [[Outskill]], [[MotionReels]], [[Aries]], [[Moonphase]], [[Demi AI]], [[Tiiny Host]], [[Dzine]], [[QuickAds]], [[WATERFLY]], [[Tapo]], [[Golden Whale Agency]], [[Moprobo]], [[HeadsUpp]], [[JellyOtter (home lifestyle products)]], [[Cekat.ai]], [[Hoox AI]], [[AI tool (agents/workflow platform)]], [[CoHear]], [[YESOUL Fitness]], [[Toptal AI]], [[CutGPT]], [[VideoDuck]], [[Tec-Do]], [[AI video generation tool]], [[Vivix]], [[CineMap AI]], [[Carnage]], [[PepoChat]], [[Tencent Design Miora]], [[LiberNovo]], [[VidAgent]], [[Dragon Notes]], [[Hollyland]], [[Planetarium]], [[MiniMax Agent M3]], [[Enter Pro & Framia Pro]], [[iQOO]], [[AI creative platform]], [[Bobby AI]], [[OpenPartner]], [[Orilo]], [[bitdeer.ai]], [[Filmora]], [[Eazo]], [[Alloop]], [[Yantra]], [[Vinabot AI]], [[aiWriter]], [[APIQIK]], [[vrim.ai]], [[PhotoGenerator]], [[OnaxAI]], [[AI Chat Pro]], [[OpenUI]], [[Lovart 2.0]], [[CutBay]], [[Pippit]], [[Kimi]], [[Dymesty]], [[Spira]], [[Spark.site]], [[AIFY Media]], [[Botslab]], [[VidNext]], [[Hailuo]], [[Klyr]], [[Macaly]], [[Hi3D]], [[Impact Driven AI]], [[GlobalDragon]], [[Creatify]], [[Scholé AI]], [[Tripo Studio]], [[Eclatira]], [[Kiva]], [[UPDF]], [[TORRAS Glass]], [[GoldJoy]], [[Lemonado]], [[HitPaw]], [[Olalabs]], [[Chromatic]], [[Grammarly]], [[TechPod]], [[Solaris Studio]], [[Mosaic]], [[Fotor Agent]], [[SciencePro]], [[Alinea]], [[Wondershare Media.io]], [[Orlino AI]], [[Elaaris]], [[Vyra]], [[HISONG AirStudio]], [[Tabbit]], [[AutoFull]], [[Granola AI]], [[EmTech]], [[OpusClip]], [[Wistar]], [[UMEVO]], [[DEEPRobotics]], [[Wizstar]], [[Phylee AI]], [[Vinc]], [[OrlinoAi]], [[The AI Academy]], [[Dell XPS 13]], [[Twinr]], [[Strawberry]], [[Viktor]], [[PosterMyWall]], [[ElevenCreative by ElevenLabs]], [[Figma, UPDF, Runable]], [[Fireflies AI]], [[Scoutreach]], [[Ryoko Pro]], [[InVideo]], [[QuickMagic]], [[FlyMy.AI]], [[God of Prompt]], [[Templify (via Abhi Elite Media)]], [[Wispr Flow x Lovable]], [[ARKKY]], [[Linearity]], [[OmniSocials]], [[INMO]], [[The Crazy Entrepreneur (TCE) / AI-powered e-commerce application]], [[The Crazy Entrepreneur (AI-powered e-commerce application)]], [[AI-powered e-commerce application]], [[VidMuse]], [[Caio Jetsetter / Costa Jetsetter]], [[Breezm Eyewear]], [[TIANYUE Financial Business Academy]], [[Miora AI]], [[FireVibe AI]], [[Medeo]], [[Drama.Land]], [[Cloudways]], [[CapCut Web x Codex]], [[Voice Cursor]], [[Tianyue Business School]], [[Tech and AI brands (unspecified)]], [[Levoit]], [[Recapo]], [[Pexo]], [[Scout7]].
+NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMITED]], [[HighLevel]], [[Submagic]], [[Kling]], [[Vizard]], [[CES 2027]], [[Tripo]], [[KooKo AI]], [[Renoise]], [[Manus AI]], [[HubSpot]], [[Intimeros]], [[Virash AI]], [[HoneyBook]], [[CodeRabbit]], [[Framia Pro]], [[Fotor]], [[Vmake AI]], [[Unknown]], [[Joylo]], [[Holo AI]], [[Pine AI]], [[Pollo.AI]], [[OiiOii]], [[Halliday]], [[Buzzy AI]], [[Bluehost]], [[Flova AI]], [[Topview AI]], [[Kylon]], [[Migoo]], [[GetRamped]], [[AistLabs]], [[Higgsfield]], [[Teamily]], [[Hyper3D]], [[Polar]], [[Luma AI]], [[Manyfast]], [[PromoCut]], [[SpeakOn AI]], [[Emergent]], [[Tripo 3D]], [[CapCut]], [[ElevenLabs]], [[Panda Security]], [[Runway AI]], [[Dreamina]], [[AY Trendz]], [[Clueso]], [[Faved]], [[Ritual Ads]], [[KINGRVER]], [[Zinley]], [[whispy]], [[Maxiom]], [[Sume]], [[JEEVMEDIA]], [[Manto]], [[Cuddler AI]], [[SuperProfile]], [[PostGrowly]], [[Holafly]], [[Playyy]], [[Meshy AI]], [[ImagineArt]], [[Karpo]], [[RunningHub]], [[Freebeat AI]], [[Grobird Influence]], [[Aheadfour / AI video app]], [[Ali Asghar Digital Planners]], [[X-Sense]], [[Syntx AI]], [[Zoice.com]], [[StarryHub]], [[KREA]], [[Meraky Builder]], [[Doremi AI]], [[OWLED]], [[Embarko]], [[AlphaDrama]], [[AI 3D creation platform (brand name undisclosed)]], [[MinMax]], [[Wanna AI]], [[Ssemble]], [[Holopix AI]], [[TransClipper]], [[CapCut PC]], [[Agency 313]], [[Zeemo]], [[Jumpspeak]], [[Sutyo]], [[Pantheon Studio]], [[Info Science Labs]], [[Macaron AI]], [[POPUP.AI]], [[MVLAND]], [[ARTOZIS]], [[Surgence]], [[AI-Powered 3D Creation Tool]], [[Mediamz]], [[TapNow]], [[AI Class Pro]], [[Wifaq Media]], [[Alibaba.com]], [[DeeVid]], [[Willow]], [[DM Automation]], [[OpenArt AI]], [[Notta]], [[Knowin AI]], [[Moodio]], [[PHYSCE]], [[Subotiz]], [[OJO]], [[CAISHENYE]], [[Scrape Atlas]], [[Soldy]], [[Violoop]], [[V2Fun]], [[BytePlus]], [[Reframes]], [[Selectra]], [[Galleri5 AI Studio]], [[Plaud AI]], [[Creative Fabrica / idea.ai]], [[Tipsy.Chat]], [[Nebula]], [[Dashpad]], [[Soshals]], [[WorkBuddy]], [[Staff]], [[Cantina]], [[Avori]], [[Cardboard AI]], [[Generative AI Tool]], [[Paradigm.study]], [[AIKONIC]], [[PixVerse]], [[MOVO AI]], [[Anna AI]], [[August]], [[Fintech brand]], [[HubPost]], [[Desktronic]], [[Voiskey]], [[OmniRogue]], [[Storyx]], [[BloomLogic]], [[Fetra AI]], [[goodspace]], [[MyDesigns]], [[CreatorGrid]], [[Vocci]], [[CreatorRates]], [[SkyFable]], [[CamScanner]], [[Neta]], [[Rokid]], [[INNOCN]], [[AppDeploy.ai]], [[Klap.app]], [[VisualGPT]], [[Dear my…]], [[Aderra]], [[AIMAR]], [[Microsoft]], [[Uplot]], [[Dubedo AI]], [[Tapflow]], [[Nenu AI]], [[Triplenso]], [[Tencent Cloud]], [[Storytime]], [[Marlow AI]], [[Tigerless Labs]], [[AgentHelp.ai]], [[Narrative / Narrative Group]], [[Popmaker]], [[Kleo AI]], [[Vmake Labs]], [[Future AGI]], [[Vina AI]], [[MEDIHEAL]], [[Starnet Talent]], [[REA Handbook]], [[NoteGPT]], [[Xmax AI]], [[Igniters Media]], [[Wondershare Filmora]], [[Aeocky]], [[Spacesheep]], [[HBADA]], [[CMMSN™]], [[Predis.ai]], [[Moonshot]], [[VC Digital Experience]], [[Boring Funnels]], [[Feiye Media]], [[Launchpoint]], [[Inworld]], [[Gologin]], [[Rail Akhmetov]], [[Outskill]], [[MotionReels]], [[Aries]], [[Moonphase]], [[Demi AI]], [[Tiiny Host]], [[Dzine]], [[QuickAds]], [[WATERFLY]], [[Tapo]], [[Golden Whale Agency]], [[Moprobo]], [[HeadsUpp]], [[JellyOtter (home lifestyle products)]], [[Cekat.ai]], [[Hoox AI]], [[AI tool (agents/workflow platform)]], [[CoHear]], [[YESOUL Fitness]], [[Toptal AI]], [[CutGPT]], [[VideoDuck]], [[Tec-Do]], [[AI video generation tool]], [[Vivix]], [[CineMap AI]], [[Carnage]], [[PepoChat]], [[Tencent Design Miora]], [[LiberNovo]], [[VidAgent]], [[Dragon Notes]], [[Hollyland]], [[Planetarium]], [[MiniMax Agent M3]], [[Enter Pro & Framia Pro]], [[iQOO]], [[AI creative platform]], [[Bobby AI]], [[OpenPartner]], [[Orilo]], [[bitdeer.ai]], [[Filmora]], [[Eazo]], [[Alloop]], [[Yantra]], [[Vinabot AI]], [[aiWriter]], [[APIQIK]], [[vrim.ai]], [[PhotoGenerator]], [[OnaxAI]], [[AI Chat Pro]], [[OpenUI]], [[Lovart 2.0]], [[CutBay]], [[Pippit]], [[Kimi]], [[Dymesty]], [[Spira]], [[Spark.site]], [[AIFY Media]], [[Botslab]], [[VidNext]], [[Hailuo]], [[Klyr]], [[Macaly]], [[Hi3D]], [[Impact Driven AI]], [[GlobalDragon]], [[Creatify]], [[Scholé AI]], [[Tripo Studio]], [[Eclatira]], [[Kiva]], [[UPDF]], [[TORRAS Glass]], [[GoldJoy]], [[Lemonado]], [[HitPaw]], [[Olalabs]], [[Chromatic]], [[Grammarly]], [[TechPod]], [[Solaris Studio]], [[Mosaic]], [[Fotor Agent]], [[SciencePro]], [[Alinea]], [[Wondershare Media.io]], [[Orlino AI]], [[Elaaris]], [[Vyra]], [[HISONG AirStudio]], [[Tabbit]], [[AutoFull]], [[Granola AI]], [[EmTech]], [[OpusClip]], [[Wistar]], [[UMEVO]], [[DEEPRobotics]], [[Wizstar]], [[Phylee AI]], [[Vinc]], [[OrlinoAi]], [[The AI Academy]], [[Dell XPS 13]], [[Twinr]], [[Strawberry]], [[Viktor]], [[PosterMyWall]], [[ElevenCreative by ElevenLabs]], [[Figma, UPDF, Runable]], [[Fireflies AI]], [[Scoutreach]], [[Ryoko Pro]], [[InVideo]], [[QuickMagic]], [[FlyMy.AI]], [[God of Prompt]], [[Templify (via Abhi Elite Media)]], [[Wispr Flow x Lovable]], [[ARKKY]], [[Linearity]], [[OmniSocials]], [[INMO]], [[The Crazy Entrepreneur (TCE) / AI-powered e-commerce application]], [[The Crazy Entrepreneur (AI-powered e-commerce application)]], [[AI-powered e-commerce application]], [[VidMuse]], [[Caio Jetsetter / Costa Jetsetter]], [[Breezm Eyewear]], [[TIANYUE Financial Business Academy]], [[Miora AI]], [[FireVibe AI]], [[Medeo]], [[Drama.Land]], [[Cloudways]], [[CapCut Web x Codex]].
 
 ## Links
 - [[AI 3D creation platform (brand name undisclosed)]]
@@ -20,6 +20,7 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[APIQIK]]
 - [[ARKKY]]
 - [[ARTOZIS]]
+- [[AY Trendz]]
 - [[Aderra]]
 - [[Aeocky]]
 - [[Agency 313]]
@@ -166,7 +167,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[Kylon]]
 - [[Launchpoint]]
 - [[Lemonado]]
-- [[Levoit]]
 - [[LiberNovo]]
 - [[Linearity]]
 - [[Lovart 2.0]]
@@ -224,7 +224,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[Pantheon Studio]]
 - [[Paradigm.study]]
 - [[PepoChat]]
-- [[Pexo]]
 - [[PhotoGenerator]]
 - [[Phylee AI]]
 - [[Pine AI]]
@@ -245,7 +244,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[QuickMagic]]
 - [[REA Handbook]]
 - [[Rail Akhmetov]]
-- [[Recapo]]
 - [[Reframes]]
 - [[Renoise]]
 - [[Ritual Ads]]
@@ -255,7 +253,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[Ryoko Pro]]
 - [[Scholé AI]]
 - [[SciencePro]]
-- [[Scout7]]
 - [[Scoutreach]]
 - [[Scrape Atlas]]
 - [[Selectra]]
@@ -289,7 +286,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[Tapo]]
 - [[Teamily]]
 - [[Tec-Do]]
-- [[Tech and AI brands (unspecified)]]
 - [[TechPod]]
 - [[Templify (via Abhi Elite Media)]]
 - [[Tencent Cloud]]
@@ -297,7 +293,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[The AI Academy]]
 - [[The Crazy Entrepreneur (AI-powered e-commerce application)]]
 - [[The Crazy Entrepreneur (TCE)   AI-powered e-commerce application]]
-- [[Tianyue Business School]]
 - [[Tigerless Labs]]
 - [[Tiiny Host]]
 - [[Tipsy.Chat]]
@@ -331,7 +326,6 @@ NOOCAP creator. Brands: [[Quackle]], [[GOOD FORTUNE AND GREAT SUCCESS MEDIA LIMI
 - [[Vmake AI]]
 - [[Vmake Labs]]
 - [[Vocci]]
-- [[Voice Cursor]]
 - [[Voiskey]]
 - [[Vyra]]
 - [[WATERFLY]]

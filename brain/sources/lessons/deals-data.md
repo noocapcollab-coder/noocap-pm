@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A voucher, credit code or guide is not a contract, and 'contract us' means contact us
+When: A brand email sends a promo credit, eVoucher, guide PDF or how-to Doc link, and the word 'contract' only appears in a sign-off like 'feel free to contract us'
+Do: Treat it as a brand_reply: note the voucher on the deal and card for the team, no contract row, no contract_ack, no WhatsApp contract card.
+Never: Never file a CONTRACTS row, draft 'we'll review and sign it' or tell Harsh to read and sign a file that the brand never called a contract or agreement.
+Seen 1 time(s). Source: System check.
 ## The creator's team handing a deal over is our email, never the brand's
 When: A creator's team loops noocapcollab into a brand thread and the PM records that email on the deal
 Do: Record it as ours: Last Our Reply, a HISTORY line naming the creator's team, and OPEN NOW saying what our side promised (they will sign the contract, they asked for billing details)

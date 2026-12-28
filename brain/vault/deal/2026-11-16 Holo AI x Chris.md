@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-12-22, our last reply 2026-12-23.
+Last brand reply 2026-12-28, our last reply 2026-12-28.
 AGREED:
 Rate: [amount]Deliverables: 1x Instagram Reel
 Usage rights: 30 days of Partnership Ads
@@ -10,20 +10,19 @@ Payment terms: not yet
 Dates: none
 
 HISTORY:
-2026-11-17 us: requested contract and brief
-2026-11-17 brand: sent contract link
-2026-11-17 us: provided billing info and signed contract
+2026-11-17 us: confirmed receiving contract and stated we would review, sign, and share script
 2026-11-19 us: sent script for review
-2026-11-23 brand: introduced Mateo for script feedback
-2026-11-25 brand: Mateo stated script is awaiting client approval
-2026-12-11 us: followed up on script status
-2026-12-14 us: followed up again on script status
-2026-12-22 brand: Mateo introduced Bruna and Bruna stated she will do her best to get script approval by tomorrow
+2026-11-23 brand: introduced Mateo for script communication
+2026-11-25 brand: stated script is awaiting client approval
+2026-12-22 brand: introduced Bruna, who stated she would try to get approval by tomorrow
+2026-12-28 us: followed up on script approval after correcting an incorrect follow-up email
+2026-12-28 brand: Mateo sent out of office auto-reply stating he is away until January 11th
+2026-12-28 brand: stated she pinged the client again and the script approval should be ready today
 
 BILLING:
-Company: CORD Creations
+Company: not yet
 Invoice email: not yet
-Address: 715 N Patterson Park Ave, Baltimore MD 21205
+Address: not yet
 Invoice status: not yet
 
 OPEN NOW:

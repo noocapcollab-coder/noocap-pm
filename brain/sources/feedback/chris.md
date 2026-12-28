@@ -2,9 +2,30 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-24 Renoise × Chris
-Brand: [[Renoise]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
-Add short clip of the editing process (Making-of) from Cutting Room in the opening; add more animation in captions, transitions, and visual variety in pricing section toward the end; fix two typos in captions; add quick screen recording of chatting with Renoise Agent on phone. Review link: https://review.renoise.ai/s/cd0e18aef736ea534518cd3bab1a1cf9 (Password: E8GDjBk7)
+## 2026-12-28 CapCut × Chris (3)
+Brand: [[CapCut]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+Hi, here are our revised comments. Please make the changes and send the updated version back as soon as possible.
+- *39–48s:* The B-roll should be integrated with the previous on-camera footage. It should not only show B-roll.
+- *49–54s:* Please re-record this section. Do not open CapCut PC for the recording. Instead, open CapCut within the chat conversation, for example:
+[screenshot 1]
+Mia Brown | BD
+GrowMaxValue Agency
+📧mia.brown@growmaxvalue.com
+
+## 2026-12-28 Renoise × Chris
+Brand: [[Renoise]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.
+Replace the website visual at 0:38 with the current red banner (matching the one at 0:14) at https://renoise.ai
+
+## 2026-12-28 Runway AI × Chris #2
+Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
+Hi Chris and team,
+Thank you so much for getting Video 1 live and for sending the ad code! I just saw the short film you made entirely in code with Claude, and wow, what a creative way to show what these tools can do. No wonder so many people watched it!
+Video 2 looks great too. The coffee shop ad is beautiful, and seeing the shot redone right inside the chat makes it so easy to follow. There are just three small things to add before it goes for approval:
+Opening: please say "Runway" out loud in the first 3 seconds. Right now it comes in at around 7 seconds, so you could simply start talking over the coffee clips. Credits: please show on screen the total number of Runway credits you used, including the redone shot and the extra versions. It fits perfectly next to the pricing page. Ending: please add runway.com on screen next to your code CHRIS50.
+One more thing on Video 1: I can see it on Instagram, but not on TikTok yet. Could you please post it there too, along with Facebook and YouTube Shorts if it isn't up yet, and send us the TikTok ad code?
+Thank you for always being so lovely to work with. Your videos make complicated things look easy, and we are so happy to have you back for a second campaign!
+Kindly,
+Natalie
 
 ## 2026-12-23 Runway AI × Chris
 Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 0.

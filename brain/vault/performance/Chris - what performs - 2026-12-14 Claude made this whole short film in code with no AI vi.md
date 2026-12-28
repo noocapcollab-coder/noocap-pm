@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-TikTok Short: 13,800 views, 719 likes, 49 comments, 298 shares, 845 saves.
+TikTok Short: 17,100 views, 874 likes, 62 comments, 370 shares, 1,060 saves.
 
 ## Links
 - [[Chris - what performs]]

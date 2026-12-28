@@ -3,25 +3,26 @@
 Brand. Works with creators: [[Chris]], [[Lindsay]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: Luma AI provides AI video generation tools. For Chris and Lindsay, they come through NJ Agency. For Duncan, through Faved.
+WHO: Luma AI provides AI video generation and creation tools, coming to us directly and through agencies (NJ Agency, Faved).
 
-CONTACTS: Upendra Singh writes for NJ Agency from upendra@njagency.co, with thread CC collab@chriscordero.net for Chris and collab@automateaiconsulting.com for Lindsay. Faved writes from creators@faved.com for Duncan, with thread CC collab@buildroom.ai.
+CONTACTS: Upendra Singh writes for NJ Agency at upendra@njagency.co. Faved writes at creators@faved.com. 
 
 DEALS:
-Luma AI x Chris: 1 Instagram Reel + 1 Instagram Story, Luma-approved CTA, comment-to-DM automation, tracking link in bio for 7 days, [amount] base (plus optional [amount] for 30-day ad usage rights), stage Invoiced, November/December 2026.
-Luma AI x Lindsay: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation, 30-day paid ad usage rights, [amount], stage Invoiced, November/December 2026.
-Luma AI x Duncan: Draft script, 60-day usage rights for Instagram/TikTok paid ads and dark ads (YouTube crossposting allowed, no YouTube paid ad rights or ad codes), stage Signed, October/November 2026.
-Luma AI x Brad: One video (script approved), stage Posted, October 2026.
+Chris: 1 Instagram Reel + 1 Instagram Story, Luma-approved CTA, comment-to-DM automation, tracking link in bio for 7 days, [amount]USD, Invoiced, Dec 2026.
+Lindsay: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation, [amount]USD, Invoiced, Nov-Dec 2026.
+Chris: Reel + Story repost, [amount]USD base (optional [amount]for 30-day ad usage), Paid, Nov 2026.
+Duncan: Draft script, usage rights exclude YouTube paid ads, Signed through Faved, Oct-Nov 2026.
+Brad: One video, Posted via WhatsApp, Oct 2026.
 
-HOW THEY WORK: Brief followed by script review and video cut review. Deliverables require publishing an Instagram Reel and Story, tag @lumalabsai, sponsorship disclosure, Luma-approved CTA caption, comment-to-DM automation test, tracking link in bio for 7 consecutive days, and a 30-day Instagram Partnership Ad Code. Billing details on file for NJ Agency: KHASRA NO. 2256, Mundawar, Khairthal Tijara, Rajasthan 301407, India, tax ID 08DDBPJ4548H1ZH, contact Upendra Singh. Faved uses platform deals at faved.com/deals/deal-cevsvd.
+HOW THEY WORK: Brief is sent, script is reviewed and approved by the brand, video cut is reviewed, content is published with specific CTA, comment-to-DM automation, tracking link in bio, and partnership ad codes generated where requested. For Faved deals, replies by email to Faved are not seen by the brand so answer directly on the Faved platform.
 
-WATCH OUT: 30-day paid ad usage rights are optional ([amount]extra for Chris) and not automatically confirmed unless exercised. For Duncan, YouTube paid ad rights and partnership ad codes are strictly excluded while Instagram/TikTok paid ads are allowed. Replies by email to Faved are not seen by the brand; answers must go on the Faved page.
+WATCH OUT: Do not grant YouTube ad rights or provide YouTube partnership ad codes on Duncan's deal; crossposting to YouTube is allowed, but paid ad rights for YouTube are excluded. Ad usage rights and optional fees must be kept strictly separate from base deliverables unless specifically opted in by the brand.
 
 OPEN NOW:
-Luma AI x Chris: Waiting on brand to complete payment verification via Wise.
-Luma AI x Lindsay: We owe Wise or alternative payment details to complete the transfer.
-Luma AI x Duncan: We owe contract signature, confirmation of usage rights terms, and draft script submission.
-Luma AI x Brad: Waiting on Brad to film the video per the approved script.
+Luma AI x Chris: Waiting on brand to complete payment via Wise.
+Luma AI x Lindsay: We owe Wise account details to complete the transfer.
+Luma AI x Duncan: We owe signed contract, confirmation of usage rights terms, and draft script submission on Faved.
+Luma AI x Brad: Brad to film the video per the approved script.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-12-05)
 Last brand reply 2026-12-26, our last reply 2026-12-22.
@@ -64,7 +65,7 @@ BILLING: Billing details on file. Invoice status: final [amount]sent, no balance
 OPEN NOW: We owe: Wise or alternative payment details to complete the transfer.
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-11-19)
-Last brand reply 2026-12-17, our last reply 2026-12-22.
+Last brand reply 2026-12-17, our last reply 2026-12-28.
 AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Usage rights: 30 days of ad usage rights. Payment terms: Net 30 (payment due within thirty days after approved Reel and Story have been published).
 
 HISTORY:

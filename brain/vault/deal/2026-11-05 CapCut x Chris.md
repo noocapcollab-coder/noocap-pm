@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-24, our last reply 2026-12-27.
+Last brand reply 2026-12-28, our last reply 2026-12-27.
 AGREED: Rate: [amount]. Deliverables: 3 short-form videos (signed contract, GrowMaxValue agency). Usage rights: not stated. Payment terms: not stated. Agreed dates: publication deadline for video three is Beijing time, December 30, 2026.
 HISTORY:
 2026-11-26 brand: Requested promo text be moved from caption to pinned comment.
@@ -16,7 +16,7 @@ HISTORY:
 2026-12-15 brand: Sent further script revision comments and updated link page.
 2026-12-24 brand: Confirmed membership and credits application for the account.
 BILLING: Billing details on file. Invoice status: extra [amount]paid; final [amount]draft.
-OPEN NOW: Waiting on brand: review of the video 3 cut.
+OPEN NOW: We owe: make the requested changes to the video 3 cut and send the updated version back.
 
 ## Links
 - [[CapCut]]

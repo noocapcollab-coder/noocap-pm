@@ -3,7 +3,7 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Deliverables: dedicated 6–8 minute YouTube video · Contact Name: Sam · Next Step: Replied 2026-12-26, waiting on the brand · Platforms: YouTube · Last Our Email: 2026-12-26 · Last Brand Email: 2026-12-25 · Thread Subject: Paid YouTube Collaboration – Typeless (AI Voice Dictation) · Status: Waiting on brand · Creator: Lindsay · Type: Paid offer · Brand Email: sam@nurherz.com
+- Deliverables: dedicated 6–8 minute YouTube video · Contact Name: Sam · Next Step: Archive or follow up later in the new year if they reach out. · Platforms: YouTube · Last Our Email: 2026-12-26 · Last Brand Email: 2026-12-28 · Thread Subject: Paid YouTube Collaboration – Typeless (AI Voice Dictation) · Status: Lost · Creator: Lindsay · Type: Paid offer · Brand Email: sam@nurherz.com
 - Deliverables: YouTube collaboration · Contact Name: Ashley · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-12-05 · Last Brand Email: 2026-12-07 · Thread Text: From: Ashley M. <dev@monetmarketing.com>
 Date: 2026-12-07
 

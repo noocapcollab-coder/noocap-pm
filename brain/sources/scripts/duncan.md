@@ -2,6 +2,19 @@
 
 The final scripts of videos posted in the last 60 days, as filmed.
 
+## 2026-12-28 CLAUDE 5.6 LAUNCHES WITH 3D BUILDS
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Claude 5.6 just dropped and it quietly beats Fable 5.2 and GPT 6.3 Astra head to head. Four big upgrades. Let me run through them fast.
+    Hook 2:
+Anthropic just shipped Claude 5.6 and buried four massive upgrades in the release notes. Here's what's actually worth trying.
+    Body:
+So here's the deal, the biggest one is Claude 3D Builds, where you describe a real object and Claude designs it for you without CAD or Blender. Computer use got way better too, because on the same jigsaw puzzle the old Opus never finished once while 5.6 finished all five runs. Sonnet 5.6 is now the free default, and it caught 94 percent of the errors hidden in 540 pages of documents, up from 65. 
+    And if you pay for Claude, your usage is doubled until January 3, so it's the perfect time to build. Inside Claude Code Club you get the exact prompts and setups we're running with Opus 5.6 for everything from video editing to building games, along with a nine-stage path that takes you from total beginner to selling what you build. Pretty freaking cool.
+    CTA:
+Drop "builds" in the comments and I'll send you the prompts I'm running first.
+    CAPTION CHECK (Claude, Dec 28): Hook 1 says Claude 5.6 beats Fable 5.2 and GPT 6.3 Astra head to head. I could confirm it's ahead of GPT-6.3 Astra on the Artificial Analysis index but not the Fable 5.2 comparison, so the copy leaves benchmarks out. The doubled usage applies to Pro, Max, Ultra, Team and seat-based Enterprise accounts created before Dec 21, so the copy says "on eligible plans". Please check the hook.
+
 ## 2026-12-22 GENERATE VIDEOS WITH 1 CHAT USING ARCADS AI
 Type: PERSONAL. Creator: [[Duncan]].
 If you type /ui-depth-reveal, you get this. And if you type /swiss-grid, you get this. And if you type /apple-keynote, you get this. But if you type /podcast-split, you get this. And if you type /news-broadcast, you get this. And if you type /cinematic-trailer, you get this. And if you type /whiteboard-explainer, you get this. But if you type /glitch-hud, you get this. And if you type /retro-vhs, you get this. Everything you just saw was made inside Claude.
@@ -117,18 +130,3 @@ So here's the deal, all seven plug straight into Claude Code. Hallmark kills the
     If you want to build and sell with Claude Code, join my Claude Code Club, where 12,000 people get every template and system I use, with no coding needed. Comment FREE and I'll send you all seven links plus an invite.
     CAPTION CHECK (Claude, Dec 18): I dropped "blew up on GitHub this month" and left out "12,000 people" in Claude Code Club, since I couldn't confirm it (earlier copy used 5,000). The script's "Matte Peacock" is Matt Pocock, so check the captions on screen. I verified Anatomy, ECC and Cloudflare's security-audit skill, but not the exact repos for Hallmark, Impeccable, Ponytail or Matt Pocock's skills, so the guide says those links come in the DM.
     AUTO-POST HELD (Dec 18, 11:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK flags unverified claims in the video ("took over GitHub this month", 12,000 Club members) and the "Matte Peacock" on-screen caption. Set TikTok and YouTube Status back to "To post" once the video is confirmed or fixed.
-
-## 2026-12-18 HACKATHON WINNER OPEN SOURCED CLAUDE CODE SETUP WITH 72 AGENTS
-Type: PERSONAL. Creator: [[Duncan]].
-ON SCREEN HOOK:
-Steal Anthropic's winning setup
-    Hook 1:
-300,000 developers just starred the Claude Code setup that won an Anthropic hackathon, and the guy who built it is gave it away for free.
-    Hook 2:
-Most people run Claude Code raw and spend hours debugging what it builds. Meanwhile the setup that won an Anthropic hackathon ships code in minutes, and it's free.
-    Body:
-So here's the deal, before you write a single line of code you type slash plan, and it breaks every feature down for you. Once something's built, slash code review sends in a second agent to catch what you missed, and slash security scan sweeps for exploits before anything goes live. But here's the part that's actually nuts. Type learn and it bottles up what worked into a brand new skill, so your next build picks up where this one left off. The whole thing is called ECC, it was built by Affaan Mustafa, and it comes with 72 agents and over 300 skills for free.
-    CTA:
-Comment ECC and I'll send you the repo link.
-    CAPTION CHECK (Claude, Dec 18): the hook says 300,000 developers starred ECC and the body says 72 agents and over 300 skills. Recent reports put it around 200,000 stars and the latest release lists 67 agents and 281 skills, so the copy says "dozens of agents and hundreds of skills" with no star count. I linked Duncan's existing ECC guide from September; it predates the Scale promo and its Club link points at claudecodeclub.ai rather than join-link. Please check the on-screen hook.
-    AUTO-POST HELD (Dec 18, 11:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK says the Hook A video claims 300,000 stars and 72 agents / 300+ skills, which don't match current figures. Set TikTok and YouTube Status back to "To post" once the video is confirmed or fixed.

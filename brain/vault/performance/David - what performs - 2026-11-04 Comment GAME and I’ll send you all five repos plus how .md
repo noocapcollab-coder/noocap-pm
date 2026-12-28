@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-Instagram Short: 68,224 views, 1,340 likes, 774 comments, 0 shares, 0 saves. Brand: [[OneUp]].
+Instagram Short: 69,443 views, 1,360 likes, 778 comments, 0 shares, 0 saves. Brand: [[OneUp]].
 
 ## Links
 - [[David - what performs]]

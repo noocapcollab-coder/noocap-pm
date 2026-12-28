@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-12-24, our last reply 2026-12-24.
+Last brand reply 2026-12-28, our last reply 2026-12-24.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Usage rights: 60-day ad code authorization per video. Payment terms: [amount]for the first two videos (invoiced), remaining [amount]upon completion of the third video. Agreed dates: published by December 24.
 
 HISTORY:
@@ -15,10 +15,11 @@ HISTORY:
 2026-12-23 us shared round 3 revision.
 2026-12-23 brand sent new revision feedback; us shared round 4 revision.
 2026-12-24 brand approved video; us confirmed intent to post.
+2026-12-28 brand asked for the video Ad Code.
 
 BILLING: Brand details are on file. The Stripe invoice for the initial [amount]is paid in full; [amount]remains outstanding for the final deliverable.
 
-OPEN NOW: We owe: posting the approved video and providing the live link and ad code to the brand.
+OPEN NOW: We owe: sharing the video Ad Code with the brand.
 
 ## Links
 - [[CapCut]]

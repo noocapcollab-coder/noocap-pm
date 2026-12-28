@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Invoiced
-Last brand reply 2026-11-09, our last reply 2026-12-23.
+Last brand reply 2026-11-09, our last reply 2026-12-28.
 AGREED: Rate [amount]for 1 short-form video with 3-month ad code for CapCut. Payment terms: 50% upon script approval, 50% upon video publication. Invoice must include both parties' company info and payment details in text format. Video title must include "Zeely AI review", thumbnail must include "Zeely Review". Go-live deadline 2026-10-30. Usage rights not confirmed.
 
 HISTORY:
@@ -15,7 +15,7 @@ HISTORY:
 2026-12-06 us followed up requesting proof of payment for the second [amount].
 2026-12-09 us followed up regarding the open status of the second [amount]invoice.
 2026-12-18 us followed up on the [amount]invoice sent on November 3rd.
-2026-12-23 us followed up again asking for transfer confirmation or expected arrival date.
+2026-12-28 us followed up again asking for transfer confirmation or expected arrival date.
 
 BILLING: Mediacube Worldwide Ltd, Makariou III 134 Ground Floor, 3021 Limassol, Cyprus, CY10401840A. First payment received 2026-10-23. Invoice for [amount]issued 2026-11-03. Status: pending payment.
 

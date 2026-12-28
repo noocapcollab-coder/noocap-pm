@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_newsday_newsday", "label": "newsday", "file_type": "document", "source_file": "brands/newsday.md"}], "edges": [{"source": "brands_newsday_newsday", "target": "creators_lindsay_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/newsday.md"}], "hyperedges": []}

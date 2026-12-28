@@ -1,7 +1,7 @@
 ---
 type: performance
 ---
-Facebook Short: 44,619 views, 455 likes, 622 comments, 66 shares, 0 saves.
+Facebook Short: 50,604 views, 549 likes, 728 comments, 81 shares, 0 saves.
 
 ## Links
 - [[Duncan - what performs]]

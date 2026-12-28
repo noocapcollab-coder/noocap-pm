@@ -3,24 +3,36 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 
 ## Brand wiki (from every email with them)
-WHO: CapCut App and plugin integrations, working through agencies GrowMaxValue, Mediacube, and Globeinflu.
+WHO
+CapCut is a video editing application and software brand offering tools including web versions and AI plugins. They run creator marketing campaigns both directly and through agencies including GrowMaxValue, GlobeInflu, and Mediacube.
 
-CONTACTS: Sophie Wilson (sophie.wilson@growmaxvalue.com) for GrowMaxValue/Lindsay, CC collab@automateaiconsulting.com; Mia Brown (mia.brown@growmaxvalue.com) for GrowMaxValue/Chris, CC collab@chriscordero.net; Victoria Ev (victoria@mediacube.io) for Mediacube/Duncan, CC collab@buildroom.ai, alilar@mediacube.io; Alisa (alisa@globeinflu.com) and Hyman (hyman@globeinflu.com) for Globeinflu/Brad.
+CONTACTS
+Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency contact for Lindsay, signs as Sophie, copy collab@automateaiconsulting.com
+Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency contact for Chris, signs as Mia Brown
+Alisa, alisa@globeinflu.com, GlobeInflu agency contact for Brad, signs as Alisa, copy hyman@globeinflu.com
+Victoria Ev, victoria@mediacube.io, Mediacube agency contact for Duncan, signs as Victoria, copy collab@buildroom.ai and alilar@mediacube.io
+Hyman, hyman@globeinflu.com, GlobeInflu contact for billing details on Brad deal
 
-DEALS: 
-CapCut x Lindsay: 3 promotional videos for CapCut app on Instagram, 30 to 60 seconds each, script approval before filming, up to 2 revisions, published within 3 days of approval, 60-day ad code authorization per video, [amount]total ([amount]paid, [amount]outstanding), stage Invoiced, published by December 24.
-CapCut x Chris: 3 short-form videos via GrowMaxValue, [amount]total, publication deadline December 30, stage Invoiced.
-CapCut x Duncan: 1 short-form video with 3-month ad code, [amount]total ([amount]paid, [amount]remaining), go-line deadline October 30, stage Invoiced.
-CapCut x Brad: 3 short-form videos for CapCut ChatGPT workflow via Globeinflu, [amount]total ([amount]per video), stage Posted.
+DEALS
+Lindsay, 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, [amount]total ([amount]paid for first two, [amount]remaining upon third video completion), Invoiced, published by December 24, 2026.
+Chris, 3 short-form videos via GrowMaxValue agency, [amount]total ([amount]paid for two, final draft pending), Invoiced, publication deadline for video three is Beijing time, December 30, 2026.
+Duncan, 1 short-form video for Zeely AI with 3-month ad code, [amount]total ([amount]paid 50%, [amount]invoice pending), Invoiced, published by October 30, 2026.
+Brad, 3 short-form videos for CapCut ChatGPT workflow via GlobeInflu, [amount]total ([amount]per video), Posted, published by December 23, 2026.
 
-HOW THEY WORK: Script approval needed before filming. Drafts reviewed via Frame.io links. Captions must include specific tracking links, mandatory hashtags, and required wording when specified by the brand. Publishing deadlines are strict and tied to campaign schedules. Account registration region (US or non-US) and UID may be required for feature and CapCut Pro access. Billing details must match exact corporate names and addresses provided by each agency.
+HOW THEY WORK
+Brief format and script approval required before filming, with up to 2 revisions per video. Drafts are reviewed via Frame.io review links. Publishing requires specific tracking links, must-use hashtags, and specific caption requirements. Ad codes must be generated and shared after posting. For editing tools, account UIDs and registration regions (US or non-US) are required for Pro membership and credits access. Billing details must match exact company names and addresses provided by each agency. Invoices for Mediacube must include both parties company info and payment details in text format.
 
-WATCH OUT: Do not miss strict publishing deadlines such as Christmas Eve or Beijing time year-end targets. Ensure subtitles avoid banned colors like yellow when specific color schemes are requested. Do not mix up agency contacts and campaign channels, as CapCut runs multiple campaigns through different agencies like Globeinflu and GrowMaxValue.
+WATCH OUT
+Do not mix up agency contacts and campaigns, as GlobeInflu handles Brad while GrowMaxValue handles Chris and Lindsay. Do not miss agency specific billing text formatting requirements or required tax IDs. Ensure VPN usage and non-US or US account registration details are correctly provided when accessing regional tool features.
 
-OPEN NOW: Lindsay deal: we owe posting the approved video and providing the live link and ad code to Sophie. Chris deal: waiting on brand review of the video 3 cut. Duncan deal: awaiting final [amount]payment or transfer confirmation from Victoria. Brad deal: we owe Brad re-issuing his PayPal invoice billed to Globeinflu Technology Co., Limited with contact Hyman and sending it in Alisa's thread.
+OPEN NOW
+Lindsay deal: we owe sharing the video Ad Code with the brand.
+Chris deal: we owe making the requested changes to the video 3 cut and sending the updated version back.
+Duncan deal: awaiting final [amount]payment or transfer confirmation from Victoria at Mediacube.
+Brad deal: we owe Brad re-issuing his PayPal invoice billed to GLOBEINFLU TECHNOLOGY CO.,LIMITED with contact Hyman and sending it in Alisa's thread.
 
 ## Deal with [[Lindsay]] (Invoiced, opened 2026-11-11)
-Last brand reply 2026-12-24, our last reply 2026-12-24.
+Last brand reply 2026-12-28, our last reply 2026-12-24.
 AGREED: Rate: [amount]. Deliverables: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, with script approval before filming, up to 2 revisions, published within 3 days of approval, with 60-day ad code authorization per video. Usage rights: 60-day ad code authorization per video. Payment terms: [amount]for the first two videos (invoiced), remaining [amount]upon completion of the third video. Agreed dates: published by December 24.
 
 HISTORY:
@@ -33,13 +45,14 @@ HISTORY:
 2026-12-23 us shared round 3 revision.
 2026-12-23 brand sent new revision feedback; us shared round 4 revision.
 2026-12-24 brand approved video; us confirmed intent to post.
+2026-12-28 brand asked for the video Ad Code.
 
 BILLING: Brand details are on file. The Stripe invoice for the initial [amount]is paid in full; [amount]remains outstanding for the final deliverable.
 
-OPEN NOW: We owe: posting the approved video and providing the live link and ad code to the brand.
+OPEN NOW: We owe: sharing the video Ad Code with the brand.
 
 ## Deal with [[Chris]] (Invoiced, opened 2026-11-05)
-Last brand reply 2026-12-24, our last reply 2026-12-27.
+Last brand reply 2026-12-28, our last reply 2026-12-27.
 AGREED: Rate: [amount]. Deliverables: 3 short-form videos (signed contract, GrowMaxValue agency). Usage rights: not stated. Payment terms: not stated. Agreed dates: publication deadline for video three is Beijing time, December 30, 2026.
 HISTORY:
 2026-11-26 brand: Requested promo text be moved from caption to pinned comment.
@@ -53,10 +66,10 @@ HISTORY:
 2026-12-15 brand: Sent further script revision comments and updated link page.
 2026-12-24 brand: Confirmed membership and credits application for the account.
 BILLING: Billing details on file. Invoice status: extra [amount]paid; final [amount]draft.
-OPEN NOW: Waiting on brand: review of the video 3 cut.
+OPEN NOW: We owe: make the requested changes to the video 3 cut and send the updated version back.
 
 ## Deal with [[Duncan]] (Invoiced, opened 2026-11-01)
-Last brand reply 2026-11-09, our last reply 2026-12-23.
+Last brand reply 2026-11-09, our last reply 2026-12-28.
 AGREED: Rate [amount]for 1 short-form video with 3-month ad code for CapCut. Payment terms: 50% upon script approval, 50% upon video publication. Invoice must include both parties' company info and payment details in text format. Video title must include "Zeely AI review", thumbnail must include "Zeely Review". Go-live deadline 2026-10-30. Usage rights not confirmed.
 
 HISTORY:
@@ -69,7 +82,7 @@ HISTORY:
 2026-12-06 us followed up requesting proof of payment for the second [amount].
 2026-12-09 us followed up regarding the open status of the second [amount]invoice.
 2026-12-18 us followed up on the [amount]invoice sent on November 3rd.
-2026-12-23 us followed up again asking for transfer confirmation or expected arrival date.
+2026-12-28 us followed up again asking for transfer confirmation or expected arrival date.
 
 BILLING: Mediacube Worldwide Ltd, Makariou III 134 Ground Floor, 3021 Limassol, Cyprus, CY10401840A. First payment received 2026-10-23. Invoice for [amount]issued 2026-11-03. Status: pending payment.
 

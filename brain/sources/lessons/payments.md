@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Never chase an invoice that Stripe shows as paid, and read every email with the brand first
+When: Before writing or sending any payment reminder, above all when one brand has two bookings on the same email thread
+Do: Check the invoice in Stripe, then read the emails filed on all of that brand's deals for the creator. If our side already said the money arrived, or took the last reminder back, hold it for Harsh.
+Never: Never send a payment reminder from one deal's notes alone.
+Seen 1 time(s). Source: Harsh correction.
 ## A payment marked paid outside Stripe never arrives with a Stripe payout
 When: A Stripe invoice turns paid because someone marked it paid after the brand paid by Wise, bank transfer or PayPal
 Do: Say the invoice was marked paid outside Stripe and that the money sits in the account the brand sent it to
@@ -101,7 +106,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: The brand said no invoice is needed because it pays through its platform (Upfluence Pay and the like), or an automated platform email says a payment request is waiting
 Do: Tell Harsh once that the payment is ready to claim on the platform, with the amount and the claim link. Keep the deal on the brand's real contact and thread. Leave Billing reminders off for that deal.
 Never: Send the billing-details ask to a brand that said no invoice is needed, or address any email To an automated sender such as publishr@, notifications@ or no-reply, or move the deal's Brand Email and Thread ID onto that notification.
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## An invoice or payment approved by accounts payable is never a video approval
 When: A brand's finance or invoicing person writes that the invoice or payment is approved ("everything is approved for payment in this week's run", "your invoice has been approved"), usually on a deal already at Invoiced
 Do: Read it as a brand_reply about money: the deal stays Invoiced, Next Action waits for the payment after the date they gave, and no email is needed unless they asked something. Only an approval of the video, cut or draft itself is a video approval

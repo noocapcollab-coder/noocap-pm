@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Detail repost dates, billing entity, and pending items in link emails
+When: Sending a posted-links email that accompanies an invoice after a video is reposted or revised
+Do: In a repost or revised delivery email, specify the dates each platform was posted or reposted, name the billing entity when details were provided, and mention any items still to come (like ad codes or remaining platform links) in the email body.
+Never: Send a bare list of links with an invoice without mentioning repost dates, billing details or pending deliverables when a repost occurred.
+Seen 1 time(s). Source: Draft edit.
+## Combine draft video delivery with earlier posted deliverables and invoices
+When: A draft video email is being sent on a multi-video deal where an earlier video is already posted or waiting for links, ad codes or billing.
+Do: Combine a new draft video delivery with any pending live links, ad codes or invoices from earlier deliverables of the same deal, so the brand receives all completed items together.
+Never: Send a draft video email alone when an earlier video on the same deal is live and missing its links, ad codes or invoice.
+Seen 1 time(s). Source: Draft edit.
+## A brand that already has a deal is never asked for the contract or brief again
+When: The PM is about to send the automatic contract and brief chase to a lead that was handed to noocapcollab
+Do: Check for a deal with the same creator and brand (or the same thread), however long ago it opened. If there is one, send nothing: the deal's own follow-ups ask for what is really missing.
+Never: Ask for a contract or brief we already have, or decide from the lead row alone
+Seen 1 time(s). Source: Harsh correction.
 ## A chase never states a timing fact that isn't true on the day it sends
 When: Writing a follow-up or payment chase around holidays, weekends or a date the brand named
 Do: Check the calendar on the day the email will actually leave (the brand's time zone) and only refer to a holiday, week or date as past if it really is; otherwise just ask for the update.
@@ -561,7 +576,7 @@ Seen 2 time(s). Source: System check.
 When: The PM sends an automatic email (tool access, follow-up, script) in a thread where another draft is waiting with a brand question for Harsh
 Do: Keep the waiting question alive: the auto email only closes drafts of its own kind, and a brand question about a date, money or files still goes to Harsh on WhatsApp.
 Never: Let an automatic email silently reject a 'Needs you' reply that carried the brand's question.
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## A follow-up waits from our newest email, even one sent minutes ago
 When: Deciding whether a brand has gone quiet long enough for a follow-up, especially in the same run that just sent a cut or script
 Do: Count the wait from the latest email we sent in the thread (the cut or script just sent included) and only chase 3 days after it

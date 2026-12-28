@@ -1,5 +1,5 @@
 # Duncan - what performs
-Content OS, videos posted since 2026-08-29: 177 posts across platforms, average 28,823 views. Creator: [[Duncan]].
+Content OS, videos posted since 2026-08-30: 190 posts across platforms, average 27,074 views. Creator: [[Duncan]].
 ## 2026-11-15 Give Me 13 Minutes and I'll Make You Disgustingly Good With Claude
 YouTube Long: 2,196,821 views, 18,514 likes, 323 comments, 0 shares, 0 saves.
 ## 2026-10-25 What if you could turn a PDF, report, or pitch deck into an animated e
@@ -27,13 +27,13 @@ TikTok Short: 80,100 views, 3,624 likes, 13 comments, 593 shares, 3,254 saves.
 ## 2026-10-25 Comment “SLASH” and I’ll send you the setup guide. 👇🎬
 Facebook Short: 62,035 views, 442 likes, 238 comments, 61 shares, 0 saves.
 ## 2026-12-17 Stop editing videos in Claude the one-pass way, because every tiny fix
-Facebook Short: 55,266 views, 471 likes, 506 comments, 80 shares, 0 saves.
+Facebook Short: 59,813 views, 514 likes, 581 comments, 85 shares, 0 saves.
+## 2026-12-22 Every style in this video came out of Claude, and each one is a single
+Facebook Short: 50,604 views, 549 likes, 728 comments, 81 shares, 0 saves.
 ## 2026-10-28 Comment “OPUS” and I’ll send you all 5 links. 👇🎨
 Instagram Short: 48,847 views, 676 likes, 941 comments, 0 shares, 0 saves.
 ## 2026-10-18 Give Me 14 Mins and I'll Save You Millions of Claude Tokens
 YouTube Long: 46,567 views, 473 likes, 23 comments, 0 shares, 0 saves.
-## 2026-12-22 Every style in this video came out of Claude, and each one is a single
-Facebook Short: 44,619 views, 455 likes, 622 comments, 66 shares, 0 saves.
 ## 2026-12-22 Claude Opus 5.6 and Sonnet 5.6 are GROUNDBREAKING!
 YouTube Long: 41,126 views, 222 likes, 41 comments, 0 shares, 0 saves.
 ## 2026-11-04 How I'd Make Money With Claude (If I Got Fired Tomorrow)

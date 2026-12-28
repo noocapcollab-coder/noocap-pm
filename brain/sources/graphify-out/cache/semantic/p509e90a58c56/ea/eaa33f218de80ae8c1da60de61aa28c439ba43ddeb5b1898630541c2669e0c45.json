@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_aytrendz_ay_trendz", "label": "AY Trendz", "file_type": "document", "source_file": "brands/aytrendz.md"}], "edges": [{"source": "brands_aytrendz_ay_trendz", "target": "creators_chris_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/aytrendz.md"}], "hyperedges": []}

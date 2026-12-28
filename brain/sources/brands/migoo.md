@@ -3,40 +3,40 @@
 Brand. Works with creators: [[Brad]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Migoo is an AI video creation tool, and they come to us through agencies named Insmark Agency and AdsMarch.
+WHO: Migoo is an AI video creation tool. They work with us through agencies: InsMark Agency handles their standard creator collaborations, and AdsMarch handles their product research and in-person sessions.
 
-CONTACTS:
-Christy, christy@insmarkagency.com, Insmark Agency, signs and must be copied.
-Clara, collab@adsmarch.com, AdsMarch (for Migoo).
-Partnerships team, partnerships@ninjaaitools.com, copied on AdsMarch threads.
+CONTACTS: 
+Christy, christy@insmarkagency.com, InsMark Agency, signs for InsMark, copy partnerships@ninjaaitools.com.
+Clara, collab@adsmarch.com, AdsMarch, signs for AdsMarch, copy partnerships@ninjaaitools.com.
 
 DEALS:
-Migoo x Brad, deliverables not stated, rate not stated, Price Agreed, December 27 2026.
-Migoo (in-person session) x Brad, deliverables in-person product research session with Migoo CEO, rate not stated, Inbound, December 7 to 12 2026.
-Migoo x Brad, deliverables Migoo video, paid, completed October 10 2026.
+Migoo x Brad: Paid, completed 2026-10-10.
+Migoo (in-person session) x Brad: Inbound inquiry for product research session Dec 7-12, stage Inbound.
+Migoo x Brad: Sponsored short video, stage Price Agreed.
 
-HOW THEY WORK:
-Brad invoices by hand.
+HOW THEY WORK: 
+For standard collaborations, we must wait for a formal project brief from Christy after the platform updates. Do not start production or script drafting until Christy provides explicit confirmation. Contracts are processed via email. For the in-person session, the agency handles all travel costs and requests a flat rate for the session.
 
-WATCH OUT:
-The system check on November 6 noted that an in-person session inquiry came in the thread of the paid Migoo deal, which stays closed and is tracked separately.
+WATCH OUT: 
+Do not begin content production for the current collaboration until the brand confirms the platform updates are complete and sends a new brief.
 
 OPEN NOW:
-For Migoo x Brad, Brad's team needs to send the signed contract to Christy, and the brief has not been received yet.
-For Migoo (in-person session) x Brad, we owe Brad's rate for the session and his availability, which is Harsh's call.
+Migoo (in-person session) x Brad: We owe the brand Brad's rate for the session and his availability confirmation.
+Migoo x Brad: Brad's team owes the review and signature on the contract. We are waiting for the brand to provide the updated project brief and the green light to start production.
 
 ## Deal with [[Brad]] (Price Agreed, opened 2026-12-26)
-Last brand reply none, our last reply none.
+Last brand reply 2026-12-28, our last reply none.
 AGREED: rate not stated; deliverables not stated; usage rights not stated; payment terms not stated; agreed dates none confirmed.
 
 HISTORY:
 2026-12-27 Brad's team: Agreed to move forward, said they will sign the contract and send it to Christy, and looped in noocapcollab.
+2026-12-28 brand: Requested that we wait for confirmation from Migoo before starting production as the platform is updating; stated a new brief will be issued later.
 
 BILLING:
 Billing details: not yet. Invoice status: not yet.
 
 OPEN NOW:
-We owe: Brad's team to send the signed contract to Christy. Brief not received yet.
+We owe: Brad's team to review and sign the contract. Waiting on brand: for the updated project brief and confirmation to begin content production.
 
 ## Deal with [[Brad]] (Inbound, opened 2026-11-06)
 Last brand reply 2026-11-06, our last reply none.
