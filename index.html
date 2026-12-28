@@ -923,6 +923,8 @@
   @media (max-width:640px){.tr-add-g{grid-template-columns:1fr}}
   .tr-ms{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.tr-m{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
   .tr-m .l{font-size:11px;color:var(--muted)}.tr-m b{font:600 20px 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}.tr-m .s{font-size:11px;color:#8a8e97;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .tw-r{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.tw-r:first-of-type{border-top:0;padding-top:0}.tw-t{flex:1 1 280px;min-width:0;font-size:13px;color:var(--muted)}.tw-t b,.tw-t b a{display:block;font-size:15px;color:var(--text)}
+  .tw-x{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}.tw-b{height:6px;border-radius:3px;background:var(--panel3);overflow:hidden;margin-top:6px;max-width:420px}.tw-b i{display:block;height:100%;background:var(--accent)}.tw-r .obtn{min-height:38px;padding:0 14px}
   .tr-top{font-size:13px;color:var(--soft)}.tr-top a,.tr-b a{color:var(--accent)}
   .tr-bs{display:flex;flex-direction:column;gap:6px}.tr-b{border:1px solid var(--line);border-radius:10px;padding:8px 12px}
   .tr-b summary{cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto auto auto auto;gap:14px;align-items:baseline;font-size:13px}
@@ -1125,6 +1127,7 @@
     <div><div class="k" id="trWhen">Instagram trial reels we post through Zernio · shown to non-followers first</div><h1>Trial reels</h1></div>
   </div>
   <div class="cfilter" id="trF" style="margin:0" role="group" aria-label="Pick a creator"></div>
+  <div id="trWin" style="display:flex;flex-direction:column;gap:16px"></div>
   <section class="ostats" id="trStats" aria-label="Trial reel totals"><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div><div class="ostat"><div class="skel"></div></div></section>
   <section class="tr-add" aria-label="Add a trial reel">
     <div class="tr-add-h"><b>Add a trial reel</b><span>Paste the Drive link to a video, or to a folder of hook versions (trial_A, trial_B …), and each video goes to Instagram as its own trial reel through Zernio, one gap apart</span></div>
@@ -1759,6 +1762,44 @@
       renderOutliers();
     } catch (e) { row.status = was; row.boardMsg = ''; renderOutliers(); $('olErr').textContent = e.message; }
   }
+  // Winners: trials that passed their creator's number (Harsh, Dec 28). Harsh shares them in the Instagram app, then clicks Pushed.
+  async function markWinner(key, status, btn) {
+    btn.disabled = true; $('trErr').textContent = '';
+    try {
+      const r = await fetch('/api/trials', { method: 'POST', headers: headers(), body: JSON.stringify({ action: 'winner', key, status }) });
+      if (r.status === 401) return needPassword();
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.error || 'Could not save that');
+      await loadTrials();
+    } catch (e) { btn.disabled = false; $('trErr').textContent = e.message; }
+  }
+  function renderWinners() {
+    const w = tr.winners, el = $('trWin'); if (!w) { el.innerHTML = ''; return; }
+    if (w.error) { el.innerHTML = '<div class="empty">The winners list could not load. The trial numbers below are fine.</div>'; return; }
+    const acc = tr.creators.find((c) => c.accountId === trSel), mine = (x) => trSel === 'all' || x.accountId === trSel || (acc && x.creator === acc.name);
+    const f = (x) => x == null ? '—' : Number(x).toLocaleString('en-US');
+    const push = w.push.filter(mine), testing = w.testing.filter(mine), past = w.past.filter(mine), pushed = w.pushed.filter(mine), kpis = w.kpis.filter(mine);
+    const done = kpis.reduce((s, c) => s + c.done, 0), won = kpis.reduce((s, c) => s + c.won, 0);
+    const stat = (l, v, s, st = '') => `<div class="ostat"><span class="l">${l}</span><span class="v" style="${st}">${v}</span><span class="s">${s}</span></div>`;
+    const btn = (k, st, l, c = '') => tr.canPush ? `<button type="button" class="obtn ${c}" data-w="${esc(k)}" data-ws="${st}">${l}</button>` : '';
+    const name = (x) => `<b>${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>` : esc(x.title)}</b>`;
+    const facts = (x) => [esc(x.creator), x.hooks > 1 ? `best of ${x.hooks} hooks` : '', x.version ? esc(x.version) : ''].filter(Boolean).join(' · ');
+    const card = (h, sub, body) => `<section class="ocard"><h2>${h}<small>${sub}</small></h2>${body}</section>`;
+    const pushRows = push.map((x) => `<div class="tw-r"><div class="tw-t">${name(x)}${facts(x)}${x.ageH != null ? ` · ${x.ageH < 96 ? x.ageH + ' hours' : Math.round(x.ageH / 24) + ' days'} old` : ''}<br>${f(x.views)} views${x.saves != null ? ` · ${f(x.saves)} saves · ${f(x.shares)} shares` : ''}</div>${x.times ? `<span class="tw-x">${x.times}x usual</span>` : ''}${btn(x.key, 'Pushed', 'Pushed', 'pri')}${btn(x.key, 'Skipped', 'Skip')}</div>`).join('');
+    const testRows = testing.map((x) => `<div class="tw-r"><div class="tw-t">${name(x)}${facts(x)} · ${f(x.views)} of ${f(x.need)} views · ${x.waiting ? 'passed, ready once it is 24 hours old' : plural(x.hoursLeft, 'hour') + ' left'}<div class="tw-b"><i style="width:${Math.min(100, Math.round(x.views / x.need * 100))}%"></i></div></div></div>`).join('');
+    const kpiRows = kpis.map((c) => `<tr><td class="nm">${esc(c.creator)}</td><td class="num">${c.trials7d}</td><td class="num">${f(c.usual)}</td><td class="num">${f(c.need)}</td><td class="num">${c.won} of ${c.done}</td></tr>`).join('');
+    const pushedRows = pushed.map((x) => `<tr><td class="nm">${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>` : esc(x.title)}<div style="font-size:12px;color:var(--muted)">${esc(x.creator)}${x.pushedAt ? ' · pushed ' + new Date(x.pushedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' }) : ''}</div></td><td class="num">${f(x.atPush)}</td><td class="num">${f(x.now)}</td><td class="num" style="color:var(--accent)">${x.gained == null ? '—' : '+' + f(x.gained)}</td><td class="num">${btn(x.key, 'Push now', 'Undo')}</td></tr>`).join('');
+    const pastRows = past.map((x) => `<div class="tw-r"><div class="tw-t">${name(x)}${facts(x)} · ${f(x.views)} views</div>${btn(x.key, 'Pushed', 'Pushed')}${btn(x.key, 'Skipped', 'Skip')}</div>`).join('');
+    const skipped = w.skipped.filter(mine);
+    el.innerHTML = `<section class="ostats" aria-label="Trial reel winners">${stat('Push now', push.length, push.length ? 'share in the Instagram app' : 'nothing waiting', push.length ? 'color:var(--accent)' : '')}${stat('Still testing', testing.length, 'videos under 72 hours')}${stat('Trials, last 7 days', kpis.reduce((s, c) => s + c.trials7d, 0), 'hooks posted')}${stat('Win rate', done ? Math.round(won / done * 100) + '%' : '—', `${won} of ${plural(done, 'video')}`)}</section>
+      ${card('Push now', push.length ? 'open the reel in the app → View insights → Share to everyone' : '', pushRows || '<div class="empty">No trial has passed its number right now. New winners show here and in #pm-alerts.</div>')}
+      ${card('Still testing', 'needs to pass its number within 72 hours', testRows || '<div class="empty">No trials in their first 72 hours.</div>')}
+      ${card('Creator KPIs', '', `<div class="tscroll"><table><tr><th>Creator</th><th class="num">Trials, 7 days</th><th class="num">Usual views</th><th class="num">Push at</th><th class="num">Winners</th></tr>${kpiRows}</table></div>`)}
+      ${card('Pushed to main feed', '', pushedRows ? `<div class="tscroll"><table><tr><th>Video</th><th class="num">At push</th><th class="num">Now</th><th class="num">Gained</th><th></th></tr>${pushedRows}</table></div>` : '<div class="empty">Nothing marked as pushed yet.</div>')}
+      ${past.length ? `<details class="ocard"><summary style="cursor:pointer">Past winners · ${past.length} <span style="color:var(--muted);font-size:12px">passed before tracking started, or too late</span></summary>${pastRows}</details>` : ''}
+      ${skipped.length ? `<details class="ocard"><summary style="cursor:pointer">Skipped · ${skipped.length}</summary>${skipped.map((x) => `<div class="tw-r"><div class="tw-t">${name(x)}${esc(x.creator)}</div>${btn(x.key, 'Push now', 'Undo')}</div>`).join('')}</details>` : ''}`;
+    el.querySelectorAll('[data-w]').forEach((b) => b.onclick = () => markWinner(b.dataset.w, b.dataset.ws, b));
+  }
   function renderTrials() {
     if (!tr) return;
     const k = (x) => x == null ? '—' : Number(x) >= 10000 ? (Number(x) / 1000).toFixed(Number(x) >= 100000 ? 0 : 1).replace(/\.0$/, '') + 'k' : Number(x).toLocaleString('en-US');
@@ -1771,6 +1812,7 @@
       .map(([id, l, n]) => `<button type="button" class="${id === trSel ? 'on' : ''}" data-c="${esc(id)}">${esc(l)}<b>${n}</b></button>`).join('');
     $('trF').querySelectorAll('button').forEach((b) => b.onclick = () => { trSel = b.dataset.c; renderTrials(); });
     $('trWhen').textContent = `Instagram trial reels posted through Zernio · ${one ? '@' + one.username : plural(all.length, 'creator')} · updated ${since(tr.generated_at)}`;
+    renderWinners();
     const when = (d) => d ? new Date(d).toLocaleString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }) : '';
     const tot = (f) => shown.reduce((s, c) => s + (c[f] || 0), 0);
     const posted = shown.flatMap((c) => c.batchList.flatMap((b) => b.reels.filter((r) => !r.upcoming)));
