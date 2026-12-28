@@ -5258,3 +5258,11 @@ test('a "contract us" typo next to a Google Doc link is never a contract (GeeLar
   // a real contract link still counts
   assert.equal(contractDocLinksDec28('Please sign the contract here: https://docs.google.com/document/d/ABC123/edit').length, 1);
 });
+
+// Runway AI x Chris, Dec 28 (afternoon check): an ad-code / cross-post ask inside video notes still reaches Harsh
+import { harshQuestionIn as harshQuestionInDec28 } from '../lib/inbox.js';
+test('an ad code or cross-post ask inside change notes is a question for Harsh (Runway AI x Chris, Dec 28)', () => {
+  const text = 'Video 2 looks great too. There are just three small things to add before it goes for approval:\n\nOpening: please say "Runway" out loud in the first 3 seconds.\nEnding: please add runway.com on screen next to your code CHRIS50.\n\nOne more thing on Video 1: I can see it on Instagram, but not on TikTok yet. Could you please post it there too, along with Facebook and YouTube Shorts if it isn\'t up yet, and send us the TikTok ad code?\n\nKindly,\nNatalie';
+  assert.match(harshQuestionInDec28(text), /TikTok ad code/);
+  assert.equal(harshQuestionInDec28('Opening: please say Runway in the first 3 seconds. Could you also make the captions bigger?'), '');
+});
