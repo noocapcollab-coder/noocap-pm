@@ -5248,3 +5248,13 @@ test('platform claim reminder is never payment_confirmed (Upfluence x Duncan, De
   assert.equal(x.deal_stage, null);
   assert.equal(x.needs_reply, false);
 });
+
+// GeeLark x Brad, Dec 28 (afternoon check): "Feel free to contract us" after a voucher-guide Google Doc link is no contract
+import { contractIn as contractInDec28, contractDocLinks as contractDocLinksDec28 } from '../lib/inbox.js';
+test('a "contract us" typo next to a Google Doc link is never a contract (GeeLark x Brad, Dec 28)', () => {
+  const text = "Hi ,\nRegarding your account upgrade, we usually provide a $30 promotional credit for creators to explore GeeLark.\nHere's your eVoucher code: czBoQpkrqiyq (Please copy the code)\n- How to use the eVoucher code? https://docs.google.com/document/d/1pa95mYJ_DZ_tny9cwap1YGDGe08UdQvXv3me36bwpw0/edit?tab=t.o3quxjjpd24\nThanks! Feel free to contract us if you need help.\nBest regards,\nSophia";
+  assert.deepEqual(contractDocLinksDec28(text), []);
+  assert.equal(contractInDec28({ text, attachments: [] }), null);
+  // a real contract link still counts
+  assert.equal(contractDocLinksDec28('Please sign the contract here: https://docs.google.com/document/d/ABC123/edit').length, 1);
+});
