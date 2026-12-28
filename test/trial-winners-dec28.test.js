@@ -71,3 +71,21 @@ test('the alert carries the reel, its numbers and what to do', () => {
 });
 
 test('helpers', () => { assert.equal(median([3, 1, 2, 4]), 2.5); assert.notEqual(videoKey('A', { reels: [{ caption: 'x' }] }), videoKey('B', { reels: [{ caption: 'x' }] })); });
+
+test('trials are read from Instagram posts only, past the first 10 pages', async () => {
+  const { trialsData } = await import('../lib/trials.js');
+  const real = globalThis.fetch, env = process.env.ZERNIO_API_KEY; process.env.ZERNIO_API_KEY = 'test';
+  const asked = [];
+  globalThis.fetch = async (u) => {
+    const q = new URL(u); asked.push(q);
+    const page = Number(q.searchParams.get('page')), published = q.pathname.endsWith('/posts') && q.searchParams.get('status') === 'published';
+    const body = published ? { posts: page === 12 ? [{ _id: 'old', title: 'Duncan trial reel old', content: 'cap', platforms: [{ platform: 'instagram', isTrialReel: true, accountId: { _id: 'A' }, publishedAt: '2026-11-14T00:00:00Z' }] }] : [], pagination: { pages: 12 } }
+      : q.pathname.endsWith('/accounts') ? { accounts: [{ _id: 'A', platform: 'instagram', username: 'duncanrogoff' }] } : q.pathname.endsWith('/profiles') ? { profiles: [] } : { posts: [] };
+    return { ok: true, status: 200, text: async () => JSON.stringify(body) };
+  };
+  try {
+    const d = await trialsData({ fresh: true });
+    assert.equal(d.creators[0].reels, 1);
+    assert.ok(asked.filter((q) => q.pathname.endsWith('/posts')).every((q) => q.searchParams.get('platform') === 'instagram'));
+  } finally { globalThis.fetch = real; if (env === undefined) delete process.env.ZERNIO_API_KEY; else process.env.ZERNIO_API_KEY = env; }
+});
