@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { cardToMove } from '../lib/intake.js';
+const boards = [{ creator: 'Chris', ds: 'x' }];
+const one = { id: '41b508e9-9dda-814d-bc98-cd2aa2c91bf4', creator: 'Chris', title: 'Runway AI × Chris', status: '10- To Post' };
+const two = { id: '43a508e9-9dda-8154-a83e-e77c840a2011', creator: 'Chris', title: 'Runway AI × Chris #2', status: '7- In Edit' };
+const row = { creator: 'Chris', title: 'Runway AI × Chris', videoId: '41b508e99dda814dbc98cd2aa2c91bf4' };
+test('video 1 finishing never moves video 2 (Runway x Chris, Dec 23)', () => assert.equal(cardToMove(row, [one, two], boards), null));
+test('a row still moves its own card', () => assert.equal(cardToMove(row, [{ ...one, status: '9- Approval Brand/Creator' }, two], boards).card.id, one.id));
+test('a row whose card is not on these boards moves nothing by name', () => assert.equal(cardToMove(row, [two], boards), null));
+test('a row that names no card still goes by name', () => assert.equal(cardToMove({ creator: 'Chris', title: 'Runway AI × Chris #2' }, [two], boards).card.id, two.id));
