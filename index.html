@@ -924,7 +924,7 @@
   .tr-ms{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.tr-m{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:3px;min-width:0}
   .tr-m .l{font-size:11px;color:var(--muted)}.tr-m b{font:600 20px 'Space Grotesk',sans-serif;font-variant-numeric:tabular-nums}.tr-m .s{font-size:11px;color:#8a8e97;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .tw-r{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.tw-r:first-of-type{border-top:0;padding-top:0}.tw-t{flex:1 1 280px;min-width:0;font-size:13px;color:var(--muted)}.tw-t b,.tw-t b a{display:block;font-size:15px;color:var(--text)}
-  .tw-x{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}.tw-b{height:6px;border-radius:3px;background:var(--panel3);overflow:hidden;margin-top:6px;max-width:420px}.tw-b i{display:block;height:100%;background:var(--accent)}.tw-r .obtn{min-height:38px;padding:0 14px}
+  .tw-x{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}.tw-b{height:6px;border-radius:3px;background:var(--panel3);overflow:hidden;margin-top:6px;max-width:420px}.tw-b i{display:block;height:100%;background:var(--accent)}.tw-r .obtn{min-height:38px;padding:0 14px}.tw-e{flex-basis:100%;font-size:13px;color:var(--err)}.obtn:disabled{opacity:.6;cursor:default}
   .tr-top{font-size:13px;color:var(--soft)}.tr-top a,.tr-b a{color:var(--accent)}
   .tr-bs{display:flex;flex-direction:column;gap:6px}.tr-b{border:1px solid var(--line);border-radius:10px;padding:8px 12px}
   .tr-b summary{cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto auto auto auto;gap:14px;align-items:baseline;font-size:13px}
@@ -1763,15 +1763,28 @@
     } catch (e) { row.status = was; row.boardMsg = ''; renderOutliers(); $('olErr').textContent = e.message; }
   }
   // Winners: trials that passed their creator's number (Harsh, Dec 28). Harsh shares them in the Instagram app, then clicks Pushed.
+  // The click answers at once: the row says Saving, moves when saved, and an error shows on the row itself (Harsh, Dec 29)
   async function markWinner(key, status, btn) {
-    btn.disabled = true; $('trErr').textContent = '';
+    const box = btn.closest('.tw-r') || btn.closest('td'), btns = [...box.querySelectorAll('button')], label = btn.textContent;
+    box.querySelector('.tw-e')?.remove();
+    btns.forEach((b) => { b.disabled = true; }); btn.textContent = 'Saving…';
+    const w = tr.winners, item = ['push', 'past', 'testing', 'pushed', 'skipped'].flatMap((l) => w[l]).find((x) => x.key === key) || { key };
+    const fail = (m) => {
+      btns.forEach((b) => { b.disabled = false; }); btn.textContent = label;
+      const e = document.createElement('div'); e.className = 'tw-e'; e.setAttribute('role', 'alert'); e.textContent = `Not saved: ${m}. Try again.`; box.appendChild(e);
+    };
     try {
-      const r = await fetch('/api/trials', { method: 'POST', headers: headers(), body: JSON.stringify({ action: 'winner', key, status }) });
-      if (r.status === 401) return needPassword();
-      const j = await r.json();
-      if (!r.ok) throw new Error(j.error || 'Could not save that');
-      await loadTrials();
-    } catch (e) { btn.disabled = false; $('trErr').textContent = e.message; }
+      const r = await fetch('/api/trials', { method: 'POST', headers: headers(), body: JSON.stringify({ action: 'winner', key, status, views: item.views ?? item.now ?? null }) });
+      if (r.status === 401) { fail('your password is needed'); return needPassword(); }
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) return fail(j.error || 'the server did not answer');
+      const now = item.views ?? item.now ?? null;
+      for (const l of ['push', 'past', 'testing', 'pushed', 'skipped']) w[l] = w[l].filter((x) => x.key !== key);
+      if (status === 'Pushed') w.pushed.unshift({ ...item, pushedAt: j.pushedAt, atPush: j.atPush, now, gained: now == null || j.atPush == null ? null : Math.max(0, now - j.atPush) });
+      else if (status === 'Skipped') w.skipped.unshift(item);
+      else w.push.unshift({ ...item, views: now });
+      renderWinners();
+    } catch (e) { fail('no connection'); }
   }
   function renderWinners() {
     const w = tr.winners, el = $('trWin'); if (!w) { el.innerHTML = ''; return; }

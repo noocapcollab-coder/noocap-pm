@@ -26,7 +26,7 @@ export default async function handler(req, res) {
       const b = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {};
       if (b.action === 'winner') {
         if (!checkAuth(req)) return res.status(403).json({ error: 'Only Harsh can mark a trial reel as pushed' });
-        return res.status(200).json(await setWinner({ key: String(b.key || ''), status: String(b.status || ''), data: await trialsData() }));
+        return res.status(200).json(await setWinner({ key: String(b.key || ''), status: String(b.status || ''), views: Number(b.views) || null, load: () => trialsData() }));
       }
       const args = { accountId: String(b.accountId || ''), creator: String(b.creator || ''), link: String(b.link || ''), caption: String(b.caption || ''), gapHours: [1, 2, 3].includes(Number(b.gapHours)) ? Number(b.gapHours) : 2, allowNoMagnet: !!b.allowNoMagnet };
       if (!args.accountId) return res.status(400).json({ error: 'Pick the creator' });

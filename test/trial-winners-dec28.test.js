@@ -89,3 +89,15 @@ test('trials are read from Instagram posts only, past the first 10 pages', async
     assert.ok(asked.filter((q) => q.pathname.endsWith('/posts')).every((q) => q.searchParams.get('platform') === 'instagram'));
   } finally { globalThis.fetch = real; if (env === undefined) delete process.env.ZERNIO_API_KEY; else process.env.ZERNIO_API_KEY = env; }
 });
+
+test('Pushed on a saved winner is one quick write, never a full Zernio read (Dec 29)', async () => {
+  const { setWinner } = await import('../lib/trialwinners.js');
+  const real = globalThis.fetch; const sent = [];
+  globalThis.fetch = async (u, o) => { sent.push([o.method, String(u), JSON.parse(o.body || '{}')]); return { ok: true, status: 200, json: async () => (o.method === 'POST' ? { results: [{ id: 'row1', properties: { 'Video Key': { type: 'rich_text', rich_text: [{ plain_text: 'k1' }] }, 'Views Found': { number: 2002 } } }] } : {}) }; };
+  try {
+    const r = await setWinner({ key: 'k1', status: 'Pushed', views: 2005, load: () => { throw new Error('Zernio must not be read'); } });
+    assert.equal(r.atPush, 2005);
+    assert.equal(sent.length, 2);
+    assert.equal(sent[1][2].properties.Status.select.name, 'Pushed');
+  } finally { globalThis.fetch = real; }
+});
