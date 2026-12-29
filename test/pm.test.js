@@ -5280,3 +5280,13 @@ test('a brand chasing the revised cut never replaces its change notes (CapCut x 
   assert.equal(chaseOnlyNotesDec29('Please send the revised version with the logo moved to the end.'), false);
   assert.equal(chaseOnlyNotesDec29('Thanks, looks great!'), false);
 });
+
+// Luma AI x Lindsay, Dec 29 (morning check): a payment for the November campaign goes to the November deal
+import { owedDealFor as owedDealForDec29 } from '../lib/inbox.js';
+test('payment proof naming a month goes to the deal invoiced that month, else the oldest invoice (Luma AI x Lindsay, Dec 29)', () => {
+  const dec = { id: 'BD-106', invoiceSent: '2026-12-22' }, nov = { id: 'BD-92', invoiceSent: '2026-11-28' };
+  assert.equal(owedDealForDec29([dec, nov], 'Your November campaign payment of $1,200 has been sent to your Wise account').id, 'BD-92');
+  assert.equal(owedDealForDec29([nov, dec], 'Your December campaign payment has been sent').id, 'BD-106');
+  assert.equal(owedDealForDec29([dec, nov], 'Payment sent, screenshot attached').id, 'BD-92');
+  assert.equal(owedDealForDec29([dec], 'paid').id, 'BD-106');
+});
