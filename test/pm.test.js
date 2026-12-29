@@ -5271,3 +5271,12 @@ test('an ad code or cross-post ask inside change notes is a question for Harsh (
   assert.match(harshQuestionInDec28(text), /TikTok ad code/);
   assert.equal(harshQuestionInDec28('Opening: please say Runway in the first 3 seconds. Could you also make the captions bigger?'), '');
 });
+
+// CapCut x Chris, Dec 29 (morning check): a chase for the revised cut is not change notes
+import { chaseOnlyNotes as chaseOnlyNotesDec29 } from '../lib/inbox.js';
+test('a brand chasing the revised cut never replaces its change notes (CapCut x Chris, Dec 29)', () => {
+  assert.equal(chaseOnlyNotesDec29('Hi, please send the revised version as soon as possible.\n\nIf the deadline is missed, the collaboration will be cancelled. 😊\n\nMia Brown | BD\nGrowMaxValue Agency'), true);
+  assert.equal(chaseOnlyNotesDec29('Hi, here are our revised comments. Please make the changes and send the updated version back as soon as possible.\n- 39–48s: The B-roll should be integrated with the previous on-camera footage.'), false);
+  assert.equal(chaseOnlyNotesDec29('Please send the revised version with the logo moved to the end.'), false);
+  assert.equal(chaseOnlyNotesDec29('Thanks, looks great!'), false);
+});
