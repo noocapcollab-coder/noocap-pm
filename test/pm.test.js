@@ -5318,3 +5318,12 @@ test('claimsSetupDone: a payment claimed as checked or arrived is a done-claim n
   assert.ok(!claimsSetupDone("Thanks for the screenshot. We'll let you know once the payment shows on our side."));
   assert.ok(!claimsSetupDone('Could you confirm once the payment has been sent?'));
 });
+
+test('a brand only promising the payment asks Harsh for nothing (Dreamina x Chris, Dec 29, rule 98)', async () => {
+  const { paymentPromiseOnly } = await import('../lib/unanswered.js');
+  const kepan = "Hi Chris\u2019s Team,\n\nApologies for the delay! We expect the $1,500 payment to reach your account very soon. I\u2019ll continue to follow up and share the transfer confirmation as soon as it becomes available. We really appreciate your continued patience and understanding. \ud83d\ude4f\n\nBest,\nKepan";
+  assert.ok(paymentPromiseOnly(kepan));
+  // a real ask or a paid claim still reaches Harsh
+  assert.ok(!paymentPromiseOnly('We expect the payment to reach you soon. Could you share your PayPal email?'));
+  assert.ok(!paymentPromiseOnly('The payment has been sent, please find the screenshot attached.'));
+});
