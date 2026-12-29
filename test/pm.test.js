@@ -5290,3 +5290,12 @@ test('payment proof naming a month goes to the deal invoiced that month, else th
   assert.equal(owedDealForDec29([dec, nov], 'Payment sent, screenshot attached').id, 'BD-92');
   assert.equal(owedDealForDec29([dec], 'paid').id, 'BD-106');
 });
+
+// Afternoon check Dec 29 (Bluehost x Brad BD-114): a brand thanking us for OUR signed contract got a contract_ack
+test('thanksForOurSigned: a thank-you for our signed contract is no contract to ack', async () => {
+  const { thanksForOurSigned } = await import('../lib/inbox.js');
+  assert.ok(thanksForOurSigned("Hi Brad's Team,\n\nThank you for sending over the signed contract.\n\nCould you please let us know when you will be able to share the script\nbased on the brief for our review?"));
+  assert.ok(thanksForOurSigned('We have received the signed agreement, thanks!'));
+  assert.ok(!thanksForOurSigned('Thank you for sending over the signed contract. Attached is the countersigned copy for your records.'));
+  assert.ok(!thanksForOurSigned('Please find the contract attached for signing.'));
+});
