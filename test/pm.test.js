@@ -5309,3 +5309,12 @@ test('duplicatesToSettle: any Repeat campaign note, or an own Stripe invoice, ke
   assert.equal(duplicatesToSettle([keeper, { ...dec, notes: '' }]).length, 0);
   assert.equal(duplicatesToSettle([keeper, { ...dec, notes: '', stripe: '' }]).length, 1);
 });
+
+// Afternoon check Dec 29 (Luma AI x Lindsay): a reply claimed we checked Wise and the payment landed
+test('claimsSetupDone: a payment claimed as checked or arrived is a done-claim nobody made', async () => {
+  const { claimsSetupDone } = await import('../lib/outbox.js');
+  assert.ok(claimsSetupDone("Thanks for sharing the update and the screenshot. We've checked our Wise account and confirm that the payment has landed safely."));
+  assert.ok(claimsSetupDone('We have received the payment, thank you!'));
+  assert.ok(!claimsSetupDone("Thanks for the screenshot. We'll let you know once the payment shows on our side."));
+  assert.ok(!claimsSetupDone('Could you confirm once the payment has been sent?'));
+});
