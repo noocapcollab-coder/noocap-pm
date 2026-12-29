@@ -5299,3 +5299,13 @@ test('thanksForOurSigned: a thank-you for our signed contract is no contract to 
   assert.ok(!thanksForOurSigned('Thank you for sending over the signed contract. Attached is the countersigned copy for your records.'));
   assert.ok(!thanksForOurSigned('Please find the contract attached for signing.'));
 });
+
+// Afternoon check Dec 29 (Luma AI x Lindsay BD-106): the sweep re-paused a repeat-campaign deal with its own invoice
+test('duplicatesToSettle: any Repeat campaign note, or an own Stripe invoice, keeps a thread deal live', async () => {
+  const { duplicatesToSettle } = await import('../lib/dupedeals.js');
+  const keeper = { id: 'a', num: 92, brand: 'Luma AI', creator: 'Lindsay', stage: 'Invoiced', threadId: 't1', notes: '', stripe: 'final | in_AAA | sent | 1200' };
+  const dec = { id: 'b', num: 106, brand: 'Luma AI', creator: 'Lindsay', stage: 'Invoiced', threadId: 't1', notes: 'Repeat campaign: the December Luma campaign on the same thread as BD-92.', stripe: 'final | in_BBB | sent | 1200' };
+  assert.equal(duplicatesToSettle([keeper, dec]).length, 0);
+  assert.equal(duplicatesToSettle([keeper, { ...dec, notes: '' }]).length, 0);
+  assert.equal(duplicatesToSettle([keeper, { ...dec, notes: '', stripe: '' }]).length, 1);
+});
