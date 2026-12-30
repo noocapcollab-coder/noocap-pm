@@ -5366,3 +5366,20 @@ test('a brand asking whether the approved video is live is a posting chase, not 
 test('an approval that says publish ASAP stays an approval (rule 130 guard, Dec 30)', () => {
   assert.equal(publishChaseOnlyDec30('Approved! Please publish it as soon as possible.'), false);
 });
+
+import { namePaymentInThanks as namePaymentInThanksDec30 } from '../lib/replytemplates.js';
+import { repeatsEarlier as repeatsEarlierDec30 } from '../lib/repeatguard.js';
+test('the payment thank-you names the payment, so a second payment in one thread is never a word-for-word repeat (Dreamina x Chris BD-70, Dec 30, rule 101)', () => {
+  const tpl = "Hi there,\n\nThank you, we've received the payment. It's been great working with you, and we'd love to do more together.\n\nBest,\nChris's Team";
+  const out = namePaymentInThanksDec30(tpl, { invoiceAmount: 1500, invoiceNumber: 'INV-016' });
+  assert.match(out, /received the payment of \$1,500 for INV-016\./);
+  assert.notEqual(out, tpl);
+  // no amount or number on the deal: unchanged, never a placeholder
+  assert.equal(namePaymentInThanksDec30(tpl, {}), tpl);
+  // never named twice
+  assert.equal(namePaymentInThanksDec30(out, { invoiceAmount: 1500, invoiceNumber: 'INV-016' }), out);
+  // the earlier thanks in the thread no longer matches the new one
+  const transcript = "📨 2026-11-28 · us (NOOCAP) · Re: Paid Collaboration with Dreamina<br />Hi there,<br /><br />Thank you, we've received the payment. It's been great working with you, and we'd love to do more together.<br /><br />Best,<br />Chris's Team";
+  assert.ok(repeatsEarlierDec30(tpl.replace(/\n/g, '<br />'), transcript));
+  assert.ok(!repeatsEarlierDec30(out.replace(/\n/g, '<br />'), transcript));
+});
