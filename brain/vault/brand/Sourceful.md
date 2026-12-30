@@ -10,20 +10,21 @@ WHO: Sourceful, comes to us directly.
 CONTACTS:
 Rich, rich@sourceful.com, brand
 Kate, partnerships@sourceful.com, Partnerships
-collab@buildroom.ai, Duncan's team (must be copied)
-Duncan's Team, signs off as Duncan's Team
+Duncan's team, collab@buildroom.ai, agency
 
 DEALS:
-Sourceful x Duncan: deliverables and rate not confirmed in emails, stage Invoiced, invoice sent 2026-10-11/12
+Sourceful x Duncan: deliverables, rate, and usage rights not confirmed, stage Invoiced, invoiced October 11/12, 2026.
 
 HOW THEY WORK:
-Script approval process: we send script, brand reviews and approves. Payment via Stripe agreed.
+We sent script on October 3, 2026.
+Brand approved script on October 6, 2026.
+Payment via Stripe agreed.
 
 WATCH OUT:
-None noted.
+These emails never reached the PM.
 
 OPEN NOW:
-Invoice sent on October 11/12 remains unpaid and the brand has not responded to payment follow-ups. Waiting on brand: payment of the invoice.
+Invoice remains unpaid and the brand has not responded to payment follow-ups. Waiting on brand: payment of the invoice.
 
 
 ## Links

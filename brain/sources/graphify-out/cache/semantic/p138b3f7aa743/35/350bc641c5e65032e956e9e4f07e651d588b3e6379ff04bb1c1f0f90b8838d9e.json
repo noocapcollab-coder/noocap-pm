@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_cohesive", "label": "Cohesive", "file_type": "document", "source_file": "brands/cohesive.md", "_origin": "semantic"}], "edges": [{"source": "brands_cohesive", "target": "creators_lindsay", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/cohesive.md", "_origin": "semantic"}], "hyperedges": []}

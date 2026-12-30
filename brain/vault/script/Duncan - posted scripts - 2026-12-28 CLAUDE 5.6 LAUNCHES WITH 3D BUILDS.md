@@ -12,6 +12,7 @@ So here's the deal, the biggest one is Claude 3D Builds, where you describe a re
     CTA:
 Drop "builds" in the comments and I'll send you the prompts I'm running first.
     CAPTION CHECK (Claude, Dec 28): Hook 1 says Claude 5.6 beats Fable 5.2 and GPT 6.3 Astra head to head. I could confirm it's ahead of GPT-6.3 Astra on the Artificial Analysis index but not the Fable 5.2 comparison, so the copy leaves benchmarks out. The doubled usage applies to Pro, Max, Ultra, Team and seat-based Enterprise accounts created before Dec 21, so the copy says "on eligible plans". Please check the hook.
+    AUTO-POST HELD (Dec 29, 5:45 PM IST): not posted to TikTok or YouTube because the CAPTION CHECK note flags an unverified Fable 5.2 comparison in Hook 1, which is the hook selected (Hook A). Set TikTok/YouTube Status back to "To post"
 
 ## Links
 - [[Duncan]]

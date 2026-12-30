@@ -3,7 +3,7 @@ type: brand
 ---
 # Pine AI
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
 WHO: Pine AI is the product. They come to us directly.
 
@@ -19,5 +19,4 @@ OPEN NOW: Shreya is revising the script per Pine AI requested changes (reorder f
 
 
 ## Links
-- [[Chris]]
 - [[Lindsay]]

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_cubrik", "label": "Cubrik", "file_type": "document", "source_file": "brands/cubrik.md", "_origin": "semantic"}], "edges": [{"source": "brands_cubrik", "target": "creators_lindsay", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/cubrik.md", "_origin": "semantic"}], "hyperedges": []}

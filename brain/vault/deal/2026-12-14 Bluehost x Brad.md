@@ -1,17 +1,18 @@
 ---
 type: deal
 ---
-Stage: Price Agreed
-Last brand reply 2026-12-24, our last reply none.
-AGREED: rate not known yet, deliverables not known yet, usage rights not known yet, payment terms not known yet, dates not known yet.
+Stage: Brief Received
+Last brand reply 2026-12-29, our last reply 2026-12-29.
+AGREED: Rate, deliverables, usage rights, payment terms, and dates are not specified in the current deal fields or correspondence.
 
 HISTORY:
-(no log entries)
+2026-12-29 us: Sent signed contract and requested brief.
+2026-12-29 brand: Acknowledged contract and requested script timeline.
 
-BILLING: not yet.
+BILLING: Not yet.
 
 OPEN NOW:
-We owe: reply to the brand yourself regarding the new Bluehost deal from Brad's team.
+We owe: Confirm the script delivery timeline to the brand.
 
 ## Links
 - [[Bluehost]]

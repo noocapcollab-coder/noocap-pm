@@ -2,13 +2,13 @@
 type: deal
 ---
 Stage: Price Agreed
-Last brand reply 2026-12-21, our last reply 2026-12-22.
+Last brand reply 2026-12-30, our last reply 2026-12-22.
 AGREED:
-Rate: not yet agreed
-Deliverables: three pieces going out the third week of January
+Rate: not yet agreed (brand proposed [amount]per month for three months)
+Deliverables: not yet agreed (brand proposed long-form video, short-form video and community post each month for three months)
 Usage rights: not yet agreed
 Payment terms: not yet agreed
-Agreed dates: third week of January for publishing
+Agreed dates: none currently agreed (brand noted to release the previously discussed third week of January)
 
 HISTORY:
 2026-12-18 brand: noted the third week of January and three pieces going out that week, and stated they are confirming the January lineup with HighLevel and will send the agreement once approved
@@ -16,13 +16,14 @@ HISTORY:
 2026-12-21 us: replied with the YouTube Studio screenshot and noted that exact results cannot be shared for confidentiality
 2026-12-22 brand: stated the screenshot did not come through and asked to send it again either attached or pasted
 2026-12-22 us: sent the YouTube Studio audience analytics screenshot again with top countries and age demographics
+2026-12-30 brand: proposed a three-month partnership starting in February at [amount]per month for a monthly long-form video, short-form video and community post, using an affiliate link for 40% recurring commission, and asked if we want to proceed on these terms
 
 BILLING:
 Billing details: not yet
 Invoice status: not yet
 
 OPEN NOW:
-Waiting on brand: review the re-sent screenshot and follow up with the agreement or next steps
+We owe: a response to the brand's new three-month partnership proposal
 
 ## Links
 - [[HighLevel]]

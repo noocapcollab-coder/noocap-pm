@@ -196,7 +196,7 @@ Seen 2 time(s). Source: System check.
 When: A brand whose deal is posted, invoiced or paid invites the creator to a new campaign in the same thread, even inside an email about payment and without asking for a rate
 Do: Open a deal of its own at Inbound (same thread, Needs Check), ask Harsh on WhatsApp whether the creator joins, and keep the payment news on the old deal
 Never: Fold the invite into the finished deal's memory or Next Action, treat it as a brief on the old deal, or pause the new campaign's deal as a duplicate of the old one because they share a thread
-Seen 7 time(s). Source: System check.
+Seen 8 time(s). Source: System check.
 ## A rate ask on a finished deal is a new inquiry
 When: A brand whose deal is already Posted, Invoiced or Paid writes in the same thread asking for our rate for something new (another video, an event, a session).
 Do: Open a separate deal at Inbound for the new ask with the thread's IDs, and put the rate question to Harsh. Leave the finished deal's memory and stage as they were.

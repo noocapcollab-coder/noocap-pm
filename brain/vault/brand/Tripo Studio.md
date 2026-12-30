@@ -3,8 +3,7 @@ type: brand
 ---
 # Tripo Studio
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Lindsay]].
 
 ## Links
-- [[Chris]]
 - [[Lindsay]]

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_aimint", "label": "Aimint", "file_type": "document", "source_file": "brands/aimint.md"}], "edges": [{"source": "brands_aimint", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/aimint.md"}], "hyperedges": []}

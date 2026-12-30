@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_vidix", "label": "Vidix", "file_type": "document", "source_file": "brands/vidix.md"}], "edges": [{"source": "brands_vidix", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/vidix.md"}], "hyperedges": []}

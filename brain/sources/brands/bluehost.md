@@ -3,33 +3,38 @@
 Brand. Works with creators: [[Brad]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: Bluehost is a web hosting company. They engage our creators through the agency Creator.co.
+WHO: Bluehost is a web hosting provider. They work with creators through the agency Creator.co.
 
-CONTACTS: Smahi Grover (smahi@creator.co) is the Campaign Specialist at Creator.co handling the campaign. Copy collab@chriscordero.net on Chris's emails. Rohan Muradia (rohanmuradia@creatortube.in) and Javed (javed@creatortube.co) are contacts for Brad.
+CONTACTS: 
+Rohan Muradia (rohanmuradia@creatortube.in) for Brad deals; CC javed@creatortube.co.
+Smahi Grover (smahi@creator.co) for Chris deals; CC collab@chriscordero.net.
 
 DEALS:
-Bluehost x Brad: rate and deliverables pending. Stage: Price Agreed.
-Bluehost 2 x Chris: 1 Instagram Reel (under 60s) featuring one Bluehost AI product. Rate: [amount] (5% Creator.co fee applies). Stage: Price Agreed. Timeline: draft within 7 days of product access, publish within 3 days of approval, live by Dec 31, 2026.
+Bluehost x Brad: 1 video, rate/currency/deliverables TBD, stage Brief Received, active as of Dec 2026.
+Bluehost 2 x Chris: 1 Instagram Reel (under 60s), [amount]USD, stage Price Agreed, timeline pending onboarding via Creator.co.
 
-HOW THEY WORK: Creator.co platform is mandatory for onboarding, contracts, and payment. For Chris, Bluehost requires an opt-in via a platform link to trigger the official offer. Deliverables follow a brief PDF and include Bluehost review with up to 2 revisions.
+HOW THEY WORK: 
+For Chris, the process is managed via the Creator.co portal. Creators must opt in through a campaign link provided by the brand to receive the formal offer and contract. A 5% processing fee is deducted from the agreed rate by the platform. Once onboarded, the timeline is: draft due within 7 days of product access, publication within 3 days of final approval. Bluehost allows up to 2 rounds of revisions.
 
-WATCH OUT: Dashboard registration often fails for our creators due to strict platform eligibility requirements. When this happens, the brand must send a bypass link.
+WATCH OUT: 
+Email correspondence can sometimes be filtered into junk folders. Avoid relying on manual thread IDs if they do not match the platform’s system, as this leads to delivery failures and broken threads. Ensure all correspondence regarding onboarding is linked to the active campaign thread to avoid delays.
 
 OPEN NOW:
-We owe: Confirm with Chris if he received the resent bypass link from Smahi Grover and verify if he can successfully opt in.
-We owe: Reply to Rohan Muradia regarding the new Bluehost deal for Brad.
+Bluehost x Brad: We owe the brand a timeline for script delivery.
+Bluehost 2 x Chris: We must confirm if Chris has received the resent bypass link from Smahi and successfully completed the opt-in process on Creator.co.
 
-## Deal with [[Brad]] (Price Agreed, opened 2026-12-14)
-Last brand reply 2026-12-24, our last reply none.
-AGREED: rate not known yet, deliverables not known yet, usage rights not known yet, payment terms not known yet, dates not known yet.
+## Deal with [[Brad]] (Brief Received, opened 2026-12-14)
+Last brand reply 2026-12-29, our last reply 2026-12-29.
+AGREED: Rate, deliverables, usage rights, payment terms, and dates are not specified in the current deal fields or correspondence.
 
 HISTORY:
-(no log entries)
+2026-12-29 us: Sent signed contract and requested brief.
+2026-12-29 brand: Acknowledged contract and requested script timeline.
 
-BILLING: not yet.
+BILLING: Not yet.
 
 OPEN NOW:
-We owe: reply to the brand yourself regarding the new Bluehost deal from Brad's team.
+We owe: Confirm the script delivery timeline to the brand.
 
 ## Deal with [[Chris]] (Price Agreed, opened 2026-10-30)
 Last brand reply 2026-12-14, our last reply 2026-12-14.

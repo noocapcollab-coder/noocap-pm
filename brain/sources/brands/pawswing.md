@@ -3,17 +3,7 @@
 Brand. Works with creators: [[Lindsay]].
 
 ## Inbound leads
-- Deliverables: 1 TikTok video, 1 Instagram Reel, 1 YouTube Short, plus cross-post bundle rates · Contact Name: Owen · Next Step: New brand: management to reply with pricing · Platforms: TikTok, Instagram, YouTube Shorts · Last Brand Email: 2026-12-27 · Thread Text: From: Owen <owen@bestsheep.top>
-Date: 2026-12-27
+- Deliverables: 1 long-form video (6-10 minutes) · Contact Name: Owen · Next Step: New brand: management to reply with pricing · Platforms: YouTube · Last Our Email: 2026-12-29 · Last Brand Email: 2026-12-30 · Thread Text: From: Owen <owen@bestsheep.top>
+Date: 2026-12-30
 
-Hi AutomateAIConsulting,
-
-I’m Owen from XTIDE, a creator marketing agency. Loved your content!
-
-We’re partnering with PawSwing, a pet tech brand, and want to do a paid collab.
-
-Could you share separate rates for: 1 TikTok video, 1 Instagram Reel, 1 YouTube Short, plus cross-post bundle rates? Also, how does your kitty react to vet visits?
-
-Looking forward to your reply,
-Owen
-XTIDE Creator Partnerships · Thread Subject: Quick collab question AutomateAIConsulting · Status: New offer · Creator: Lindsay · Type: Paid offer · Brand Email: owen@bestsheep.top
+Hi, would you be willing to collaborate with us on one 6-10 minute long-form video at the rate of [amount]? Let me know your thoughts on this proposal. · Thread Subject: Quick collab question AutomateAIConsulting · Status: Negotiating · Creator: Lindsay · Type: Paid offer · Brand Email: owen@bestsheep.top

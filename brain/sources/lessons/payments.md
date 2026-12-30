@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Payment proof on a repeat-campaign thread pays the invoice it names
+When: One brand thread carries two campaigns with an open invoice each, and the brand sends proof of a payment ("your November campaign payment of [amount]has been sent")
+Do: Record the payment on the deal whose invoice the email names (by month, invoice number or amount), and when it names none, on the oldest open invoice; the other deal stays Invoiced and keeps its own due date
+Never: Never mark the newer campaign's deal Paid from a payment the brand says is for the older one, and never pause a repeat campaign's deal as a duplicate while it holds its own open invoice
+Seen 1 time(s). Source: System check.
 ## Never chase an invoice that Stripe shows as paid, and read every email with the brand first
 When: Before writing or sending any payment reminder, above all when one brand has two bookings on the same email thread
 Do: Check the invoice in Stripe, then read the emails filed on all of that brand's deals for the creator. If our side already said the money arrived, or took the last reminder back, hold it for Harsh.
@@ -121,7 +126,7 @@ Seen 2 time(s). Source: System check.
 When: Writing any payment chase on a deal billed in parts (one invoice per video or per payment), or after the brand sent proof that it paid
 Do: Chase only the invoice part that was actually sent and is still open, with that part's number and amount. If the brand sent payment proof after the invoice, nothing is chased: tell Harsh the money is in so he can mark it paid in Stripe
 Never: Never chase the deal's full rate or a Stripe draft that was never sent, never ask for money for a video that is not made or invoiced yet, and never chase an invoice the brand already showed proof of paying
-Seen 1 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## An email the PM sends on its own never skips a Needs you hold
 When: Any new code path that sends a brand email by itself (auto-send of invoices, cuts, scripts, chases)
 Do: Send through autoSend (lib/outbox.js), which holds a draft whose Why starts with Needs you and runs autoHoldReason; keep approveAndSend for Harsh's own Send tap
@@ -331,7 +336,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A payment chase is due but the brand's latest email to us is a question we have not answered
 Do: Put the answer (the live link, the info they asked for) in the same payment reminder
 Never: Hold, skip or reject a payment chase because the brand's question is still open (Harsh, Nov 23: 'send reminders no matter what')
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## Chase where the brand told us to chase
 When: Writing a payment chase or reminder on a deal where the brand said how invoices or reminders must be sent (which thread, which finance address, which portal)
 Do: Read the thread for the brand's own instructions first and follow them: reply in the thread the invoice went out in and copy the finance address they named. If the deal's Thread ID points at the old collab thread, switch it to the invoice thread before drafting.

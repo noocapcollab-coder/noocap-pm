@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_servicelynxpro", "label": "Service Lynx PRO", "file_type": "document", "source_file": "brands/servicelynxpro.md"}], "edges": [{"source": "brands_servicelynxpro", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/servicelynxpro.md"}], "hyperedges": []}

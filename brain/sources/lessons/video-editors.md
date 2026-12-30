@@ -2,6 +2,26 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand asking whether the approved video is live yet is a posting chase, not video feedback
+When: The video is already approved (row To Post or Posted) and the brand writes again only to ask if it is published yet or to publish it soon
+Do: Read it as brand_reply: leave the row, its Brand Feedback and Revisions as they are, and ask Harsh once for the live link and any ad code the approval asked for, with the brand's deadline
+Never: Never call it video_feedback, never touch the tracker row or ping the editor with CHANGES, and never tell the brand it is live without the real post link
+Seen 2 time(s). Source: System check.
+## When a brand asks for more platforms, they go on the deal, and one video's notes never move another video's card
+When: A brand emails change notes for one video, or asks us to post a video on another platform
+Do: Move only the card of the video the notes are about. Add the platforms the brand asked for to the deal's Platforms so Post On follows on every card, and tell Harsh.
+Never: Never move a live video's card back to 8- Changes because of notes on another video, and never leave a platform ask as a card note only.
+Seen 1 time(s). Source: Harsh correction.
+## A brand chasing the revised cut has sent no new notes
+When: The brand already sent change notes on a cut and now writes only to hurry us ("please send the revised version as soon as possible", "if the deadline is missed the collaboration will be cancelled")
+Do: Leave the tracker row's Brand Feedback and Revisions as they were so the editor keeps the real notes, tell Harsh once that the brand is waiting with its deadline, and let him give the delivery time
+Never: Never read a chase as video_feedback, never overwrite the brand's earlier notes with it, never bump Revisions or send the editor a CHANGES REQUESTED alert whose 'What to fix' is only the chase
+Seen 1 time(s). Source: System check.
+## The Approval Note never carries money: invoice, billing and amount lines stay off the editor's APPROVED alert
+When: A brand approves a cut and in the same email asks for the invoice, gives a billing entity or names an amount
+Do: Put only the publishing steps in the Approval Note (post date or window, caption, code, link, which version, what to send back after posting); the invoice and billing details stay on the deal
+Never: Write an invoice, billing name, amount, rate or payment line into the Approval Note, which is posted to the editor on Discord
+Seen 1 time(s). Source: System check.
 ## An editor ping that dies on a Notion rate limit leaves the editor without the video
 When: The n8n editor ping (NOOCAP Pipeline Editor Ping Version 2) runs while Notion is rate limiting the workspace
 Do: Every Notion node in the editor ping retries 5 times 5 s apart. After any failed run, check whether the Discord ping went out and whether the EDIT TRACKER row exists, and repair the missing half only (a row with the thread already opened, or a fresh ping when nothing went out).

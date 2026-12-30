@@ -2,19 +2,25 @@
 
 What brands asked us to change after seeing a cut. Read before editing the next video for the same brand.
 
-## 2026-12-28 CapCut × Chris (3)
-Brand: [[CapCut]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
-Hi, here are our revised comments. Please make the changes and send the updated version back as soon as possible.
-- *39–48s:* The B-roll should be integrated with the previous on-camera footage. It should not only show B-roll.
-- *49–54s:* Please re-record this section. Do not open CapCut PC for the recording. Instead, open CapCut within the chat conversation, for example:
-[screenshot 1]
+## 2026-12-29 CapCut × Chris (3)
+Brand: [[CapCut]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 2.
+Hi, your video has passed review. Please publish it as soon as possible and send me the 60‑day adcode after posting.
+A gentle reminder: try not to post any new videos within one day after publishing this one, so this video can get the best reach.
+*Final check before you post*
+CTA requirements
+Please mention that viewers can get the* full **workflow** and creator resource pack *by commenting *“CapCut”* to receive your one link.
+For Example:
+- Comment “CapCut” if you want the full workflow. Plus, you can find an extra creator resource pack on the link to help you get started!
+The link :
+https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt?utm_medium=social&utm_source=instagram&utm_campaign=thechriscordero20261230web&utm_content=chatgpt
+Must do
+- *Must Hashtag*：*#CapCutDidThat #CapCutWeb #ChatGPT #ChatGPT_Partner*
+- Suggested Hashtag:#AIContentCreation #AIVideoEditing #AIVideo
+#CreatorTools
+- Use *CapCut* consistently in *captions, on-screen text, and titles,* with *both **Cs** capitalised**.*
 Mia Brown | BD
 GrowMaxValue Agency
 📧mia.brown@growmaxvalue.com
-
-## 2026-12-28 Renoise × Chris
-Brand: [[Renoise]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.
-Replace the website visual at 0:38 with the current red banner (matching the one at 0:14) at https://renoise.ai
 
 ## 2026-12-28 Runway AI × Chris #2
 Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 1.
@@ -26,6 +32,10 @@ One more thing on Video 1: I can see it on Instagram, but not on TikTok yet. Cou
 Thank you for always being so lovely to work with. Your videos make complicated things look easy, and we are so happy to have you back for a second campaign!
 Kindly,
 Natalie
+
+## 2026-12-28 Renoise × Chris
+Brand: [[Renoise]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 3.
+Replace the website visual at 0:38 with the current red banner (matching the one at 0:14) at https://renoise.ai
 
 ## 2026-12-23 Runway AI × Chris
 Brand: [[Runway AI]]. Creator: [[Chris]]. Editor: PRATEEK. Revisions: 0.

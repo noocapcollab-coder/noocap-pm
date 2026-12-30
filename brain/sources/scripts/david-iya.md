@@ -116,35 +116,3 @@ So there are five free GitHub repos blowing up right now that make it really har
 
 ### TikTok auto-post failed (19 Dec 2026, 11:40 PM IST, Hook A)
     Zernio refused the post because David's TikTok account (davidiya.co) is disconnected and its access token is no longer valid. The video (TikTok H1.mp4) and COVER.jpg were both fine. Reconnect the account in Zernio, then set TikTok Status back to "To post" to retry.
-
-## 2026-12-09 STEAL MY [amount]/M CONTENT SYSTEM
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1 (cold open):
-    Steal my [amount]/month content agent setup in Claude Code, where eight agents handle everything from finding the topic to posting the reel.
-    On-screen text: Steal my [amount]/month content agent
-    Hook 2 (cold open):
-    Everyone is posting Claude Code prompts while I've got eight agents running a content setup that brings in like [amount] a month, and you can steal the whole thing.
-    On-screen text: 8 agents. My whole content pipeline.
-    Body:
-    It starts in the morning, where the research agent goes through recent reels from like ten creators in your niche and saves the ones that did way above their usual numbers, along with how each one opens, and then the strategy agent picks a topic you haven't covered yet. The script agent drafts it on top of an opening that's already proven itself, and a checker agent sends back any claim it can't back up, so by the time the video agent gets it, it records the whole thing with an AI clone of you, cuts it and sends it to your phone for a yes. Then once you tap approve, the posting agent puts it out when your audience is usually online and a comment agent handles the replies. A few days later the analytics agent reads the numbers and keeps one lesson, so the next video typically starts a little smarter.
-    CTA:
-    So comment "AGENT" and I'll get you every agent in the build plus the prompts, and the connector that does most of the work for you.
-
-LEAD MAGNET
-FOR LEAD MAGNET SHARE THE LINK OF SELFSCALE AND AS A FREE ALTERNATIVE SHARE THE PROMPTS AS WELL
-
-## 2026-12-09 FREE ALTERNATIVE REPOS
-Type: PERSONAL. Creator: [[David Iya]].
-Hook 1:
-    Seven GitHub repos that can save you around [amount]a year in subscriptions, and you can run most of them yourself for free.
-    Hook 2:
-    Everyone's posting GitHub repos, but these seven actually save you around [amount]a year in subscriptions, and most of them are free to run.
-    Body:
-    First up is Twenty, which is open source Salesforce, so you get a full CRM for your clients and deals without the [amount]-per-user monthly bill.
-    Documenso is open source DocuSign, and it lets you send contracts and collect signatures from your own server.
-    Listmonk is open source Mailchimp, so you send your newsletter through your own setup and pay cents per thousand emails instead of a monthly plan.
-    Postiz replaces Buffer and schedules posts across all your accounts, while OpenCut replaces CapCut Pro so you can edit right in your browser with no watermark.
-    VoiceStudio is open source ElevenLabs, and it clones your voice in 646 languages right on your machine.
-    And the best one is Open Generative AI, which gives you about 200 image and video models in one studio, so you pay per generation instead of a Higgsfield subscription.
-    CTA:
-    So comment "7" and I'll send you all seven links.

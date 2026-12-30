@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A brand thanking us for the contract we signed has sent no contract
+When: Our side sent the signed contract and the brand writes back thanking us for it, often asking what comes next (when the script is due)
+Do: Treat it as a brand reply: answer only its real ask, and when it asks WHEN the script or cut comes, that date is Harsh's to give, so ask him once
+Never: Draft the contract_ack 'thanks for sending the contract, we'll review and sign it', open a CONTRACTS row or send Harsh a sign-it card for our own signed copy
+Seen 1 time(s). Source: System check.
+## An approval with fixes still to make, and a question about dates, never gets a plain 'thanks for approving, we'll post it'
+When: The brand approves a video but lists small additions the editor must still make, names when it wants the final cut and the post, and asks whether those dates work
+Do: Send the fixes and the dates to the editor, put the publishing steps in the Approval Note, and hold a reply for Harsh that answers the dates question (his call), naming the final cut and the post
+Never: Never send or draft 'Thanks for approving the video! We'll get it posted' when fixes are still owed or the brand asked whether its dates work, and never write nothing at all when the brand asked a question
+Seen 2 time(s). Source: System check.
+## An approval that asks for the link, ad code and invoice after posting gets one short thank-you, never a billing ask or an assets email
+When: The brand approves the video, gives its billing entity and asks for the live link, ad code and invoice once it is published
+Do: Send one thank-you saying we have the posting details and will send the link, ad code and invoice billed to their named company once live, then raise the invoice when the post is up
+Never: Ask for billing details the brand just gave, or send thumbnail, title or caption files it never asked for
+Seen 1 time(s). Source: System check.
 ## Detail repost dates, billing entity, and pending items in link emails
 When: Sending a posted-links email that accompanies an invoice after a video is reposted or revised
 Do: In a repost or revised delivery email, specify the dates each platform was posted or reposted, name the billing entity when details were provided, and mention any items still to come (like ad codes or remaining platform links) in the email body.
@@ -116,7 +131,7 @@ Seen 1 time(s). Source: System check.
 When: The brand's newest email only tells us an update, its review, its feedback, a new brief or the payment is coming, or only that the timing moved ("they have a meeting tomorrow so I will have an update for you then", "once our updates are done by December 29 I'll review everything and get back to you with any revisions", "the payment will be completed within this week", "the client has asked for everything to go live in January", "the brand plans to provide a new brief in late December") and asks nothing, sends nothing and gives no notes
 Do: Write nothing. Note what they said in Deal Memory, set Next Action to waiting on the brand until the time they named, and chase only once that time has passed
 Never: Never draft a reply that only thanks them and says we're ready or we'll wait, never send it to Harsh as a Needs-you reply, and never read a promise of future feedback as script or cut notes: no writer or editor ping, no card at 4.8 or 8, no 'passed your notes' ack
-Seen 6 time(s). Source: System check.
+Seen 7 time(s). Source: System check.
 ## An automated no-reply address is never the To
 When: The newest message in a deal's thread is an automated notice from a no-reply address ("this address cannot receive messages, write to community@...")
 Do: Send the next email To the deal's real brand contact and copy the address the notice names; take the no-reply address out of the deal's Thread CC
@@ -306,12 +321,12 @@ Seen 1 time(s). Source: System check.
 When: The brand says the cut or script is with their team, sends a thumbs-up, asks us to wait, or the same email lands again in the creator's inbox, and we already acknowledged since our last real email
 Do: Send the stage's fixed acknowledgement once; after that, a status update, emoji or 'please wait' needs no reply until the brand sends feedback or a question
 Never: Send the same 'we'll wait for the feedback' email twice in a thread, or draft a 'we are standing by' reply
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A reply never says something is already set up or done unless someone on our side said so
 When: A brand asks us to confirm a setup step (comment-DM automation, access, upload, the release file) before posting, or asks for changes to a post that is already live (title, pinned comment, tag)
 Do: Answer with what will be done, or hold the draft for Harsh to confirm the fact; facts come only from the thread, the card or Harsh's words
-Never: Write 'we have the DM automation set up', 'access is working', 'it's uploaded', or 'we've made those changes / the title now reads / we've added a pinned comment / we've tagged you' when nobody on our side said so
-Seen 4 time(s). Source: System check.
+Never: Write 'we have the DM automation set up', 'access is working', 'it's uploaded', 'we've made those changes / the title now reads / we've added a pinned comment / we've tagged you', or 'we've checked our account and the payment has landed' when nobody on our side said so
+Seen 5 time(s). Source: System check.
 ## An agreement the brand accepts by an email reply is never answered with 'we'll sign it'
 When: A brand attaches an agreement or rules and says a written reply such as "Agree with the Influencer Cooperation Rules" is enough and no signature is needed
 Do: File the agreement, send Harsh the file saying no signature is needed and that agreeing is his reply, and leave the written 'Agree' reply plus any account email to him
@@ -386,7 +401,7 @@ Seen 1 time(s). Source: Draft edit.
 When: Writing a second or later follow-up or payment chase on the same deal
 Do: Read our previous follow-ups in the thread and word the new one differently: name what we sent and when, and ask one clear question (approved, or changes?)
 Never: Never send a follow-up whose text matches our previous email word for word, and never add an offer to cancel the project, which is Harsh's call
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## A creator's loop-in always gets the take-over reply, even when it carries the brief
 When: The creator's team (their own domain, e.g. buildroom.ai) copies noocapcollab and hands the brand over, in any wording: 'loop in', 'in the loop', 'take things forward from here'
 Do: Open the deal with the brand's outside address as Brand Email, file the brief, and send the fixed take-over reply asking only for what's missing (contract)

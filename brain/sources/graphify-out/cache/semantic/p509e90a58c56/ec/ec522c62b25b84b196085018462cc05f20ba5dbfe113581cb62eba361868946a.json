@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_accio", "label": "Accio", "file_type": "document", "source_file": "brands/accio.md"}], "edges": [{"source": "brands_accio", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/accio.md"}], "hyperedges": []}
