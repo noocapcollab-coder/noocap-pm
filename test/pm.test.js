@@ -5348,3 +5348,21 @@ test('invoiceRevisionOwed: a PayPal invoice we owe on the brand\'s own steps hol
   assert.equal(invoiceRevisionOwed({ memory: 'OPEN NOW: Waiting on brand: payment of the PayPal invoice we sent.' }), false);
   assert.equal(invoiceRevisionOwed({ nextAction: 'Needs you: check the PayPal invoice landed' }), false);
 });
+
+import { publishChaseOnly as publishChaseOnlyDec30, applyTextGuards as applyTextGuardsDec30 } from '../lib/inbox.js';
+test('a brand asking whether the approved video is live is a posting chase, not video feedback (CapCut x Chris (3), Dec 30, rule 130)', () => {
+  const mia = 'Hi, have you published it yet?\n\nPlease publish it as soon as possible.\n\nMia Brown | BD\nGrowMaxValue Agency';
+  assert.equal(publishChaseOnlyDec30(mia), true);
+  const x = { event: 'video_feedback', from_role: 'brand', feedback: 'Please publish it as soon as possible.' };
+  applyTextGuardsDec30(x, { text: mia });
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(x.needs_reply, true);
+  // real notes on the cut stay video feedback
+  assert.equal(publishChaseOnlyDec30('Before you publish it, please replace the music at 0:12 and fix the logo.'), false);
+  const y = { event: 'video_feedback', from_role: 'brand', feedback: 'Replace the music at 0:12' };
+  applyTextGuardsDec30(y, { text: 'Please replace the music at 0:12, then publish it as soon as possible.' });
+  assert.equal(y.event, 'video_feedback');
+});
+test('an approval that says publish ASAP stays an approval (rule 130 guard, Dec 30)', () => {
+  assert.equal(publishChaseOnlyDec30('Approved! Please publish it as soon as possible.'), false);
+});
