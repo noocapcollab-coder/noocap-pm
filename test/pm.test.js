@@ -5327,3 +5327,24 @@ test('a brand only promising the payment asks Harsh for nothing (Dreamina x Chri
   assert.ok(!paymentPromiseOnly('We expect the payment to reach you soon. Could you share your PayPal email?'));
   assert.ok(!paymentPromiseOnly('The payment has been sent, please find the screenshot attached.'));
 });
+
+test('dayAfterBrandDueOwed: the day-after-due reminder skips the gap only once (Luma AI x Lindsay BD-92, Dec 29)', async () => {
+  const { dayAfterBrandDueOwed } = await import('../lib/heartbeat.js');
+  // the morning after the due date, nothing sent since: the first reminder goes
+  assert.ok(dayAfterBrandDueOwed('2026-12-28', '2026-12-17T05:44:00.000Z', '2026-12-29'));
+  // reminder 2 went at 02:15 UTC that morning: no second one the same day
+  assert.ok(!dayAfterBrandDueOwed('2026-12-28', '2026-12-29T02:15:00.000Z', '2026-12-29'));
+  // not the day after
+  assert.ok(!dayAfterBrandDueOwed('2026-12-28', null, '2026-12-28'));
+  assert.ok(!dayAfterBrandDueOwed('2026-12-28', null, '2026-12-31'));
+  assert.ok(!dayAfterBrandDueOwed(null, null, '2026-12-29'));
+});
+
+test('invoiceRevisionOwed: a PayPal invoice we owe on the brand\'s own steps holds the chase (Dreamina x Chris BD-77, Dec 29)', async () => {
+  const { invoiceRevisionOwed } = await import('../lib/heartbeat.js');
+  assert.equal(invoiceRevisionOwed({ memory: 'HISTORY:<br />2026-12-23 brand sent instructions for issuing a PayPal invoice.<br /><br />OPEN NOW: We owe: PayPal invoice per brand instructions and signed payment agreement.' }), true);
+  assert.equal(invoiceRevisionOwed({ nextAction: 'Waiting on us: PayPal invoice following their exact steps billed to finance@influxtalents.com and signed payment agreement' }), true);
+  // our PayPal details already sent, the brand owes the money: still chased
+  assert.equal(invoiceRevisionOwed({ memory: 'OPEN NOW: Waiting on brand: payment of the PayPal invoice we sent.' }), false);
+  assert.equal(invoiceRevisionOwed({ nextAction: 'Needs you: check the PayPal invoice landed' }), false);
+});
