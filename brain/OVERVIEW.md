@@ -1,4 +1,4 @@
-# NOOCAP second brain (rebuilt 27 Dec 2026)
+# NOOCAP second brain (rebuilt 30 Dec 2026)
 
 The agency's knowledge in one place, rebuilt every night. **No money is stored in it** (amounts are replaced with [amount]); live stages, rates and payments stay in the PM's tools and the revenue dashboard.
 
@@ -8,8 +8,8 @@ The agency's knowledge in one place, rebuilt every night. **No money is stored i
 - PM on WhatsApp / HQ chat: the `search_brain` tool answers "how do we…", brand history, creator styles, SOPs, rules and lessons
 
 ## What is in it
-Size on 27 Dec 2026: 803 pages on the team page, 2,707 Obsidian notes in vault/, and a graph of 1,039 nodes and 1,033 edges in 199 communities (14 large, the rest thin).
-- brands/: one page per brand (731): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
+Size on 30 Dec 2026: 804 pages on the team page, 2,720 Obsidian notes in vault/, and a graph of 937 nodes and 1,032 edges in 104 communities (16 large, the rest thin).
+- brands/: one page per brand (732): brand wiki compiled from every email (who, contacts, how they work, watch outs, open items), each deal's running memory, inbound leads
 - creators/: each creator and the brands they worked with
 - editing/: house style, graphics, and Chris, Lindsay, Nicole, Valeri style files and playbooks (motion-studio)
 - rules/ and lessons/: PM memory (what Harsh and Pratham taught it) and the PM's lessons from mistakes
@@ -36,7 +36,7 @@ Size on 27 Dec 2026: 803 pages on the team page, 2,707 Obsidian notes in vault/,
 - **Flova Brand Variations** — brands_flova [INFERRED 0.90]
 - **Fotor Brand Variations** — brands_fotor, brands_fotoragent [INFERRED 0.90]
 
-## Communities (snapshot from 13 Nov; the 27 Dec graph has 199, 14 of them large, see graphify-out/GRAPH_REPORT.md)
+## Communities (snapshot from 13 Nov; the 30 Dec graph has 104, 16 of them large, see graphify-out/GRAPH_REPORT.md)
 
 ### Community 0 - "Chris brand deals"
 Cohesion: 0.01
