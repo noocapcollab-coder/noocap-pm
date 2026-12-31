@@ -2145,6 +2145,8 @@
       if (r.status === 401) { rvLoading = false; return needPassword(); }
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || 'Could not load revenue');
+      // Deals from before NOOCAP's start date with a creator (Brad, before January 2027) are not ours: not listed, not counted
+      j.videos = j.videos.filter((v) => !v.notOurs);
       rv = j; renderRevenue();
     } catch (e) { $('rvErr').textContent = e.message; if (!rv) $('rvBody').innerHTML = '<div class="empty">Revenue could not load. Hit refresh to try again.</div>'; }
     rvLoading = false;

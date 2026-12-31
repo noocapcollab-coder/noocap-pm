@@ -14,8 +14,9 @@ test('older Brad deals carry no cut, even when the money lands in January', () =
   assert.equal(cutPctFor(brad, { label: 'DECEMBER 2026', dates: ['2027-01-02'] }), 0);
   assert.equal(cutPctFor(brad, { dates: ['', '2026-12-17', '2027-01-15'] }), 0);
 });
-test('a deal with no date yet is still to come, so the cut applies', () => {
-  assert.equal(cutPctFor(brad, { label: '', dates: ['', null] }), 25);
+test('a deal with no date is not counted until it has one', () => {
+  assert.equal(cutPctFor(brad, { label: '', dates: ['', null] }), 0);
+  assert.equal(cutPctFor(cutRule({ 'Cut Percent': 20 }), { dates: [] }), 20);
 });
 test('creators with no start date are unchanged, no row means no cut', () => {
   const duncan = cutRule({ 'Cut Percent': 20 });
