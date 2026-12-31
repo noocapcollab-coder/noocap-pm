@@ -5409,3 +5409,14 @@ test('a brand saying its own bank transfer of our invoice takes two days is not 
   assert.equal(asksOtherPaymentDec31('We can only pay by bank transfer. Could you send your bank details?'), 'Bank transfer');
   assert.equal(asksOtherPaymentDec31('Please share your PayPal so we can pay.'), 'PayPal');
 });
+
+import { readerTrace as readerTraceDec31 } from '../lib/testbank.js';
+import * as inboxDec31n from '../lib/inbox.js';
+test('a failing Reader case notes what the reader said and what the posting-chase guard saw (system check Dec 31 night, capcut-chris-published-yet-dec30)', () => {
+  const email = { from: 'Mia Brown <mia.brown@growmaxvalue.com>', text: 'Hi, have you published it yet?\n\nPlease publish it as soon as possible.\n\nMia Brown | BD\nGrowMaxValue Agency' };
+  const note = readerTraceDec31({ event: 'video_feedback', from_role: 'creator' }, { event: 'video_feedback', from_role: 'brand' }, email, inboxDec31n);
+  assert.match(note, /reader said video_feedback from creator/);
+  assert.match(note, /guards saw side brand/);
+  assert.match(note, /posting chase true/);
+  assert.match(note, /growmaxvalue\.com/);
+});
