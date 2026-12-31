@@ -48,3 +48,8 @@ test('no double send, no send over a newer message, no unfilled price', async ()
 test('the same brand message is drafted once', async () => {
   assert.equal((await draftFor(async () => ({ ok: true, messages: M }), { id: 'r', threadId: 't', lastReplyId: 'b' })).skipped, 'already drafted');
 });
+test('a fixed price is held, not countered at the same number (David, $800)', () => {
+  const F = { list: 800, pref: 800, floor: 800 };
+  assert.equal(decideReply(x({ intent: 'asks_rate' }), F).price, 800);
+  const d = decideReply(x({ our_prices_usd: [800], offer_usd: 600 }), F); assert.equal(d.action, 'hold'); assert.equal(d.price, 800); assert.equal(d.needs, true);
+});
