@@ -5396,3 +5396,12 @@ test('posting chase from an agency is a brand_reply even when the reader calls t
   applyTextGuardsDec30(ours, { from: 'Team <collab@buildroom.ai>', text, threadId: 't1' });
   assert.equal(ours.event, 'video_feedback');
 });
+
+import { asksOtherPayment as asksOtherPaymentDec31 } from '../lib/invoiceguard.js';
+test('a brand saying its own bank transfer of our invoice takes two days is not asking for our bank details (LitMedia x Duncan, system check Dec 31)', () => {
+  const erica = "Hi Duncan and Team,\nThanks for sending over the invoice! I've already submitted the payment request to our finance team. The bank transfer may take up to two business days, and I'll share the payment confirmation as soon as it's completed.\nBy the way, how's the script coming along? Could you also share your registered LitMedia email address so I can activate premium access and add production credits?";
+  assert.equal(asksOtherPaymentDec31(erica), null);
+  // a real ask for our bank details still counts
+  assert.equal(asksOtherPaymentDec31('We can only pay by bank transfer. Could you send your bank details?'), 'Bank transfer');
+  assert.equal(asksOtherPaymentDec31('Please share your PayPal so we can pay.'), 'PayPal');
+});
