@@ -2,7 +2,7 @@
 //   Vercel cron (every 5 min) or n8n with the hook secret  -> send the next email if one is due, read replies
 //   GET  (PM password)                 -> campaigns, stats, sent log, replies
 //   GET  ?preview=<Creator>            -> who would be emailed and a sample email
-//   POST {action, creator, ...}        -> save | start | pause | stop | test | status | run
+//   POST {action, creator, ...}        -> save | start | pause | stop | test | status | run | reply-send | reply-redraft | reply-skip
 import { checkAuth } from '../lib/auth.js';
 import { cronAllowed, hookAllowed } from '../lib/hook.js';
 import * as O from '../lib/outreach.js';
@@ -26,6 +26,9 @@ export default async function handler(req, res) {
       case 'stop': return res.status(200).json(await O.stop(c));
       case 'test': return res.status(200).json(await O.testSend(c, b.to));
       case 'status': return res.status(200).json(await O.setRowStatus(String(b.id || ''), String(b.status || '')));
+      case 'reply-send': return res.status(200).json(await O.replySend(String(b.id || ''), String(b.body || '')));
+      case 'reply-redraft': return res.status(200).json(await O.replyRedraft(String(b.id || '')));
+      case 'reply-skip': return res.status(200).json(await O.replySkip(String(b.id || '')));
       case 'run': return res.status(200).json(await O.tick({ force: !!b.force }));
       default: return res.status(400).json({ error: 'Unknown action' });
     }

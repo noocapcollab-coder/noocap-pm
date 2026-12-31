@@ -2075,7 +2075,7 @@
 
   // Outreach: creators pitched to Brand Pool brands from harshkoli201 (lib/outreach.js). Stats and Start/Pause only.
   // =====================================================================
-  let orData = null, orLoading = false; const orOpen = new Set();
+  let orData = null, orLoading = false; const orOpen = new Set(), orEdit = {};
   async function loadOutreach() {
     if (orLoading) return; orLoading = true; $('orErr').textContent = '';
     try {
@@ -2105,6 +2105,13 @@
     const rows = d.campaigns.map((c) => { const x = d.stats[c.creator] || {};
       const btn = c.status === 'Running' ? `<button class="btn ghost sm" data-or="pause" data-c="${esc(c.creator)}">Pause</button>` : `<button class="btn sm" data-or="start" data-c="${esc(c.creator)}">${c.status === 'Paused' ? 'Resume' : 'Start'}</button>`;
       return `<tr><td class="nm">${esc(c.creator)}</td><td>${tagOf(c.status === 'Running' ? 'Running' : c.status)}</td><td class="num">${x.sent || 0}</td><td class="num">${x.followedUp || 0}</td><td class="num">${x.replied || 0}</td><td class="num">${x.interested || 0}</td><td class="num">${x.queued || 0}</td><td class="num">${(x.bounced || 0) + (x.failed || 0)}</td><td style="text-align:right">${btn}</td></tr>`; }).join('');
+    // Replies the PM wrote for a brand that answered. Nothing goes out until Send is pressed.
+    const KIND = { quote: 'Our price', counter: 'Meet in the middle', hold: 'Hold our price', close: 'Deal closed, tags noocapcollab', pass: 'Politely pass', answer: 'Answer', ask: 'Needs your price' };
+    const drafts = (d.drafts || []).map((r) => `<div style="border-top:1px solid var(--line);padding:14px 0"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><b>${esc(r.brand)}</b><span style="color:var(--muted)">for ${esc(r.creator)}</span><span class="tag ${r.draftKind === 'close' ? 'go' : /^Needs you/.test(r.draftWhy) ? 'warn' : ''}">${esc(KIND[r.draftKind] || r.draftKind)}${r.draftPrice ? ' · $' + Number(r.draftPrice).toLocaleString('en-US') : ''}</span></div>
+      <div style="white-space:pre-wrap;color:var(--muted);font-size:13px;margin-top:6px">${esc(r.reply)}</div>
+      <div style="font-size:13px;margin-top:6px">${esc(r.draftWhy)}</div>
+      <textarea data-ordraft="${r.id}" rows="9" style="width:100%;box-sizing:border-box;margin-top:8px;background:var(--bg);color:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;line-height:1.5;resize:vertical">${esc(orEdit[r.id] ?? r.draft)}</textarea>
+      <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><button class="btn sm" data-orr="reply-send" data-id="${r.id}">Send</button><button class="btn ghost sm" data-orr="reply-redraft" data-id="${r.id}">Write again</button><button class="btn ghost sm" data-orr="reply-skip" data-id="${r.id}">Skip</button></div></div>`).join('');
     const replies = d.replies.slice(0, 40).map((r) => `<div style="border-top:1px solid var(--line);padding:10px 0"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><b>${esc(r.brand)}</b><span style="color:var(--muted)">for ${esc(r.creator)}</span>${tagOf(r.status)}
       <span style="margin-left:auto;display:flex;gap:6px">${r.status !== 'Interested' ? `<button class="btn ghost sm" data-orst="Interested" data-id="${r.id}">Interested</button>` : ''}${r.status !== 'Not interested' ? `<button class="btn ghost sm" data-orst="Not interested" data-id="${r.id}">Not interested</button>` : ''}</span></div>
       <div style="white-space:pre-wrap;color:var(--muted);font-size:13px;margin-top:4px">${esc(r.reply)}</div></div>`).join('');
@@ -2116,7 +2123,8 @@
     $('orBody').innerHTML = `<div style="display:flex;flex-direction:column;gap:16px">
       <section class="ocard"><h2>Creators <small>Start emails the brands that made a paid offer to another creator in the last 6 months</small><a class="more" href="https://app.notion.com/p/dc3d8810b3074fd1baf0bc06e24e9920" target="_blank" rel="noopener">Queue in Notion ↗</a></h2>
         <div class="tscroll"><table><tr><th>Creator</th><th>Status</th><th class="num">Sent</th><th class="num">Follow-ups</th><th class="num">Replies</th><th class="num">Interested</th><th class="num">Waiting</th><th class="num">Bounced</th><th></th></tr>${rows}</table></div></section>
-      <section class="ocard"><h2>Replies <small>${d.replies.length ? d.replies.length + ', newest first · answer them from harshkoli201@gmail.com' : 'none yet'}</small></h2>${replies || '<div class="empty">Brand replies show up here.</div>'}</section>
+      <section class="ocard"><h2>Replies to send <small>${drafts ? d.drafts.length + ' waiting · priced from your past deals, edit anything before you send' : 'none waiting'}</small></h2>${drafts || '<div class="empty">When a brand answers, the reply shows up here for you to send.</div>'}</section>
+      <section class="ocard"><h2>Replies <small>${d.replies.length ? d.replies.length + ', newest first ' : 'none yet'}</small></h2>${replies || '<div class="empty">Brand replies show up here.</div>'}</section>
       <section class="ocard"><h2>Sent log <small>last ${d.recent.length}</small></h2>${log ? `<div class="tscroll"><table><tr><th>When (IST)</th><th>Brand</th><th>Creator</th><th>To</th><th>Status</th><th></th></tr>${log}</table></div>` : '<div class="empty">Nothing sent yet.</div>'}</section></div>`;
     $('orBody').querySelectorAll('[data-or]').forEach((b) => b.onclick = async () => {
       const c = b.dataset.c, a = b.dataset.or; b.disabled = true; $('orErr').textContent = '';
@@ -2131,6 +2139,14 @@
       loadOutreach();
     });
     $('orBody').querySelectorAll('[data-orlog]').forEach((tr) => tr.onclick = () => { const i = Number(tr.dataset.orlog); if (!orData.recent[i]?.body) return; orOpen.has(i) ? orOpen.delete(i) : orOpen.add(i); renderOutreach(); });
+    $('orBody').querySelectorAll('[data-ordraft]').forEach((t) => t.oninput = () => { orEdit[t.dataset.ordraft] = t.value; });
+    $('orBody').querySelectorAll('[data-orr]').forEach((b) => b.onclick = async () => {
+      const id = b.dataset.id, a = b.dataset.orr, box = $('orBody').querySelector(`[data-ordraft="${id}"]`);
+      const mine = [...$('orBody').querySelectorAll(`[data-orr][data-id="${id}"]`)]; const was = b.textContent;
+      mine.forEach((x) => x.disabled = true); b.textContent = a === 'reply-send' ? 'Sending…' : a === 'reply-redraft' ? 'Writing…' : 'Skipping…'; $('orErr').textContent = '';
+      try { await orPost({ action: a, id, body: box.value }); delete orEdit[id]; await loadOutreach(); }
+      catch (e) { mine.forEach((x) => x.disabled = false); b.textContent = was; $('orErr').textContent = e.message; alert(e.message); }
+    });
     $('orBody').querySelectorAll('[data-orst]').forEach((b) => b.onclick = async () => { b.disabled = true; try { await orPost({ action: 'status', id: b.dataset.id, status: b.dataset.orst }); } catch (e) { $('orErr').textContent = e.message; } loadOutreach(); });
   }
 
