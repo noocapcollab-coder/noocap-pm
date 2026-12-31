@@ -10,6 +10,12 @@ import * as O from '../lib/outreach.js';
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   try {
+    // Claude's request line (hook secret): draft or send a reply on Harsh's word
+    if (hookAllowed(req) && !req.headers['x-pm-key'] && req.method === 'POST') {
+      const h = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : req.body || {};
+      if (h.action === 'reply-drafts') return res.status(200).json(await O.replyDrafts((h.ids || []).map(String)));
+      if (h.action === 'reply-send') return res.status(200).json(await O.replySend(String(h.id || ''), String(h.body || '')));
+    }
     if (cronAllowed(req) || (hookAllowed(req) && !req.headers['x-pm-key'])) return res.status(200).json(await O.tick({ force: req.query?.force === '1' && hookAllowed(req) }));
     if (!checkAuth(req)) return res.status(401).json({ error: 'Wrong or missing password' });
     if (req.method === 'GET') {

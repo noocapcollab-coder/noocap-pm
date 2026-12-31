@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { decideReply, pricesOk, mailFor, latest, sendReply, draftFor } from '../lib/outreachreply.js';
+import { decideReply, pricesOk, mailFor, latest, sendReply, draftFor, holdReason } from '../lib/outreachreply.js';
 // Harsh, Dec 31: answer brands from the outreach Gmail with prices learned from past deals, close, tag noocapcollab
 const V = { list: 1000, pref: 700, floor: 600 }, D = { list: 1800, pref: 1600, floor: 1200 };
 const x = (o) => ({ intent: 'offers_price', our_prices_usd: [], offer_usd: null, videos: 1, long_form: false, needs_person: null, ...o });
@@ -52,4 +52,16 @@ test('a fixed price is held, not countered at the same number (David, $800)', ()
   const F = { list: 800, pref: 800, floor: 800 };
   assert.equal(decideReply(x({ intent: 'asks_rate' }), F).price, 800);
   const d = decideReply(x({ our_prices_usd: [800], offer_usd: 600 }), F); assert.equal(d.action, 'hold'); assert.equal(d.price, 800); assert.equal(d.needs, true);
+});
+// Harsh, Dec 31: "keep send don't ask for my approval"
+test('answers go out alone; only what cannot be finished waits', () => {
+  const D2 = { list: 2000, pref: 1600, floor: 1200 }, ok = 'Hi Jo, the rate is $2,000. Thanks, Harsh';
+  assert.equal(holdReason(decideReply(x({ intent: 'asks_rate' }), D2), ok, M), '');
+  assert.equal(holdReason(decideReply(x({ our_prices_usd: [2000, 1500], offer_usd: 900 }), D2), ok, M), '');
+  assert.equal(holdReason(decideReply(x({ intent: 'asks_rate', needs_person: 'media kit' }), D2), ok, M), '');
+  assert.ok(holdReason(decideReply(x({ intent: 'asks_rate' }), null), 'It is [PRICE] for one', M));
+  assert.ok(holdReason(decideReply(x({ intent: 'accepts' }), D2), ok, M));
+  assert.ok(holdReason(decideReply(x({ intent: 'accepts', our_prices_usd: [900] }), D2), ok, M));
+  assert.ok(holdReason({}, 'Please see https://evil.example/pay for details', M));
+  assert.equal(holdReason({}, 'Our team at noocapcollab@gmail.com is on the thread', M), '');
 });
