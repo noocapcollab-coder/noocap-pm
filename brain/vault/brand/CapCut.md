@@ -5,21 +5,21 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]], [[Duncan]], [[Brad]].
 ## Brand wiki (from every email with them)
-WHO: CapCut is a video editing application and software suite developed by ByteDance. We work with them through multiple agencies and direct contacts for sponsored creator integrations, including GrowMaxValue and GlobeInflu.
+WHO: CapCut, a video editing app, running sponsored creator campaigns. They come to us through agencies including GrowMaxValue and GlobeInflu.
 
-CONTACTS: Sophie Wilson writes from sophie.wilson@growmaxvalue.com representing GrowMaxValue for Lindsay, signed by Sophie, CC collab@automateaiconsulting.com. Mia Brown writes from mia.brown@growmaxvalue.com representing GrowMaxValue for Chris, signed by Mia. Alisa writes from alisa@globeinflu.com representing GlobeInflu for Brad, with billing contact Hyman at hyman@globeinflu.com. Victoria Ev writes from victoria@mediacube.io representing Mediacube Worldwide Ltd for Duncan, CC collab@buildroom.ai and alilar@mediacube.io.
+CONTACTS: Sophie Wilson, sophie.wilson@growmaxvalue.com, GrowMaxValue agency (CapCut x Lindsay); Mia Brown, mia.brown@growmaxvalue.com, GrowMaxValue agency, signs as BD, copy collab@chriscordero.net (CapCut x Chris); Victoria Ev, victoria@mediacube.io, Mediacube agency, copy collab@buildroom.ai, alilar@mediacube.io (CapCut x Duncan); Alisa, alisa@globeinflu.com, GlobeInflu agency, Business Development Manager (CapCut x Brad); Hyman, hyman@globeinflu.com, GlobeInflu agency contact for billing (CapCut x Brad).
 
 DEALS:
-CapCut x Lindsay: 3 promotional videos for CapCut APP on Instagram, 30-60 seconds each, [amount]total ([amount]paid, [amount]remaining), Invoiced, published December 2026.
-CapCut x Chris: 3 short-form videos, [amount]total, Invoiced, published December 30, 2026.
-CapCut x Duncan: 1 short-form video, [amount]total ([amount]paid, [amount]remaining), Invoiced, published October 30, 2026.
-CapCut x Brad: 3 short-form videos, [amount]total ([amount]per video), Posted, published December 23, 2026.
+CapCut x Lindsay: 3 promotional videos for CapCut APP on Instagram, 30 to 60 seconds each, [amount] total, Invoiced stage, published by Dec 24, 2026.
+CapCut x Chris: 3 short-form videos, [amount] total, Invoiced stage, published by Dec 30, 2026.
+CapCut x Duncan: 1 short-form video, [amount] total, Invoiced stage, published by Oct 30, 2026. Note that this deal is a duplicate thread from a Zeely AI campaign incorrectly labelled as CapCut.
+CapCut x Brad: 3 short-form videos (Ninja AI Tools campaign), [amount] total ([amount] per video), Posted stage.
 
-HOW THEY WORK: Deliverables require script approval before filming, up to 2 revisions, and publication within specified windows after approval. Captions and on-screen text must capitalize both Cs in CapCut. Specific hashtags, tracking links, and CTA lines are provided per brief. Ad codes are required post-publication. Billing details and specific text formats are enforced by agency finance teams.
+HOW THEY WORK: Brief format provided via email or Feishu wikis. Script approval required before filming. Drafts are reviewed via Frame.io links, allowing up to 2 revisions. Must-use hashtags include #CapCutDidThat #CapCutWeb #ChatGPT #ChatGPT_Partner. OneLinks and specific tracking URLs must be included. Ad codes must be generated and sent to the brand upon publication, with 30-day to 60-day authorization per video. Subtitles should avoid yellow, preferring blue or white. Invoices must include company info and payment details in text format.
 
-WATCH OUT: Missing ad codes delay payments. Failing to follow exact capitalization for CapCut or missing specific tracking links and CTA lines results in revision requests or delayed approvals. Strict publishing deadlines must be met to avoid cancellation.
+WATCH OUT: Missing publishing deadlines can result in the collaboration being cancelled or non-payment. Do not post new videos within one day after publishing the CapCut video so it can achieve best reach. Double-check campaign titles and video content against specific brand requirements such as showing Codex Mode instead of Work Mode, or ensuring correct tool interfaces. Duncan deal thread is a duplicate of Zeely AI.
 
-OPEN NOW: For Lindsay, we owe sharing the video Ad Code with the brand. For Chris, nothing is pending. For Duncan, we are awaiting the final [amount]payment or transfer confirmation from Victoria at Mediacube. For Brad, we owe Brad re-issuing his PayPal invoice billed to GLOBEINFLU TECHNOLOGY CO.,LIMITED with contact Hyman and sending it in Alisa's thread.
+OPEN NOW: CapCut x Lindsay: waiting on brand to arrange payment for the final [amount] invoice (INV-014). CapCut x Chris: nothing pending. CapCut x Duncan: awaiting final [amount] payment or transfer confirmation from Victoria. CapCut x Brad: we owe Brad re-issuing his PayPal invoice billed to GlobeInflu Technology Co., Limited with contact Hyman and sending it in Alisa's thread.
 
 ## Decisions from Harsh
 - 2026-11-20: Brand asked: an answer to: Brand approved the second script. (wants third video published by 2026-11-22) · Harsh answered: Hi

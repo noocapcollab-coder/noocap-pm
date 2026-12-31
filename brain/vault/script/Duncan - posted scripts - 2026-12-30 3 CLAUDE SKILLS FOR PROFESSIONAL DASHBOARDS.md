@@ -11,6 +11,10 @@ So here's the deal, most Claude dashboards look generic because Claude is guessi
     CTA:
 Comment CCC and I'll send you all three skills plus an invite to Claude Code Club.
 
+### Posted (30 Dec 2026, 11:39 PM IST, Hook B, cover no)
+    YouTube: https://www.youtube.com/watch?v=Kwxd49oex_Y
+TikTok: https://www.tiktok.com/@duncanrogoff/video/7725160815153663245 (link confirmed Dec 31, 5:40 PM IST)
+
 ## Links
 - [[Duncan]]
 - [[Duncan - posted scripts]]

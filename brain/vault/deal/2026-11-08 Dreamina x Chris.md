@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Paid
-Last brand reply 2026-12-30, our last reply 2026-12-24.
+Last brand reply 2026-12-30, our last reply 2026-12-31.
 AGREED: Rate [amount]. Deliverables: 1 video posted on Instagram (Unlimited Seedance campaign), no TikTok. Usage rights, payment terms: not specified. Agreed dates: none specified.
 
 HISTORY:

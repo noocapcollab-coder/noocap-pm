@@ -1,9 +1,9 @@
 ---
 type: deal
 ---
-Stage: Invoiced
-Last brand reply 2026-12-17, our last reply 2026-12-29.
-AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Usage rights: 30 days of ad usage rights. Payment terms: Net 30 (payment due within thirty days after approved Reel and Story have been published).
+Stage: Paid
+Last brand reply 2026-12-17, our last reply 2026-12-31.
+AGREED: Rate: [amount]. Deliverables: 1 Instagram Reel (45-90 seconds) + 1 Instagram Story + Luma-approved CTA and DM automation. Usage rights: 30 days of ad usage rights. Payment terms: Net 30.
 
 HISTORY:
 2026-12-02: brand - requested ad usage rights for December campaign.
@@ -13,12 +13,15 @@ HISTORY:
 2026-12-04: brand - sent December campaign agreement for signature.
 2026-12-04: us - acknowledged receipt of agreement and committed to review and signature.
 2026-12-17: brand - sent video approval, tracking link, publishing instructions, and requested live links, screenshots, and ad code once published.
+2026-12-28: us - sent Wise account details.
+2026-12-29: us - acknowledged update and screenshot, awaiting funds arrival check.
+2026-12-31: us - confirmed receipt of [amount]payment for INV-005.
 
 BILLING:
-Billing details are on file. Final invoice [amount]sent; status is pending.
+Billing details are on file. The [amount]fee has been paid in full via Wise (INV-005), and no balance is due.
 
 OPEN NOW:
-We owe: Publish content, set up DM automation, update bio link, generate partnership ad code, and send confirmation details to the brand.
+Nothing is pending.
 
 ## Links
 - [[Lindsay]]

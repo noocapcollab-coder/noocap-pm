@@ -1,11 +1,11 @@
 ---
 type: lead
 ---
-Deliverables: Dedicated 6-10 minute YouTube video (hands-on tutorial or product review) with tracking link in description and pinned comment
+Deliverables: 6-10 min dedicated tutorial or review video with tracking link
 Contact Name: Anton
-Next Step: Replied 2026-12-30, waiting on the brand
+Next Step: Replied 2026-12-31, waiting on the brand
 Platforms: YouTube
-Last Our Email: 2026-12-30
+Last Our Email: 2026-12-31
 Last Brand Email: 2026-12-30
 Thread Subject: Paid Collaboration: RenderCast AI
 Status: Waiting on brand

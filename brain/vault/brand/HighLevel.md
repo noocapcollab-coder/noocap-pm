@@ -5,23 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO
-HighLevel, coming through agency Social Automata.
+WHO: HighLevel / Social Automata (agency handling brand partnerships).
 
-CONTACTS
-Sophia Chen, sophia@socialautomata.com, Talent Strategist at Social Automata, signs as Sophia Chen. Thread CC: collab@automateaiconsulting.com.
+CONTACTS: Sophia Chen, sophia@socialautomata.com, Talent Strategist at Social Automata; must be copied on emails: collab@automateaiconsulting.com, noocapcollab@gmail.com.
 
-DEALS
-HighLevel x Lindsay | Deliverables: monthly long-form video, short-form video and community post for three months | Rate: [amount]per month for three months | Stage: Price Agreed | Dates: starting in February 2027 (third week of January release was noted by brand).
+DEALS: HighLevel x Lindsay | Deliverables: proposed monthly long-form video, short-form video, and community post for three months starting February, with a 40% recurring affiliate link commission | Rate: brand proposed [amount]per month for three months; we stated this is far below our quoted rate and asked to negotiate closer to our quoted rate | Stage: Price Agreed | Dates: proposed start in February 2027.
 
-HOW THEY WORK
-Brand requested a YouTube Studio audience screenshot from the last 90 days showing top countries and age range. Creator uses their own HighLevel affiliate link for a 40 percent recurring commission.
+HOW THEY WORK: Brand requires audience analytics and sponsorship performance details for proposal approval.
 
-WATCH OUT
-None yet.
+WATCH OUT: None listed.
 
-OPEN NOW
-We owe a response to Sophia Chen regarding the new three-month partnership proposal ([amount]per month starting in February with affiliate link commission).
+OPEN NOW: Waiting on brand reply regarding our counter-offer on the partnership terms.
 
 
 ## Links

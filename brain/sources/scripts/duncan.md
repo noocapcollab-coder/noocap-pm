@@ -46,6 +46,18 @@ Comment "city" and I'll send you ten full prompts you can paste straight into Cl
     TikTok: https://www.tiktok.com/@duncanrogoff/video/7724789725600419086
 YouTube: https://www.youtube.com/watch?v=a628mzFQovU
 
+## 2026-12-31 FREE ANTHROPIC SKILL FIXES SLOW CLAUDE SETUP
+Type: PERSONAL. Creator: [[Duncan]].
+Hook 1:
+Anthropic just found that a lot of what's in your Claude Code setup is dead weight, and they shipped an official skill that finds all of it for you.
+    Hook 2:
+If your Claude feels slower than it used to be, it's not Claude. It's your setup. And Anthropic just dropped a free fix.
+    Body:
+So here's the deal, most people keep piling rules and hooks onto Claude Code that were written for older models, and a lot of that scaffolding is just dead weight now. Anthropic's answer is Harness Audit, an official skill that ships right inside Claude Code, and when you run it, it goes through everything you've added and flags what's still pulling its weight and what you can cut. What's really cool is that Anthropic did the same thing to their own setup, stripping out most of Claude Code's built-in instructions for newer models without losing performance. And if you want the exact Claude Code setup we run, it's inside Claude Code Club along with a nine-stage path that takes you from total beginner to building and selling real software. Pretty freaking cool.
+    CTA:
+Comment CCC and I'll send you the full setup guide plus an invite to Claude Code Club.
+    CAPTION CHECK (Claude, Dec 28): I could only find third-party write-ups describing Harness Audit as an official skill built into Claude Code, not Anthropic's own docs, so the copy just calls it a skill and the guide says the exact command comes in the DM. I also couldn't confirm that Anthropic stripped most of Claude Code's built-in instructions for newer models, so that line is left out. Please confirm both before posting.
+
 ## 2026-12-29 CLAUDE CODE GENERATES 10 ANIMATION STYLES WITHOUT AI
 Type: PERSONAL. Creator: [[Duncan]].
 Hook 1:
@@ -68,28 +80,22 @@ So here's the deal, most Claude dashboards look generic because Claude is guessi
     CTA:
 Comment CCC and I'll send you all three skills plus an invite to Claude Code Club.
 
-## 2026-12-22 GENERATE VIDEOS WITH 1 CHAT USING ARCADS AI
-Type: PERSONAL. Creator: [[Duncan]].
-If you type /ui-depth-reveal, you get this. And if you type /swiss-grid, you get this. And if you type /apple-keynote, you get this. But if you type /podcast-split, you get this. And if you type /news-broadcast, you get this. And if you type /cinematic-trailer, you get this. And if you type /whiteboard-explainer, you get this. But if you type /glitch-hud, you get this. And if you type /retro-vhs, you get this. Everything you just saw was made inside Claude.
-    Comment "CLAUDE" and I'll send you all nine commands.
-    CAPTION CHECK (Claude, Dec 21): the card title mentions Arcads AI, but the script says everything was made inside Claude with nine slash commands, so the copy doesn't mention Arcads. I couldn't find a public pack with these exact nine commands, so the guide explains how custom style commands work and says the exact pack comes in the DM. Please confirm the DM has the right link.
+### Posted (30 Dec 2026, 11:39 PM IST, Hook B, cover no)
+    YouTube: https://www.youtube.com/watch?v=Kwxd49oex_Y
+TikTok: https://www.tiktok.com/@duncanrogoff/video/7725160815153663245 (link confirmed Dec 31, 5:40 PM IST)
 
-### Posted (22 Dec 2026, 11:39 PM IST, Hook A, cover no)
-    YouTube: https://www.youtube.com/watch?v=rNJHWjg7ZZ4
-TikTok: Zernio marks it published but hasn't returned a public link yet (Zernio post id 6b2abcbc39e055c288f7ff3f). TikTok Status is left as is so the next run checks this post again and doesn't post it twice.
-    TikTok (confirmed 23 Dec 2026, 5:40 PM IST run): https://www.tiktok.com/@duncanrogoff/video/7722191973926358285
-
-## 2026-12-21 FREE GITHUB TOOL FIXES VIBE CODING
+## 2026-12-30 CLAUDE QUICKWRITE FREE VOICE DICTATION APP SETUP
 Type: PERSONAL. Creator: [[Duncan]].
-On Screen Text Hook:
-GitHub's official fix for vibe coding
-    Hook 1:
-GitHub just dropped a free tool with 150,000 stars that fixes the one thing wrecking everyone's vibe coding.
+Hook 1:
+Claude just made WhisperFlow pointless. There's a free dictation tool buried inside the desktop app, and here's how to turn it on.
     Hook 2:
-Your coding agent keeps building the wrong thing for hours because you skipped this one free GitHub tool.
+Stop typing. Claude will type for you in any app on your computer. Here's the free setting nobody is turning on.
     Body:
-Here's the deal. A vague prompt makes your agent spend hours building the wrong thing, and GitHub's Spec Kit fixes that by making it write a real spec first. You run speckit specify to describe what you're building, speckit clarify fills in whatever you left out, and from there speckit plan and speckit tasks lock in the stack and the order before speckit implement builds it. That way you catch a bad idea before it burns hours and tokens, and it plugs straight into Claude Code. Pretty freaking cool.
+Open the Claude desktop app and head to settings. Click QuickWrite. Turn on dictate anywhere. Boom. Now click into any text box, hold right control, and start talking. Claude types what you say with clean grammar. But here's where it gets wild. You hold right control plus right shift, say something casual like "make my site faster," and Claude rewrites it into a prompt a senior engineer would be proud of. Pretty freaking cool. 
     CTA:
-Comment "spec" and I'll send you the install guide.
-    CAPTION CHECK (Claude, Dec 21): I couldn't confirm Spec Kit's star count, so "150,000 stars" is left out, and Spec Kit has been out for about a year (it's at 1.0), so the copy drops "just dropped". Please check the hook and on-screen text.
-    AUTOPOST HELD (Dec 21, 5:30 PM IST run): not posted to TikTok or YouTube because of the CAPTION CHECK note above; once the hook and on-screen text are confirmed, set both statuses back to "To post" and the next run will post it.
+Drop "talk" in the comments and I'll send you the full setup guide.
+    CAPTION CHECK (Claude, Dec 28): Hook 1 says Claude "just made WhisperFlow pointless", which is an opinion, so the copy doesn't repeat it. The script only gives the Windows keys, so the caption adds the Mac keys (right Command, and right Command plus Option).
+
+### Posted (31 Dec 2026, 5:39 PM IST, Hook B, cover no)
+    TikTok: https://www.tiktok.com/@duncanrogoff/video/7725438818697891086
+YouTube: https://www.youtube.com/watch?v=_g0GmkoMq_E

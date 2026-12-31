@@ -5,12 +5,29 @@ type: brand
 
 Brand. Works with creators: [[Duncan]].
 ## Brand wiki (from every email with them)
-WHO: ChatGPT, agency Viral Nation Inc.
-CONTACTS: Delton Alves, dalves@viralnation.com, agency Viral Nation; Michael Valore, mvalore@viralnation.com, agency Viral Nation; Arshya Liang, dliang@viralnation.com, agency Viral Nation; Ashay Desai, adesai@viralnation.com, agency Viral Nation; Jonathan McGhee, jmcghee@viralnation.com, agency Viral Nation; Banks Burkart, bburkart@viralnation.com, agency Viral Nation; collab@buildroom.ai.
-DEALS: ChatGPT x Duncan, [amount]USD, Invoiced, deal active.
-HOW THEY WORK: Payments are processed through the Trolley service and require filling out a vendor form for The Build Room Inc. at https://docs.google.com/forms/d/e/1FAIpQLScQYcv0PfFkwQ1WOv7MWESRPJxtq6cTO5ZsQ6LGX1jOhi4qSw/viewform and confirming the email address noocapcollab@gmail.com for the Trolley setup.
-WATCH OUT: AP requires the vendor form to be submitted under The Build Room Inc. rather than the individual creator.
-OPEN NOW: Waiting on Delton Alves to provide an update on the payment status of invoice INV-004.
+WHO: ChatGPT product/campaigns, handled through agency Viral Nation.
+
+CONTACTS:
+Delton Alves, dalves@viralnation.com, Invoicing Specialist at Viral Nation
+Michael Valore, mvalore@viralnation.com, Viral Nation
+Arshya Liang, dliang@viralnation.com, Viral Nation
+Ashay Desai, adesai@viralnation.com, Account Manager at Viral Nation
+Jessica McGhee, jmcghee@viralnation.com, Viral Nation
+Banks Burkart, bburkart@viralnation.com, Viral Nation
+Tara Delveaux, telveaux@viralnation.com, Viral Nation
+Our team signs as Duncan's Team or NoCap Team, using collab@buildroom.ai (or noocapcollab@gmail.com).
+
+DEALS:
+ChatGPT x Duncan | Deliverables not specified, Rate [amount] | Stage Invoiced | Invoice sent 2026-11-05.
+
+HOW THEY WORK:
+Payments and setup are processed through their Trolley service. They require a Vendor Form filled out for The Build Room Inc. (not the individual creator), and a Trolley account set up with noocapcollab@gmail.com to receive the setup/invitation email.
+
+WATCH OUT:
+Do not submit vendor forms under the creator's personal name; AP requires them under The Build Room Inc. Make sure Trolley setup goes to the collab email address so our team can handle it directly.
+
+OPEN NOW:
+Waiting on brand: Delton Alves to provide an update on the payment status for invoice INV-004 ([amount]).
 
 
 ## Links

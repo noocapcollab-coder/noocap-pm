@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_aistlabs", "label": "AistLabs", "file_type": "document", "source_file": "brands/aistlabs.md"}], "edges": [{"source": "brands_aistlabs", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/aistlabs.md"}], "hyperedges": []}

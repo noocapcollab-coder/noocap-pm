@@ -3,20 +3,20 @@
 Brand. Works with creators: [[Valeri]], [[Chris]], [[Lindsay]].
 
 ## Brand wiki (from every email with them)
-WHO: KooKo AI, an AI tool and agent platform. They come to us directly.
+WHO: KooKo AI, an AI tool/product. They come to us directly.
 
-CONTACTS: Sophia writes from creators@kooko.ai for the KOOKO AI Team. Thread CC: harshkoli201@gmail.com.
+CONTACTS: Sophia, creators@kooko.ai, KooKo AI Team (brand contact). harshkoli201@gmail.com (CC on threads).
 
-DEALS: KooKo AI x Valeri | One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post | [amount] | Invoiced | Brief received 2026-11-26, posted December 2026, invoiced 2026-12-28. Bonus: [amount] if the video reaches 80K views within 7 days of publishing.
+DEALS: KooKo AI x Valeri: One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post, [amount] base fee + [amount] bonus if the campaign video reaches 80K views within 7 days of publishing, Invoiced, December 2026.
 
-HOW THEY WORK: Agreement via email confirmation of influencer cooperation rules. Script draft reviewed by brand. Video draft and cover/caption reviewed by brand. Bio link must be placed directly in the bio (not via link tree) using their specific UTM link (https://kooko.onelink.me/E5uI/ow838xlb) for 7 days. Do not show KOOKO in the cover. No other new video posted within 24 hours after publishing. Tool access: registered at kooko.ai using noocaptools@gmail.com. Billing details given: WOODBOT PTE. LTD., 15 Beach Road, #05-08 Beach Centre, Singapore 189677, UEN: 202322810W. Invoices sent via email with Stripe link, but they requested bank account details and payment country instead of a payment link.
+HOW THEY WORK: Brief is provided by email and Google Drive. Script draft submitted via email for approval; no discount code used, CTA asks viewers to comment KOOKO for a direct link or tap bio. Video draft reviewed via Frame.io link. Covers must not show KOOKO. Captions must include New Year promotion text (up to 65 percent off annual plan). UTM/tracking link provided by brand (kooko.onelink.me/E5uI/ow838xlb) must be added directly to the creator bio on all platforms (not inside a Linktree) and kept for 7 days; missing bio links require deleting and reposting the video. No other new videos should be posted within 24 hours after the campaign video goes live. Brand requires 30-day ad authorization and usage of hashtags #KOOKOAI #KOOKOAgent. Account registration required beforehand using creators@kooko.ai or provided email to receive 8,000 free credits. Billing details provided: WOODBOT PTE. LTD., 15 Beach Road, #05-08 Beach Centre, Singapore 189677, UEN: 202322810W. Invoices are issued with company details.
 
-WATCH OUT: If the bio link is missing from the bio after posting, the post must be deleted and republished, or payment may be withheld.
+WATCH OUT: The agreement template cannot be amended, but email confirmation terms prevail. If the bio link is missing after publishing, the brand may ask to delete and repost the video, and payment may be withheld. Do not add the brand link to a Linktree; it must be direct in the bio. Do not show KOOKO on the cover image.
 
-OPEN NOW: We owe sending the Facebook post link, Instagram and TikTok ad codes, and bank account details with payment country. Waiting on brand: payment after details are provided.
+OPEN NOW: We owe: bank transfer details, remaining post links (Facebook), and ad codes for Instagram and TikTok. Waiting on brand: payment processing via bank transfer.
 
 ## Deal with [[Valeri]] (Invoiced, opened 2026-11-26)
-Last brand reply 2026-12-29, our last reply 2026-12-28.
+Last brand reply 2026-12-31, our last reply 2026-12-31.
 AGREED: Rate: 600. Deliverables: One short video posted as 1 Instagram Reel + 1 TikTok + 1 YouTube Short + 1 Facebook post. Usage rights: not specified. Payment terms: Initiated within 7 days after all deliverables are published. Agreed dates: none.
 
 HISTORY:
@@ -24,14 +24,16 @@ HISTORY:
 2026-12-15 us sent script draft.
 2026-12-16 brand approved script.
 2026-12-18 us sent video draft.
-2026-12-21 brand approved video, requested caption/cover updates, then approved caption and gave posting instructions.
-2026-12-24 brand provided billing details, then asked to delete and repost due to missing bio link.
+2026-12-21 brand approved video and caption, gave posting instructions.
+2026-12-24 brand provided billing details, asked to delete and repost.
 2026-12-28 us sent post links and invoice.
-2026-12-29 brand asked for bank account details and payment country instead of a payment link.
+2026-12-29 brand asked for bank account details and payment country.
+2026-12-31 us asked brand to clarify required details.
+2026-12-31 brand asked whether payment is via bank transfer or PayPal.
 
 BILLING: Brand gave billing details (WOODBOT PTE. LTD., 15 BEACH ROAD #05-08 BEACH CENTRE, Singapore 189677, UEN: 202322810W). Invoice status: invoiced via Stripe ([amount]sent), payment pending.
 
-OPEN NOW: We owe: sending the Facebook post link, Instagram and TikTok ad codes, and bank account details with payment country. Waiting on brand: payment after details are provided.
+OPEN NOW: We owe: bank transfer or PayPal choice, remaining post links, and ad codes. Waiting on brand: payment.
 
 ## Inbound leads
 - Deliverables: 1 TikTok video, also posted on Instagram; link in bio for 7 days; 30 days Spark Code and Meta Partnership Ads access; 30 days usage rights for organic and paid social · Contact Name: Divna · Next Step: Replied 2026-12-09, waiting on the brand · Platforms: TikTok, Instagram · Last Our Email: 2026-12-09 · Last Brand Email: 2026-12-08 · Thread Subject: Paid Christmas partnership: KOOKO x thechriscordero · Status: Waiting on brand · Creator: Chris · Type: Paid offer · Brand Email: divna@houseofmarketers.co.uk

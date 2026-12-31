@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_kylon", "label": "Kylon", "file_type": "document", "source_file": "brands/kylon.md"}], "edges": [{"source": "brands_kylon", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/kylon.md"}], "hyperedges": []}

@@ -3,8 +3,7 @@ type: brand
 ---
 # AI creative platform
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Lindsay]].
 
 ## Links
-- [[Chris]]
 - [[Lindsay]]

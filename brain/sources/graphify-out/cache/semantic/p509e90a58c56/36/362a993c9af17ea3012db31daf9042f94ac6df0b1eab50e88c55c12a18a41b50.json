@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_document360", "label": "Document360", "file_type": "document", "source_file": "brands/document360.md"}], "edges": [{"source": "brands_document360", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/document360.md"}], "hyperedges": []}

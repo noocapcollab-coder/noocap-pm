@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_gathos", "label": "Gathos", "file_type": "document", "source_file": "brands/gathos.md"}], "edges": [{"source": "brands_gathos", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/gathos.md"}], "hyperedges": []}

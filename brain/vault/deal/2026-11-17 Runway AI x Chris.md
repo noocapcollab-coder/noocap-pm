@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-29, our last reply 2026-12-29.
+Last brand reply 2026-12-31, our last reply 2026-12-29.
 AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, usage rights not known yet, payment terms 100% net 30 after posting, agreed dates: Video 1 to be posted within 24 hours of Dec 22 approval, Video 2 draft due by EOD Dec 23, 2026.
 HISTORY:
 2026-11-17 brand: Confirmed payment recall request for INV-001 and sent contract.

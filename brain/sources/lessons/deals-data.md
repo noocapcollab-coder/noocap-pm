@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A note saying a deal is not a duplicate keeps that deal live
+When: A deal's notes mention 'duplicate of BD-x'
+Do: Read the whole phrase. 'Never a duplicate of BD-92' or 'not a duplicate' means a separate deal: keep it unpaused, count its money and chase its own invoice.
+Never: Never pause a deal that holds its own open invoice because it shares an email thread with an older deal
+Seen 1 time(s). Source: Harsh correction.
 ## A voucher, credit code or guide is not a contract, and 'contract us' means contact us
 When: A brand email sends a promo credit, eVoucher, guide PDF or how-to Doc link, and the word 'contract' only appears in a sign-off like 'feel free to contract us'
 Do: Treat it as a brand_reply: note the voucher on the deal and card for the team, no contract row, no contract_ack, no WhatsApp contract card.

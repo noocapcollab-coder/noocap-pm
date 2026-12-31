@@ -2,6 +2,21 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A payment reminder always asks for the payment
+When: A payment chase is written, or a filter takes a sentence or phrase out of it
+Do: Keep a clear ask in every reminder: when can we expect the payment, with the amount and invoice number when we have them
+Never: Never send a reminder that only says thanks, like 'Thanks for checking on that with the AP team.'
+Seen 1 time(s). Source: Harsh correction.
+## Never ask a brand for payment proof it has already sent, even from a second deal on the same thread
+When: A payment reminder is about to go to a brand, and the thread has another deal on it
+Do: Check every deal on that email thread, paid ones included, and the thread itself for proof of payment. If proof is there, the money is checked on our side.
+Never: Never ask for a transfer confirmation the brand has already attached, and never chase from a copy of a paid deal.
+Seen 1 time(s). Source: Harsh correction.
+## A brand saying how long its own transfer of our invoice takes is paying, not asking for our bank details
+When: Our invoice (with its pay link) has gone out and the brand writes that its finance team will pay it and the bank transfer may take a few days
+Do: Treat it as the payment being on its way: the deal stays Invoiced with no proof yet, answer only the questions the email asks (script timing, account email), and wait for the confirmation they promised
+Never: Never raise a 'wants to pay by bank transfer, send me the payment details' ask to Harsh, never send our bank details, and never mark the deal Paid from it
+Seen 1 time(s). Source: System check.
 ## Payment proof on a repeat-campaign thread pays the invoice it names
 When: One brand thread carries two campaigns with an open invoice each, and the brand sends proof of a payment ("your November campaign payment of [amount]has been sent")
 Do: Record the payment on the deal whose invoice the email names (by month, invoice number or amount), and when it names none, on the oldest open invoice; the other deal stays Invoiced and keeps its own due date
@@ -82,10 +97,10 @@ When: A brand says which payment methods it can use ("we can only pay via PayPal
 Do: Ask Harsh on WhatsApp which of the brand's methods works for the creator and draft from his answer word for word
 Never: Decline a method on the creator's behalf ("Chris doesn't take PayPal") or send bank details for a transfer the brand said it cannot make
 Seen 2 time(s). Source: System check.
-## Every brand: keep sending payment reminders until the money is in the account
-When: Any invoice that is sent and not yet in the account, whatever the brand replies: a promise ("before Christmas", "within 48 hours"), "we've paid", or a receipt or transfer reference
-Do: Keep the reminders going on the normal rhythm. Thank them, say it has not reached us yet and ask for an update. Only Stripe showing the invoice paid, or Harsh marking the deal Paid, stops the chase.
-Never: Never treat a promise, a 'we paid' line or a payment screenshot as money received. Never mark a deal Paid from a receipt alone.
+## Every brand: keep sending payment reminders until the money is in the account or the brand sends payment proof
+When: Any invoice that is sent and not yet in the account, when the brand only promises ("before Christmas", "within 48 hours") or says "we've paid" with no proof
+Do: Keep the reminders going on the normal rhythm. Thank them, say it has not reached us yet and ask for an update. Stop when Stripe shows it paid, Harsh marks the deal Paid, or the brand sends proof (a receipt, screenshot or transfer confirmation) for this invoice. After proof, ask Harsh every 3 days whether it landed.
+Never: Never treat a promise or a 'we paid' line as money received. Never mark a deal Paid from a receipt alone. Never remind a brand that already sent proof, unless Harsh says the money has not landed.
 Seen 1 time(s). Source: Harsh correction.
 ## A new campaign's posted video is not invoiced by the brand's older deal
 When: A video card is posted and the same brand x creator has an older deal at Invoiced or Paid, while the card is linked to its own newer deal (a repeat campaign in the same thread)
@@ -252,10 +267,10 @@ When: A brand asks for the invoice and Final Rate USD is empty
 Do: Read the fee from the signed contract linked to the deal (CONTRACTS file) and from the thread, set Final Rate USD, and draft the invoice for Harsh's Send. Only ask Harsh when neither has an amount.
 Never: Never park an invoice request on 'add the fee' while a signed agreement with the fee sits on the deal. Never write that a file (like a Story screenshot) is attached when it is not.
 Seen 1 time(s). Source: Harsh correction.
-## Payment reminders always go out, no matter what
-When: An invoice is unpaid and the 3/5/9 weekday reminder is due
+## Payment reminders always go out, unless the brand sent payment proof
+When: An invoice is unpaid, no payment proof has come for it, and the 3/5/9 weekday reminder is due
 Do: Send the reminder on schedule; anything that would have held it (live link owed, unanswered brand email, a payment date they gave, a 'we paid' claim) goes into the email's wording
-Never: Never hold, skip, auto-reject or block a payment reminder, in the PM, the second check or the system check
+Never: Never hold, skip, auto-reject or block a payment reminder, in the PM, the second check or the system check. The one exception (Harsh, Dec 31): the brand has sent proof of payment for this invoice, so the reminders stop.
 Seen 2 time(s). Source: Harsh correction.
 ## A posted video must always end up invoiced: record the post and read billing details from files
 When: We email the brand that the video is live with its links, or the brand sends billing details as a screenshot or PDF

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_synthesia", "label": "Synthesia", "file_type": "document", "source_file": "brands/synthesia.md", "_origin": "semantic"}], "edges": [{"source": "brands_synthesia", "target": "creators_lindsay", "relation": "references", "confidence": "INFERRED", "confidence_score": 1.0, "source_file": "brands/synthesia.md", "_origin": "semantic"}], "hyperedges": []}

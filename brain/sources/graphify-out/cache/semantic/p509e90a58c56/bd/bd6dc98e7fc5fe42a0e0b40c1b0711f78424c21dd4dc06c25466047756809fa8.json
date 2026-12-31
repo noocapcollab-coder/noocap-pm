@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_sodoads", "label": "sodoads", "file_type": "document", "source_file": "brands/sodoads.md"}], "edges": [{"source": "brands_sodoads", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/sodoads.md"}], "hyperedges": []}

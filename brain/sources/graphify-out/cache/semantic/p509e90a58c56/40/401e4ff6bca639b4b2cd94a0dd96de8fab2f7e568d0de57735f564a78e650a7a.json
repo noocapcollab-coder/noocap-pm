@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_ahaconvert", "label": "AhaConvert", "file_type": "document", "source_file": "brands/ahaconvert.md"}], "edges": [{"source": "brands_ahaconvert", "target": "creators_chris", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/ahaconvert.md"}], "hyperedges": []}

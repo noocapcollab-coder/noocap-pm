@@ -3,7 +3,7 @@ type: brand
 ---
 # Kylon
 
-Brand. Works with creators: [[Lindsay]], [[Chris]].
+Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
 WHO: Kylon is a productivity tool for work. They come to us through their agency, Widely (also referred to as Video Plus).
 
@@ -19,5 +19,4 @@ OPEN NOW: All deliverables are completed, the invoice has been paid by the brand
 
 
 ## Links
-- [[Chris]]
 - [[Lindsay]]

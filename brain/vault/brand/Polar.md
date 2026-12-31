@@ -3,7 +3,7 @@ type: brand
 ---
 # Polar
 
-Brand. Works with creators: [[Valeri]], [[Chris]].
+Brand. Works with creators: [[Valeri]].
 ## Brand wiki (from every email with them)
 WHO: Polar, comes through agency The Breadwinners.
 
@@ -19,5 +19,4 @@ OPEN NOW: Waiting on brand (Samantha and Vee / Ushni) to provide company billing
 
 
 ## Links
-- [[Chris]]
 - [[Valeri]]

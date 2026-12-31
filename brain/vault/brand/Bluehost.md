@@ -5,25 +5,29 @@ type: brand
 
 Brand. Works with creators: [[Brad]], [[Chris]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Bluehost is a web hosting provider. They work with creators through the agency Creator.co.
+WHO: Bluehost offers web hosting and AI products, coming to us through the agency Creator.co.
 
-CONTACTS: 
-Rohan Muradia (rohanmuradia@creatortube.in) for Brad deals; CC javed@creatortube.co.
-Smahi Grover (smahi@creator.co) for Chris deals; CC collab@chriscordero.net.
+CONTACTS:
+Rohan Muradia, rohanmuradia@creatortube.in, CreatorTube Media, signs as Rohan, copy javed@creatortube.co.
+Smahi Grover, smahi@creator.co, Creator.co Campaign Specialist, signs as Smahi.
+Erick Alvergue, contact via Creator.co.
 
 DEALS:
-Bluehost x Brad: 1 video, rate/currency/deliverables TBD, stage Brief Received, active as of Dec 2026.
-Bluehost 2 x Chris: 1 Instagram Reel (under 60s), [amount]USD, stage Price Agreed, timeline pending onboarding via Creator.co.
+Bluehost x Brad, deliverables not specified, [amount], stage Brief Received, dates not specified.
+Bluehost 2 x Chris, 1 Instagram Reel (under 60s) featuring one Bluehost AI product, [amount], stage Price Agreed, live by Dec 31, 2026.
+Bluehost x Chris, 1 video on one agreed platform featuring one Bluehost AI product, [amount], stage Lost, live by Dec 31, 2026.
 
-HOW THEY WORK: 
-For Chris, the process is managed via the Creator.co portal. Creators must opt in through a campaign link provided by the brand to receive the formal offer and contract. A 5% processing fee is deducted from the agreed rate by the platform. Once onboarded, the timeline is: draft due within 7 days of product access, publication within 3 days of final approval. Bluehost allows up to 2 rounds of revisions.
+HOW THEY WORK:
+Deliverables via Creator.co platform.
+Draft within 7 days of product access.
+Publish within 3 days of approval.
+Creator.co deducts a 5% processing fee.
 
-WATCH OUT: 
-Email correspondence can sometimes be filtered into junk folders. Avoid relying on manual thread IDs if they do not match the platform’s system, as this leads to delivery failures and broken threads. Ensure all correspondence regarding onboarding is linked to the active campaign thread to avoid delays.
+WATCH OUT: Avoid stray threads without the creator inbox on CC. Ensure dashboard opt-in issues are routed through the correct thread linked via Creator.co.
 
 OPEN NOW:
-Bluehost x Brad: We owe the brand a timeline for script delivery.
-Bluehost 2 x Chris: We must confirm if Chris has received the resent bypass link from Smahi and successfully completed the opt-in process on Creator.co.
+We owe confirming the script delivery timeline to the brand for Brad.
+We owe checking if Chris received the resent bypass link and can successfully opt in for Bluehost 2 x Chris.
 
 
 ## Links

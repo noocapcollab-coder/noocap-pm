@@ -6,7 +6,7 @@ Mistakes the PM made once and the rule that came out of each.
 When: The video is already approved (row To Post or Posted) and the brand writes again only to ask if it is published yet or to publish it soon
 Do: Read it as brand_reply: leave the row, its Brand Feedback and Revisions as they are, and ask Harsh once for the live link and any ad code the approval asked for, with the brand's deadline
 Never: Never call it video_feedback, never touch the tracker row or ping the editor with CHANGES, and never tell the brand it is live without the real post link
-Seen 2 time(s). Source: System check.
+Seen 3 time(s). Source: System check.
 ## When a brand asks for more platforms, they go on the deal, and one video's notes never move another video's card
 When: A brand emails change notes for one video, or asks us to post a video on another platform
 Do: Move only the card of the video the notes are about. Add the platforms the brand asked for to the deal's Platforms so Post On follows on every card, and tell Harsh.
@@ -36,7 +36,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: Brand sends small fixes on a cut and the deal's agreed go-live date or the card's POST DATE is today or tomorrow
 Do: Send the fixes to the editor with the go-live date as the deadline, keep the ack free of any delivery time (thank them and say the fixes are with the editor), and ask Harsh once on WhatsApp whether the date holds or the brand gets a new one
 Never: Send the fixed '1 to 2 working days' ack that quietly moves an agreed go-live date without Harsh deciding
-Seen 1 time(s). Source: System check.
+Seen 2 time(s). Source: System check.
 ## A sponsor cut goes to the brand before it can reach To Post
 When: A SPONSOR video's EDIT TRACKER row is In Review and the brand has never been sent the cut (Sent To Brand At empty), even if its board card already sits at 10- To Post or 11- Ready
 Do: Leave the row In Review for Harsh's check so the cut goes to the brand (Send to Brand). If the card is at 10 before the brand saw anything, the card is wrong, not the row.

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_botpolis", "label": "Botpolis.ai", "file_type": "document", "source_file": "brands/botpolis.md"}], "edges": [{"source": "brands_botpolis", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/botpolis.md"}], "hyperedges": []}

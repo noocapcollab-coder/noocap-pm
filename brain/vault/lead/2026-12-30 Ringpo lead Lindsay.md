@@ -1,10 +1,11 @@
 ---
 type: lead
 ---
-Next Step: New brand: management to reply with pricing
+Next Step: Replied 2026-12-31, waiting on the brand
+Last Our Email: 2026-12-31
 Last Brand Email: 2026-12-30
 Thread Subject: Collaboration Opportunity with Ringpo
-Status: New offer
+Status: Waiting on brand
 Creator: Lindsay
 Type: Paid offer
 Brand Email: devinhuang1work26@gmail.com

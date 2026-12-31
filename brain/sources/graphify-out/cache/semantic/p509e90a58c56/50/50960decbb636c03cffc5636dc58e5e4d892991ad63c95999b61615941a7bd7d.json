@@ -1,0 +1,1 @@
+{"nodes": [{"id": "brands_palgu", "label": "palgu", "file_type": "document", "source_file": "brands/palgu.md"}], "edges": [{"source": "brands_palgu", "target": "creators_lindsay", "relation": "references", "confidence": "EXTRACTED", "confidence_score": 1.0, "source_file": "brands/palgu.md"}], "hyperedges": []}

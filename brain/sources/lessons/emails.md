@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## Combine deliverables and invoices into a single response
+When: Sending an invoice while there are open deliverables, live links, or ad codes to share.
+Do: Combine pending deliverables like live links, ad codes, and invoices into a single comprehensive reply when sending an invoice.
+Never: Send an invoice email that omits pending deliverables or ad codes the brand asked for.
+Seen 1 time(s). Source: Draft edit.
 ## A brand thanking us for the contract we signed has sent no contract
 When: Our side sent the signed contract and the brand writes back thanking us for it, often asking what comes next (when the script is due)
 Do: Treat it as a brand reply: answer only its real ask, and when it asks WHEN the script or cut comes, that date is Harsh's to give, so ask him once
@@ -34,7 +39,7 @@ Never: Ask for a contract or brief we already have, or decide from the lead row 
 Seen 1 time(s). Source: Harsh correction.
 ## A chase never states a timing fact that isn't true on the day it sends
 When: Writing a follow-up or payment chase around holidays, weekends or a date the brand named
-Do: Check the calendar on the day the email will actually leave (the brand's time zone) and only refer to a holiday, week or date as past if it really is; otherwise just ask for the update.
+Do: Check the calendar on the day the email will actually leave (the brand's time zone) and only refer to a holiday, week or date as past if it really is; otherwise just ask for the update. When a wrong timing phrase is taken out, keep the payment question.
 Never: Write 'now that the holidays have passed', 'now that the week is over' or 'since the date has passed' unless it is true when the email sends.
 Seen 1 time(s). Source: System check.
 ## A brand saying the account is ready and to start producing is not a script approval
@@ -106,7 +111,7 @@ Seen 1 time(s). Source: Harsh correction.
 When: A fixed reply (script_changes_ack, video_changes_ack and the like) is about to go into a thread where the same wording already went out
 Do: Keep the template's promise and timing, but open by naming what the brand just did in this email (comments on the review page, an activated account, new notes) so Gmail shows a fresh email, and answer any other line they wrote with facts on file
 Never: Never hold a brand's new notes for Harsh only because the fixed reply matches an older email, and never send the exact same text twice in one thread
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## Never write that we are working on something nobody on our side confirmed
 When: A brand asks for something extra before filming or payment (a demo, mockups, how to pay us)
 Do: Give the thing if it is on file; otherwise leave the sentence out and let the ask reach Harsh. 'How do we pay you?' is Harsh's answer, never a request for the brand's billing details
@@ -400,8 +405,8 @@ Seen 1 time(s). Source: Draft edit.
 ## Each follow-up is worded fresh, never a copy of the one before
 When: Writing a second or later follow-up or payment chase on the same deal
 Do: Read our previous follow-ups in the thread and word the new one differently: name what we sent and when, and ask one clear question (approved, or changes?)
-Never: Never send a follow-up whose text matches our previous email word for word, and never add an offer to cancel the project, which is Harsh's call
-Seen 3 time(s). Source: System check.
+Never: Never send a follow-up whose text matches our previous email word for word, never reuse a whole sentence from our earlier emails in the thread with only the opening words changed, and never add an offer to cancel the project, which is Harsh's call
+Seen 4 time(s). Source: System check.
 ## A creator's loop-in always gets the take-over reply, even when it carries the brief
 When: The creator's team (their own domain, e.g. buildroom.ai) copies noocapcollab and hands the brand over, in any wording: 'loop in', 'in the loop', 'take things forward from here'
 Do: Open the deal with the brand's outside address as Brand Email, file the brief, and send the fixed take-over reply asking only for what's missing (contract)
