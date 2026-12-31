@@ -1811,6 +1811,10 @@ test('a new-campaign deal with the old deal\'s copied invoice never chases it (D
   assert.equal(copiedInvoice(oldDeal, [oldDeal, copy]), false, 'the original deal still chases');
   assert.equal(copiedInvoice({ ...copy, invoiceSent: '2026-11-20' }, [oldDeal, copy]), false, 'its own later invoice is chased');
   assert.equal(copiedInvoice({ ...copy, threadId: 't2' }, [oldDeal, copy]), false);
+  // Zeely AI x Duncan, Dec 28: the original deal was already Paid, and its copy still chased the brand
+  assert.equal(copiedInvoice(copy, [{ ...oldDeal, stage: 'Paid' }, copy]), true, 'a paid original still makes it a copy');
+  const { readFileSync } = await import('node:fs');
+  assert.match(readFileSync(new URL('../lib/heartbeat.js', import.meta.url), 'utf8'), /!copiedInvoice\(deal, allDeals\)/, 'the chase looks at closed deals too');
 });
 
 test('the invoice sync never puts an old invoice on a deal opened after it (Dreamina BD-70 kept getting the Oct invoice)', async () => {
