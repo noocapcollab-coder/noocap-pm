@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { decideReply, pricesOk, mailFor, latest, sendReply, draftFor, holdReason } from '../lib/outreachreply.js';
+import { decideReply, pricesOk, mailFor, latest, sendReply, draftFor, holdReason, slips } from '../lib/outreachreply.js';
 // Harsh, Dec 31: answer brands from the outreach Gmail with prices learned from past deals, close, tag noocapcollab
 const V = { list: 1000, pref: 700, floor: 600 }, D = { list: 1800, pref: 1600, floor: 1200 };
 const x = (o) => ({ intent: 'offers_price', our_prices_usd: [], offer_usd: null, videos: 1, long_form: false, needs_person: null, ...o });
@@ -64,4 +64,11 @@ test('answers go out alone; only what cannot be finished waits', () => {
   assert.ok(holdReason(decideReply(x({ intent: 'accepts', our_prices_usd: [900] }), D2), ok, M));
   assert.ok(holdReason({}, 'Please see https://evil.example/pay for details', M));
   assert.equal(holdReason({}, 'Our team at noocapcollab@gmail.com is on the thread', M), '');
+});
+test('never Harsh as someone else, never invented clients or dates (first drafts, Dec 31)', () => {
+  assert.ok(slips('Hi,\n\nI will check with Harsh on that.\n\nThanks,\nHarsh'));
+  assert.ok(slips('He has worked with a few software and CRM tools recently.'));
+  assert.ok(slips('Duncan is available in January.'));
+  assert.ok(slips('I took a look, and read through the brief.') );
+  assert.equal(slips('Hi Jo,\n\nThe rate is $1,000 for one video. Does that work for your budget?\n\nThanks,\nHarsh'), '');
 });
