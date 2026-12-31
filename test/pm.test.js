@@ -5383,3 +5383,16 @@ test('the payment thank-you names the payment, so a second payment in one thread
   assert.ok(repeatsEarlierDec30(tpl.replace(/\n/g, '<br />'), transcript));
   assert.ok(!repeatsEarlierDec30(out.replace(/\n/g, '<br />'), transcript));
 });
+
+test('posting chase from an agency is a brand_reply even when the reader calls the sender creator or noocap (system check Dec 31, capcut-chris-published-yet-dec30)', () => {
+  const text = 'Hi, have you published it yet?\n\nPlease publish it as soon as possible.\n\nMia Brown | BD\nGrowMaxValue Agency';
+  for (const role of ['creator', 'noocap', 'brand']) {
+    const x = { event: 'video_feedback', from_role: role, feedback: 'Please publish it as soon as possible.' };
+    applyTextGuardsDec30(x, { from: 'Mia Brown <mia.brown@growmaxvalue.com>', text, threadId: 't1' });
+    assert.equal(x.event, 'brand_reply', role);
+  }
+  // our own side asking the same is left alone
+  const ours = { event: 'video_feedback', from_role: 'creator', feedback: 'x' };
+  applyTextGuardsDec30(ours, { from: 'Team <collab@buildroom.ai>', text, threadId: 't1' });
+  assert.equal(ours.event, 'video_feedback');
+});
