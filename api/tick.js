@@ -350,7 +350,7 @@ export default async function handler(req, res) {
       const { notion } = await import('../lib/notion.js');
       const out = { deal: `${deal.brand} × ${deal.creator}`, was: deal.stage };
       const today = new Date(Date.now() + 5.5 * 36e5).toISOString().slice(0, 10);
-      const na = I.paidNextAction(await I.creatorCut(deal.creator));
+      const na = I.paidNextAction(await I.creatorCut(deal.creator, deal));
       await notion('PATCH', `/pages/${deal.id}`, { properties: { 'Deal Stage': { select: { name: 'Paid' } }, 'Paid Date': { date: { start: today } }, 'Next Action': { rich_text: [{ type: 'text', text: { content: `Paid outside Stripe (Harsh confirmed ${today}). ${na}`.slice(0, 1900) } }] } } });
       out.stage = 'Paid';
       try { out.stripe = await I.closeStripePaidOutside(deal); } catch (e) { out.stripe = 'error: ' + String(e.message).slice(0, 120); }

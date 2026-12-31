@@ -1069,6 +1069,7 @@
     <div class="cfilter" id="rvF"></div>
     <select id="rvCyc" aria-label="Month"></select>
   </div>
+  <div class="cfilter" id="rvTabs" aria-label="Creator"></div>
   <div id="rvBody"><div class="skel"></div><div class="skel"></div></div>
   <div class="err" id="rvErr" style="font-size:13px"></div>
 </div></section>
@@ -2149,7 +2150,10 @@
     rvLoading = false;
   }
   const rvPct = (c) => Number(rv.cuts[c] || 0);
-  const rvCut = (v) => v.paid && v.amount ? v.amount * rvPct(v.creator) / 100 : 0;
+  // A creator can have a cut start date (Creator Cut, "Cut From"): older videos carry no cut
+  const rvPctOf = (v) => v.cutOn === false ? 0 : rvPct(v.creator);
+  const rvCut = (v) => v.paid && v.amount ? v.amount * rvPctOf(v) / 100 : 0;
+  const rvFrom = (c) => { const f = (rv.cutFrom || {})[c]; return f ? 'from ' + new Date(f + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : ''; };
   const shortDate = (d) => d ? new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }) : '';
   const rvMonth = (v) => (v.paid ? (v.paidDate || v.date) : (v.date || (v.deal && v.deal.expected)) || '').slice(0, 7) || 'none';
   function rvVisible() {
@@ -2168,7 +2172,7 @@
       else {
         t.unpaidN++; t.unpaid += v.amount || 0; if (!v.amount) t.noAmt++;
         const e = v.deal && v.deal.expected;
-        if (e && e <= end) { t.exp += v.amount || 0; t.expN++; t.expCut += (v.amount || 0) * rvPct(v.creator) / 100; }
+        if (e && e <= end) { t.exp += v.amount || 0; t.expN++; t.expCut += (v.amount || 0) * rvPctOf(v) / 100; }
         else if (v.deal) { t.later += v.amount || 0; t.laterN++; }
       }
     }
@@ -2195,6 +2199,10 @@
       + stat('Awaiting payment', usd(t.unpaid), `${plural(t.unpaidN, 'video')}${t.noAmt ? ` · ${t.noAmt} with no amount` : ''}`, t.unpaid ? 'color:var(--warn)' : '')
       + stat('Collected', logged ? Math.round(t.gross / logged * 100) + '%' : '—', 'of the money logged so far');
     if (rvSel && !rv.creators.includes(rvSel) && !rv.videos.some((v) => v.creator === rvSel)) rvSel = null;
+    // One tab per creator, so a creator's money is one click away (Harsh, Dec 31: a tab named Brad)
+    const tabs = [...new Set([...rv.creators, ...rv.videos.map((v) => v.creator)])].filter((c) => rv.cuts[c] != null || rv.videos.some((v) => v.creator === c));
+    $('rvTabs').innerHTML = ['', ...tabs].map((c) => `<button type="button" class="${(rvSel || '') === c ? 'on' : ''}" data-tab="${esc(c)}">${c ? esc(c) : 'All creators'}</button>`).join('');
+    $('rvTabs').querySelectorAll('button').forEach((b) => b.onclick = () => { rvSel = b.dataset.tab || null; renderRevenue(); });
     if (rvSel) return renderRvCreator(xs.filter((v) => v.creator === rvSel));
     // Creator grid
     const names = [...new Set([...rv.creators, ...rv.videos.map((v) => v.creator)])];
@@ -2202,7 +2210,7 @@
       .map((g) => ({ ...g, t: rvTotals(g.xs) })).sort((a, z) => z.t.gross - a.t.gross || z.t.unpaid - a.t.unpaid || a.c.localeCompare(z.c));
     const up = xs.filter((v) => !v.paid && v.deal).sort((a, z) => (a.deal.expected || '9999').localeCompare(z.deal.expected || '9999'));
     const end = monthEnd(), today = rv.today || todayISO();
-    const urow = (v) => { const e = v.deal.expected; const pct = rvPct(v.creator);
+    const urow = (v) => { const e = v.deal.expected; const pct = rvPctOf(v);
       return `<button type="button" class="urow" data-open="${esc(v.creator)}"><span class="dt ${e && e < today ? 'late' : ''}">${e ? (e < today ? 'late ' : '') + shortDate(e) : 'no date'}</span><span class="who"><b>${esc(v.deal.brand || v.brand)}</b> × ${esc(v.creator)}</span><span class="tag info">${esc(v.deal.stage)}</span><span class="n">${v.amount ? usd(v.amount) : '—'}</span><span class="c">${pct && v.amount ? usd(v.amount * pct / 100) + ' cut' : 'no cut'}</span></button>`; };
     const upNow = up.filter((v) => v.deal.expected && v.deal.expected <= end), upLater = up.filter((v) => !(v.deal.expected && v.deal.expected <= end));
     const upHtml = rvFilter === 'paid' || !up.length ? '' : `<section class="ocard rv-up" style="gap:0"><h2 style="margin-bottom:4px">Coming in from brand deals <small>agreed rates from Brand Deals · pay date is the invoice due date, or about ${21} days after posting</small></h2>
@@ -2216,7 +2224,7 @@
         <div class="bar"><div style="width:${tot ? Math.round(ct.gross / tot * 100) : 0}%"></div></div>
         ${ct.exp ? `<div class="mline"><span>Expected in ${monthName()}</span><b style="color:var(--accent)">${usd(ct.exp)}</b></div>` : ''}
         <div class="mline"><span>Awaiting payment</span><b style="color:${ct.unpaid ? 'var(--warn)' : 'inherit'}">${usd(ct.unpaid)}</b></div>
-        <div class="mline"><span>NOOCAP cut${rvPct(c) ? '' : ' (no cut set)'}</span><b>${usd(ct.cut)}${ct.cutOwed ? ` <span style="color:var(--warn);font-weight:500">· ${usd(ct.cutOwed)} owed</span>` : ''}</b></div>
+        <div class="mline"><span>NOOCAP cut${rvPct(c) ? (rvFrom(c) ? ' ' + rvFrom(c) : '') : ' (no cut set)'}</span><b>${usd(ct.cut)}${ct.cutOwed ? ` <span style="color:var(--warn);font-weight:500">· ${usd(ct.cutOwed)} owed</span>` : ''}</b></div>
       </div>`; }).join('')}</div>` : '<div class="empty">No sponsor videos match.</div>');
     $('rvBody').querySelectorAll('.urow').forEach((el) => el.onclick = () => { rvSel = el.dataset.open; renderRevenue(); $('revenue').scrollTop = 0; });
     $('rvBody').querySelectorAll('.rvc').forEach((el) => {
@@ -2246,9 +2254,9 @@
       const amt = `<label class="amt ${v.amountFrom === 'deal' ? 'fromdeal' : ''}"><span>$</span><input type="number" min="0" step="50" inputmode="decimal" value="${v.amount ?? ''}" placeholder="amount" data-amt="${i}" aria-label="Amount USD">${v.amountFrom === 'deal' ? '<em>from deal</em>' : ''}</label>`;
       const use = !v.amount && v.suggested ? `<button type="button" class="btn sm use" data-use="${i}">use ${usd(v.suggested)}</button>` : '';
       const ctl = v.paid
-        ? `${amt}<input type="date" value="${esc(v.paidDate || '')}" data-pd="${i}" aria-label="Paid on">${pct ? `<button type="button" class="btn sm ${v.cutCollected ? 'on' : ''}" data-cc="${i}">${v.cutCollected ? '✓ cut collected' : `collect ${usd(rvCut(v))} cut`}</button>` : ''}${v.paidFrom === 'deal' ? '<span class="tag info">paid per the deal</span>' : `<button type="button" class="btn sm" data-unpaid="${i}">Undo paid</button>`}`
+        ? `${amt}<input type="date" value="${esc(v.paidDate || '')}" data-pd="${i}" aria-label="Paid on">${rvPctOf(v) ? `<button type="button" class="btn sm ${v.cutCollected ? 'on' : ''}" data-cc="${i}">${v.cutCollected ? '✓ cut collected' : `collect ${usd(rvCut(v))} cut`}</button>` : ''}${v.paidFrom === 'deal' ? '<span class="tag info">paid per the deal</span>' : `<button type="button" class="btn sm" data-unpaid="${i}">Undo paid</button>`}`
         : `${amt}${use}<button type="button" class="btn sm pri" data-paid="${i}">Mark paid</button>`;
-      const exp = !v.paid && v.deal && v.deal.expected ? `expected ${shortDate(v.deal.expected)}` : '';
+      const exp = [!v.paid && v.deal && v.deal.expected ? `expected ${shortDate(v.deal.expected)}` : '', !v.paid && v.amount && rvPctOf(v) ? `our cut ${usd(v.amount * rvPctOf(v) / 100)}` : ''].filter(Boolean).join(' · ');
       const sub = v.paid ? '' : [v.invoiced ? `invoice sent ${shortDate(v.invoiced)}` : '', exp].filter(Boolean).length ? `<div class="sub">${[v.invoiced ? `invoice sent ${shortDate(v.invoiced)}` : '', exp].filter(Boolean).join(' · ')}</div>` : '';
       return `<div class="rvrow" data-row="${i}"><div class="top"><a href="${esc(v.link || v.revUrl || '#')}" target="_blank" rel="noopener" title="${esc(v.title)}">${esc(v.title)}</a>${tag}<span class="dt">${shortDate(v.date)}</span></div>${sub}<div class="ctl">${ctl}${v.revPageId ? `<button type="button" class="btn sm x" data-del="${i}" title="Remove revenue row">✕</button>` : ''}</div></div>`;
     };
@@ -2257,7 +2265,7 @@
       <div class="ov-head" style="align-items:center"><h1 style="font-size:24px;margin:0">${esc(c)}</h1><label class="cutin" style="margin-left:auto">NOOCAP cut <input type="number" min="0" max="100" step="1" value="${pct}" data-cut="${esc(c)}" aria-label="Cut percent">%</label></div>
       <div class="rv-hero">
         <div class="ostat"><span class="l">Gross received</span><span class="v">${usd(t.gross)}</span><span class="s">${plural(t.paidN, 'paid video')}</span></div>
-        <div class="ostat"><span class="l">NOOCAP cut · ${pct}%</span><span class="v">${usd(t.cut)}</span><span class="s">${usd(t.cutIn)} collected · ${usd(t.cutOwed)} owed</span></div>
+        <div class="ostat"><span class="l">NOOCAP cut · ${pct}%${rvFrom(c) ? ' ' + rvFrom(c) : ''}</span><span class="v">${usd(t.cut)}</span><span class="s">${usd(t.cutIn)} collected · ${usd(t.cutOwed)} owed</span></div>
         <div class="ostat"><span class="l">${esc(c)} keeps</span><span class="v">${usd(t.gross - t.cut)}</span><span class="s">after the cut</span></div>
       </div>
       <div class="rv-cols">
