@@ -55,7 +55,7 @@ test('a fixed price is held, not countered at the same number (David, $800)', ()
 });
 // Harsh, Dec 31: "keep send don't ask for my approval"
 test('answers go out alone; only what cannot be finished waits', () => {
-  const D2 = { list: 2000, pref: 1600, floor: 1200 }, ok = 'Hi Jo, the rate is $2,000. Thanks, Harsh';
+  const D2 = { list: 2000, pref: 1600, floor: 1200 }, ok = 'Hi Jo,\n\nThe rate is $2,000 for one video.\n\nThanks,\nHarsh';
   assert.equal(holdReason(decideReply(x({ intent: 'asks_rate' }), D2), ok, M), '');
   assert.equal(holdReason(decideReply(x({ our_prices_usd: [2000, 1500], offer_usd: 900 }), D2), ok, M), '');
   assert.equal(holdReason(decideReply(x({ intent: 'asks_rate', needs_person: 'media kit' }), D2), ok, M), '');
