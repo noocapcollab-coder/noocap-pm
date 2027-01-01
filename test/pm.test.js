@@ -5448,3 +5448,15 @@ test('the test bank scores script notes on a deal at Submitted as cut notes, as 
   assert.equal(readerStageFixes({ event: 'script_changes', from_role: 'brand' }, { stage: 'Submitted' }, I, 'One change to the script: new hook').event, 'script_changes');
   assert.equal(readerStageFixes({ event: 'script_changes', from_role: 'brand' }, { stage: 'Script Sent' }, I, text).event, 'script_changes');
 });
+
+test('a decline that only lands in the creator inbox is a walk-away for Harsh, not Waiting on us (system check Jan 1, HighLevel x Lindsay)', async () => {
+  const { brandWalkedAway } = await import('../lib/memory.js');
+  const { creatorInboxNextAction } = await import('../lib/leads.js');
+  const sophia = "Hi Lindsay,\n\nThanks for being open to working something out. We can't get close to your rate on this campaign, so we'll leave it here for this round.\n\nYour community is a great fit for this kind of product, and I'd be glad to reach out when we have a campaign with a bigger budget.";
+  assert.ok(brandWalkedAway(sophia));
+  const r = creatorInboxNextAction({ brand: 'HighLevel', creator: 'Lindsay', at: '2027-01-01T19:40:00Z', text: sophia });
+  assert.match(r.nextAction, /^Needs you: HighLevel said it won't go ahead/);
+  // a rate pushback that keeps talking is not a decline
+  assert.ok(!brandWalkedAway("We can't meet your rate, but could you do $1,500 for one video?"));
+  assert.ok(!brandWalkedAway('Please leave the logo here in the corner.'));
+});
