@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Posted
-Last brand reply 2026-12-31, our last reply 2026-12-22.
+Last brand reply 2026-12-31, our last reply 2027-01-01.
 AGREED: Rate: [amount]. Deliverables: 2x YouTube Shorts (syndicated to TikTok, Facebook, Instagram), 2x Instagram Stories (minimum 2 frames each). Usage rights not stated. Payment terms: via Upfluence Pay once all deliverables are in.
 
 HISTORY:
@@ -15,10 +15,11 @@ HISTORY:
 2026-12-18 us reported payment portal shows payment already claimed.
 2026-12-27 brand sent automated payment reminder that payment is still waiting.
 2026-12-31 brand stated payment shows unclaimed on their side, requested portal screenshot, creator login email, and live links for video 2 and Instagram Stories.
+2027-01-01 us provided portal screenshot, login email collab@buildroom.ai, live links for video 2, and confirmed Instagram Stories posting.
 
 BILLING: Upfluence Pay setup required in creator account; no manual invoice needed. Invoice status: not yet.
 
-OPEN NOW: We owe: send the portal screenshot, creator login email, and live links and proof for video 2 and Instagram Stories.
+OPEN NOW: Waiting on brand: review the portal screenshot, creator login email, and live links for video 2 and Instagram Stories, and investigate the payment claim issue.
 
 ## Links
 - [[Duncan]]

@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Asana is a project management software company. They work with us through their agency, The Shelf.
+WHO: Asana comes to us through an agency named The Shelf.
 
-CONTACTS: Skye Flory (skye.flory@theshelf.com) is the primary contact at The Shelf. Additional contacts for payments include influencerpayments@theshelf.com, Olivia Adams, and Alex Laskey.
+CONTACTS: Skye Flory, skye.flory@theshelf.com, The Shelf. Olivia Adams, olivia.adams@theshelf.com, The Shelf. Alex Laskey, alexlaskey@theshelf.com, The Shelf. Influencer Payments, influencerpayments@theshelf.com, The Shelf.
 
-DEALS: Asana x Lindsay: Original paid campaign completed; currently handling usage rights for Webby Awards.
+DEALS: Asana x Lindsay, past campaign usage rights for Webby Awards submission, sizzle reel, related award showcases and publicity, public display, promotion, and People's Voice voting, stage Posted, December 2026. Asana x Lindsay, past influencer campaign, stage Paid, September.
 
-HOW THEY WORK: Usage requests for past campaigns require written approval and review of the proposed assets. They may provide links to view content (e.g., YouTube Shorts) for feedback before requesting formal final sign-off.
+HOW THEY WORK: Usage requests for award submissions require reviewing featured excerpts and providing written approval for the specific usage.
 
-WATCH OUT: Legal teams may require specific written confirmation for asset usage beyond the initial campaign contract.
+WATCH OUT: None listed.
 
-OPEN NOW: Waiting on us: We need to reply to Skye Flory to provide final written approval for the Webby Awards sizzle reel, confirming consent for the Webby Awards submission, public display, promotion, and People's Voice voting.
+OPEN NOW: We need to reply to Skye Flory at The Shelf to provide the formal written approval for the final cut of the sizzle reel for the Webby Awards submission, public display, promotion, and People's Voice voting.
 
 
 ## Links

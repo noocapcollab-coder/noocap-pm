@@ -1,5 +1,5 @@
 # Valeri - what performs
-Content OS, videos posted since 2026-09-02: 110 posts across platforms, average 8,631 views. Creator: [[Valeri]].
+Content OS, videos posted since 2026-09-03: 110 posts across platforms, average 8,659 views. Creator: [[Valeri]].
 ## 2026-10-25 Claude Can Build Interactive 3D Business Dashboards
 YouTube Short: 240,815 views, 2,469 likes, 61 comments, 0 shares, 0 saves.
 ## 2026-11-11 30 Claude Code plugins, skills, and resources organized by what you ac
@@ -26,14 +26,16 @@ Instagram Short: 10,597 views, 132 likes, 140 comments, 0 shares, 0 saves.
 YouTube Short: 10,026 views, 364 likes, 2 comments, 0 shares, 0 saves.
 ## 2026-11-07 Turn Your Old Laptops Into One Powerful AI Cluster
 YouTube Short: 6,681 views, 118 likes, 4 comments, 0 shares, 0 saves.
+## 2026-12-15 Run Wan 2.2 Locally and Let Claude Direct Your Videos
+YouTube Short: 5,922 views, 99 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-22 This Open-Source Coding Agent Uses Way Less RAM
 YouTube Short: 5,910 views, 251 likes, 4 comments, 0 shares, 0 saves.
 ## 2026-10-31 What if you could make any character talk, whisper, laugh, or shout us
 TikTok Short: 5,202 views, 152 likes, 7 comments, 22 shares, 123 saves.
+## 2026-12-12 7 GitHub Repos That Save You Months Building AI Agents
+YouTube Short: 5,084 views, 168 likes, 2 comments, 0 shares, 0 saves.
 ## 2026-11-17 Google Open-Sourced This Multi-Agent Code Review System
 YouTube Short: 5,081 views, 166 likes, 2 comments, 0 shares, 0 saves.
-## 2026-12-12 7 GitHub Repos That Save You Months Building AI Agents
-YouTube Short: 5,017 views, 165 likes, 2 comments, 0 shares, 0 saves.
 ## 2026-11-20 This Free Claude Prompt Automates SEO Research
 YouTube Short: 4,964 views, 159 likes, 4 comments, 0 shares, 0 saves.
 ## 2026-10-30 This Open-Source Tool Turns Google Maps Into a Lead Machine
@@ -41,12 +43,10 @@ YouTube Short: 4,793 views, 144 likes, 3 comments, 0 shares, 0 saves. Brand: [[A
 ## 2026-11-11 30 Claude Code Plugins & Skills You Should Know
 YouTube Short: 4,620 views, 189 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-12-14 Someone Rebuilt Windows File Explorer in Rust and It's Way Faster
-YouTube Short: 4,420 views, 90 likes, 4 comments, 0 shares, 0 saves.
+YouTube Short: 4,613 views, 91 likes, 4 comments, 0 shares, 0 saves.
 ## 2026-11-14 Claude Can Now Control a Real iPhone
 YouTube Short: 4,014 views, 72 likes, 3 comments, 0 shares, 0 saves.
 ## 2026-12-07 Google Just Passed Claude, So Build a Second Brain
-YouTube Short: 3,767 views, 35 likes, 1 comments, 0 shares, 0 saves.
+YouTube Short: 3,772 views, 34 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-31 This AI Makes Any Character Talk With Emotion 🤯
 YouTube Short: 3,747 views, 91 likes, 4 comments, 0 shares, 0 saves.
-## 2026-12-15 Run Wan 2.2 Locally and Let Claude Direct Your Videos
-YouTube Short: 3,702 views, 75 likes, 0 comments, 0 shares, 0 saves.

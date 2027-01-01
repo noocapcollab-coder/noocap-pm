@@ -3,21 +3,35 @@
 Brand. Works with creators: [[Valeri]].
 
 ## Brand wiki (from every email with them)
-WHO: Polar, comes through agency The Breadwinners.
+WHO: Polar is a brand/product that comes to us through their agency, The Bread Winners Club.
 
-CONTACTS: Ushni Gupta, ushni@thebreadwinners.club, agency, signs as Ushni. Samantha, samantha@thebreadwinners.club, finance team. Vee, vee@thebreadwinners.club, finance team. Thread CC: collab@valchy.ai. Must copy Samantha and Vee.
+CONTACTS:
+Ushni Gupta, ushni@thebreadwinners.club, from The Bread Winners Club
+Virna Maigue (Vee), vee@thebreadwinners.club, from The Bread Winners Club, signs as Vee
+Samantha, samantha@thebreadwinners.club, from The Bread Winners Club
+Outbound emails are sent by us and signed by Valeri's Team, copying collab@valchy.ai, samantha@thebreadwinners.club, and ushni@thebreadwinners.club.
 
-DEALS: Polar x Valeri, 2 UGC videos with whitelisting, [amount], stage Posted, agreed post date for video 2 was 2026-11-17.
+DEALS:
+Polar x Valeri | Polar video 1, Polar video 2, and 30 days of Instagram whitelisting for @valeridoesai | Rate: [amount] | Stage: Invoiced | Dates: Video 2 agreed post date November 17, 2026; Invoice sent January 1, 2027.
 
-HOW THEY WORK: Drafts are reviewed via Frame.io links. Billing details needed to raise the invoice are registered company name, billing email, full address, and VAT or tax ID.
+HOW THEY WORK:
+Drafts are reviewed via Frame.io links.
+Invoices must be emailed to breadwinnersclubllc@bill.com, copying vee@thebreadwinners.club, and can also be paid via Stripe if using a secure pay link.
+Billing details for the invoice:
+Company Name: The Bread Winners Club, LLC
+Address: 100 N Central Expy, Suite 914, Richardson, TX 75080, USA
+Email: breadwinnersclubllc@bill.com
+The invoice must list both Polar videos and 30 days of Instagram whitelisting for @valeridoesai, totaling [amount], and include an attached PDF if using Stripe.
 
-WATCH OUT: None.
+WATCH OUT:
+None noted.
 
-OPEN NOW: Waiting on brand (Samantha and Vee / Ushni) to provide company billing details so we can raise and send the Stripe invoice.
+OPEN NOW:
+Waiting on the brand to confirm that accounting received the invoice and to provide the expected payment date.
 
-## Deal with [[Valeri]] (Posted, opened 2026-09-29)
-Last brand reply 2026-12-15, our last reply 2026-12-15.
-AGREED: Rate 2000 total for both videos. Deliverables: 2 UGC videos with whitelisting. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
+## Deal with [[Valeri]] (Invoiced, opened 2026-09-29)
+Last brand reply 2027-01-01, our last reply 2027-01-01.
+AGREED: Rate 2000 total. Deliverables: Polar video 1, Polar video 2 and 30 days of Instagram whitelisting for @valeridoesai. Usage rights not specified. Payment terms not specified. Agreed post date for video 2: 2026-11-17.
 
 HISTORY:
 2026-11-03 us checked in on second video.
@@ -29,8 +43,8 @@ HISTORY:
 2026-11-23 us checked in on revised cut.
 2026-11-29 us checked in on revised cut.
 2026-12-04 brand approved revised cut and asked how to send payment.
-2026-12-06 us explained Stripe invoicing and requested brand billing details.
+2027-01-01 brand provided company billing details and invoice submission instructions.
 
-BILLING: Not yet.
+BILLING: Brand has given billing details (The Bread Winners Club, LLC, breadwinnersclubllc@bill.com, 100 N Central Expy, Suite 914, Richardson, TX 75080, USA). Invoice status: sent via email and Stripe, pending payment.
 
-OPEN NOW: Waiting on brand: company billing details to raise the invoice.
+OPEN NOW: Waiting on brand: confirmation that accounting received the invoice and the expected payment date.

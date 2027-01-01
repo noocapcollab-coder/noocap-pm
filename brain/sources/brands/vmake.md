@@ -3,27 +3,27 @@
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 
 ## Brand wiki (from every email with them)
-WHO: Vmake AI, an AI video editing tool/brand. They come to us through an agency named SSG MCN (or SSG).
+WHO: Vmake AI is an AI video editing and creation tool. They come to us through an agency named SSG (or SSGMCN).
 
 CONTACTS:
-Ana Lin, email: ana@ssgmcn.com, role: agency (SSG MCN), signs.
-Bruce, email: bruce@ssg.work, role: agency contact for brief and content details.
-Always copy collab@automateaiconsulting.com and sign as Lindsay's Team.
+Bruce, bruce@ssg.work, agency (SSG), signs, must be copied.
+Ana Lin, ana@ssgmcn.com, agency (SSGMCN), signs, must be copied.
+Collab, collab@automateaiconsulting.com, role/agency not specified, must be copied.
 
 DEALS:
-Vmake AI x Lindsay | 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission) | Rate: Not yet specified | Stage: Script Sent | Target date: Original 2026-12-10, postponed due to holidays.
+Vmake AI x Lindsay: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission), Rate not yet specified, Script Sent stage, target publication originally December 10 2026, postponed due to holidays.
 
 HOW THEY WORK:
-The agency provides a campaign brief and promo code guidelines. Scripts are sent via email as PDFs for brand review and approval. Creator UID numbers are required for app credits.
+The brand provides a campaign brief and promo code guideline. We create a script PDF and send it for approval. The creator provides a UID number so the brand can add app credits for them.
 
 WATCH OUT:
-Ensure scripts are thoroughly checked for length and content before submitting to avoid questions about short duration.
+Nothing noted yet.
 
 OPEN NOW:
-Waiting on brand to provide the new brief in late December. NOOCAP owes the next move once the new brief is received.
+Waiting on brand: New brief.
 
 ## Deal with [[Lindsay]] (Script Sent, opened 2026-11-13)
-Last brand reply 2026-12-18, our last reply 2026-12-18.
+Last brand reply 2026-12-18, our last reply 2027-01-01.
 AGREED: Rate: Not yet specified. Deliverables: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission). Usage rights: Standard. Payment terms: 100% of the Fee within 15 business days following publication. Dates: Original target 2026-12-10 (postponed due to holidays).
 
 HISTORY:
@@ -36,12 +36,13 @@ HISTORY:
 2026-12-14 brand: Reviewed script and questioned length.
 2026-12-15 us: Sent revised script PDF for approval.
 2026-12-18 brand: Stated script needs revisions, schedule pushed to late December due to holidays, brand will provide new brief.
+2027-01-01 us: Followed up on the new brief for the new year.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-Waiting on brand: New brief in late December.
+Waiting on brand: New brief.
 
 ## Inbound leads
 - Deliverables: 1 Reel · Contact Name: Bruce · Next Step: Wait for Bruce to share the new brief in late December · Platforms: Instagram · Deal: 1 linked · Last Brand Email: 2026-12-18 · Thread Subject: Campaign Offer-Vmake AI · Status: Locked · Creator: Lindsay · Type: Paid offer · Brand Email: bruce@ssg.work

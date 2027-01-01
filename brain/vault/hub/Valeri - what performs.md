@@ -2,7 +2,7 @@
 type: hub
 ---
 # Valeri - what performs
-Content OS, videos posted since 2026-09-02: 110 posts across platforms, average 8,631 views. Creator: [[Valeri]].
+Content OS, videos posted since 2026-09-03: 110 posts across platforms, average 8,659 views. Creator: [[Valeri]].
 
 ## Links
 - [[Valeri]]

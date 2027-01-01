@@ -2,6 +2,26 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## State our collaboration login email when discussing portal payments
+When: Replying about missing payments or sharing a screenshot of a brand's platform portal
+Do: State the login email we are using for the collaboration on platform portals (such as collab@buildroom.ai) when sharing a portal screenshot or discussing missing payments on a platform
+Never: Omit our login email when showing what we see on a brand's payment portal
+Seen 1 time(s). Source: Draft edit.
+## A time the brand named that has already passed no longer holds a follow-up
+When: Second-checking a follow-up where the brand earlier said when it would come back ("should be ready today", "by tomorrow")
+Do: Compare the brand's named time with today. Once it has passed with no new email from them, the follow-up is due and should be allowed.
+Never: Hold a follow-up for a brand's own clock that already ran out days ago.
+Seen 1 time(s). Source: System check.
+## A creator's own company is never the brand or the brand's product
+When: Writing any email or filling a deal's Brand Name, above all when the brand greets the creator by their company name ("Hi Valchy")
+Do: Treat Valchy (Valeri), Buildroom (Duncan), CORD Creations (Chris), Automate AI Consulting (Lindsay), Ninja AI Tools (Brad) and NOOCAP as our side. Name the brand's product only from the brand's own emails, otherwise say 'the product update on your side'.
+Never: Use a creator's company as the Brand Name, as the product an email asks about, or as the signature ('Valchy's Team').
+Seen 2 time(s). Source: System check.
+## A brand or agency pitching a new program or partnership gets Harsh's answer, never a yes or no from the PM
+When: A brand or agency contact on a live or finished deal pitches something new for us to join: a referral program, an affiliate or ambassador scheme, a retainer, an exclusive, a new service.
+Do: Leave the email unanswered and ask Harsh once on WhatsApp whether to join, pass or ask for details, quoting the offer's key terms. Draft the reply only from his words.
+Never: Never accept or decline the offer for the creator, and never give a reason for passing ("we're fully focused on our current projects") that Harsh did not give.
+Seen 2 time(s). Source: System check.
 ## Combine deliverables and invoices into a single response
 When: Sending an invoice while there are open deliverables, live links, or ad codes to share.
 Do: Combine pending deliverables like live links, ad codes, and invoices into a single comprehensive reply when sending an invoice.
@@ -281,7 +301,7 @@ Seen 1 time(s). Source: Draft rejected.
 When: Deciding whether to chase a brand that told us when it would answer or asked us to wait for its go-ahead
 Do: Wait until the time the brand named has fully passed (the end of the week it named, the event it named, its own confirmation) before any follow-up.
 Never: Chase a brief the brand said comes later, or chase feedback on work the brand said should wait for its final brief. EXCEPTION (Harsh, Dec 14): once we have sent them a script, cut or review link after their message, they owe us an answer on it and the normal 3-day chase applies.
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## Do not send redundant replies to already addressed brand inquiries
 When: Drafting a response to a brand email that follows an existing confirmation or answer.
 Do: Check the thread for an existing response or confirmation before drafting any reply. If the brand's inquiry was already addressed or the information was already provided, drop the draft.
@@ -406,7 +426,7 @@ Seen 1 time(s). Source: Draft edit.
 When: Writing a second or later follow-up or payment chase on the same deal
 Do: Read our previous follow-ups in the thread and word the new one differently: name what we sent and when, and ask one clear question (approved, or changes?)
 Never: Never send a follow-up whose text matches our previous email word for word, never reuse a whole sentence from our earlier emails in the thread with only the opening words changed, and never add an offer to cancel the project, which is Harsh's call
-Seen 4 time(s). Source: System check.
+Seen 5 time(s). Source: System check.
 ## A creator's loop-in always gets the take-over reply, even when it carries the brief
 When: The creator's team (their own domain, e.g. buildroom.ai) copies noocapcollab and hands the brand over, in any wording: 'loop in', 'in the loop', 'take things forward from here'
 Do: Open the deal with the brand's outside address as Brand Email, file the brief, and send the fixed take-over reply asking only for what's missing (contract)

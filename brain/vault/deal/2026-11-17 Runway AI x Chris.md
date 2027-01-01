@@ -1,9 +1,9 @@
 ---
 type: deal
 ---
-Stage: Posted
-Last brand reply 2026-12-31, our last reply 2026-12-29.
-AGREED: Rate not known yet, deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, usage rights not known yet, payment terms 100% net 30 after posting, agreed dates: Video 1 to be posted within 24 hours of Dec 22 approval, Video 2 draft due by EOD Dec 23, 2026.
+Stage: Invoiced
+Last brand reply 2027-01-01, our last reply 2027-01-01.
+AGREED: rate [amount]deliverables Chris Cordero IG Collab: Runway - SOW2 / EOY | 921, usage rights not stated, payment terms 100% net 30 after posting, agreed dates not stated.
 HISTORY:
 2026-11-17 brand: Confirmed payment recall request for INV-001 and sent contract.
 2026-11-20 us: Submitted script for review.
@@ -15,8 +15,10 @@ HISTORY:
 2026-12-28 us: Shared live link and ad code for Video 1 and sent draft for Video 2.
 2026-12-28 brand: Sent feedback for Video 2 draft and requested Video 1 cross-posting to TikTok, Facebook, and YouTube Shorts.
 2026-12-29 us: Confirmed final adjustments for Video 2 and upcoming posting and link sharing.
-BILLING: on file; invoice status: not yet
-OPEN NOW: We owe: final adjustments and posting of Video 2, cross-posting Video 1 and Video 2 across requested platforms, sharing live links and ad/Spark codes, and granting Meta Business Manager access.
+2027-01-01 us: Sent all live links, ad codes, Spark codes, and invoice.
+2027-01-01 brand: Requested invoice updates (address and campaign) and insights screenshots sent to payments@houseofmarketers.com.
+BILLING: on file; invoice status: Waiting for payment
+OPEN NOW: We owe: updating the invoice with the requested address and campaign name, sending it with insights screenshots to payments@houseofmarketers.com, and confirming Meta Business Manager access. Waiting on brand: payment.
 
 ## Links
 - [[Chris]]

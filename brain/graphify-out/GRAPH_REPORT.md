@@ -1,20 +1,20 @@
-# Graph Report - sources  (2026-12-31)
+# Graph Report - sources  (2027-01-01)
 
 ## Corpus Check
-- Large corpus: 810 files · ~185,267 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
+- Large corpus: 812 files · ~186,272 words. Semantic extraction will be expensive (many Claude tokens). Consider running on a subfolder.
 
 ## Summary
-- 940 nodes · 1027 edges · 100 communities (12 shown, 88 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 62 edges (avg confidence: 0.98)
+- 978 nodes · 1047 edges · 122 communities (12 shown, 110 thin omitted)
+- Extraction: 92% EXTRACTED · 8% INFERRED · 0% AMBIGUOUS · INFERRED: 80 edges (avg confidence: 0.99)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
 - Lindsay brand deals
 - Chris brand deals
 - Duncan brand deals
-- NOOCAP Systems — SOP Library / 02 — Video Review & Approval
 - Valeri brand deals
 - Brad brand deals
+- NOOCAP Systems — SOP Library / 02 — Video Review & Approval
 - House Graphics Catalogue / Chris Graphics Tweaks
 - House Style / Chris Style Tweaks
 - Newsletter Attribution System / n8n Attribution Workflow
@@ -22,15 +22,23 @@
 - NOOCAP PM / Discord
 - Readdy AI / Lindsay x Readdy Deal
 - Kling / EezyCollab
-- Vizard / AKG Media
+- HighLevel / Social Automata
+- Vmake AI / SSG (SSGMCN)
 - Asana / The Shelf
+- Vizard / AKG Media
 - Velanir / Botero Labs, Inc.
 - AI Learns / AI Learns - posted scripts
 - David Iya / David Iya - posted scripts
 - Nicole reels: the playbook / tools/nicole-reels: the Nicole reel pipeline
+- Harsh / PM lessons: Briefs & scripts
+- Follow-up Rhythm / Nudge Retirement
+- No Invention Rule / Tool Access Protocol
+- Hermetic Testing / Test Bank Gates
+- Invoice Reissue Logic / Stripe Synchronization
+- Sponsor Video Flow / Edit Tracker Sync
 - A signed contract goes straight to the brand, never to Approvals / A signed contract goes to the brand once, however many times it is mentioned
 - Every revised cut on a WhatsApp deal reaches Harsh with its Frame.io link / WhatsApp deals get the cut link on WhatsApp
-- Lindsay - posted scripts / Lindsay Performance Data
+- Duncan Performance / Duncan Email Rule
 - Hockey Stick Growth
 - Abdullah Zahid
 - Dmytro
@@ -61,8 +69,21 @@
 - Manyfast × Chris Feedback
 - Renoise × Chris Feedback
 - SpeakOn AI × Chris (2) Feedback
-- PM Lessons: Other
+- PM lessons: Deals & data
+- PM lessons: Emails
+- Contact Splitting
+- Creator Signature Consistency
+- Duplicate Draft Prevention
+- Fixed Reply Logic
+- Inbox Validation
+- Loop-in Protocol
+- Multi-video Billing
+- PM lessons: Other
+- Heartbeat Time Limits
+- PM lessons: Payments
+- Platform Billing
 - PM lessons: Video & editors
+- Deadline Planning
 - PM lessons: WhatsApp
 - A brand ask that WhatsApp cannot deliver still reaches Harsh the same hour
 - A countersigned agreement with billing details is one message: time to invoice
@@ -98,13 +119,14 @@
 - WhatsApp deals get WhatsApp alerts
 - WhatsApp: never say an email is drafted unless the draft exists; a contract answer stays within the creator asked about
 - 'Yes' confirms every proposed change
-- Chris Performance Data
-- David Performance Data
-- Emtech Performance Data
-- Nicole Performance Data
-- Valeri Performance Data
+- Brad Performance
+- Chris Performance
+- David Performance
+- Emtech Performance
+- Lindsay Performance
+- Nicole Performance
+- Valeri Performance
 - PM memory: rules and facts Harsh and Pratham taught the PM
-- PM memory
 - n8n automations (NOOCAP)
 - Instantly
 - Loom
@@ -115,14 +137,16 @@
 2. `Prateek` - 4 edges
 3. `Unknown Brand` - 3 edges
 4. `Prabal` - 3 edges
-5. `Edit Tracker` - 3 edges
-6. `Claude` - 3 edges
-7. `Newsletter Attribution System` - 3 edges
-8. `David Iya Scripts` - 3 edges
-9. `NOOCAP PM` - 3 edges
-10. `Lindsay x Readdy Deal` - 2 edges
+5. `Claude` - 3 edges
+6. `Newsletter Attribution System` - 3 edges
+7. `David Iya Scripts` - 3 edges
+8. `NOOCAP PM` - 3 edges
+9. `ViralVibe LLC` - 2 edges
+10. `Katlas Media Limited` - 2 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `Luma AI x Duncan (Signed)` --references--> `Duncan`  [INFERRED]
+  brands/luma.md → creators/duncan.md
 - `Lindsay` --links to--> `Aderra`  [EXTRACTED]
   creators/lindsay.md → brands/aderra.md
 - `Lindsay` --links to--> `AgentHelp.ai`  [EXTRACTED]
@@ -131,8 +155,6 @@
   creators/lindsay.md → brands/agentr.md
 - `Lindsay` --links to--> `Alibaba.com`  [EXTRACTED]
   creators/lindsay.md → brands/alibaba.md
-- `Lindsay` --links to--> `ARTOZIS`  [EXTRACTED]
-  creators/lindsay.md → brands/artozis.md
 
 ## Import Cycles
 - None detected.
@@ -140,46 +162,48 @@
 ## Hyperedges (group relationships)
 - **Attribution Technology Stack** — pages_13_newsletter_attribution_n8n, pages_13_newsletter_attribution_railway_postgres, external_kit_beehiiv [EXTRACTED 0.95]
 - **Content & Strategy Flow** — pages_04-daily-script-generation, pages_05-lead-magnet-production, pages_06-manychat-dm-funnels, pages_07-carousel-automation, pages_12-creator-account-access-posting [EXTRACTED 1.00]
-- **Lindsay's Brand Partnerships** — brands_100kauctionshq, brands_accomplishr, brands_asana [EXTRACTED 1.00]
+- **Lindsay's Brand Partnerships** — brands_100kauctionshq, brands_accomplishr [EXTRACTED 1.00]
 - **Motion Studio Design System** — editing_claude, editing_house_style, editing_house_graphics [EXTRACTED 1.00]
 - **Video Production Flow** — pages_01-video-assignment-editing-flow, pages_02-video-review-approval, pages_03-motion-studio-setup, pages_14-kpi-tracking-dashboard [EXTRACTED 1.00]
 - **Creator Editing Playbooks** — editing_nicole_playbook, editing_tools_lindsay_reels_playbook, editing_lindsay-brief [INFERRED 0.80]
-- **Video Production Workflow** — lessons_videoeditors_video_editors, edit_tracker_system, claude_ai [INFERRED 0.85]
+- **Agency Managed Campaigns** — agencies_the_shelf, agencies_viralvibe, agencies_katlas_media, agencies_social_automata, agencies_arch_agency, agencies_nj_agency, agencies_bread_winners_club, agencies_house_of_marketers, agencies_partnerly, agencies_ssg [INFERRED 0.90]
 - **PM Workflow Standardization** — lessons_briefs-scripts, lessons_deals-data, lessons_emails, lessons_payments, lessons_other [INFERRED 0.90]
 - **Automated Script Generation Flow** — pages_04-daily-script-generation, tools_claude, voice_dna, n8n [INFERRED 0.90]
 - **Script to Post Workflow** — scripts_davidiya, scripts_duncan, scripts_lindsay, scripts_valeri, zernio [INFERRED 0.90]
+- **Test Bank and CI/CD Integrity** — lessons_other_test_bank_gates, lessons_other_hermetic_tests, lessons_other_heartbeat_limits [INFERRED 0.90]
 - **WhatsApp Contract Handling** — lessons_whatsapp_a_signed_contract_goes_straight_to_the_brand_never_to_approvals, lessons_whatsapp_a_signed_contract_goes_to_the_brand_once_however_many_times_it_is_mentioned, lessons_whatsapp_a_signed_contract_for_a_brand_and_creator_with_two_deals_goes_to_the_one_still_waiting_to_sign, lessons_whatsapp_one_contract_one_whatsapp_message [INFERRED 0.90]
 - **Brand Feedback and Revision Pattern** — feedback_chris_capcut_20261229, feedback_chris_runway_20261228 [INFERRED 0.95]
+- **Billing and Payment Workflow** — lessons_payments_stripe_sync, lessons_payments_reissue_request, lessons_payments_platform_billing, lessons_emails_multi_video_billing [INFERRED 1.00]
 - **Creator Collaboration Network** — creators_brad, creators_lindsay, creators_chris [INFERRED 1.00]
-- **Creator Performance Tracking** — performance_brad_brad_performance, performance_chris_chris_performance, performance_david_david_performance, performance_duncan_duncan_performance, performance_emtech_emtech_performance, performance_lindsay_lindsay_performance, performance_nicole_nicole_performance, performance_valeri_valeri_performance [INFERRED 1.00]
 - **NOOCAP Automation Ecosystem** — systems_n8n_workflows_noocap_pm, systems_n8n_workflows_notion, systems_n8n_workflows_discord [INFERRED 1.00]
-- **NOOCAP PM Operational Framework** — lessons_deals-data, lessons_emails, lessons_payments, lessons_video-editors [INFERRED 1.00]
+- **NOOCAP Creator Network** — creators_chris, creators_lindsay, creators_valeri, creators_duncan, creators_brad [INFERRED 1.00]
+- **Video Production and Editor Management** — lessons_video_editors_tracker_sync, lessons_video_editors_sponsor_flow, lessons_video_editors_deadline_planning [INFERRED 1.00]
 
-## Communities (100 total, 88 thin omitted)
+## Communities (122 total, 110 thin omitted)
 
 ### Community 0 - "Lindsay brand deals"
 Cohesion: 0.00
-Nodes (403): 100k Auctions HQ, 3D model app (from text/images), AI-3D online generator, AI 3D Platform, 3D printer brand (name not specified), 3D printer brand, Aakash (representing an unnamed brand), Aakash (+395 more)
+Nodes (411): 100k Auctions HQ, 3D model app (from text/images), AI-3D online generator, AI 3D Platform, 3D printer brand (name not specified), 3D printer brand, Aakash (representing an unnamed brand), Aakash (+403 more)
 
 ### Community 1 - "Chris brand deals"
 Cohesion: 0.01
-Nodes (281): AI 3D creation platform (brand name undisclosed), AI 3D creation platform, Accio, Aderra, Aeocky, Agency 313, AgentHelp.ai, AhaConvert (+273 more)
+Nodes (280): AI 3D creation platform (brand name undisclosed), AI 3D creation platform, Accio, Aderra, Aeocky, Agency 313, AgentHelp.ai, AhaConvert (+272 more)
 
 ### Community 2 - "Duncan brand deals"
 Cohesion: 0.06
-Nodes (38): Avori AI, Dreamina, Emergent, Flova AI, Fotor, Framia Pro, HoneyBook, HubSpot (+30 more)
+Nodes (40): Katlas Media Limited, ViralVibe LLC, Avori AI, Dreamina, Dreamina x Chris (Invoiced), Dreamina x Chris (Seedance), Emergent, Flova AI (+32 more)
 
-### Community 3 - "NOOCAP Systems — SOP Library / 02 — Video Review & Approval"
+### Community 3 - "Valeri brand deals"
+Cohesion: 0.07
+Nodes (36): Arch Agency, The Bread Winners Club, Kudos Narratives, Partnerly, AgentR, Aries, Bison, ElevenLabs (+28 more)
+
+### Community 4 - "Brad brand deals"
 Cohesion: 0.08
-Nodes (33): Claude AI, Edit Tracker, Harsh, Harsh Koli, PM lessons: Briefs & scripts, PM lessons: Deals & data, PM Lessons: Emails, PM Lessons: Payments (+25 more)
+Nodes (34): AdsMarch, House of Marketers, InsMark Agency, NJ Agency, Bluehost, Buzzy AI, CapCut, ChatGPT (+26 more)
 
-### Community 4 - "Valeri brand deals"
-Cohesion: 0.08
-Nodes (32): Arch Agency, Kudos Narratives, Partnerly, AgentR, Aries, Bison, ElevenLabs, Fish Audio (+24 more)
-
-### Community 5 - "Brad brand deals"
-Cohesion: 0.10
-Nodes (29): AdsMarch, InsMark Agency, Bluehost, Buzzy AI, CapCut, ChatGPT, Faved, GeeLark (+21 more)
+### Community 5 - "NOOCAP Systems — SOP Library / 02 — Video Review & Approval"
+Cohesion: 0.12
+Nodes (23): n8n, Brand Deals Pipeline, EDIT TRACKER, 01 — Video Assignment & Editing Flow, 02 — Video Review & Approval, 03 — Motion Studio Setup, 04 — Daily Script Generation, 05 — Lead Magnet Production (+15 more)
 
 ### Community 6 - "House Graphics Catalogue / Chris Graphics Tweaks"
 Cohesion: 0.40
@@ -206,24 +230,24 @@ Cohesion: 0.67
 Nodes (3): Readdy AI, Harper Collins, Lindsay x Readdy Deal
 
 ## Knowledge Gaps
-- **760 isolated node(s):** `David Iya`, `AI Learns`, `Dmytro`, `Suleiman`, `Nicole` (+755 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 760 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **88 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **799 isolated node(s):** `David Iya`, `AI Learns`, `Dmytro`, `Suleiman`, `Nicole` (+794 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 800 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **110 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Lindsay` connect `Lindsay brand deals` to `Chris brand deals`, `Duncan brand deals`, `Valeri brand deals`, `Brad brand deals`, `Readdy AI / Lindsay x Readdy Deal`, `Kling / EezyCollab`, `Asana / The Shelf`, `Velanir / Botero Labs, Inc.`, `Lindsay - posted scripts / Lindsay Performance Data`?**
-  _High betweenness centrality (0.569) - this node is a cross-community bridge._
-- **Are the 2 inferred relationships involving `Lindsay` (e.g. with `Unknown Brand` and `Lindsay reels — playbook`) actually correct?**
-  _`Lindsay` has 2 INFERRED edges - model-reasoned connections that need verification._
+- **Why does `Lindsay` connect `Lindsay brand deals` to `Chris brand deals`, `Duncan brand deals`, `Valeri brand deals`, `Brad brand deals`, `Readdy AI / Lindsay x Readdy Deal`, `Kling / EezyCollab`, `HighLevel / Social Automata`, `Vmake AI / SSG (SSGMCN)`, `Asana / The Shelf`, `Velanir / Botero Labs, Inc.`?**
+  _High betweenness centrality (0.549) - this node is a cross-community bridge._
+- **Are the 6 inferred relationships involving `Lindsay` (e.g. with `Asana x Lindsay (Webby Awards)` and `HighLevel x Lindsay (Lost)`) actually correct?**
+  _`Lindsay` has 6 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `David Iya`, `AI Learns`, `Dmytro` to the rest of the system?**
-  _760 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _799 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Lindsay brand deals` be split into smaller, more focused modules?**
-  _Cohesion score 0.004962779156327543 - nodes in this community are weakly interconnected._
-- **Why does `Chris` connect `Chris brand deals` to `Duncan brand deals`, `Valeri brand deals`, `Brad brand deals`, `Emtech / Microsoft`, `Kling / EezyCollab`, `Vizard / AKG Media`?**
-  _High betweenness centrality (0.378) - this node is a cross-community bridge._
-- **Are the 4 inferred relationships involving `Chris` (e.g. with `AI 3D creation platform` and `Unknown Brand`) actually correct?**
-  _`Chris` has 4 INFERRED edges - model-reasoned connections that need verification._
+  _Cohesion score 0.004866180048661801 - nodes in this community are weakly interconnected._
+- **Why does `Chris` connect `Chris brand deals` to `Duncan brand deals`, `Valeri brand deals`, `Brad brand deals`, `Emtech / Microsoft`, `Kling / EezyCollab`, `HighLevel / Social Automata`, `Vmake AI / SSG (SSGMCN)`, `Vizard / AKG Media`?**
+  _High betweenness centrality (0.363) - this node is a cross-community bridge._
+- **Are the 7 inferred relationships involving `Chris` (e.g. with `AI 3D creation platform` and `Holo AI x Chris (Script Sent)`) actually correct?**
+  _`Chris` has 7 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Chris brand deals` be split into smaller, more focused modules?**
-  _Cohesion score 0.0071174377224199285 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.007142857142857143 - nodes in this community are weakly interconnected._

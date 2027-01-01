@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-12-28, our last reply 2026-12-28.
+Last brand reply 2026-12-28, our last reply 2027-01-01.
 AGREED:
 Rate: [amount]Deliverables: 1x Instagram Reel
 Usage rights: 30 days of Partnership Ads
@@ -18,6 +18,7 @@ HISTORY:
 2026-12-28 us: followed up on script approval after correcting an incorrect follow-up email
 2026-12-28 brand: Mateo sent out of office auto-reply stating he is away until January 11th
 2026-12-28 brand: stated she pinged the client again and the script approval should be ready today
+2027-01-01 us: followed up with Bruna on script approval status
 
 BILLING:
 Company: not yet

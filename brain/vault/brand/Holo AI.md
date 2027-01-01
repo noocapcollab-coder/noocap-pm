@@ -5,30 +5,21 @@ type: brand
 
 Brand. Works with creators: [[Chris]], [[Valeri]], [[Lindsay]].
 ## Brand wiki (from every email with them)
-WHO: Holo AI / Holo makes an AI product. They come to us through an agency named Arch Agency (arch.agency).
+WHO: Holo AI is a brand that comes to us through the agency Arch Agency.
 
-CONTACTS:
-Anita Dundovic, anitadundovic@arch.agency, Senior Campaign Manager at Arch Agency, signs, must be copied.
-Mateo Beljak, mateobeljak@arch.agency, Campaign Manager at Arch Agency, must be copied.
-Bruna Pejic Dragovic (Bruna), brunapdragovic@arch.agency, Campaign Manager at Arch Agency, must be copied.
-Milda Zvirblyte, milda@tryholo.ai, brand contact for Holo AI.
+CONTACTS: Anita Dundovic (anitadundovic@arch.agency), Mateo Beljak (mateobeljak@arch.agency), and Bruna Pejic Dragovic (brunapdragovic@arch.agency) are Campaign Managers at Arch Agency. Milda Zvirblyte (milda@tryholo.ai) works directly for Holo.
 
 DEALS:
-Chris: 1x Instagram Reel + 30 days of Partnership Ads usage rights, [amount]USD, Script Sent stage, contract signed on 2026-11-17.
-Valeri: collaboration + 30-day ad usage license, [amount]USD, Paid stage, invoice sent 2026-05, paid 2026-10-08.
+Holo AI x Chris | 1x Instagram Reel + 30 days of Partnership Ads usage rights | [amount] | Stage: Script Sent | Agreed: 2026-11-17
+Holo x Valeri | Collaboration + 30-day ad usage license | [amount] | Stage: Paid | Paid: 2026-10-08
 
-HOW THEY WORK:
-The agency (Arch Agency) prepares the contract for the influencer to sign.
-Scripts are sent via email for review and client approval.
-Always reply all on emails so everyone stays in the loop.
-Company details provided for billing: CORD Creations, 715 N Patterson Park Ave, Baltimore MD 21205, Tax ID 99-1222704.
+HOW THEY WORK: Arch Agency prepares the contract for our creator to sign. They handle script submission for client review through campaign managers like Anita, Mateo, and Bruna.
 
-WATCH OUT:
-Do not send contracts from our side; the agency prepares the contract for us to sign. Watch out for ad usage expirations; ads must be paused when the license ends unless an extension is agreed upon.
+WATCH OUT: An issue occurred where Holo ran ads past the agreed 30-day usage license on Valeri's deal without an extension. Valeri declined an extended ad usage license.
 
 OPEN NOW:
 Holo AI x Chris: Waiting on brand for client script approval.
-Holo x Valeri: Waiting on us to clarify where the active ads were spotted and reply to Milda's last question.
+Holo x Valeri: Waiting on us to clarify where the active ads were spotted and answer Milda regarding the ad extension and license option.
 
 ## Decisions from Harsh
 - 2026-11-18: Brand asked: Provide billing details to the brand so they can generate the contract · Harsh answered: holo is signed

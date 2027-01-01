@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A new campaign's video never takes the old campaign's payment
+When: A brand books the same creator again and a video of the new campaign is posted.
+Do: Count the video under the new campaign's deal, and leave it unpaid until that campaign's own invoice is paid.
+Never: Copy the invoice date or the payment from an earlier campaign of the same brand and creator.
+Seen 1 time(s). Source: Harsh correction.
 ## A payment reminder always asks for the payment
 When: A payment chase is written, or a filter takes a sentence or phrase out of it
 Do: Keep a clear ask in every reminder: when can we expect the payment, with the amount and invoice number when we have them

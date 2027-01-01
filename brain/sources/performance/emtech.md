@@ -1,5 +1,5 @@
 # Emtech - what performs
-Content OS, videos posted since 2026-09-02: 60 posts across platforms, average 8,234 views. Creator: [[Emtech]].
+Content OS, videos posted since 2026-09-03: 58 posts across platforms, average 8,039 views. Creator: [[Emtech]].
 ## 2026-10-31 Only search these websites when you’re sitting alone at night #emdotte
 Instagram Short: 123,890 views, 809 likes, 1 comments, 0 shares, 0 saves.
 ## 2026-10-13 Want to get rid of bloatware on Windows 11 without sketchy scripts or 
@@ -12,8 +12,6 @@ TikTok Short: 28,400 views, 1,871 likes, 57 comments, 353 shares, 1,695 saves.
 Facebook Short: 28,335 views, 154 likes, 1 comments, 9 shares, 0 saves.
 ## 2026-10-27 Want a faster, smoother PC? 💻✨
 Instagram Short: 24,940 views, 536 likes, 3 comments, 0 shares, 0 saves.
-## 2026-10-15 Comment YES for the links!
-Facebook Short: 21,721 views, 488 likes, 53 comments, 37 shares, 0 saves.
 ## 2026-10-02 Is your C: drive mysteriously full? 🚨 Windows stores gigabytes of old 
 TikTok Short: 13,900 views, 353 likes, 10 comments, 140 shares, 383 saves.
 ## 2026-10-27 Want a faster, smoother PC? 💻✨
@@ -26,8 +24,6 @@ Facebook Short: 10,851 views, 56 likes, 0 comments, 10 shares, 0 saves.
 TikTok Short: 6,652 views, 265 likes, 3 comments, 78 shares, 273 saves.
 ## 2026-10-25 Stop Windows from spying on you, nagging you, and killing your frames!
 Facebook Short: 6,165 views, 37 likes, 0 comments, 5 shares, 0 saves.
-## 2026-10-14 Most people don’t know these hidden Windows keyboard shortcuts exist! 
-Facebook Short: 6,048 views, 60 likes, 0 comments, 11 shares, 0 saves.
 ## 2026-10-30 Windows has a hidden God Mode: one folder, one code, and 200+ settings
 Instagram Short: 5,277 views, 107 likes, 3 comments, 0 shares, 0 saves.
 ## 2026-10-25 Stop Windows from spying on you, nagging you, and killing your frames!
@@ -50,3 +46,7 @@ YouTube Short: 3,300 views, 83 likes, 7 comments, 0 shares, 0 saves.
 TikTok Short: 3,022 views, 81 likes, 2 comments, 8 shares, 54 saves.
 ## 2026-10-28 Comment “TV” and I’ll automatically DM you the GitHub link and setup s
 Instagram Short: 2,980 views, 51 likes, 81 comments, 0 shares, 0 saves.
+## 2026-10-30 Want a faster, smoother PC? 💻✨
+Instagram Short: 2,638 views, 37 likes, 0 comments, 0 shares, 0 saves.
+## 2026-10-27 Want a faster, smoother PC? 💻✨
+TikTok Short: 2,281 views, 95 likes, 0 comments, 23 shares, 73 saves.

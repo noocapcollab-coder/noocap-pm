@@ -5,17 +5,17 @@ type: brand
 
 Brand. Works with creators: [[Lindsay]], [[Chris]].
 ## Brand wiki (from every email with them)
-WHO: HighLevel / Social Automata (agency handling brand partnerships).
+WHO: HighLevel is a product/platform for which sponsorship is handled through the agency Social Automata.
 
-CONTACTS: Sophia Chen, sophia@socialautomata.com, Talent Strategist at Social Automata; must be copied on emails: collab@automateaiconsulting.com, noocapcollab@gmail.com.
+CONTACTS: Sophia Chen, sophia@socialautomata.com, Talent Strategist at Social Automata. Thread CC includes collab@automateaiconsulting.com.
 
-DEALS: HighLevel x Lindsay | Deliverables: proposed monthly long-form video, short-form video, and community post for three months starting February, with a 40% recurring affiliate link commission | Rate: brand proposed [amount]per month for three months; we stated this is far below our quoted rate and asked to negotiate closer to our quoted rate | Stage: Price Agreed | Dates: proposed start in February 2027.
+DEALS: HighLevel x Lindsay | Deliverables: none | Rate: none | Usage rights: none | Payment terms: none | Stage: Lost | Dates that matter: discussions ended on 2027-01-01.
 
-HOW THEY WORK: Brand requires audience analytics and sponsorship performance details for proposal approval.
+HOW THEY WORK: The agency requests audience screenshots and sponsorship results for final proposals to HighLevel, then issues agreements once approved.
 
-WATCH OUT: None listed.
+WATCH OUT: None stated.
 
-OPEN NOW: Waiting on brand reply regarding our counter-offer on the partnership terms.
+OPEN NOW: Nothing is pending.
 
 
 ## Links

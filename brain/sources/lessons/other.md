@@ -2,6 +2,11 @@
 
 Mistakes the PM made once and the rule that came out of each.
 
+## A test bank run where many cases could not run has not checked the commit
+When: The test bank gate runs after a new commit or lesson and some cases error out (timeout, model or quota failure)
+Do: Count a run as partial when errored cases reach 10% of the bank (at least 3), so the gate runs again and starts with the cases that errored
+Never: Never log a gate run as a complete check of a commit or lesson when a large share of its cases never ran
+Seen 1 time(s). Source: System check.
 ## The test bank only scores drafts production would actually write
 When: A test bank writer case is run for a kind (Invoice, Posted links, Payment chase, Follow-up...) whose production path has its own gate before the draft is written
 Do: Mirror the production gate in heartbeatSkip (lib/testbank.js) so the case is skipped exactly when production would not draft, e.g. a final invoice while a platform the deliverables name has no live link (draftsToEmail/platformChecks)

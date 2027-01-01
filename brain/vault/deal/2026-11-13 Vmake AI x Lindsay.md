@@ -2,7 +2,7 @@
 type: deal
 ---
 Stage: Script Sent
-Last brand reply 2026-12-18, our last reply 2026-12-18.
+Last brand reply 2026-12-18, our last reply 2027-01-01.
 AGREED: Rate: Not yet specified. Deliverables: 1 Instagram Reel (co-posted), 7-day pinned Reel, 30-day link in bio, 60-day ad code, ManyChat Auto-DM, unique discount code (10% affiliate commission). Usage rights: Standard. Payment terms: 100% of the Fee within 15 business days following publication. Dates: Original target 2026-12-10 (postponed due to holidays).
 
 HISTORY:
@@ -15,12 +15,13 @@ HISTORY:
 2026-12-14 brand: Reviewed script and questioned length.
 2026-12-15 us: Sent revised script PDF for approval.
 2026-12-18 brand: Stated script needs revisions, schedule pushed to late December due to holidays, brand will provide new brief.
+2027-01-01 us: Followed up on the new brief for the new year.
 
 BILLING:
 Not yet.
 
 OPEN NOW:
-Waiting on brand: New brief in late December.
+Waiting on brand: New brief.
 
 ## Links
 - [[Lindsay]]

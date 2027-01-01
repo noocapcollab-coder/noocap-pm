@@ -66,7 +66,7 @@ Seen 1 time(s). Source: System check.
 When: A brand writes that it won't move forward, cancels or ends the partnership, or that its client did not approve or select the creator, even in one or two lines
 Do: Record it in Deal Memory history and OPEN NOW, set Next Action to a Needs-you for Harsh (win it back or close), and hold any close-out reply for him
 Never: Treat a short decline as a trivial thank-you and leave 'Waiting on brand' in the record, or close the deal or answer the brand without Harsh
-Seen 3 time(s). Source: System check.
+Seen 4 time(s). Source: System check.
 ## A Thread ID is one id, never a list
 When: A deal or draft is made from an email whose References header comes as one comma-joined string
 Do: Take only the first message id from References as the thread, and check a Thread ID has no commas before saving it.
