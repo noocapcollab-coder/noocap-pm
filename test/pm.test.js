@@ -5221,10 +5221,13 @@ test('asksHowToPayUs catches a Wise / other payment option ask (Luma AI x Lindsa
 test('a go-live moved to January holds the follow-up until January (HubSpot x Duncan, Dec 26)', async () => {
   const { brandClock, followupWaitsForBrand } = await import('../lib/brandclock.js');
   const joe = 'Hi all,\n\nJust to let you know - the content is largely all fine, the client has asked for everything to go live in January which is a massive pain.\n\nApologies that this is dragging on but they have had a bit of an internal shift there which has impacted timings.\n\nRegards,\n\nJoe';
-  assert.equal(brandClock(joe, '2026-12-21').until, '2027-01-01');
+  assert.equal(brandClock(joe, '2026-12-21').until, '2027-01-08');
   const tr = `📨 2026-12-21 · brand (Joe <joe@redthread.co>) · Re: Brand Campaign Enquiry\n${joe}\n\n📨 2026-12-23 · us (NOOCAP) · Re: Brand Campaign Enquiry\nNo worries, thanks for the update!`;
   assert.ok(followupWaitsForBrand(tr, '2026-12-25'));
-  assert.equal(followupWaitsForBrand(tr, '2027-01-02'), null);
+  // the month's first working week is still the brand's clock (system check Jan 1: a check-in drafted at 00:15 UTC on Jan 1)
+  assert.ok(followupWaitsForBrand(tr, '2027-01-01'));
+  assert.ok(followupWaitsForBrand(tr, '2027-01-05'));
+  assert.equal(followupWaitsForBrand(tr, '2027-01-09'), null);
   assert.equal(brandClock('Could we go live in January?', '2026-12-21'), null);
 });
 
