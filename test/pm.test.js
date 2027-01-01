@@ -5470,3 +5470,24 @@ test('a deal whose Brand Name is our own company never reaches the writer as the
   const real = { brand: 'Holo AI', creator: 'Chris' };
   assert.equal(brandForWritingJan1(real), real);
 });
+
+// Upfluence x Duncan, Jan 1 (night check): video 1's Nov 16 links went out as "video 2" links, with a made-up line that
+// Duncan "connected his Instagram" for the Stories
+test('a later video\'s links that are the links we already sent for an earlier video are held (Upfluence x Duncan, Jan 1)', async () => {
+  const { relabelsEarlierLinks } = await import('../lib/linkreuse.js');
+  const { claimsSetupDone } = await import('../lib/outbox.js');
+  const transcript = [
+    '📨 2026-11-16 · us (NOOCAP) · Re: Upfluence x Duncan Rogoff | AI Automation<br />Also, here are the links to the first video published across platforms:<br />Facebook: https://www.facebook.com/share/r/18nTkLVnwE/<br />YouTube Shorts: https://youtube.com/shorts/ZCorEYd18n8?feature=share<br />TikTok: https://www.tiktok.com/@duncanrogoff/video/7708760479681875214?is\\_from\\_webapp=1&sender\\_device=pc',
+    '📨 2026-12-31 · brand ("Upfluence" <collabs@upfluence.com>) · Re: Upfluence x Duncan Rogoff<br />Could you also share the live links for video 2 (YouTube, TikTok, Facebook and Instagram)?',
+  ].join('\n\n');
+  const bad = 'Hi there,\n\nFor video 2, here are the live links across platforms:\n\nYouTube Shorts: https://youtube.com/shorts/ZCorEYd18n8?feature=share\nTikTok: https://www.tiktok.com/@duncanrogoff/video/7708760479681875214?is_from_webapp=1&sender_device=pc\nFacebook: https://www.facebook.com/share/r/18nTkLVnwE/\n\nBest,\nDuncan\'s Team';
+  assert.equal(relabelsEarlierLinks(bad, transcript), '2026-11-16');
+  // The real video 2 links are new, so they pass
+  assert.equal(relabelsEarlierLinks('For video 2, here are the live links:\nYouTube Shorts: https://youtube.com/shorts/NEWvid2abc\nTikTok: https://www.tiktok.com/@duncanrogoff/video/7799999999999999999', transcript), '');
+  // Resending the first video's links when asked again is fine
+  assert.equal(relabelsEarlierLinks('Here are the links again:\nhttps://youtube.com/shorts/ZCorEYd18n8', transcript), '');
+  // Links the brand itself sent are not ours
+  assert.equal(relabelsEarlierLinks('For video 2: https://youtube.com/shorts/ZCorEYd18n8', '📨 2026-11-16 · brand (x) · hi https://youtube.com/shorts/ZCorEYd18n8'), '');
+  assert.ok(claimsSetupDone('For the Instagram Stories, Duncan posted them to his account at @duncanrogoff and connected his Instagram through the stories-invitation link you provided.'));
+  assert.ok(!claimsSetupDone('Once Duncan has connected his Instagram, the Story stats will sync.'));
+});
