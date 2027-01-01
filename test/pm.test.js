@@ -5460,3 +5460,13 @@ test('a decline that only lands in the creator inbox is a walk-away for Harsh, n
   assert.ok(!brandWalkedAway("We can't meet your rate, but could you do $1,500 for one video?"));
   assert.ok(!brandWalkedAway('Please leave the logo here in the corner.'));
 });
+
+import { brandForWriting as brandForWritingJan1 } from '../lib/inbox.js';
+test('a deal whose Brand Name is our own company never reaches the writer as the brand (Valchy AI x Valeri BD-66, Jan 1)', () => {
+  const d = brandForWritingJan1({ brand: 'Valchy AI', creator: 'Valeri', threadId: 't' });
+  assert.equal(d.brand, 'the brand');
+  assert.equal(d.brandNameIsOurs, true);
+  assert.equal(d.threadId, 't');
+  const real = { brand: 'Holo AI', creator: 'Chris' };
+  assert.equal(brandForWritingJan1(real), real);
+});
