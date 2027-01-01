@@ -5420,3 +5420,28 @@ test('a failing Reader case notes what the reader said and what the posting-chas
   assert.match(note, /posting chase true/);
   assert.match(note, /growmaxvalue\.com/);
 });
+
+test('a posting chase reader 1 already called brand_reply never becomes a fresh video approval (system check Jan 1, capcut-chris-published-yet-dec30)', () => {
+  const text = 'Hi, have you published it yet?\n\nPlease publish it as soon as possible.\n\nMia Brown | BD\nGrowMaxValue Agency';
+  const x = { event: 'brand_reply', from_role: 'brand', feedback: '' };
+  applyTextGuardsDec30(x, { from: 'Mia Brown <mia.brown@growmaxvalue.com>', text, threadId: 't1' });
+  assert.equal(x.event, 'brand_reply');
+  assert.equal(x.publish_chase, true);
+  assert.ok(!x.video_approved);
+  // a real approval that says publish ASAP still approves the video
+  const y = { event: 'brand_reply', from_role: 'brand' };
+  applyTextGuardsDec30(y, { from: 'Mia Brown <mia.brown@growmaxvalue.com>', text: 'Approved! Please publish it as soon as possible.', threadId: 't1' });
+  assert.equal(y.event, 'video_feedback');
+  assert.equal(y.video_approved, true);
+});
+
+test('the test bank scores script notes on a deal at Submitted as cut notes, as production does from the history (system check Jan 1, promocut-brad-cut-note-not-script-dec9)', async () => {
+  const { readerStageFixes } = await import('../lib/testbank.js');
+  const I = await import('../lib/inbox.js');
+  const text = "Thank you for sharing the revised draft.\n\nHere's the client response: When he gets to translation, can he show which language he picks?";
+  const x = readerStageFixes({ event: 'script_changes', from_role: 'brand', feedback: 'show the language' }, { brand: 'PromoCut', stage: 'Submitted' }, I, text);
+  assert.equal(x.event, 'video_feedback');
+  // notes that name the script stay script notes, and a deal still at Script Sent is untouched
+  assert.equal(readerStageFixes({ event: 'script_changes', from_role: 'brand' }, { stage: 'Submitted' }, I, 'One change to the script: new hook').event, 'script_changes');
+  assert.equal(readerStageFixes({ event: 'script_changes', from_role: 'brand' }, { stage: 'Script Sent' }, I, text).event, 'script_changes');
+});
