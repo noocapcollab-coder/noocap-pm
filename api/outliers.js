@@ -117,7 +117,7 @@ const LOOK_DAYS = 14;
 const pf = (props, test) => Object.entries(props || {}).find(([n, p]) => test(n.trim(), p)) || null;
 async function workerCard(ds, code, seen) {
   const since = new Date(Date.now() - LOOK_DAYS * 864e5).toISOString();
-  const r = await notion('POST', `/data_sources/${ds}/query`, { page_size: 40, filter: { timestamp: 'last_edited_time', last_edited_time: { on_or_after: since } }, sorts: [{ timestamp: 'last_edited_time', direction: 'descending' }] });
+  const r = await notion('POST', `/data_sources/${ds}/query`, { page_size: 100, filter: { timestamp: 'last_edited_time', last_edited_time: { on_or_after: since } }, sorts: [{ timestamp: 'last_edited_time', direction: 'descending' }] });
   for (const pg of r.results || []) {
     if (pg.in_trash || pg.archived) continue;
     if (!seen.has(pg.id)) seen.set(pg.id, notion('GET', `/blocks/${pg.id}/children?page_size=12`).then((k) => k.results || []).catch(() => []));
@@ -135,6 +135,10 @@ async function fillCard(card, row, kind, read) {
   if (title && !plain(title[1])) props[title[0]] = { title: [{ type: 'text', text: { content: (await titleFor({ transcript: r.transcript, caption: r.caption || row.title })) || cleanTitle(row.title) || 'REFERENCE REEL' } }] };
   const ref = pf(P, (n, p) => /^ref(erence)?( ?video)?$/i.test(n) && ['url', 'rich_text'].includes(p.type));
   if (ref && !plain(ref[1])) props[ref[0]] = ref[1].type === 'url' ? { url: row.link } : { rich_text: [{ type: 'text', text: { content: row.link, link: { url: row.link } } }] };
+  // Already on the calendar and still an idea: it moves to "3- Transcript", where the script routines pick it up, the
+  // same as a reel from the WhatsApp intake. An undated card is only an idea, so its status stays.
+  const date = pf(P, (n, p) => /^post ?date$/i.test(n) && p.type === 'date'), st = pf(P, (n, p) => /^status$/i.test(n) && ['status', 'select'].includes(p.type));
+  if (r.transcript && date?.[1].date?.start && /^1-/.test(st?.[1][st[1].type]?.name || '')) props[st[0]] = { [st[1].type]: { name: '3- Transcript' } };
   if (Object.keys(props).length) await notion('PATCH', `/pages/${card.page.id}`, { properties: props }).catch((e) => console.error('outlier card props', e.message));
   return { transcript: kind === 'reel' ? !!r.transcript : null };
 }
@@ -391,6 +395,16 @@ export default async function handler(req, res) {
       } catch (e) { return res.status(502).json({ error: String(e.message || e).slice(0, 300) }); }
     }
   }
+  // Vercel's scheduler has its own key, not the dashboard password, so it is let in before the password check. It stood
+  // after it from Dec 27 to Jan 2: every run got a 401 and no approved outlier was ever transcribed (Harsh, Jan 2).
+  if (req.method === 'GET' && req.query?.cron === 'transcribe') {
+    if (!cronAllowed(req)) return res.status(401).json({ error: 'Cron only' });
+    try {
+      const out = await transcribeApproved();
+      console.log(`outlier transcripts: ${out.filled.length} filled, ${out.waiting.length} with no card found, ${out.left} left for the next run`);
+      return res.status(200).json({ ok: true, ...out });
+    } catch (e) { console.error('outlier transcripts', e.message); return res.status(500).json({ error: String(e.message || e).slice(0, 300) }); }
+  }
   if (!checkAuth(req)) return res.status(401).json({ error: 'Wrong or missing password' });
   try {
     if (req.method === 'POST') {
@@ -413,11 +427,6 @@ export default async function handler(req, res) {
       return res.status(200).json({ ok: true, id, status: body.status });
     }
     if (req.method !== 'GET') return res.status(405).json({ error: 'GET or POST only' });
-    if (req.query?.cron === 'transcribe') {
-      if (!cronAllowed(req)) return res.status(401).json({ error: 'Cron only' });
-      try { return res.status(200).json({ ok: true, ...(await transcribeApproved()) }); }
-      catch (e) { return res.status(500).json({ error: String(e.message || e).slice(0, 300) }); }
-    }
     const [inbox, stats] = await Promise.all([
       readInbox().catch((e) => ({ error: String(e.message || e).slice(0, 300) })),
       readStats(),

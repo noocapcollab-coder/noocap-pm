@@ -60,3 +60,26 @@ test('no Worker card yet: waits, makes nothing', async () => {
   assert.ok(!calls.some((c) => c.m === 'POST' && c.u.endsWith('/pages')));
   assert.ok(!calls.some((c) => c.m === 'PATCH'));
 });
+
+test('the scheduler gets in with its own key, without the dashboard password (Jan 2: every run was a 401)', async () => {
+  const H = (await import('../api/outliers.js')).default;
+  process.env.CRON_SECRET = 'c'.repeat(20); const old = process.env.PM_PASSWORD; process.env.PM_PASSWORD = 'pw-for-test';
+  const run = async (authorization) => { let code; const res = { setHeader() {}, status(c) { code = c; return this; }, json() { return this; } }; await H({ method: 'GET', query: { cron: 'transcribe' }, headers: { authorization } }, res); return code; };
+  assert.equal(await run(`Bearer ${'c'.repeat(20)}`), 200);
+  assert.equal(await run('Bearer wrong'), 401);
+  assert.equal(await run(undefined), 401);
+  if (old === undefined) delete process.env.PM_PASSWORD; else process.env.PM_PASSWORD = old;
+});
+
+test('a dated idea moves to 3- Transcript once transcribed, an undated one or one being edited stays', async () => {
+  const text = [{ type: 'paragraph', paragraph: { rich_text: rt('Reference reel: https://www.instagram.com/p/DhVffo3H2aa/') } }, { type: 'paragraph', paragraph: { rich_text: rt('From the outlier scraper: @x') } }];
+  const base = { ...card.properties };
+  for (const [date, status, want] of [['2027-01-09', '1- Idea Assigned', '3- Transcript'], [null, '1- Idea Assigned', undefined], ['2027-01-09', '7- In Edit', undefined]]) {
+    delete pick.properties['On boards']; cardBlocks = text; calls.length = 0;
+    card.properties = { ...base, 'POST DATE': { type: 'date', date: date ? { start: date } : null }, Status: { type: 'status', status: { name: status } } };
+    await transcribeApproved({ read: async () => ({ caption: 'c', transcript: 'words' }) });
+    const p = calls.find((c) => c.m === 'PATCH' && c.u.endsWith(`/pages/${card.id}`)).body.properties;
+    assert.equal(p.Status?.status?.name, want);
+  }
+  card.properties = base;
+});

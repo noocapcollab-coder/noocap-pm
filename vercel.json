@@ -55,7 +55,7 @@
       "maxDuration": 60
     },
     "api/outliers.js": {
-      "maxDuration": 120
+      "maxDuration": 300
     }
   },
   "crons": [
