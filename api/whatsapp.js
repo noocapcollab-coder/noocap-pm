@@ -7,7 +7,7 @@ import {
 } from '../lib/whatsapp.js';
 import { looksLikeCutNotes as looksLikeCutNotesSync } from '../lib/inbox.js';
 import { codeTokens, postLinks } from '../lib/adcodes.js';
-import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner } from '../lib/reelwa.js';
+import { reelLinks, onlyCreator, creatorIn, stickyCreator, waitingReels, addReels, NAMES, takenLinks, claimOwner, creatorSwitch, groupReels, missedLinks, reelContext } from '../lib/reelwa.js';
 
 export const config = { api: { bodyParser: false } };
 
@@ -166,7 +166,7 @@ async function handleOne(m) {
   const wasClosed = !windowOpen(st);
   const lastSent = [...st.messages].reverse().find((x) => x.role === 'assistant' && x.at && x.meta !== 'pending-doc')?.at || null;
   const forwardedMsg = !!(m.context?.forwarded || m.context?.frequently_forwarded);
-  const mine = { role: 'user', content: label, wa: m.id, at, ...(button ? { meta: 'button' } : {}), ...(file ? { file } : {}), ...(forwardedMsg ? { fwd: true } : {}) };
+  const mine = { role: 'user', content: label, wa: m.id, at, ...(button ? { meta: 'button' } : {}), ...(file ? { file } : {}), ...(forwardedMsg ? { fwd: true } : {}), ...(m.context?.id ? { swipe: true } : {}) };
   st.messages.push(mine);
   await saveState(st); // saved first, so a retry from Meta is recognised
   markRead(m.id).catch(() => {});
@@ -221,6 +221,12 @@ async function handleOne(m) {
     }
     // "How many videos did we add today / for Lindsay this week" is counted, never read off the posting schedule (Harsh, Dec 22)
     else if (!file && !quoted && !replyTo && onlyCreator(text) && !['contract-ask', 'edit-ask', 'info-ask'].includes([...st.messages].reverse().find((x) => x.role === 'assistant')?.meta)) await onReelCreator(st, onlyCreator(text));
+    // "All of it added?" + "Now lindsay" while reels are being sent: the name switches the board, the rest is answered
+    else if (!file && !quoted && !replyTo && stickyCreator(st.messages) && creatorSwitch(text)) {
+      const sw = creatorSwitch(text);
+      await onReelCreator(st, sw.creator);
+      if (sw.rest) await onText(st, sw.rest);
+    }
     // A link and nothing else names no deal: say what it is and ask, never guess a deal from the alerts above it (Nov 30)
     else if (!file && !quoted && isBareLink(text)) await onBareLink(st, text)
     else if (text && !quoted && [...st.messages].reverse().find((x) => x.role === 'assistant')?.meta !== 'edit-ask' && await maybeNewDeal(st, text, forwarded)) { /* handled */ }
@@ -442,7 +448,8 @@ async function onText(st, text, quotedText = '') {
   // The last file they sent (within 6 hours) can go out with an email: "send this contract to Atoms × Lindsay"
   const fileMsg = [...st.messages].reverse().find((x) => x.role === 'user' && x.file && Date.now() - Date.parse(x.at) < 6 * 36e5) || null;
   const sentFile = fileMsg?.file || null;
-  const r = await ask({ channel: 'whatsapp', save: false, chatId: st.chatId, messages: history, person: st.person.name, file: sentFile, fileAt: fileMsg?.at || null });
+  const r = await ask({ channel: 'whatsapp', save: false, chatId: st.chatId, messages: history, person: st.person.name, file: sentFile, fileAt: fileMsg?.at || null,
+    reels: { context: reelContext(st.messages), links: st.messages.filter((x) => x.role === 'user').flatMap((x) => reelLinks(x.content)) }, quoted: quotedText });
   const reply = r.data.reply || `⚠️ ${r.data.error || 'Something went wrong, try again.'}`;
   const pending = r.data.pending || [];
   if (pending.length) {
@@ -452,6 +459,7 @@ async function onText(st, text, quotedText = '') {
     await sendText(st.person.number, reply);
   }
   st.messages.push({ role: 'assistant', content: reply, meta: r.data.meta || 'wa', at: new Date().toISOString(), ...(pending.length ? { pending } : {}) });
+  for (const f of r.data.filed_reels || []) st.messages.push({ role: 'assistant', content: `(reels already handled: ${f.links.length})`, meta: 'reel-done', links: f.links, creator: f.creator, ...(f.moved_from ? { moved_from: f.moved_from } : {}), at: new Date().toISOString() });
   // Learns on its own from what was said, like Claude's memory (Harsh, Dec 23); skipped when it already saved a memory
   if (!(r.data.tools_used || []).some((x) => /remember|forget|save_lesson/.test(x))) {
     try {
@@ -1055,19 +1063,23 @@ async function onBareLink(st, text) {
 
 // ---------- reel intake (lib/reelwa.js) ----------
 async function onReels(st, text, own = text) {
-  const named = creatorIn(text.replace(/https?:\S+/g, ' '));
-  const creator = named || stickyCreator(st.messages);
+  // Each name in the burst takes its own links (groupReels); a burst with one name or none is one group, as before
+  const groups = groupReels(text, stickyCreator(st.messages));
+  for (const g of groups) await fileGroup(st, g, own);
+}
+async function fileGroup(st, { creator, links: asked, named: isNamed }, own) {
+  const named = isNamed ? creator : null;
   // Links another run has already done or claimed for this creator don't count (takenLinks, claimOwner in lib/reelwa.js).
   // Per creator: the same reel can go to two boards (Harsh, Dec 17: the "MOTION" reel, added to David's board, was sent
   // again for Suleiman and silently dropped).
   const fresh = await loadState(st.person, { fresh: true }).catch(() => st);
   const all = [...st.messages, ...fresh.messages];
   const taken = takenLinks(all, Date.now(), creator);
-  const sent = reelLinks(text);
+  const sent = [...new Set([...asked, ...(creator ? missedLinks(all, creator) : [])])];
   let links = sent.filter((l) => !taken.has(l));
   // A link in his newest message that was already added: say so, don't go quiet. Links repeated from earlier messages
   // of the same burst stay quiet (those runs answer for them).
-  const again = reelLinks(own).filter((l) => taken.has(l) && !takenLinks(all, Date.now(), creator, { claimsOnly: true }).has(l));
+  const again = reelLinks(own).filter((l) => asked.includes(l) && taken.has(l) && !takenLinks(all, Date.now(), creator, { claimsOnly: true }).has(l));
   if (!links.length) {
     if (again.length && creator) await say(st, again.map((l) => `↩️ Already added to ${creator}'s board earlier today: ${l}`).join('\n'));
     return;
