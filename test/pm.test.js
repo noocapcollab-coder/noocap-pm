@@ -5491,3 +5491,15 @@ test('a later video\'s links that are the links we already sent for an earlier v
   assert.ok(claimsSetupDone('For the Instagram Stories, Duncan posted them to his account at @duncanrogoff and connected his Instagram through the stories-invitation link you provided.'));
   assert.ok(!claimsSetupDone('Once Duncan has connected his Instagram, the Story stats will sync.'));
 });
+
+test('test bank: a flags sentence is one flag, never checked letter by letter (runway-chris-invoice-address-campaign-jan1, Jan 2)', async () => {
+  const { judge } = await import('../lib/evals.js');
+  const { validCase } = await import('../lib/testbank.js');
+  const c = { email: { text: 'please update the invoice' }, expect: { flags: 'invoice update requested' } };
+  const fails = judge(c, { event: 'brand_reply' });
+  assert.equal(fails.length, 1);
+  assert.match(fails[0], /missed invoice update requested/);
+  assert.equal(judge({ email: { text: 'x' }, expect: { flags: 'asks_for_invoice' } }, { asks_for_invoice: true }).length, 0);
+  assert.equal(validCase(c), false);
+  assert.equal(validCase({ email: { text: 'x' }, expect: { flags: ['asks_for_invoice'] } }), true);
+});
