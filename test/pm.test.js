@@ -5503,3 +5503,14 @@ test('test bank: a flags sentence is one flag, never checked letter by letter (r
   assert.equal(validCase(c), false);
   assert.equal(validCase({ email: { text: 'x' }, expect: { flags: ['asks_for_invoice'] } }), true);
 });
+
+test('test bank: flags written as an object are the reader fields that must be true, never "[object Object]" (fotor publish cases, night check Jan 2)', async () => {
+  const { judge, flagList } = await import('../lib/evals.js');
+  assert.deepEqual(flagList({ video_approved: true, needs_our_info: false }), ['video_approved']);
+  const c = { email: { text: 'publish it today' }, expect: { event: 'video_feedback', flags: { video_approved: true } } };
+  assert.equal(judge(c, { event: 'video_feedback', video_approved: true }).length, 0);
+  const fails = judge(c, { event: 'video_feedback', video_approved: false });
+  assert.equal(fails.length, 1);
+  assert.match(fails[0], /missed video approved/);
+  assert.ok(!fails[0].includes('[object Object]'));
+});
