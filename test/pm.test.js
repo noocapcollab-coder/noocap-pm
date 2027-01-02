@@ -5514,3 +5514,13 @@ test('test bank: flags written as an object are the reader fields that must be t
   assert.match(fails[0], /missed video approved/);
   assert.ok(!fails[0].includes('[object Object]'));
 });
+
+test('rule 98: a brand checking the payment status with finance and promising news is owed no reply (Polar x Valeri, Jan 2)', async () => {
+  const { paymentPromiseOnly, noReplyNeeded } = await import('../lib/unanswered.js');
+  const polar = "Hi team,\n\nI've followed up with our Accounting team to confirm the payment status and will keep you updated as soon as I hear back.\n\nBest,\nVee";
+  assert.ok(paymentPromiseOnly(polar));
+  assert.ok(noReplyNeeded(polar));
+  // a real question or a paid claim still needs us
+  assert.ok(!paymentPromiseOnly("I've checked with our finance team. Could you resend the invoice? I'll let you know once it's processed."));
+  assert.ok(!paymentPromiseOnly("Our finance team has paid it, I'll let you know the reference. Receipt attached."));
+});
